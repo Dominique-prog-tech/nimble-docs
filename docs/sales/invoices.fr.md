@@ -250,6 +250,11 @@ message figure sur le document à la place du QR : complétez la fiche société
 Si elle n'a pas encore été envoyée au client, elle peut [repasser en brouillon](#repasser-une-facture-en-brouillon)
 pour être modifiée ; ensuite, une erreur se corrige par une note de crédit.
 
+Finaliser fixe aussi **à qui** la facture est émise : le nom et le numéro de TVA du client, avec l'adresse. Si
+vous modifiez ensuite la fiche de la relation, l'impression, la facture électronique et l'adresse Peppol gardent
+l'acheteur du moment de l'émission. Si vous repassez la facture en brouillon, elle suit de nouveau la fiche de la
+relation.
+
 **Enregistrez d'abord.** La finalisation reprend ce qui est enregistré. Si vous avez encore des modifications non
 enregistrées, par exemple une ligne que vous venez d'ajouter, Nimble vous demande d'enregistrer d'abord. Attention :
 l'**Aperçu avant impression** montre ce qui figure à l'écran, y compris ce qui n'est pas encore enregistré.
@@ -596,6 +601,8 @@ Une note de crédit utilise le même écran qu'une facture, avec ces différence
 - Ses lignes sont *négatives*, et son total l'est donc aussi.
 - Sous **Relative à la facture** figure la facture à laquelle elle renvoie. La règle belge demande cette
   mention.
+- Elle est au nom de celui qui a reçu la facture : à la finalisation, elle reprend le nom et le numéro de TVA de
+  sa facture, même si la fiche de la relation a changé entre-temps.
 - Le bouton **Créer une note de crédit** n'y figure pas : on ne crédite pas une note de crédit.
 
 La note de crédit commence comme brouillon, afin que vous puissiez supprimer des lignes lorsque vous ne

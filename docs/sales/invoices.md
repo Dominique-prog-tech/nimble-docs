@@ -245,6 +245,10 @@ ze **op slot**: velden en regels zijn niet aan te passen, en het nummer blijft v
 naar de klant, dan kan ze [terug naar klad](#een-factuur-terug-naar-klad-zetten) om aan te passen; daarna corrigeert
 u een fout met een creditnota.
 
+Definitief maken legt ook vast **aan wie** de factuur uitgereikt is: de naam en het btw-nummer van de klant, samen
+met het adres. Wijzigt u daarna de relatiefiche, dan houden de afdruk, de e-factuur en het Peppol-adres de koper van
+het ogenblik van uitreiken. Zet u de factuur terug naar klad, dan volgt ze weer de relatiefiche.
+
 **Bewaar eerst.** Definitief maken neemt wat bewaard is. Heeft u nog wijzigingen die niet bewaard zijn, bijvoorbeeld
 een regel die u net toevoegde, dan vraagt Nimble om eerst te bewaren. Let op: het **Afdrukvoorbeeld** toont wat er op
 het scherm staat, ook wat nog niet bewaard is.
@@ -522,6 +526,8 @@ Een creditnota is hetzelfde scherm als een factuur, met deze verschillen:
 - Ze krijgt bij Definitief maken een *eigen* nummerreeks, die met `CN-` begint.
 - Haar regels staan *negatief*, en haar totaal dus ook.
 - Bij **Bij factuur** staat naar welke factuur ze verwijst. De Belgische regel vraagt die verwijzing.
+- Ze staat op naam van wie de factuur kreeg: bij Definitief maken neemt ze de naam en het btw-nummer van haar
+  factuur over, ook als de relatiefiche intussen veranderde.
 - Er staat geen knop **Creditnota maken**: een creditnota crediteert u niet.
 
 De creditnota begint als klad, zodat u regels kunt schrappen wanneer u maar een **deel** crediteert. In het

@@ -70,6 +70,17 @@ de cette relation dans un nouvel onglet.
 - **Annuler** — rien n'est enregistré.
 - **Enregistrer quand même** — vous savez qu'il s'agit d'une autre, par exemple un deuxième établissement.
 
+#### Un autre numéro de TVA
+
+Si vous modifiez le numéro de TVA d'une relation qui a déjà des factures ou des notes de crédit émises, Nimble
+demande d'abord une confirmation à l'enregistrement. Un autre numéro de TVA est le plus souvent une autre entreprise,
+et mieux vaut la créer comme nouvelle relation : les factures de l'entreprise précédente restent ainsi à son nom, et
+une note de crédit sur l'une d'elles lui est adressée. Une autre écriture du même numéro ne compte pas comme un autre
+numéro, et compléter un premier numéro non plus.
+
+- **Ne pas enregistrer** — rien n'est enregistré.
+- **Enregistrer quand même** — le numéro est correct, par exemple parce que le précédent était erroné.
+
 ### Bloc Adresse
 
 | Champ | Explication |

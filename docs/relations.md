@@ -69,6 +69,16 @@ gevonden relatie en de reden erbij. De naam opent de fiche van die relatie in ee
 - **Annuleren** — er wordt niets bewaard.
 - **Toch bewaren** — u weet dat het een andere is, bijvoorbeeld een tweede vestiging.
 
+#### Een ander btw-nummer
+
+Wijzigt u het btw-nummer van een relatie die al uitgereikte facturen of creditnota's heeft, dan vraagt Nimble bij
+het bewaren eerst om bevestiging. Een ander btw-nummer is meestal een andere onderneming, en die maakt u beter aan
+als nieuwe relatie: zo blijven de facturen van de vorige onderneming op haar naam, en gaat een creditnota erop naar
+haar. Een andere schrijfwijze van hetzelfde nummer telt niet als ander nummer, en een eerste nummer invullen ook niet.
+
+- **Niet bewaren** — er wordt niets bewaard.
+- **Toch bewaren** — het nummer klopt, bijvoorbeeld omdat het vorige fout was.
+
 ### Blok Adres
 
 | Veld | Uitleg |
