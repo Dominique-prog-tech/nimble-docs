@@ -76,7 +76,7 @@ Votre choix entre **Liste**, **Tableau** et **Chronologie** est conservé.
 Avec **Chronologie** à côté du titre, vous voyez les projets sur un axe du temps : chaque projet avec un bloc planifié ou un
 [jalon](#jalons) dans la période choisie reçoit une ligne.
 
-![La chronologie des projets sur un trimestre, du 09/11/2026 au 07/02/2027 avec 6 projets : par projet une ligne avec une barre dans la couleur de son statut de production, notamment P2026-001 et P2026-004, les jalons sous forme de losanges, une ligne verticale sur aujourd'hui et les week-ends légèrement grisés.](../images/projecten-tijdlijn-fr.png)
+![La chronologie des projets sur un trimestre avec 6 projets : par projet une ligne avec une barre dans la couleur de son statut de production, notamment P2026-001 et P2026-004, les jalons sous forme de losanges, une ligne verticale sur aujourd'hui et les week-ends légèrement grisés.](../images/projecten-tijdlijn-fr.png)
 
 - La **barre** va du premier au dernier bloc planifié du projet, dans la couleur de son statut de production. Sur la barre figurent
   le numéro du projet et le client ; survolez-la pour le nom complet et les dates.
@@ -331,7 +331,7 @@ ouvrir cette semaine dans le planning. Tout en haut figure le bloc [Jalons](#jal
   équipe, avec en haut une ligne **Jalons**. Cliquez sur une barre pour ouvrir le bloc. **Liste** vous ramène ; Nimble retient votre
   choix.
 
-![L'onglet Planning de P2026-001 en chronologie : en haut les trois jalons Ruwbouw klaar, Keuring et Oplevering, en dessous Planifié du 27/11/2026 au 14/12/2026 avec Jours d'équipe 3 et la chronologie avec une ligne Jalons avec trois losanges et une ligne Ploeg sanitair avec trois blocs.](../images/project-planning-tijdlijn-fr.png)
+![L'onglet Planning de P2026-001 en chronologie : en haut les trois jalons Ruwbouw klaar, Keuring et Oplevering, en dessous la période planifiée avec Jours d'équipe 3 et la chronologie avec une ligne Jalons avec trois losanges et une ligne Ploeg sanitair avec trois blocs.](../images/project-planning-tijdlijn-fr.png)
 
 Au-dessus des blocs figurent la période planifiée du projet, le total de jours d'équipe et le nombre de blocs encore
 préparés. La **Date de début** et la **Date de fin** de l'onglet Général ne s'y adaptent pas automatiquement :

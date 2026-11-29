@@ -74,7 +74,7 @@ Met **Bord** naast de titel ziet u dezelfde projecten als kaarten, met een kolom
 Met **Tijdlijn** naast de titel ziet u de projecten op een tijdas: elk project met een ingepland blok of een
 [mijlpaal](#mijlpalen) in de gekozen periode krijgt een rij.
 
-![De tijdlijn van de projecten in een kwartaal, van 09/11/2026 tot 07/02/2027 met 6 projecten: per project een rij met een balk in de kleur van zijn productiestatus, onder meer P2026-001 en P2026-004, de mijlpalen als ruitjes, een verticale lijn op vandaag en de weekends licht getint.](../images/projecten-tijdlijn.png)
+![De tijdlijn van de projecten in een kwartaal met 6 projecten: per project een rij met een balk in de kleur van zijn productiestatus, onder meer P2026-001 en P2026-004, de mijlpalen als ruitjes, een verticale lijn op vandaag en de weekends licht getint.](../images/projecten-tijdlijn.png)
 
 - De **balk** loopt van het eerste tot het laatste ingeplande blok van het project, in de kleur van zijn productiestatus. Op de
   balk staan het projectnummer en de klant; beweeg de muis erover voor de volledige naam en de datums.
@@ -319,7 +319,7 @@ Helemaal bovenaan staat het blok [Mijlpalen](#mijlpalen).
 - Met **Tijdlijn** rechts boven de blokken ziet u dezelfde blokken als balken over de weken: een rij per ploeg, met bovenaan een rij
   **Mijlpalen**. Klik op een balk om het blok te openen. **Lijst** brengt u terug; Nimble onthoudt uw keuze.
 
-![Het tabblad Planning van P2026-001 als tijdlijn: bovenaan de drie mijlpalen Ruwbouw klaar, Keuring en Oplevering, daaronder Gepland van 27/11/2026 tot 14/12/2026 met Ploegdagen 3 en de tijdlijn met een rij Mijlpalen met drie ruitjes en een rij Ploeg sanitair met drie blokken.](../images/project-planning-tijdlijn.png)
+![Het tabblad Planning van P2026-001 als tijdlijn: bovenaan de drie mijlpalen Ruwbouw klaar, Keuring en Oplevering, daaronder de geplande periode met Ploegdagen 3 en de tijdlijn met een rij Mijlpalen met drie ruitjes en een rij Ploeg sanitair met drie blokken.](../images/project-planning-tijdlijn.png)
 
 Boven de blokken staat van wanneer tot wanneer het project gepland is, hoeveel ploegdagen het samen telt en hoeveel
 blokken nog klaargezet staan. De **Startdatum** en **Einddatum** op het tabblad Algemeen passen zich daar niet
