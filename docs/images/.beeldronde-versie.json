@@ -1,8 +1,6 @@
 {
   "versie": "0.5.198",
-  "volledig": true,
-  "datum": "2026-11-29",
-  "beelden": 396,
-  "commit": "47fdab2d4ba2ee31ad50a4c4eaed4aed934fde0e",
-  "vuil": []
+  "volledig": false,
+  "datum": "2026-11-30",
+  "reden": "enkel een deelronde"
 }
