@@ -149,7 +149,7 @@ signalement, l'installation, le problème et le statut dans ses mots :
 
 Il ne voit pas qui la traite, ni l'ordre de travail, ni l'équipe.
 
-![Mes signalements dans le portail : le signalement SV-2026-0005 pour la Renson Endura Delta 450, Ventilatie maakt een luid zoemend geluid, avec le statut Planifié le, et en haut à droite le bouton Signaler une panne.](../images/portaal-meldingen-fr.png)
+![Mes signalements dans le portail : le signalement SV-2026-0005 pour la Renson Endura Delta 450, La ventilation fait un fort bourdonnement, avec le statut Planifié le, et en haut à droite le bouton Signaler une panne.](../images/portaal-meldingen-fr.png)
 
 ## Partager des documents
 

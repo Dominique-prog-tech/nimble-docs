@@ -41,7 +41,7 @@ boutons **Enregistrer** et **Annuler** ; pour une valeur existante, **Supprimer*
 Dans le champ **Points de contrôle**, vous indiquez ce qu'il faut vérifier sur chaque installation de ce type, un point par
 ligne. Un type compte au maximum 50 points, de 200 caractères au maximum chacun.
 
-![La fenêtre Modifier du type chaudière à condensation avec le code KETEL : l'ordre, le code, le nom en néerlandais et en français, et le champ Points de contrôle avec trois points, « Druk nakijken », « Rookgas meten » et « Expansievat nakijken », chacun sur sa propre ligne. Derrière la fenêtre, la liste avec la colonne Points de contrôle, qui compte 3 pour ce type.](../images/soort-installatie-controlepunten-fr.png)
+![La fenêtre Modifier du type chaudière à condensation avec le code KETEL : l'ordre, le code, le nom en néerlandais et en français, et le champ Points de contrôle avec trois points, « Vérifier la pression », « Mesurer les fumées » et « Vérifier le vase d'expansion », chacun sur sa propre ligne. Derrière la fenêtre, la liste avec la colonne Points de contrôle, qui compte 3 pour ce type.](../images/soort-installatie-controlepunten-fr.png)
 
 Dans l'onglet **Installations** d'un [bon de travail](../work/work-sheets.md#installations), Nimble propose ces points pour une
 installation de ce type, sauf si la visite d'entretien a ses propres points. Un contrôle déjà enregistré ne change pas si vous
