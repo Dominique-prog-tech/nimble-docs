@@ -119,7 +119,7 @@ manque.
 
 ### Heures par collaborateur
 
-![Le bloc Heures par collaborateur avec trois lignes : Kris Van Damme de 08:00 à 12:00 et de 12:30 à 16:30, chaque fois 4 heures, et Yves Maertens de 07:30 à 13:30, 6 heures, avec le Total 14 ; en dessous les champs Collaborateur, De, À, Heures et Note avec le bouton Ajouter.](../images/werkbon-blok-uren-fr.png)
+![Le bloc Heures par collaborateur avec trois lignes : Kevin Dubois de 08:00 à 12:00 et de 12:30 à 16:30, chaque fois 4 heures, et Yves Martin de 07:30 à 13:30, 6 heures, avec le Total 14 ; en dessous les champs Collaborateur, De, À, Heures et Note avec le bouton Ajouter.](../images/werkbon-blok-uren-fr.png)
 
 Sous la liste, vous ajoutez une ligne : choisissez un **Collaborateur**, saisissez les **Heures** (24 au
 maximum), ou **De** et **À** si le bon de travail les demande (voir ci-dessous), et éventuellement une **Note**, puis cliquez sur **Ajouter**. Vous choisissez parmi les
@@ -152,7 +152,7 @@ déplacement.
 
 Vous indiquez ici ce que l'équipe a avancé ce jour-là : un parking au chantier, du carburant, un repas, du petit matériel.
 
-![Le bloc Dépenses sur un bon de travail avec deux lignes, Dieter Cools Parking 4,80 € et Nico Baeten Repas 18,40 €, toutes deux Ouverte, avec leur remarque, le Total 23,20 € et en dessous Ajouter une dépense.](../images/werkbon-blok-onkosten-fr.png)
+![Le bloc Dépenses sur un bon de travail avec deux lignes, Damien Colin Parking 4,80 € et Nicolas Bertrand Repas 18,40 €, toutes deux Ouverte, avec leur remarque, le Total 23,20 € et en dessous Ajouter une dépense.](../images/werkbon-blok-onkosten-fr.png)
 
 Cliquez sur **Ajouter une dépense** : la fenêtre demande le **Collaborateur**, le **Montant TVAC**, le **Type** et éventuellement une
 **Remarque**. La date est celle du bon de travail, et le projet celui du bon de travail. Après l'enregistrement, vous joignez dans la
@@ -227,7 +227,7 @@ un bon enregistré, où le matériel est déjà déduit, si le stock est négati
 Dans l'onglet **Installations**, vous cochez pour chaque installation de l'ordre de travail ce qui a été contrôlé. Chaque
 installation a sa propre carte.
 
-![L'onglet Installations d'un bon de travail avec la carte du groupe de ventilation de De Wilde Interieur BV : les points « Debietmeting », « Filters » et « Condensafvoer » avec leur résultat et leur remarque, la conclusion Suivi nécessaire avec une remarque, et le bouton Enregistrer le contrôle.](../images/werkbon-toestellen-fr.png)
+![L'onglet Installations d'un bon de travail avec la carte du groupe de ventilation de Dewez Intérieur SRL : les points « Mesure de débit », « Filtres » et « Évacuation des condensats » avec leur résultat et leur remarque, la conclusion Suivi nécessaire avec une remarque, et le bouton Enregistrer le contrôle.](../images/werkbon-toestellen-fr.png)
 
 - Tant qu'aucun contrôle n'est enregistré pour une installation, Nimble propose les **points** : ceux du champ **À vérifier**
   de la [visite d'entretien](maintenance.md#les-visites-dentretien) si la visite en a, sinon les

@@ -9,7 +9,7 @@ annuel compte les jours ouvrables par collaborateur et par type.
 Dans la barre latérale, cliquez sur **Travail → Absences**. Vous avez besoin du droit de consulter les collaborateurs ; ajouter ou
 modifier des absences demande le droit de modifier les collaborateurs.
 
-![La liste Absences de 2026 avec les colonnes Collaborateur, Type, De, À, Partie du jour, Jours ouvrables et Remarque : notamment Yves Maertens en Congé du 04/09/2026 au 17/09/2026 pour 10 jours ouvrables, Dieter Cools en Récupération un Matin pour 0,5, et Kris Van Damme en Congé pour 5 jours ouvrables avec la remarque Week verlof.](../images/afwezigheden-fr.png)
+![La liste Absences de 2026 avec les colonnes Collaborateur, Type, De, À, Partie du jour, Jours ouvrables et Remarque : notamment Yves Martin en Congé du 04/09/2026 au 17/09/2026 pour 10 jours ouvrables, Damien Colin en Récupération un Matin pour 0,5, et Kevin Dubois en Congé pour 5 jours ouvrables avec la remarque Une semaine de congé.](../images/afwezigheden-fr.png)
 
 ## La liste
 
@@ -42,7 +42,7 @@ Cliquez sur **Aperçu annuel** à côté du titre. Vous voyez par collaborateur 
 choisie. Une absence à cheval sur deux années compte dans chaque année pour ses propres jours. Cet aperçu s'exporte aussi avec
 **Exporter**.
 
-![L'aperçu annuel de 2026 avec les colonnes Collaborateur, Type et Jours ouvrables : Dieter Cools Récupération 0,5, Kris Van Damme Congé 5, Lien Vergauwen Formation 0,5, Sam Rombouts Maladie 1 et Yves Maertens Congé 10.](../images/afwezigheden-jaaroverzicht-fr.png)
+![L'aperçu annuel de 2026 avec les colonnes Collaborateur, Type et Jours ouvrables : Damien Colin Récupération 0,5, Kevin Dubois Congé 5, Laura Gérard Formation 0,5, Samuel Renard Maladie 1 et Yves Martin Congé 10.](../images/afwezigheden-jaaroverzicht-fr.png)
 
 ## Dans le planning
 

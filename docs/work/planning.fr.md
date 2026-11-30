@@ -42,16 +42,16 @@ remplissage** de ce jour ; si elle devient rouge, il y a plus de travail que le 
 en gris** : vous voyez ainsi d'un coup d'œil où il reste de la place.
 
 Si un collaborateur fait partie de deux équipes et qu'il est planifié un jour pour plus d'une journée complète
-au total, une marque orange figure sous la date de ce jour, par exemple *Jan Peeters est planifié 2×*. Survolez-la
+au total, une marque orange figure sous la date de ce jour, par exemple *Jan Piret est planifié 2×*. Survolez-la
 pour lire l'explication. C'est un avertissement : la planification reste possible. Deux demi-journées dans deux
 équipes font ensemble une journée et ne reçoivent pas de marque.
 
 Si un [jalon](projects.md#jalons) d'un projet tombe un jour donné, l'en-tête de ce jour affiche un petit drapeau avec le nom
-du jalon et le numéro du projet, par exemple *Keuring · P2026-001*. Si le jalon est en retard, le drapeau est rouge ; s'il
+du jalon et le numéro du projet, par exemple *Contrôle · P2026-001*. Si le jalon est en retard, le drapeau est rouge ; s'il
 est atteint, il est gris. Survolez-le pour lire à quel projet appartient le jalon. Un clic ouvre le projet.
 
 Si quelqu'un d'une équipe est [absent](absences.md), son nom figure avec le type dans la case de cette équipe et de ce jour, par
-exemple *Sam Rombouts · Maladie*. Si vous planifiez un bloc un jour où quelqu'un de l'équipe est absent, en le faisant glisser ou
+exemple *Samuel Renard · Maladie*. Si vous planifiez un bloc un jour où quelqu'un de l'équipe est absent, en le faisant glisser ou
 dans la fenêtre, Nimble signale qui et quels jours. Le bloc est quand même planifié : c'est un avertissement, pas une interdiction.
 
 Une durée se compte en **jours ouvrables** : un chantier de trois jours à partir du vendredi se poursuit le

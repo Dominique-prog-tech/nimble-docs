@@ -14,7 +14,7 @@ le bouton **Nouvelle demande d'intervention**. Le client est alors déjà rempli
 
 ## La liste
 
-![La liste Demandes d'intervention avec les colonnes Numéro, Statut, Urgent, Client, Description, Installation, Ouverte depuis et Ordre de travail : en haut une nouvelle demande urgente de Gemeente Nijlen pour la pompe à chaleur de la bibliothèque, en dessous une demande en cours de Residentie Parkzicht VME et une demande planifiée de Zorgcentrum De Linde vzw, chacune avec son ordre de travail.](../images/serviceverzoeken-lijst-fr.png)
+![La liste Demandes d'intervention avec les colonnes Numéro, Statut, Urgent, Client, Description, Installation, Ouverte depuis et Ordre de travail : en haut une nouvelle demande urgente de Commune de Gembloux pour la pompe à chaleur de la bibliothèque, en dessous une demande en cours de Résidence Bellevue ACP et une demande planifiée de Maison de repos Les Charmes ASBL, chacune avec son ordre de travail.](../images/serviceverzoeken-lijst-fr.png)
 
 Le travail ouvert est en haut : les demandes urgentes d'abord, ensuite la plus ancienne. Cochez **Afficher aussi les terminées et
 clôturées** pour voir aussi les demandes qui sont réglées.
@@ -39,7 +39,7 @@ historique.
 
 Cliquez sur **Nouvelle demande d'intervention**.
 
-![La fenêtre Nouvelle demande d'intervention, ouverte depuis la pompe à chaleur de Gemeente Nijlen : le client et l'installation sont déjà remplis, à côté et en dessous les champs Personne de contact et Description, la case Urgent et la case Envoyer un accusé de réception.](../images/serviceverzoek-nieuw-fr.png)
+![La fenêtre Nouvelle demande d'intervention, ouverte depuis la pompe à chaleur de Commune de Gembloux : le client et l'installation sont déjà remplis, à côté et en dessous les champs Personne de contact et Description, la case Urgent et la case Envoyer un accusé de réception.](../images/serviceverzoek-nieuw-fr.png)
 
 | Champ | Ce que c'est |
 |---|---|
@@ -67,7 +67,7 @@ demande urgente aujourd'hui. Quand vous créez un ordre de travail ou clôturez 
 Double-cliquez sur une ligne pour ouvrir la fiche. À côté du titre figurent le statut et, pour une demande urgente, l'étiquette
 **Urgent**.
 
-![La fiche de la demande urgente de Gemeente Nijlen : en haut les messages indiquant que l'installation est sous garantie et fait partie d'un contrat d'entretien, en dessous la carte Demande avec le client, la personne de contact, la pompe à chaleur de la bibliothèque, la description, le responsable, le canal et le jour de réception, la carte Demandeur et adresse, et la carte Ordres de travail sans ordre de travail.](../images/serviceverzoek-fiche-fr.png)
+![La fiche de la demande urgente de Commune de Gembloux : en haut les messages indiquant que l'installation est sous garantie et fait partie d'un contrat d'entretien, en dessous la carte Demande avec le client, la personne de contact, la pompe à chaleur de la bibliothèque, la description, le responsable, le canal et le jour de réception, la carte Demandeur et adresse, et la carte Ordres de travail sans ordre de travail.](../images/serviceverzoek-fiche-fr.png)
 
 Au-dessus des cartes, la fiche indique ce que vous devez savoir avant de planifier une visite :
 
@@ -103,7 +103,7 @@ Le statut suit l'ordre de travail. À la main, vous ne mettez que **En cours** e
 
 Si quelqu'un doit passer, cliquez sur **Créer un ordre de travail**.
 
-![La fenêtre Créer un ordre de travail pour la demande de Gemeente Nijlen : le projet proposé P2026-006 avec l'explication qu'il s'agit du projet de l'installation, l'équipe et la durée en jours.](../images/serviceverzoek-werkorder-fr.png)
+![La fenêtre Créer un ordre de travail pour la demande de Commune de Gembloux : le projet proposé P2026-006 avec l'explication qu'il s'agit du projet de l'installation, l'équipe et la durée en jours.](../images/serviceverzoek-werkorder-fr.png)
 
 Nimble propose un projet :
 

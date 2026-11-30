@@ -9,7 +9,7 @@ Dans la barre latérale, cliquez sur **Travail → Équipes**.
 
 ## La liste
 
-![La liste Équipes avec trois colonnes : Nom, Membres et Actif. Devant chaque nom figure la couleur de l'équipe. Ploeg dakwerken n'a aucun membre, Ploeg sanitair en a quatre et Ploeg verwarming deux.](../images/ploegen-lijst-fr.png)
+![La liste Équipes avec trois colonnes : Nom, Membres et Actif. Devant chaque nom figure la couleur de l'équipe. Équipe toiture n'a aucun membre, Équipe sanitaire en a quatre et Équipe chauffage deux.](../images/ploegen-lijst-fr.png)
 
 La liste est courte : **Nom** (précédé de la couleur de l'équipe), le nombre de **Membres** et **Actif**.
 
@@ -17,14 +17,14 @@ La liste est courte : **Nom** (précédé de la couleur de l'équipe), le nombre
 - Les trois boutons à côté de Rechercher sont le filtre, le sélecteur de colonnes et **Exporter**.
 
 Une équipe sans membres peut exister — vous pouvez en créer une et la compléter plus tard. Sur l'image
-ci-dessus, c'est le cas de Ploeg dakwerken.
+ci-dessus, c'est le cas de Équipe toiture.
 
 ## Composer une équipe
 
 Les équipes n'ont pas de fiche distincte. Vous double-cliquez sur une ligne — ou cliquez sur **Nouvelle
 équipe** — et travaillez dans une fenêtre.
 
-![La fenêtre Modifier l'équipe de Ploeg sanitair avec le nom, quatre membres sous forme d'étiquettes, la case Actif, la palette de couleurs et les boutons Enregistrer, Annuler et Supprimer.](../images/ploeg-bewerken-fr.png)
+![La fenêtre Modifier l'équipe de Équipe sanitaire avec le nom, quatre membres sous forme d'étiquettes, la case Actif, la palette de couleurs et les boutons Enregistrer, Annuler et Supprimer.](../images/ploeg-bewerken-fr.png)
 
 | Champ | Remarque |
 |---|---|

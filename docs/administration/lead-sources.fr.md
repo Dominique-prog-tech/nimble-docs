@@ -37,7 +37,7 @@ Une fenêtre **Nouvelle valeur** ou **Modifier** s'ouvre.
 Lorsqu'une demande arrive via un formulaire de votre site web, Nimble cherche la source de ce formulaire. Si
 elle n'existe pas encore, Nimble la crée lui-même :
 
-- le **nom** est le nom du formulaire, par exemple *contactformulier hoofdsite* ;
+- le **nom** est le nom du formulaire, par exemple *formulaire de contact du site principal* ;
 - le **code** est ce même nom en minuscules avec des traits d'union, par exemple `contactformulier-hoofdsite` ;
 - l'**ordre** est à 0, donc en haut de la liste, et le nom français est vide.
 

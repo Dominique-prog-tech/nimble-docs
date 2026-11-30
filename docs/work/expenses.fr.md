@@ -9,7 +9,7 @@ le [post-calcul](projects.md#le-bloc-post-calcul) de ce projet.
 Dans la barre latérale, cliquez sur **Travail → Dépenses**. Vous avez besoin du droit de consulter les ordres et bons de travail ;
 ajouter ou modifier des dépenses demande le droit de modifier les ordres et bons de travail.
 
-![La liste Dépenses de 2026 avec les colonnes Date, Collaborateur, Type, Montant TVAC, Projet, Statut, Remboursé le et Remarque : notamment Dieter Cools avec Parking 4,80 € sur P2026-005, encore Ouverte, et Kris Van Damme avec Carburant 62,35 € sur P2026-001, Remboursée le 19/11/2026.](../images/onkosten-fr.png)
+![La liste Dépenses de 2026 avec les colonnes Date, Collaborateur, Type, Montant TVAC, Projet, Statut, Remboursé le et Remarque : notamment Damien Colin avec Parking 4,80 € sur P2026-005, encore Ouverte, et Kevin Dubois avec Carburant 62,35 € sur P2026-001, Remboursée le 19/11/2026.](../images/onkosten-fr.png)
 
 ## La liste
 

@@ -40,7 +40,7 @@ La liste affiche les utilisateurs de votre entreprise qui ne sont pas liés à u
 
 3. Cliquez sur **Enregistrer**.
 
-![La fenêtre Accès à l'app de Pieter Janssens avec les cases Ses projets et Toutes les équipes cochées, Tous les projets en cours décochée, le champ Suivre des équipes grisé, et les boutons Enregistrer et Annuler.](../images/app-toegang-venster-fr.png)
+![La fenêtre Accès à l'app de Pierre Jadot avec les cases Ses projets et Toutes les équipes cochées, Tous les projets en cours décochée, le champ Suivre des équipes grisé, et les boutons Enregistrer et Annuler.](../images/app-toegang-venster-fr.png)
 
 Il n'a rien d'autre à installer que l'app : il se connecte avec la même adresse e-mail et le même mot de passe que
 dans Nimble. Aucun mail d'invitation n'est envoyé.

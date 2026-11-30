@@ -331,7 +331,7 @@ ouvrir cette semaine dans le planning. Tout en haut figure le bloc [Jalons](#jal
   équipe, avec en haut une ligne **Jalons**. Cliquez sur une barre pour ouvrir le bloc. **Liste** vous ramène ; Nimble retient votre
   choix.
 
-![L'onglet Planning de P2026-001 en chronologie : en haut les trois jalons Ruwbouw klaar, Keuring et Oplevering, en dessous la période planifiée avec Jours d'équipe 3 et la chronologie avec une ligne Jalons avec trois losanges et une ligne Ploeg sanitair avec trois blocs.](../images/project-planning-tijdlijn-fr.png)
+![L'onglet Planning de P2026-001 en chronologie : en haut les trois jalons Gros œuvre terminé, Contrôle et Réception, en dessous la période planifiée avec Jours d'équipe 3 et la chronologie avec une ligne Jalons avec trois losanges et une ligne Équipe sanitaire avec trois blocs.](../images/project-planning-tijdlijn-fr.png)
 
 Au-dessus des blocs figurent la période planifiée du projet, le total de jours d'équipe et le nombre de blocs encore
 préparés. La **Date de début** et la **Date de fin** de l'onglet Général ne s'y adaptent pas automatiquement :
@@ -345,7 +345,7 @@ de modifier le planning.
 Un jalon est un moment qui compte dans le projet : un contrôle, la réception, une pose. Les jalons figurent en haut de
 l'onglet **Planning**, au-dessus des blocs de planning.
 
-![Le bloc Jalons en haut de l'onglet Planning du projet P2026-001 : Ruwbouw klaar avec le badge vert Atteint le et la date, Keuring avec le badge rouge En retard et la remarque « Keurder belt de dag voordien », et Oplevering encore ouvert, chacun avec le bouton Modifier, et en dessous Ajouter un jalon.](../images/project-mijlpalen-fr.png)
+![Le bloc Jalons en haut de l'onglet Planning du projet P2026-001 : Gros œuvre terminé avec le badge vert Atteint le et la date, Contrôle avec le badge rouge En retard et la remarque « Le contrôleur appelle la veille », et Réception encore ouvert, chacun avec le bouton Modifier, et en dessous Ajouter un jalon.](../images/project-mijlpalen-fr.png)
 
 Pour chaque jalon figurent la date, le nom et la remarque. Un badge indique où il en est :
 
@@ -550,7 +550,7 @@ motif, l'autorisation ne compte pas.
 Vous trouvez ici les pièces jointes de ce projet, classées en dossiers. Il se trouve sous **Journal**, à côté de
 **Pièces jointes**.
 
-![L'onglet Documents sous Journal de P2026-001 : à gauche les dossiers, avec Foto's tijdens choisi ; à droite les pièces jointes de ce dossier.](../images/project-documenten-fr.png)
+![L'onglet Documents sous Journal de P2026-001 : à gauche les dossiers, avec Photos pendant choisi ; à droite les pièces jointes de ce dossier.](../images/project-documenten-fr.png)
 
 À gauche figure l'arborescence. **Toutes les pièces jointes** montre tout, **Sans dossier** ce qui n'est encore
 dans aucun dossier ; derrière chaque dossier figure le nombre de pièces jointes qu'il contient. Choisissez un
@@ -589,7 +589,7 @@ la date et l'objet aient été conservés ; la fenêtre le signale alors.
 Le travail qui ne figurait pas dans un devis se facture selon les heures prestées. Cliquez sur **Facturer en
 régie**. La fenêtre affiche les heures des bons de travail de ce projet qui ne figurent encore sur aucune
 facture : **une ligne par bon de travail et par article horaire**, avec la date et l'ordre de travail, par
-exemple *24/09/2026 — WO-2026-0001 — Werkuur installateur*, le nombre d'heures, le prix et le total.
+exemple *24/09/2026 — WO-2026-0001 — Heure de travail installateur*, le nombre d'heures, le prix et le total.
 
 - Le prix provient de l'**article horaire** du collaborateur (voir [Collaborateurs](staff.md)), sinon de
   l'article horaire standard des [données de l'entreprise](../settings/company-profile.md).

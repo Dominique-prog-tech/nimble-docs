@@ -24,7 +24,7 @@ Dans la barre latérale, cliquez sur **Travail → Entretien**.
 La liste montre les visites de tous les contrats d'entretien, la plus proche en haut. Ce qui est en retard apparaît donc toujours
 en premier.
 
-![La liste Entretien avec les colonnes Prochaine visite, Statut, Ordre de travail, Client, Description, Équipe et Dernière visite : la visite « Jaarlijks onderhoud gastoestellen » de Gemeente Nijlen est Préparée avec son ordre de travail, la visite « Controle warmtepomp bibliotheek » est Planifiée.](../images/onderhoud-lijst-fr.png)
+![La liste Entretien avec les colonnes Prochaine visite, Statut, Ordre de travail, Client, Description, Équipe et Dernière visite : la visite « Entretien annuel des appareils au gaz » de Commune de Gembloux est Préparée avec son ordre de travail, la visite « Contrôle pompe à chaleur bibliothèque » est Planifiée.](../images/onderhoud-lijst-fr.png)
 
 | Colonne | Ce que c'est |
 |---|---|
@@ -57,7 +57,7 @@ curseur.
 Ouvrez le projet et cliquez sur l'onglet **Entretien**. Vous y trouvez trois cartes : le contrat, les installations du projet et
 les visites d'entretien.
 
-![L'onglet Entretien du projet P2026-006 pour Gemeente Nijlen : la carte Contrat avec la durée, la reconduction et le prix par an, la carte Installations avec les installations du projet, et la carte Visites d'entretien avec deux visites, leur intervalle, la prochaine visite, le statut, l'ordre de travail et le nombre d'installations.](../images/project-onderhoud-fr.png)
+![L'onglet Entretien du projet P2026-006 pour Commune de Gembloux : la carte Contrat avec la durée, la reconduction et le prix par an, la carte Installations avec les installations du projet, et la carte Visites d'entretien avec deux visites, leur intervalle, la prochaine visite, le statut, l'ordre de travail et le nombre d'installations.](../images/project-onderhoud-fr.png)
 
 ### Le contrat
 

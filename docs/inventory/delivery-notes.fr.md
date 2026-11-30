@@ -11,7 +11,7 @@ droit de modifier le stock. **Créer une facture** demande le droit de modifier 
 
 ## La liste
 
-![La liste Bons de livraison avec les colonnes Numéro, Client, Date de livraison, Statut et Facture : deux bons de De Wilde Interieur BV, LEV-2026-0002 À livrer et LEV-2026-0001 Livré, en haut le bouton Nouveau bon de livraison et à droite la barre étroite Journal.](../images/leverbonnen-lijst-fr.png)
+![La liste Bons de livraison avec les colonnes Numéro, Client, Date de livraison, Statut et Facture : deux bons de Dewez Intérieur SRL, LEV-2026-0002 À livrer et LEV-2026-0001 Livré, en haut le bouton Nouveau bon de livraison et à droite la barre étroite Journal.](../images/leverbonnen-lijst-fr.png)
 
 | Colonne | Ce que vous voyez |
 |---|---|
@@ -28,7 +28,7 @@ droit de modifier le stock. **Créer une facture** demande le droit de modifier 
 
 ## Le bon de livraison
 
-![Le bon de livraison LEV-2026-0002 pour De Wilde Interieur BV, À livrer : dans la carte Données du bon de livraison, le client, sous Adresse un choix vide qui propose l'adresse de livraison du client, un champ Projet vide, la date de livraison, Votre référence BST-4471 et une note ; en dessous la carte Lignes avec deux articles et une ligne de texte libre, chacun avec une quantité et une unité, et en bas les boutons Enregistrer, Livrer, Imprimer, Envoyer au client, Annuler et Supprimer.](../images/leverbon-fiche-fr.png)
+![Le bon de livraison LEV-2026-0002 pour Dewez Intérieur SRL, À livrer : dans la carte Données du bon de livraison, le client, sous Adresse un choix vide qui propose l'adresse de livraison du client, un champ Projet vide, la date de livraison, Votre référence BST-4471 et une note ; en dessous la carte Lignes avec deux articles et une ligne de texte libre, chacun avec une quantité et une unité, et en bas les boutons Enregistrer, Livrer, Imprimer, Envoyer au client, Annuler et Supprimer.](../images/leverbon-fiche-fr.png)
 
 En haut figurent le numéro et le statut. La fiche comporte l'onglet **Général** et, à droite, le **Journal** : voir
 [Travailler avec une fiche](../fiches.md).
@@ -65,7 +65,7 @@ Cliquez sur **Livrer** lorsque les marchandises partent. Nimble demande d'abord 
 Si vous n'avez pas encore enregistré, Nimble indique *Enregistrez d'abord le bon de livraison.* Un bon sans lignes ne peut
 pas être livré.
 
-![Le bon de livraison LEV-2026-0001 livré pour De Wilde Interieur BV : le statut Livré, sous Adresse le texte Magazijn Gent avec l'adresse et enregistrée sur le document, le projet Ventilatie kantoorverdieping, les lignes sans champs de saisie, et en bas les boutons Annuler la livraison, Imprimer, Envoyer au client et Créer une facture.](../images/leverbon-geleverd-fr.png)
+![Le bon de livraison LEV-2026-0001 livré pour Dewez Intérieur SRL : le statut Livré, sous Adresse le texte Entrepôt Charleroi avec l'adresse et enregistrée sur le document, le projet Ventilation étage de bureaux, les lignes sans champs de saisie, et en bas les boutons Annuler la livraison, Imprimer, Envoyer au client et Créer une facture.](../images/leverbon-geleverd-fr.png)
 
 Sur un bon livré figurent les boutons **Annuler la livraison**, **Imprimer**, **Envoyer au client** et **Créer une facture**.
 

@@ -70,7 +70,7 @@ type, leur numéro de série et leur emplacement. Si l'ordre de travail vient d'
 les installations de cette visite. Pour une réparation, vous les choisissez vous-même avec **Choisir les installations** : la fenêtre montre
 d'abord les installations du projet, puis les autres du même client.
 
-![La carte Installations sur l'ordre de travail WO-2026-005 avec le groupe de ventilation de De Wilde Interieur BV, avec son type, sa marque, son modèle, son numéro de série et son emplacement, et à droite le bouton Choisir les installations.](../images/werkorder-toestellen-fr.png)
+![La carte Installations sur l'ordre de travail WO-2026-005 avec le groupe de ventilation de Dewez Intérieur SRL, avec son type, sa marque, son modèle, son numéro de série et son emplacement, et à droite le bouton Choisir les installations.](../images/werkorder-toestellen-fr.png)
 
 Sur les bons de travail de cet ordre, le technicien coche pour chaque installation ce qu'il a contrôlé, voir
 [Bons de travail](work-sheets.md#installations).

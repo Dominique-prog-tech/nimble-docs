@@ -9,7 +9,7 @@ exemple *Devis*, *Plans* et *Photos avant*.
 1. Cliquez en bas de la barre latérale sur **Administration**.
 2. Dans le groupe **Projets**, cliquez sur la tuile **Dossiers standard**.
 
-![L'écran Dossiers standard avec les dossiers du modèle, Uitvoeringsplannen sous Plannen, et les boutons Sous-dossier, Modifier et Supprimer.](../images/standaardmappen-fr.png)
+![L'écran Dossiers standard avec les dossiers du modèle, Plans d'exécution sous Plans, et les boutons Sous-dossier, Modifier et Supprimer.](../images/standaardmappen-fr.png)
 
 ## Ajouter un dossier
 

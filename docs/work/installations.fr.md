@@ -13,7 +13,7 @@ et ceux d'un projet dans l'onglet [Entretien](maintenance.md#longlet-entretien-d
 
 ## La liste
 
-![La liste Installations avec les colonnes Type, Marque, Modèle, Numéro de série, Client, Projet, Commune, Garantie jusqu'au et État : des installations de Gemeente Nijlen, de Residentie Parkzicht VME et de De Wilde Interieur BV, dont deux anciennes chaudières à l'état Remplacée.](../images/installaties-lijst-fr.png)
+![La liste Installations avec les colonnes Type, Marque, Modèle, Numéro de série, Client, Projet, Commune, Garantie jusqu'au et État : des installations de Commune de Gembloux, de Résidence Bellevue ACP et de Dewez Intérieur SRL, dont deux anciennes chaudières à l'état Remplacée.](../images/installaties-lijst-fr.png)
 
 | Colonne | Ce que c'est |
 |---|---|
@@ -37,7 +37,7 @@ historique.
 
 Double-cliquez sur une ligne pour ouvrir la fiche. En haut figure le nom de l'installation avec son numéro de série.
 
-![La fiche d'un groupe de ventilation de De Wilde Interieur BV : à gauche le client, le projet, le type, la marque, le modèle et le numéro de série, à droite la date d'installation, la garantie, l'état, l'article et la note, et en bas la carte Emplacement avec le nom de l'emplacement et l'adresse.](../images/installatie-fiche-fr.png)
+![La fiche d'un groupe de ventilation de Dewez Intérieur SRL : à gauche le client, le projet, le type, la marque, le modèle et le numéro de série, à droite la date d'installation, la garantie, l'état, l'article et la note, et en bas la carte Emplacement avec le nom de l'emplacement et l'adresse.](../images/installatie-fiche-fr.png)
 
 | Champ | Ce que c'est |
 |---|---|
@@ -72,7 +72,7 @@ L'onglet **Historique** montre ces cartes :
 - **Visites et réparations** : les ordres de travail de l'installation, le plus récent en premier : les visites d'entretien et
   les réparations.
 
-![L'onglet Historique du groupe de ventilation de De Wilde Interieur BV : sous Contrôles, un contrôle avec la conclusion Suivi nécessaire et le point « Debietmeting » avec la remarque « Ventiel vergaderzaal te laag », et sous Visites et réparations l'ordre de travail de la pose.](../images/installatie-geschiedenis-fr.png)
+![L'onglet Historique du groupe de ventilation de Dewez Intérieur SRL : sous Contrôles, un contrôle avec la conclusion Suivi nécessaire et le point « Mesure de débit » avec la remarque « Bouche de la salle de réunion trop basse », et sous Visites et réparations l'ordre de travail de la pose.](../images/installatie-geschiedenis-fr.png)
 
 ## L'autocollant QR
 

@@ -222,7 +222,7 @@ une note de crédit.](../images/factuur-knoppen-meer-fr.png)
 Toute personne autorisée à consulter les factures peut utiliser l'aperçu avant impression. Les autres
 boutons demandent le droit de modifier les factures.
 
-![La première page de la facture F-2026-0001 pour De Wilde Interieur BV, telle que le client la reçoit — en néerlandais, la langue de ce client : vos coordonnées et celles du client avec son numéro de TVA, les dates, les lignes, les totaux avec la TVA, et le bloc de paiement avec le compte, le montant, l'échéance et la communication structurée.](../images/factuur-afdruk-fr.png)
+![La première page de la facture F-2026-0001 pour Dewez Intérieur SRL, telle que le client la reçoit — en néerlandais, la langue de ce client : vos coordonnées et celles du client avec son numéro de TVA, les dates, les lignes, les totaux avec la TVA, et le bloc de paiement avec le compte, le montant, l'échéance et la communication structurée.](../images/factuur-afdruk-fr.png)
 
 !!! info "Un brouillon porte la marque BROUILLON"
     L'aperçu fonctionne aussi avant la finalisation. Vous contrôlez ainsi le document tant que vous pouvez
@@ -264,7 +264,7 @@ montant, et précise ce qui est figé. La facture ne reçoit son numéro que lor
 **Finaliser**. **Annuler** la laisse
 en brouillon.
 
-![La question Finaliser ? pour la facture de Familie Peeters-Claes : elle est verrouillée, peut encore repasser en
+![La question Finaliser ? pour la facture de Famille Piret-Claude : elle est verrouillée, peut encore repasser en
 brouillon tant qu'elle n'est pas envoyée, et reçoit le numéro suivant de la série, qui lui reste. En bas les boutons
 Finaliser et Annuler.](../images/factuur-definitief-bevestiging-fr.png)
 

@@ -103,7 +103,7 @@ garantie.
 Dans l'onglet **Paiements**, Nimble propose la facture d'achat à laquelle correspond un paiement sortant. Cela fonctionne
 comme pour les encaissements, avec trois différences.
 
-![L'onglet Paiements avec deux propositions : l'une avec la certitude Certain qui désigne la facture d'achat 2026-4417 d'Elektro Partner Distributie NV, l'autre sans proposition, pour laquelle aucun poste ouvert n'a été trouvé. En bas figure le nombre de factures d'achat qui attendent encore leur approbation.](../images/afpunten-betalingen-fr.png)
+![L'onglet Paiements avec deux propositions : l'une avec la certitude Certain qui désigne la facture d'achat 2026-4417 d'Électro Partenaire Distribution SA, l'autre sans proposition, pour laquelle aucun poste ouvert n'a été trouvé. En bas figure le nombre de factures d'achat qui attendent encore leur approbation.](../images/afpunten-betalingen-fr.png)
 
 - **Seules les factures d'achat approuvées.** Une facture qui attend encore son approbation ne peut pas être lettrée. Sous la
   liste figure le nombre de ces factures ouvertes, avec un lien vers [Factures d'achat](../purchasing/purchase-invoices.md).

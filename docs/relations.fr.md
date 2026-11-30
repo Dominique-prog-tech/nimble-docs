@@ -93,7 +93,7 @@ numéro, et compléter un premier numéro non plus.
 ![Le bloc Adresse avec rue, numéro, code postal, commune et pays.](images/relatie-blok-adres-fr.png)
 
 !!! tip "Cherchez dans le champ Code postal, aussi par nom"
-    Vous ne connaissez pas le code postal ? Tapez le nom de la commune dans le champ **Code postal** — par exemple *Roesel* — et choisissez *8800 Roeselare*. La commune est alors correcte d'emblée.
+    Vous ne connaissez pas le code postal ? Tapez le nom de la commune dans le champ **Code postal** — par exemple *Roesel* — et choisissez *8800 Mouscron*. La commune est alors correcte d'emblée.
 
 ### Bloc Contact
 
@@ -174,7 +174,7 @@ les adresses qui s'y ajoutent : une adresse de facturation distincte, un entrep�
 dès que la relation est enregistrée, pour un client comme pour un fournisseur. Le nombre d'adresses figure dans le titre,
 par exemple **Adresses (3)**.
 
-![L'onglet Adresses de De Wilde Interieur BV avec trois adresses : l'adresse de facturation Boekhouding, l'adresse de livraison Magazijn Gent et le site Showroom Brugge, chacune avec son adresse et le bouton Modifier, et en bas Ajouter une adresse.](images/relatie-adressen-fr.png)
+![L'onglet Adresses de Dewez Intérieur SRL avec trois adresses : l'adresse de facturation Comptabilité, l'adresse de livraison Entrepôt Charleroi et le site Showroom Dinant, chacune avec son adresse et le bouton Modifier, et en bas Ajouter une adresse.](images/relatie-adressen-fr.png)
 
 Chaque adresse figure avec son type, son nom et l'adresse elle-même. L'adresse par défaut d'un type porte l'étiquette
 **Par défaut**.
@@ -191,7 +191,7 @@ Chaque adresse figure avec son type, son nom et l'adresse elle-même. L'adresse 
 Cliquez sur **Ajouter une adresse**, ou sur **Modifier** à côté d'une adresse. Si vous ne pouvez pas modifier la relation,
 le bouton s'appelle **Consulter** : vous lisez l'adresse sans pouvoir la changer.
 
-![La fenêtre de l'adresse de livraison Magazijn Gent de De Wilde Interieur BV : Type Adresse de livraison, le nom, la rue et le numéro, le code postal, la commune et le pays, la case cochée Adresse de livraison par défaut et le champ Remarque, avec en bas Enregistrer, Annuler et Supprimer.](images/relatie-adres-venster-fr.png)
+![La fenêtre de l'adresse de livraison Entrepôt Charleroi de Dewez Intérieur SRL : Type Adresse de livraison, le nom, la rue et le numéro, le code postal, la commune et le pays, la case cochée Adresse de livraison par défaut et le champ Remarque, avec en bas Enregistrer, Annuler et Supprimer.](images/relatie-adres-venster-fr.png)
 
 | Champ | Explication |
 |---|---|
@@ -249,7 +249,7 @@ Pour un **client**, vous trouvez ici ses installations : type, numéro de série
 une ligne pour ouvrir la fiche de l'installation ; **Nouvelle installation** ouvre une fiche vide avec le client déjà rempli. Vous voyez
 cet onglet si vous pouvez consulter les projets. Pour en savoir plus : [Installations](work/installations.md).
 
-![L'onglet Installations de Residentie Parkzicht VME : les deux anciennes chaudières du projet P2026-002 à l'état Remplacée et le groupe de ventilation dans le local technique, avec leur numéro de série, leur projet, leur emplacement, leur garantie et leur état.](images/relatie-installaties-fr.png)
+![L'onglet Installations de Résidence Bellevue ACP : les deux anciennes chaudières du projet P2026-002 à l'état Remplacée et le groupe de ventilation dans le local technique, avec leur numéro de série, leur projet, leur emplacement, leur garantie et leur état.](images/relatie-installaties-fr.png)
 
 ## En bas de la fiche
 

@@ -103,7 +103,7 @@ les plus récents d'abord, avec la date, l'heure et qui y participe. Un rendez-v
 Sur un client figurent aussi les rendez-vous de ses projets et du lead qui est devenu ce client, avec l'indication par où ils
 arrivent.
 
-![L'onglet Rendez-vous sur la fiche du projet P2026-002 Renovatie stookplaats Parkzicht : en haut le bouton Nouveau rendez-vous, en dessous le rendez-vous Werfvergadering stookplaats le 11/11/2026 de 09:00 à 10:30 avec Pieter Janssens et Sofie Maes.](images/fiche-afspraken-fr.png)
+![L'onglet Rendez-vous sur la fiche du projet P2026-002 Rénovation chaufferie Bellevue : en haut le bouton Nouveau rendez-vous, en dessous le rendez-vous Réunion de chantier chaufferie le 11/11/2026 de 09:00 à 10:30 avec Pierre Jadot et Sophie Marchal.](images/fiche-afspraken-fr.png)
 
 ### L'onglet Notes
 
@@ -119,7 +119,7 @@ quelle autre. Tout en bas figure qui a créé la fiche.
 Vous n'y écrivez rien vous-même. Il n'y a pas de bouton d'ajout et vous ne pouvez rien supprimer — une
 histoire dans laquelle on peut effacer n'est pas une histoire.
 
-![L'onglet Historique de la relation Vandersteen Bouwprojecten BV : en haut une ligne Modifié avec Responsable, en dessous Créé avec Commune, Numéro de relation, Nom, E-mail et + 15 autres champs.](images/fiche-tab-logboek-fr.png)
+![L'onglet Historique de la relation Lambert Construction SRL : en haut une ligne Modifié avec Responsable, en dessous Créé avec Commune, Numéro de relation, Nom, E-mail et + 15 autres champs.](images/fiche-tab-logboek-fr.png)
 
 - Chaque ligne commence par une étiquette : **Créé**, **Modifié** ou **Supprimé**.
 - En dessous figurent les champs qui ont changé, avec leur valeur avant et après. Si un champ renvoie à
@@ -143,7 +143,7 @@ Le nombre de colonnes dépend de la largeur :
 
 - **Sur un écran large**, fichier, description, taille et date figurent côte à côte.
 - **Dans le panneau étroit du journal**, il reste fichier et description ; la taille et la date passent sous
-  le nom du fichier. Ainsi, même un nom long comme `Vorderingsstaat_project_P2026-0004_augustus (1).xlsx`
+  le nom du fichier. Ainsi, même un nom long comme `Etat_avancement_projet_P2026-0004_aout (1).xlsx`
   tient sans défilement latéral.
 
 ![L'onglet Pièces jointes avec le bouton + Pièce jointe et les fichiers.](images/fiche-tab-bijlagen-fr.png)

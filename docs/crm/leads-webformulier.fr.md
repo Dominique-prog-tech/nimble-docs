@@ -55,7 +55,7 @@ explications.
 
 ## Ce qui arrive dans le lead
 
-![L'onglet Notes d'un lead arrivé via le site web : la note Offerteaanvraag badkamer avec le message, puis le nom, l'entreprise, l'e-mail, le téléphone, la page, le formulaire, la langue du visiteur, la référence et les champs propres au formulaire.](../images/lead-tab-notities-fr.png)
+![L'onglet Notes d'un lead arrivé via le site web : la note Demande de devis salle de bain avec le message, puis le nom, l'entreprise, l'e-mail, le téléphone, la page, le formulaire, la langue du visiteur, la référence et les champs propres au formulaire.](../images/lead-tab-notities-fr.png)
 
 | Sur la fiche du lead | D'où cela provient |
 |---|---|

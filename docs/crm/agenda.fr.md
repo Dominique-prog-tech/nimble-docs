@@ -12,7 +12,7 @@ votre agenda Microsoft 365 (Outlook).
 
 Dans la barre latérale, cliquez sur **CRM → Agenda**.
 
-![L'écran Agenda en affichage Semaine de travail : en haut Agenda de Tout le monde, les boutons Ensemble et Par personne et les collègues Elke Wouters, Pieter Janssens et Sofie Maes, chacun avec sa couleur ; dans la grille, des rendez-vous à ces couleurs, l'Offertebespreking architect annulé grisé et barré, et la journée entière Opleiding warmtepompen en haut du vendredi.](../images/agenda-scherm-fr.png)
+![L'écran Agenda en affichage Semaine de travail : en haut Agenda de Tout le monde, les boutons Ensemble et Par personne et les collègues Élodie Warnier, Pierre Jadot et Sophie Marchal, chacun avec sa couleur ; dans la grille, des rendez-vous à ces couleurs, l'Discussion du devis avec l'architecte annulé grisé et barré, et la journée entière Formation pompes à chaleur en haut du vendredi.](../images/agenda-scherm-fr.png)
 
 ## Consulter l'agenda
 
@@ -55,7 +55,7 @@ Cliquez sur **Enregistrer**. Avec **Fermer**, la fenêtre se ferme sans enregist
 
 **Double-cliquez** sur un rendez-vous pour l'ouvrir. Vous voyez les mêmes champs que lors de la planification.
 
-![La fenêtre du rendez-vous Werfvergadering stookplaats : Titre, Début et Fin le 11/11/2026 de 09:00 à 10:30, Journée entière décochée, Responsable Pieter Janssens, Autres participants Sofie Maes, À propos de Projet P2026-002 Renovatie stookplaats Parkzicht, Lieu et Description ; en bas Enregistrer et Fermer, à droite Annuler le rendez-vous et Supprimer.](../images/agenda-afspraak-fr.png)
+![La fenêtre du rendez-vous Réunion de chantier chaufferie : Titre, Début et Fin le 11/11/2026 de 09:00 à 10:30, Journée entière décochée, Responsable Pierre Jadot, Autres participants Sophie Marchal, À propos de Projet P2026-002 Rénovation chaufferie Bellevue, Lieu et Description ; en bas Enregistrer et Fermer, à droite Annuler le rendez-vous et Supprimer.](../images/agenda-afspraak-fr.png)
 
 Vous déplacez aussi un rendez-vous directement dans l'agenda :
 
@@ -83,7 +83,7 @@ liés, les plus récents d'abord, avec la date, l'heure et qui y participe. Un r
 - Cliquez sur un rendez-vous pour l'ouvrir.
 
 Sur la fiche d'un **client** figurent aussi les rendez-vous de ses projets et du lead qui est devenu ce client. Pour un tel
-rendez-vous, il est indiqué par où il arrive, par exemple *Projet P2026-010 Herstelling lekkage kelderverdieping*.
+rendez-vous, il est indiqué par où il arrive, par exemple *Projet P2026-010 Réparation fuite au sous-sol*.
 
 ## Réservés en ligne, à attribuer
 

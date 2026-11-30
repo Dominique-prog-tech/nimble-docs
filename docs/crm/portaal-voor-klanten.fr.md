@@ -19,7 +19,7 @@ de Nimble.
 
 La personne reçoit un e-mail avec un lien. Ce lien est valable **7 jours**.
 
-![L'onglet Portail sur la fiche de De Wilde Interieur BV : Sofie De Wilde a accès et est actif, avec les boutons Retirer l'accès et Inviter.](../images/relatie-portaal-fr.png)
+![L'onglet Portail sur la fiche de Dewez Intérieur SRL : Sophie Dewez a accès et est actif, avec les boutons Retirer l'accès et Inviter.](../images/relatie-portaal-fr.png)
 
 La liste **Qui** ne contient que le client et ses personnes de contact qui ont une adresse e-mail et pas encore d'accès. La
 personne n'y figure pas ? Ajoutez-la d'abord dans l'onglet **Personnes de contact**, avec son adresse e-mail.
@@ -73,7 +73,7 @@ Chaque projet du client, le plus récent en premier, avec son numéro, son nom e
 En dessous, la période, par exemple *Du 25/08/2026 au 18/09/2026*. Un projet archivé n'y figure pas. Si le signalement des
 pannes est activé, le bouton **Signaler une panne** figure en haut à droite.
 
-![Mes projets dans le portail de Sofie De Wilde : le projet Ventilatie kantoorverdieping, P2026-004, avec l'état Réceptionné, et en haut à droite le bouton Signaler une panne.](../images/portaal-projecten-fr.png)
+![Mes projets dans le portail de Sophie Dewez : le projet Ventilation étage de bureaux, P2026-004, avec l'état Réceptionné, et en haut à droite le bouton Signaler une panne.](../images/portaal-projecten-fr.png)
 
 ### Un projet
 
@@ -97,7 +97,7 @@ montrer :
 - **Documents** : les documents que vous partagez avec lui, avec la date. Un clic ouvre une photo ou un PDF dans le
   navigateur ; un autre fichier est téléchargé.
 
-![Le projet Ventilatie kantoorverdieping dans le portail, avec les blocs Données et Contact, le bloc Installations et entretien avec l'unité de ventilation et le lien Signaler une panne, et le bloc Documents avec une photo de chantier partagée.](../images/portaal-project-fr.png)
+![Le projet Ventilation étage de bureaux dans le portail, avec les blocs Données et Contact, le bloc Installations et entretien avec l'unité de ventilation et le lien Signaler une panne, et le bloc Documents avec une photo de chantier partagée.](../images/portaal-project-fr.png)
 
 ### Mes factures
 

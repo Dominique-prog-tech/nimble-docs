@@ -82,7 +82,7 @@ enregistrer, *Non enregistré* s'affiche en haut, après le statut.
 En haut figurent le numéro, le client, la date et le statut du devis. En haut à droite figure le **Total TVAC** ;
 il reste visible lorsque vous faites défiler la page. Une facture et un état d'avancement ont le même en-tête.
 
-![La fiche du devis OFF-2026-0002 pour Familie Peeters-Claes : en haut le numéro, le client, la date et à droite le
+![La fiche du devis OFF-2026-0002 pour Famille Piret-Claude : en haut le numéro, le client, la date et à droite le
 Total TVAC de 9 662,96 € ; en dessous les Données du devis avec le numéro, la date, le client, la validité, le projet et
 votre référence, la barre Versions avec v1, v2 et v3, et le premier bloc avec ses lignes. En bas les boutons
 Enregistrer, Aperçu avant impression, Envoyer par e-mail, Marquer comme accepté, Refuser, Plus…, Annuler et
@@ -105,7 +105,7 @@ supplémentaires :
 Un devis est un **document**, pas une liste de courses. Vous répartissez le travail en blocs avec un titre
 — « Travaux préparatoires », « Couverture », « Finitions » — pour que le client lise ce qu'il achète.
 
-![Le bloc Materiaal d'un devis : en haut le titre avec la case sous-total et les liens + ligne et + article, en dessous
+![Le bloc Matériel d'un devis : en haut le titre avec la case sous-total et les liens + ligne et + article, en dessous
 trois lignes avec description, option, quantité, unité, TVA de 6 %, prix et net — une chaudière à condensation, huit
 radiateurs et huit robinets de radiateur — et en bas le sous-total du bloc de 3 637,00 €.](../images/offerte-blok-regels-fr.png)
 
@@ -561,7 +561,7 @@ champs Date de la décision et Qui chez le client, et les boutons Accepter et An
 | **Qui chez le client** | La personne qui a dit oui ou non. Facultatif |
 | **Motif** | Uniquement pour un refus : pourquoi, si vous le savez. Facultatif |
 
-Ensuite, sous le message en haut du devis, figure par exemple *Accepté le 22/09/2026 par Jan Peeters — noté
+Ensuite, sous le message en haut du devis, figure par exemple *Accepté le 22/09/2026 par Jan Piret — noté
 par un collaborateur.* Si le client décide en ligne, vous lisez *en ligne, par le client* ; s'il a signé via
 [OKSign](#faire-signer-le-devis), *signé par le client via OKSign*. **Annuler** laisse
 le devis tel quel ; sur le tableau, la carte revient à sa place.

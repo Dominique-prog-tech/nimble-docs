@@ -51,7 +51,7 @@ filtre sur **Y compris terminées** et recliquez la coche — la tâche est de n
 
 **Double-cliquez** sur une tâche pour l'ouvrir. Une fenêtre **Modifier la tâche** s'ouvre avec ces champs :
 
-![La fenêtre Modifier la tâche pour la tâche Plan opvragen bij de architect : Titre, Description, Début, Échéance, Statut Ouverte, Priorité Haute, Responsable Sofie Maes, et Rattachée à Relation — Vandersteen Bouwprojecten BV ; en bas Enregistrer, Annuler et à droite Supprimer.](../images/taak-bewerken-fr.png)
+![La fenêtre Modifier la tâche pour la tâche Demander le plan à l'architecte : Titre, Description, Début, Échéance, Statut Ouverte, Priorité Haute, Responsable Sophie Marchal, et Rattachée à Relation — Lambert Construction SRL ; en bas Enregistrer, Annuler et à droite Supprimer.](../images/taak-bewerken-fr.png)
 
 | Champ | Remarque |
 |---|---|

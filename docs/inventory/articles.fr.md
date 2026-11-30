@@ -89,7 +89,7 @@ dégressifs**. Sous le **Prix de vente** de la carte **Prix et stock** figure le
 un article de devis, la carte s'appelle **Prix**. Cliquez sur le lien pour ouvrir les paliers. À l'ouverture de la fiche, ils
 sont repliés. S'il y a déjà des paliers, leur nombre figure sur le lien : **Prix dégressifs (2)**.
 
-![La carte Prix et stock de l'article DIV-8001 Klein montagemateriaal avec un prix de vente de 0,95 € et le lien Prix dégressifs (2) ouvert en dessous : à partir de 10 à 0,80 € et à partir de 50 à 0,70 €, chacun avec Supprimer la ligne, et en dessous le bouton Ajouter un palier.](../images/artikel-verkoopstaffel-fr.png)
+![La carte Prix et stock de l'article DIV-8001 Petit matériel de montage avec un prix de vente de 0,95 € et le lien Prix dégressifs (2) ouvert en dessous : à partir de 10 à 0,80 € et à partir de 50 à 0,70 €, chacun avec Supprimer la ligne, et en dessous le bouton Ajouter un palier.](../images/artikel-verkoopstaffel-fr.png)
 
 | Champ | Ce que c'est |
 |---|---|
@@ -133,7 +133,7 @@ Chaque article a un **Type**. Il détermine où vous pouvez utiliser l'article.
 |---|---|
 | **Matériel** | Ce que vous achetez, tenez en stock et consommez sur chantier. Un nouvel article est du matériel |
 | **Service** | Ce qui est exécuté : une heure de travail, un déplacement, un entretien, un conteneur. Un service n'a pas de stock ; il peut être commandé, par exemple chez un sous-traitant |
-| **Article de devis** | Ce que le client achète : une ligne du devis, comme *Hangtoilet geplaatst* (un WC suspendu, posé). Il n'a pas de stock et ne se commande pas. Ce qu'il contient, vous le définissez dans sa [composition](#la-composition-dun-article-de-devis) |
+| **Article de devis** | Ce que le client achète : une ligne du devis, comme *WC suspendu posé* (un WC suspendu, posé). Il n'a pas de stock et ne se commande pas. Ce qu'il contient, vous le définissez dans sa [composition](#la-composition-dun-article-de-devis) |
 
 | Où | Matériel | Service | Article de devis |
 |---|---|---|---|
@@ -149,7 +149,7 @@ Là où un type n'est pas possible, il ne figure pas dans la liste de choix. Dan
 
 ### La fiche d'un service
 
-![La fiche du service DIE-9001, Werkuur installateur : dans la carte Général, le Type est Service avec l'explication en dessous, et la carte Prix contient le Prix de vente et le Prix d'achat. À gauche, les onglets Général et Fournisseurs.](../images/artikel-dienst-fr.png)
+![La fiche du service DIE-9001, Heure de travail installateur : dans la carte Général, le Type est Service avec l'explication en dessous, et la carte Prix contient le Prix de vente et le Prix d'achat. À gauche, les onglets Général et Fournisseurs.](../images/artikel-dienst-fr.png)
 
 La fiche d'un service n'affiche ni **Stock minimum** ni **Stock cible** : un service n'a pas de stock. La carte
 des prix s'appelle **Prix**, et l'onglet **Stock** indique qu'un service n'a pas de stock. L'onglet
@@ -158,7 +158,7 @@ comme pour le matériel.
 
 ### La fiche d'un article de devis
 
-![La fiche de l'article de devis PLA-6001, Hangtoilet geplaatst : dans la carte Général, le Type est Article de devis avec l'explication en dessous, et la carte Prix contient le Prix de vente et le Prix d'achat, avec sous le prix d'achat Calculé à partir de la composition.](../images/artikel-offerteartikel-fr.png)
+![La fiche de l'article de devis PLA-6001, WC suspendu posé : dans la carte Général, le Type est Article de devis avec l'explication en dessous, et la carte Prix contient le Prix de vente et le Prix d'achat, avec sous le prix d'achat Calculé à partir de la composition.](../images/artikel-offerteartikel-fr.png)
 
 La fiche d'un article de devis n'affiche ni **Stock minimum** ni **Stock cible**, et n'a pas d'onglet
 **Fournisseurs** mais un onglet **Composition**. La carte des prix s'appelle **Prix**. L'onglet **Stock**
@@ -217,13 +217,13 @@ l'indique.
 
 ## La composition d'un article de devis
 
-Derrière un article de devis se trouvent de vrais articles. Derrière *Hangtoilet geplaatst* se trouvent un WC
+Derrière un article de devis se trouvent de vrais articles. Derrière *WC suspendu posé* se trouvent un WC
 suspendu, un réservoir encastré et trois heures de travail. Vous l'indiquez dans l'onglet **Composition** de la
 fiche. Nimble en calcule le prix de revient de l'article de devis, et
 [Reprendre du devis](../work/projects.md#reprendre-du-devis) s'en sert ensuite pour placer les vrais articles
 dans les articles du projet.
 
-![L'onglet Composition de PLA-6001, Hangtoilet geplaatst : trois composants, SAN-1010 Hangtoilet rimless (1 pièce, 198,00 €), SAN-1011 Inbouwreservoir 1120 mm (1 pièce, 164,00 €) et DIE-9001 Werkuur installateur avec le libellé Service (3 heures, 123,00 €), chacun avec une perte de 0 %. En dessous, Prix de revient par pièce : 485,00 €, avec prix de vente 1 095,00 € et marge 610,00 € (55,7 %), et le bouton Ajouter un composant.](../images/artikel-samenstelling-fr.png)
+![L'onglet Composition de PLA-6001, WC suspendu posé : trois composants, SAN-1010 WC suspendu sans bride (1 pièce, 198,00 €), SAN-1011 Bâti-support 1120 mm (1 pièce, 164,00 €) et DIE-9001 Heure de travail installateur avec le libellé Service (3 heures, 123,00 €), chacun avec une perte de 0 %. En dessous, Prix de revient par pièce : 485,00 €, avec prix de vente 1 095,00 € et marge 610,00 € (55,7 %), et le bouton Ajouter un composant.](../images/artikel-samenstelling-fr.png)
 
 | Colonne | Ce que c'est |
 |---|---|
@@ -269,7 +269,7 @@ Si un article de devis ressemble fortement à un autre — même construction, a
 et adaptez uniquement ce qui diffère. Dans l'onglet **Composition**, cliquez sur **Copier depuis…** et choisissez
 l'article de devis. La fenêtre n'affiche que les articles de devis qui ont déjà une composition.
 
-![L'onglet Composition de PLA-6003, Hangtoilet geplaatst — design, après Copier depuis PLA-6001 : en haut le message Copié depuis PLA-6001 — Hangtoilet geplaatst, rien n'est encore enregistré ; en dessous les trois composants repris avec leur quantité et leur perte, le prix de revient, et les boutons Ajouter un composant et Copier depuis….](../images/artikel-samenstelling-kopie-fr.png)
+![L'onglet Composition de PLA-6003, WC suspendu posé — design, après Copier depuis PLA-6001 : en haut le message Copié depuis PLA-6001 — WC suspendu posé, rien n'est encore enregistré ; en dessous les trois composants repris avec leur quantité et leur perte, le prix de revient, et les boutons Ajouter un composant et Copier depuis….](../images/artikel-samenstelling-kopie-fr.png)
 
 Les composants arrivent dans l'onglet avec leur quantité et leur perte. **Rien n'est encore enregistré** : adaptez
 ce qui est nécessaire et cliquez sur **Enregistrer**. Si l'onglet contient déjà des composants, Nimble demande
@@ -331,7 +331,7 @@ Vous pouvez acheter un article chez plus d'un fournisseur, chacun avec son propr
 propre prix. Vous l'enregistrez dans l'onglet **Fournisseurs** de la fiche. Pour un nouvel article,
 enregistrez d'abord la fiche ; l'onglet apparaît ensuite.
 
-![L'onglet Fournisseurs de l'article SAN-1001 avec deux fournisseurs : Sanitair Depot België BV avec le code SD-1001 à 112,00 € comme préféré et avec l'étiquette Moins cher, et Thermotech Groothandel NV avec le code TT-1001 à 118,50 €. Derrière chaque fournisseur figurent Prix dégressifs et Supprimer.](../images/artikel-leveranciers-fr.png)
+![L'onglet Fournisseurs de l'article SAN-1001 avec deux fournisseurs : Sanitaire Dépôt Belgique SRL avec le code SD-1001 à 112,00 € comme préféré et avec l'étiquette Moins cher, et Thermotech Distribution SA avec le code TT-1001 à 118,50 €. Derrière chaque fournisseur figurent Prix dégressifs et Supprimer.](../images/artikel-leveranciers-fr.png)
 
 | Colonne | Ce que c'est |
 |---|---|
@@ -364,7 +364,7 @@ Si un article a au moins deux fournisseurs avec un prix d'achat, l'étiquette **
 **Préféré** du fournisseur au prix le plus bas. Si deux fournisseurs coûtent autant, elle figure chez les deux.
 
 Si le fournisseur préféré n'est pas le moins cher, une phrase sous la liste indique la différence, par exemple
-*Sanitair Depot België BV est 6,50 € moins cher que le fournisseur préféré Thermotech Groothandel NV.* Nimble ne change rien
+*Sanitaire Dépôt Belgique SRL est 6,50 € moins cher que le fournisseur préféré Thermotech Distribution SA.* Nimble ne change rien
 lui-même : le préféré continue de déterminer ce que coûte l'article. Pour acheter chez le moins cher, cochez **Préféré** chez
 ce fournisseur et cliquez sur **Enregistrer**.
 
@@ -377,7 +377,7 @@ Si un fournisseur accorde un prix plus bas à partir d'une certaine quantité, v
 **prix dégressifs**. Cliquez sur **Prix dégressifs** derrière le fournisseur. S'il y a déjà des paliers, leur
 nombre figure sur le bouton : **Prix dégressifs (2)**.
 
-![L'onglet Fournisseurs de l'article SAN-1001 avec les prix dégressifs de Sanitair Depot België BV ouverts : à partir de 10 pièces 106,40 € et à partir de 25 pièces 100,80 €, avec en dessous le bouton Ajouter un palier.](../images/artikel-staffel-fr.png)
+![L'onglet Fournisseurs de l'article SAN-1001 avec les prix dégressifs de Sanitaire Dépôt Belgique SRL ouverts : à partir de 10 pièces 106,40 € et à partir de 25 pièces 100,80 €, avec en dessous le bouton Ajouter un palier.](../images/artikel-staffel-fr.png)
 
 | Champ | Ce que c'est |
 |---|---|

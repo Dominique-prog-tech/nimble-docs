@@ -9,7 +9,7 @@ l'année. Quand vous faites un devis pour ce client, vous chargez les postes con
 Ouvrez un client dans [Relations](../relations.md) et cliquez sur l'onglet **Accords de prix**. L'onglet n'apparaît
 que sur une relation **enregistrée** dont la case **Client** est cochée.
 
-![L'onglet Accords de prix sur la fiche de Residentie Parkzicht VME : un accord avec son nom, la période, le nombre
+![L'onglet Accords de prix sur la fiche de Résidence Bellevue ACP : un accord avec son nom, la période, le nombre
 de lignes et le statut En vigueur.](../images/relatie-prijsafspraken-fr.png)
 
 | Colonne | Ce qu'elle signifie |
