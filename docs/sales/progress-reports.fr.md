@@ -20,8 +20,9 @@ Sur la fiche projet, onglet **États d'avancement**, cliquez sur **Nouvel état 
 - les **travaux supplémentaires approuvés** du projet, chacun comme poste distinct sous le titre **Travaux
   supplémentaires**.
 
-Les lignes en option et les lignes vides du devis n'y figurent pas. Un état suivant reprend les postes du
-précédent, plus les travaux supplémentaires approuvés entre-temps.
+Si le projet a plus d'un devis accepté, chaque devis figure sous son numéro. Les lignes en option et les lignes
+vides du devis n'y figurent pas. Un état suivant reprend les postes du précédent, plus les travaux
+supplémentaires approuvés entre-temps.
 
 Un nouvel état n'est possible que lorsque le précédent est **approuvé** : il poursuit le calcul à partir de ce
 que cet état a figé. Sinon, l'onglet indique quel état est encore ouvert.
@@ -47,7 +48,7 @@ Nimble calcule le reste par poste :
 
 | Colonne | Ce qu'elle indique |
 |---|---|
-| **Devis** | Quantité, prix unitaire et montant selon le devis |
+| **Devis** | Quantité, prix unitaire et montant du poste, issus du devis ou tels que vous les avez indiqués |
 | **État précédent** | Ce qui était exécuté jusqu'à l'état précédent inclus |
 | **Cet état** | La différence : ce que cet état facture en plus |
 | **Cumulé** | Ce qui est exécuté au total, avec le pourcentage du devis |
@@ -80,11 +81,65 @@ au-dessus des postes. Il remplit **État précédent** pour vous :
 Le bouton n'enregistre rien. Comparez le résultat à votre dernier état de l'application précédente, puis cliquez sur
 **Enregistrer**.
 
+## Modifier et ajouter des postes
+
+Tant qu'un état est **En préparation** ou **Soumis**, vous adaptez vous-même ses postes. Ce que vous indiquez dans une
+fenêtre figure sur l'état dès que vous cliquez sur **Enregistrer**.
+
+### Modifier ou supprimer un poste
+
+Cliquez sur **⋯** à côté de la description d'un poste et choisissez **Modifier…**.
+
+- La **description**, l'**unité** et la **quantité** se modifient toujours.
+- Le **prix unitaire** et la **TVA** se modifient tant que rien n'a encore été facturé sur ce poste. Ensuite, ils sont
+  figés, car les états précédents ont calculé avec ce prix. Pour une différence, ajoutez un poste supplémentaire.
+- Pour un titre, vous modifiez uniquement le texte.
+
+Cliquez sur **Appliquer**, puis sur **Enregistrer**.
+
+**Supprimer** figure dans le même menu pour un poste sur lequel rien n'a encore été facturé et dont le cumulé est à
+0. Des travaux supplémentaires ne se suppriment pas sur l'état : passez-les à **Refusé** (voir
+[Travaux supplémentaires](../work/extra-work.md)), sinon l'état suivant les reprend.
+
+### Ajouter un poste
+
+**Ajouter un poste**, sous les postes, ouvre une fenêtre vide avec la description, l'unité, la quantité, le prix
+unitaire et la TVA. La TVA est déjà au taux le plus fréquent sur l'état.
+
+Le poste figure sous le titre **Postes supplémentaires**, à l'écran et sur l'impression. Le maître d'ouvrage voit
+ainsi ce qui ne provient pas du devis. Un état suivant le reprend, comme les autres postes.
+
+Une **moins-value** est un poste supplémentaire avec un prix unitaire négatif, par exemple *1 pce × -645,00* pour un
+meuble de salle de bain que le client fournit lui-même.
+
+!!! note "Un état à zéro ou moins"
+    Si, à cause d'une moins-value, un état ne facture rien ou moins que le précédent, **Facturer** ne crée pas de
+    facture. Il en indique la raison : un état qui facture moins que le précédent est une note de crédit.
+
+### Reprendre de nouveaux postes
+
+**Reprendre de nouveaux postes** montre ce qui ne figure pas encore sur l'état pour ce projet :
+
+- les devis acceptés dont aucune ligne ne figure sur l'état, et qui n'ont pas été facturés séparément ;
+- les travaux supplémentaires approuvés qui ne figurent pas encore sur l'état.
+
+Cochez ce qui doit s'y ajouter et cliquez sur **Reprendre**. Un devis figure sur l'état sous son numéro, avec ses
+sections comme sous-titres, et ses postes commencent à 0. S'il n'y avait jusque-là qu'un seul devis sans numéro sur
+l'état, celui-ci reçoit aussi son numéro comme titre, pour que les deux devis se présentent de la même façon.
+
+Une **autre version** d'un devis qui figure déjà sur l'état apparaît dans la liste avec un avertissement et n'est pas
+cochée : l'ajouter facturerait deux fois le même travail. Adaptez plutôt les postes existants, ou ajoutez ce qui
+diffère.
+
+**Reprendre** enregistre tout de suite. Si vous avez encore saisi quelque chose qui n'est pas enregistré, Nimble vous
+demande d'abord d'enregistrer. S'il n'y a rien de nouveau, aucune fenêtre ne s'ouvre et Nimble l'indique.
+
 ## Le total
 
 Sous les postes figurent :
 
-- **Total selon le devis** et **Total exécuté (cumulé)** ;
+- **Total du marché** (les postes des devis, les travaux supplémentaires et les postes supplémentaires ensemble) et
+  **Total exécuté (cumulé)** ;
 - **Déjà facturé dans les états précédents** ;
 - **Montant de cet état, hors TVA** — ce qui est facturé ;
 - la TVA par taux, comme sur le devis, avec la mention légale en cas d'autoliquidation ;
@@ -108,7 +163,8 @@ Si vous cliquez sur une étape alors qu'une saisie n'est pas encore enregistrée
 
 **Aperçu avant impression** crée l'état en PDF pour le maître d'ouvrage : votre en-tête, le client, tous les
 postes avec les colonnes devis, état précédent, cet état et cumulé, le total avec la TVA, et une case *pour
-accord* à signer. Le document suit la langue du client. Un état en préparation porte la mention **PROJET**.
+accord* à signer. Les travaux supplémentaires et les postes supplémentaires figurent chacun sous leur propre titre,
+comme à l'écran. Le document suit la langue du client. Un état en préparation porte la mention **PROJET**.
 
 ## Envoyer au client
 
@@ -137,8 +193,8 @@ Si vous supprimez le brouillon de facture, l'état redevient **Approuvé** et pe
 
 !!! note "Par état ou en une fois"
     Un projet facturé par état d'avancement ne facture pas son devis une seconde fois en une fois : sur le
-    devis, **Facturer** est alors grisé, avec la raison à côté. Le travail restant se facture via un état
-    suivant.
+    devis, **Facturer** est alors grisé, avec la raison à côté. Le travail d'un devis accepté plus tard se
+    place sur l'état ouvert avec **Reprendre de nouveaux postes**.
 
 ## États avec le statut Ancienne application
 

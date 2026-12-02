@@ -18,8 +18,9 @@ Op de projectfiche, tabblad **Vorderingsstaten**, klikt u op **Nieuwe vorderings
 - de regels van de **aanvaarde offerte** van het project, met hun titels — elke regel is een **post**;
 - het **goedgekeurde meerwerk** van het project, elk als eigen post onder de kop **Meerwerken**.
 
-Optieregels en lege regels van de offerte komen er niet op. Een volgende staat neemt de posten van de vorige
-over, plus meerwerk dat intussen goedgekeurd is.
+Heeft het project meer dan één aanvaarde offerte, dan staat elke offerte onder haar nummer. Optieregels en lege
+regels van de offerte komen er niet op. Een volgende staat neemt de posten van de vorige over, plus meerwerk dat
+intussen goedgekeurd is.
 
 Een nieuwe staat kan pas als de vorige **goedgekeurd** is: ze rekent verder op wat die vorige staat vastlegde.
 Anders zegt het tabblad welke staat nog openstaat.
@@ -45,7 +46,7 @@ Nimble rekent de rest per post:
 
 | Kolom | Wat het zegt |
 |---|---|
-| **Offerte** | Hoeveelheid, eenheidsprijs en bedrag volgens de offerte |
+| **Offerte** | Hoeveelheid, eenheidsprijs en bedrag van de post, uit de offerte of zoals u ze zelf invulde |
 | **Vorige staat** | Wat er tot en met de vorige staat uitgevoerd was |
 | **Deze staat** | Het verschil: wat deze staat bijvordert |
 | **Cumulatief** | Wat er in totaal uitgevoerd is, met het percentage van de offerte |
@@ -74,11 +75,65 @@ toepassing**. Hij vult **Vorige staat** voor u in:
 
 De knop bewaart niets. Leg het resultaat naast uw laatste staat uit de vorige toepassing en klik dan op **Bewaren**.
 
+## Posten aanpassen en toevoegen
+
+Zolang een staat **In opmaak** of **Ingediend** is, past u haar posten zelf aan. Wat u in een venster invult, staat op
+de staat zodra u op **Bewaren** klikt.
+
+### Een post aanpassen of verwijderen
+
+Klik op **⋯** naast de omschrijving van een post en kies **Aanpassen…**.
+
+- De **omschrijving**, de **eenheid** en de **hoeveelheid** kunt u altijd wijzigen.
+- De **eenheidsprijs** en de **btw** wijzigt u zolang er op die post nog niets gevorderd is. Daarna liggen ze vast,
+  want de vorige staten rekenden met die prijs. Voor een verschil voegt u een bijkomende post toe.
+- Bij een titel wijzigt u enkel de tekst.
+
+Klik op **Toepassen** en daarna op **Bewaren**.
+
+**Verwijderen** staat in hetzelfde menu bij een post waarop nog niets gevorderd is en waarvan het cumulatief op 0
+staat. Een meerwerk verwijdert u niet op de staat: zet het op **Geweigerd** (zie [Meerwerken](../work/extra-work.md)),
+anders neemt de volgende staat het opnieuw op.
+
+### Een post toevoegen
+
+**Post toevoegen**, onder de posten, opent een leeg venster met de omschrijving, de eenheid, de hoeveelheid, de
+eenheidsprijs en de btw. De btw staat al op het tarief dat het vaakst op de staat voorkomt.
+
+De post komt onder de kop **Bijkomende posten**, op het scherm en op de afdruk. Zo ziet de bouwheer wat niet uit de
+offerte komt. Een volgende staat neemt hem over, zoals de andere posten.
+
+**Minderwerk** is een bijkomende post met een negatieve eenheidsprijs, bijvoorbeeld *1 st × -645,00* voor een
+badkamermeubel dat de klant zelf levert.
+
+!!! note "Een staat van nul of lager"
+    Vordert een staat door minderwerk niets of minder dan de vorige, dan maakt **Factureren** geen factuur. Het zegt
+    dan waarom: een staat die minder vordert dan de vorige, is een creditnota.
+
+### Nieuwe posten ophalen
+
+**Nieuwe posten ophalen** toont wat er voor dit project nog niet op de staat staat:
+
+- aanvaarde offertes waarvan geen enkele regel op de staat staat, en die niet apart gefactureerd zijn;
+- goedgekeurd meerwerk dat nog niet op de staat staat.
+
+Vink aan wat erbij moet en klik op **Ophalen**. Een offerte komt op de staat onder haar nummer, met haar secties
+als tussenkoppen, en haar posten beginnen op 0. Stond er tot dan één offerte zonder nummer op de staat, dan krijgt
+die ook haar nummer als kop, zodat beide offertes op dezelfde manier staan.
+
+Een **andere versie** van een offerte die al op de staat staat, verschijnt in de lijst met een waarschuwing en is
+niet aangevinkt: ze toevoegen vordert hetzelfde werk twee keer. Pas dan liever de bestaande posten aan, of voeg toe
+wat verschilt.
+
+**Ophalen** bewaart meteen. Staat er nog iets ingetikt dat niet bewaard is, dan vraagt Nimble eerst om te bewaren.
+Is er niets nieuws, dan opent er geen venster en zegt Nimble dat.
+
 ## Het totaal
 
 Onder de posten staat:
 
-- **Totaal volgens offerte** en **Totaal uitgevoerd (cumulatief)**;
+- **Totaal van de opdracht** (de posten van de offertes, het meerwerk en de bijkomende posten samen) en **Totaal
+  uitgevoerd (cumulatief)**;
 - **Reeds gevorderd in vorige staten**;
 - **Bedrag deze staat, excl. btw** — wat er gefactureerd wordt;
 - de btw per tarief, zoals op de offerte, met de wettelijke vermelding bij verlegde btw;
@@ -102,7 +157,7 @@ Klikt u op een stap terwijl er nog iets ingetikt staat dat niet bewaard is, dan 
 
 **Afdrukvoorbeeld** maakt de staat als PDF voor de bouwheer: uw briefhoofd, de klant, alle posten met de
 kolommen offerte, vorige staat, deze staat en cumulatief, het totaal met de btw, en een vak *voor akkoord*
-om te ondertekenen. Het document volgt de taal van de klant. Een staat in opmaak draagt het merkteken
+om te ondertekenen. De meerwerken en de bijkomende posten staan elk onder hun eigen kop, zoals op het scherm. Het document volgt de taal van de klant. Een staat in opmaak draagt het merkteken
 **ONTWERP**.
 
 ## Mailen naar de klant
@@ -131,8 +186,8 @@ Gooit u de kladfactuur weg, dan staat de staat weer op **Goedgekeurd** en kan ze
 
 !!! note "Per staat of in één keer"
     Een project dat per vorderingsstaat gefactureerd wordt, factureert zijn offerte niet nog eens in één keer:
-    op de offerte staat **Factureren** dan grijs, met de reden ernaast. Het resterende werk factureert u via
-    een volgende staat.
+    op de offerte staat **Factureren** dan grijs, met de reden ernaast. Het werk van een offerte die later
+    aanvaard werd, zet u op de open staat met **Nieuwe posten ophalen**.
 
 ## Staten met de status Oude toepassing
 
