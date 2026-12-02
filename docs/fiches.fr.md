@@ -103,7 +103,7 @@ les plus récents d'abord, avec la date, l'heure et qui y participe. Un rendez-v
 Sur un client figurent aussi les rendez-vous de ses projets et du lead qui est devenu ce client, avec l'indication par où ils
 arrivent.
 
-![L'onglet Rendez-vous sur la fiche du projet P2026-002 Rénovation chaufferie Bellevue : en haut le bouton Nouveau rendez-vous, en dessous le rendez-vous Réunion de chantier chaufferie le 11/11/2026 de 09:00 à 10:30 avec Pierre Jadot et Sophie Marchal.](images/fiche-afspraken-fr.png)
+![L'onglet Rendez-vous sur la fiche du projet P2026-002 Rénovation chaufferie Bellevue : en haut le bouton Nouveau rendez-vous, en dessous le rendez-vous Réunion de chantier chaufferie de 09:00 à 10:30 avec Pierre Jadot et Sophie Marchal.](images/fiche-afspraken-fr.png)
 
 ### L'onglet Notes
 

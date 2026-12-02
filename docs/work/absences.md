@@ -9,7 +9,7 @@ medewerker en per soort de werkdagen.
 Klik in de zijbalk op **Werk → Afwezigheden**. U hebt het recht nodig om medewerkers te bekijken; afwezigheden toevoegen of
 wijzigen vraagt het recht om medewerkers te bewerken.
 
-![De lijst Afwezigheden van 2026 met de kolommen Medewerker, Soort, Van, Tot, Dagdeel, Werkdagen en Opmerking: onder meer Yves Maertens met Verlof van 04/09/2026 tot 17/09/2026 voor 10 werkdagen, Dieter Cools met Recuperatie op een Voormiddag voor 0,5, en Kris Van Damme met Verlof voor 5 werkdagen en de opmerking Week verlof.](../images/afwezigheden.png)
+![De lijst Afwezigheden van 2026 met de kolommen Medewerker, Soort, Van, Tot, Dagdeel, Werkdagen en Opmerking: onder meer Yves Maertens met twee weken Verlof voor 10 werkdagen, Dieter Cools met Recuperatie op een Voormiddag voor 0,5, en Kris Van Damme met Verlof voor 5 werkdagen en de opmerking Week verlof.](../images/afwezigheden.png)
 
 ## De lijst
 

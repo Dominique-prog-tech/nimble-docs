@@ -55,7 +55,7 @@ Cliquez sur **Enregistrer**. Avec **Fermer**, la fenêtre se ferme sans enregist
 
 **Double-cliquez** sur un rendez-vous pour l'ouvrir. Vous voyez les mêmes champs que lors de la planification.
 
-![La fenêtre du rendez-vous Réunion de chantier chaufferie : Titre, Début et Fin le 11/11/2026 de 09:00 à 10:30, Journée entière décochée, Responsable Pierre Jadot, Autres participants Sophie Marchal, À propos de Projet P2026-002 Rénovation chaufferie Bellevue, Lieu et Description ; en bas Enregistrer et Fermer, à droite Annuler le rendez-vous et Supprimer.](../images/agenda-afspraak-fr.png)
+![La fenêtre du rendez-vous Réunion de chantier chaufferie : Titre, Début et Fin le même jour de 09:00 à 10:30, Journée entière décochée, Responsable Pierre Jadot, Autres participants Sophie Marchal, À propos de Projet P2026-002 Rénovation chaufferie Bellevue, Lieu et Description ; en bas Enregistrer et Fermer, à droite Annuler le rendez-vous et Supprimer.](../images/agenda-afspraak-fr.png)
 
 Vous déplacez aussi un rendez-vous directement dans l'agenda :
 

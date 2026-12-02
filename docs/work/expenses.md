@@ -9,7 +9,7 @@ onkost draagt haar ticket en zegt of ze al terugbetaald is. Een onkost op een pr
 Klik in de zijbalk op **Werk → Onkosten**. U hebt het recht nodig om werkorders en werkbonnen te bekijken; onkosten toevoegen of
 wijzigen vraagt het recht om werkorders en werkbonnen te bewerken.
 
-![De lijst Onkosten van 2026 met de kolommen Datum, Medewerker, Soort, Bedrag incl. btw, Project, Status, Terugbetaald op en Opmerking: onder meer Dieter Cools met Parking € 4,80 op P2026-005, nog Open, en Kris Van Damme met Brandstof € 62,35 op P2026-001, Terugbetaald op 19/11/2026.](../images/onkosten.png)
+![De lijst Onkosten van 2026 met de kolommen Datum, Medewerker, Soort, Bedrag incl. btw, Project, Status, Terugbetaald op en Opmerking: onder meer Dieter Cools met Parking € 4,80 op P2026-005, nog Open, en Kris Van Damme met Brandstof € 62,35 op P2026-001, al Terugbetaald.](../images/onkosten.png)
 
 ## De lijst
 

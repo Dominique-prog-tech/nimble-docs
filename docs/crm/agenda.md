@@ -52,7 +52,7 @@ Klik **Bewaren**. Met **Sluiten** gaat het venster dicht zonder te bewaren.
 
 **Dubbelklik** op een afspraak om ze te openen. U ziet dezelfde velden als bij het plannen.
 
-![Het venster van de afspraak Werfvergadering stookplaats: Titel, Begin en Einde op 11/11/2026 van 09:00 tot 10:30, Hele dag uitgevinkt, Verantwoordelijke Pieter Janssens, Andere deelnemers Sofie Maes, Waarover Project P2026-002 Renovatie stookplaats Parkzicht, Plaats en Omschrijving; onderaan Bewaren en Sluiten, rechts Afspraak annuleren en Verwijderen.](../images/agenda-afspraak.png)
+![Het venster van de afspraak Werfvergadering stookplaats: Titel, Begin en Einde op dezelfde dag van 09:00 tot 10:30, Hele dag uitgevinkt, Verantwoordelijke Pieter Janssens, Andere deelnemers Sofie Maes, Waarover Project P2026-002 Renovatie stookplaats Parkzicht, Plaats en Omschrijving; onderaan Bewaren en Sluiten, rechts Afspraak annuleren en Verwijderen.](../images/agenda-afspraak.png)
 
 Een afspraak verschuift u ook rechtstreeks in de agenda:
 

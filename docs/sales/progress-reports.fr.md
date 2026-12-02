@@ -35,7 +35,7 @@ pour cet état. Un devis et une facture ont le même en-tête. **Vers le projet*
 
 ## Compléter les postes
 
-![Un état d'avancement soumis : par poste le devis, l'état précédent, cet état et le cumul, et en bas le bloc des totaux.](../images/vorderingsstaat-fr.png)
+![Un état d'avancement soumis : par poste le devis, l'état précédent, cet état et le cumul, avec à côté de chaque description les trois points du menu de ligne. Sous les blocs du devis et Travaux supplémentaires se trouve le bloc Postes supplémentaires avec une évacuation en plus et une moins-value, en dessous les boutons Ajouter un poste et Reprendre de nouveaux postes, et en bas le bloc des totaux avec Total du marché.](../images/vorderingsstaat-fr.png)
 
 Par poste, vous indiquez combien a été exécuté **au total**, jusqu'à cet état inclus — pas seulement pour
 cette période :

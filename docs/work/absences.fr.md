@@ -9,7 +9,7 @@ annuel compte les jours ouvrables par collaborateur et par type.
 Dans la barre latérale, cliquez sur **Travail → Absences**. Vous avez besoin du droit de consulter les collaborateurs ; ajouter ou
 modifier des absences demande le droit de modifier les collaborateurs.
 
-![La liste Absences de 2026 avec les colonnes Collaborateur, Type, De, À, Partie du jour, Jours ouvrables et Remarque : notamment Yves Martin en Congé du 04/09/2026 au 17/09/2026 pour 10 jours ouvrables, Damien Colin en Récupération un Matin pour 0,5, et Kevin Dubois en Congé pour 5 jours ouvrables avec la remarque Une semaine de congé.](../images/afwezigheden-fr.png)
+![La liste Absences de 2026 avec les colonnes Collaborateur, Type, De, À, Partie du jour, Jours ouvrables et Remarque : notamment Yves Martin en Congé pendant deux semaines pour 10 jours ouvrables, Damien Colin en Récupération un Matin pour 0,5, et Kevin Dubois en Congé pour 5 jours ouvrables avec la remarque Une semaine de congé.](../images/afwezigheden-fr.png)
 
 ## La liste
 
