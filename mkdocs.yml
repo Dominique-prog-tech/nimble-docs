@@ -202,6 +202,7 @@ plugins:
             Eenheden: Unités de mesure
             Stamgegevens: Données de base
             Leadbronnen: Sources de leads
+            Verliesredenen: Motifs de perte
             Types aanvraag: Types de demande
             Leadstatus: Statut de lead
             Leadfases: Phases de lead
@@ -372,6 +373,7 @@ nav:
     - Contactfuncties: administration/contact-functions.md
     - Aansprekingen: administration/contact-salutations.md
     - Leadbronnen: administration/lead-sources.md
+    - Verliesredenen: administration/loss-reasons.md
     - Types aanvraag: administration/lead-request-types.md
     - Leadfases: administration/lead-status.md
     - Opvolging: administration/lead-follow-up.md
