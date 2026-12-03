@@ -90,8 +90,9 @@ En haut figurent le numéro, le client, la date et le statut du devis. En haut �
 il reste visible lorsque vous faites défiler la page. Une facture et un état d'avancement ont le même en-tête.
 
 ![La fiche du devis OFF-2026-0002 pour Famille Piret-Claude : en haut le numéro, le client, la date et à droite le
-Total TVAC de 9 662,96 € ; en dessous les Données du devis avec le numéro, la date, le client, la validité, le projet et
-votre référence, la barre Versions avec v1, v2 et v3, et le premier bloc avec ses lignes. En bas les boutons
+Total TVAC de 9 662,96 € ; en dessous les Données du devis avec le numéro, la date, le client, la validité, le vendeur,
+les prix sur le document, l'échéancier de facturation, le projet et votre référence, la barre Versions avec v1, v2 et v3,
+la case Afficher les marges et le premier bloc avec ses lignes. En bas les boutons
 Enregistrer, Aperçu avant impression, Envoyer par e-mail, Marquer comme accepté, Refuser, Plus…, Annuler et
 Supprimer.](../images/offerte-fiche-fr.png)
 
@@ -287,7 +288,7 @@ choses à savoir sur ce montant :
 
 Avec le droit de voir les marges et les prix de revient, l'option **Afficher les marges** figure au-dessus des blocs. Si vous
 l'activez, chaque ligne reçoit un champ **Prix de revient** (par unité) avec, à côté, la marge en euros et en pourcentage, par exemple
-*1 290,00 € · 32,5 %*. Sous les totaux figure alors la **Marge** de l'ensemble du devis.
+*645,00 € · 32,5 %*. Sous les totaux figure alors la **Marge** de l'ensemble du devis.
 
 ![Un devis avec Afficher les marges activé : par ligne le prix de revient et la marge en euros et en pourcentage, et sous les totaux la marge de l'ensemble du devis.](../images/offerte-marges-fr.png)
 
@@ -386,7 +387,7 @@ mail](../settings/mail-templates.md) *Devis*, avec les données de ce devis :
 | **Texte** | Le mail tel qu'il partira |
 | **Pièce jointe** | Le devis en PDF, avec sa taille |
 
-![La fenêtre Envoyer le devis par e-mail : en haut De, en dessous les champs À et Objet, puis le texte du mail avec le bouton Modifier le texte — en néerlandais, car ce client est néerlandophone — et en bas la pièce jointe et les boutons Envoyer et Annuler.](../images/offerte-mailvenster-fr.png)
+![La fenêtre Envoyer le devis par e-mail : en haut De, en dessous les champs À et Objet, puis le texte du mail avec le bouton Modifier le texte, et en bas la pièce jointe et les boutons Envoyer et Annuler.](../images/offerte-mailvenster-fr.png)
 
 Vous modifiez **À** et **Objet** directement. Pour adapter aussi le texte, cliquez sur **Modifier le texte** :
 le mail passe dans un éditeur. Ce que vous y changez ne vaut que pour ce mail — le modèle de mail reste tel

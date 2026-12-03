@@ -100,11 +100,12 @@ en **Oplevering**, en **Vorderingsstaten** bij een project met een aanvaarde off
 **Taken**, **Afspraken**, **Notities**, **Bijlagen**, **Documenten**, **Mails** en **Logboek**. Zie
 [Werken met een fiche](../fiches.md#tabbladen).
 
-Onderaan staat de knoppenbalk: **Bewaren**, **Projectdossier**, **Werfmap**, **Annuleren** en, apart rechts,
+Onderaan staat de knoppenbalk: **Bewaren**, **Projectdossier**, **Werfmap**, **Factureren in regie**, **Annuleren** en, apart rechts,
 **Verwijderen**. De balk blijft staan terwijl u door de fiche scrolt.
 
 - **Projectdossier** ziet u alleen wanneer u de financiële cijfers mag bekijken.
 - **Werfmap** staat op elk bewaard project. Er staan geen bedragen in. Zie [De werfmap](#de-werfmap).
+- **Factureren in regie** ziet u wanneer u mag factureren en het project een klant heeft. Zie [Factureren in regie](#factureren-in-regie).
 - Mag u het project niet wijzigen, dan ziet u geen **Bewaren**, **Annuleren** en **Verwijderen**. U gaat
   terug met **Naar de lijst** bovenaan.
 - **Verwijderen** vraagt eerst een bevestiging. Het project gaat naar de prullenbak.
@@ -122,7 +123,7 @@ ontbreekt, ziet u op het tabblad [Materiaal](#tabblad-materiaal).
 
 ### Tabblad Algemeen
 
-![De projectfiche P2026-001 op het tabblad Algemeen: de kaart Algemeen met links nummer, naam, klant, verantwoordelijke, verkoper en de datums, rechts status, productiestatus, projecttype, verkoopfase, budget en het vinkje Besteld, en de omschrijving over de volle breedte; daaronder de kaart Werf met werf, straat en werfcontact links en postcode, gemeente en land rechts.](../images/project-fiche.png)
+![De projectfiche P2026-001 op het tabblad Algemeen: de kaart Algemeen met links nummer, naam, klant, verantwoordelijke, verkoper met de uitleg eronder en de datums, rechts status, productiestatus, projecttype, verkoopfase, budget en het vinkje Besteld, en de omschrijving over de volle breedte; naast de titel het rode materiaalsignaal Materiaal: niet alles besteld, en onderaan de knoppenbalk met onder meer Werfmap.](../images/project-fiche.png)
 
 De velden staan in twee kaarten: **Algemeen** en **Werf**.
 

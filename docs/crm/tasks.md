@@ -51,7 +51,7 @@ Staat de lijst op **Enkel openstaand**, dan verdwijnt ze uit beeld. Was u te sne
 
 **Dubbelklik** op een taak om ze te openen. Er opent een venster **Taak bewerken** met deze velden:
 
-![Het venster Taak bewerken voor de taak Plan opvragen bij de architect: Titel, Omschrijving, Start, Vervaldag, Status Open, Prioriteit Hoog, Verantwoordelijke Sofie Maes, en Hangt aan Relatie — Vandersteen Bouwprojecten BV; onderaan Bewaren, Annuleren en rechts Verwijderen.](../images/taak-bewerken.png)
+![Het venster Taak bewerken voor de taak Plan opvragen bij de architect: Titel, Omschrijving, Start, Vervaldag, Status Open, Prioriteit Hoog, Verantwoordelijke Pieter Janssens, en Hangt aan Relatie — Vandersteen Bouwprojecten BV; onderaan Bewaren, Annuleren en rechts Verwijderen.](../images/taak-bewerken.png)
 
 | Veld | Opmerking |
 |---|---|

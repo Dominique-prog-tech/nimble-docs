@@ -7,7 +7,7 @@ Op de **Bedrijfsfiche** beheert u de eigen gegevens van uw bedrijf: identiteit, 
 1. Klik onderaan in de zijbalk op **Platformbeheer**.
 2. Klik in de groep **Bedrijf** op de tegel **Bedrijfsfiche**.
 
-![De Bedrijfsfiche met bovenaan de tabbladen Bedrijfsgegevens en Logboek, de kaarten Identiteit, Adres, Contact, Bank, Financiële instellingen en Documenten & huisstijl, en rechtsonder de knop Bewaren.](../images/bedrijfsfiche.png)
+![De Bedrijfsfiche met bovenaan de tabbladen Bedrijfsgegevens en Logboek, links de kaarten Identiteit en Contact, rechts Projectnummering en Factuurnummering, en rechtsonder de knop Bewaren; de andere kaarten staan eronder, na het schuiven.](../images/bedrijfsfiche.png)
 
 !!! info "De naam staat op uw offertes en facturen"
     De **naam** van uw bedrijf vult u hier zelf in. Hij staat bovenaan elke offerte en factuur. Het veld is verplicht en telt hoogstens 60 tekens.
@@ -23,6 +23,7 @@ De fiche heeft twee tabbladen: **Bedrijfsgegevens** met de kaarten hieronder, en
 | **Identiteit** | Naam (verplicht), BTW / ondernemingsnr. met de knop **Ophalen**, FSMA-nummer |
 | **Contact** | Telefoon, Fax, E-mail, Website, **Website-leads naar**, **Online offerte-antwoorden naar**, **Mail bij het toewijzen van een taak** |
 | **Financiële instellingen** | Standaard betalingstermijn (dagen), Korting voor contante betaling (%), Eerste aanmaning na (dagen), Daarna elke (dagen), Marge groen vanaf (%), Marge oranje vanaf (%), Prijzen op een nieuwe offerte, Facturatieschema, Standaard-uurartikel (regie), Reistijd registreren, Uren op de werkbon, Artikel voor reistijd (regie) |
+| **Projectnummering** | Voorvoegsel, Jaartal, Scheidingsteken, Volgnummer, Nummerjaar begint op. Zie [Projectnummering](#projectnummering) |
 | **Factuurnummering** | Volgend factuurnummer, Volgend creditnotanummer |
 | **Planning** | Zaterdag is een werkdag, Zondag is een werkdag |
 | **Adres** | Straat, Nr., Bus, Postcode, Gemeente, Land |
@@ -104,7 +105,7 @@ een datum die hij ziet: zet het pas aan als uw planning dat draagt.
 
 Deze kaart bevat de grenzen die u zelf kiest voor facturatie en voor de marge van projecten.
 
-![De kaart Financiële instellingen met Standaard betalingstermijn (dagen) op 30, Korting voor contante betaling (%) op 2, Eerste aanmaning na en Daarna elke leeg met de tip 14 (standaard), Marge groen vanaf 25, Marge oranje vanaf 15, Standaard-uurartikel (regie) op Werkuur installateur, Reistijd registreren niet aangevinkt, Uren op de werkbon op Aantal uren en Artikel voor reistijd (regie) leeg.](../images/bedrijfsfiche-blok-financieel.png)
+![De kaart Financiële instellingen met Standaard betalingstermijn (dagen) op 30, Korting voor contante betaling (%) op 2, Eerste aanmaning na en Daarna elke leeg met de tip 14 (standaard), Marge groen vanaf 25, Marge oranje vanaf 15, Prijzen op een nieuwe offerte op Per regel, Facturatieschema met Bij aanvaarding en Bij de start leeg en Saldo bij oplevering niet aangevinkt, Standaard-uurartikel (regie) op Werkuur installateur, Reistijd registreren niet aangevinkt, Uren op de werkbon op Allebei en Artikel voor reistijd (regie) leeg.](../images/bedrijfsfiche-blok-financieel.png)
 
 | Veld | Wat het doet |
 |---|---|

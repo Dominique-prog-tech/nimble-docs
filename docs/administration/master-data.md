@@ -19,7 +19,7 @@ Deze zes lijsten werken op dezelfde manier.
 1. Klik onderaan in de zijbalk op **Platformbeheer**.
 2. Klik in de groep **Projecten**, **Relaties** of **Leads** op de gewenste tegel.
 
-![De sorteerbare lijst Productiestatus, met de volgorde per rij en een kleurstaal met kleurcode.](../images/productiestatus-lijst.png)
+![De sorteerbare lijst Productiestatus, met de volgorde per rij, een kleurstaal met kleurcode en rechts de kolom Termijn (dagen), hier leeg.](../images/productiestatus-lijst.png)
 
 ## De lijst
 
@@ -30,6 +30,7 @@ Deze zes lijsten werken op dezelfde manier.
 | **Naam (NL)** | Nederlandstalige naam |
 | **Naam (FR)** | Franstalige naam |
 | **Kleur** | Enkel bij Productiestatus: een gekleurd blokje met de kleurcode, bv. `#28AB45` |
+| **Termijn (dagen)** | Enkel bij Productiestatus: hoeveel dagen een project in die stap mag staan. Zie [De termijn van een stap](production-statuses.md#de-termijn-van-een-stap) |
 
 Dubbelklik op een rij om ze te bewerken, of klik op **Nieuwe waarde**. Met **Exporteren** haalt u de lijst binnen in een bestand.
 
@@ -40,7 +41,7 @@ Er opent een venster **Nieuwe waarde** of **Bewerken**.
 1. De **Volgorde** wordt automatisch voorgesteld (hoogste + 10); pas ze aan om de waarde te verplaatsen.
 2. Vul de **Code** in — verplicht en uniek. Bestaat de code al, ook bij een waarde in de [prullenbak](recycle-bin.md), dan zegt Nimble bij welke waarde ze hoort.
 3. Vul de naam in de **basistaal van uw bedrijf** in — verplicht. De andere taal draagt het label **optioneel**, bijvoorbeeld **Naam (FR, optioneel)**.
-4. Enkel bij Productiestatus: kies een **Kleur** uit het palet, of **Geen kleur**.
+4. Enkel bij Productiestatus: kies een **Kleur** uit het palet, of **Geen kleur**, en vul eventueel een **Termijn (dagen)** in.
 5. Klik op **Bewaren**, of op **Annuleren** om het venster te sluiten zonder te bewaren.
 
 Ontbreekt er iets, dan noemt een melding bovenaan het venster welke velden nog leeg zijn.

@@ -38,10 +38,10 @@ types**. Vous n'y voyez que ce que vous pouvez faire.
 
 Cliquez sur **Nouvel article**, ou double-cliquez une ligne existante.
 
-![La fiche de l'article SAN-1001 sur l'onglet Général, avec les cartes Général (dont Fabricant et Code EAN), Prix et stock et Description. Le prix d'achat est verrouillé et indique qu'il suit le fournisseur préféré.](../images/artikel-fiche-fr.png)
+![La fiche de l'article SAN-1001 sur l'onglet Général, à côté de Fournisseurs (2) et Prix, avec les cartes Général (dont Fabricant et Code EAN) et Prix et stock. Le prix d'achat est verrouillé et indique qu'il suit le fournisseur préféré, avec en dessous Marge 77,00 € (40,7 %) sur le prix de vente.](../images/artikel-fiche-fr.png)
 
 À gauche figurent les onglets propres de la fiche : **Général**, et à côté **Fournisseurs** pour le matériel et
-pour un service, ou **Composition** pour un article de devis. L'onglet **Général** contient trois cartes.
+pour un service, ou **Composition** pour un article de devis, et **Prix** sur un article enregistré (voir [Planifier des prix](#planifier-des-prix)). L'onglet **Général** contient trois cartes.
 
 **Général**
 
@@ -79,8 +79,8 @@ l'enregistrement, vous restez sur la fiche.
     Deux articles avec le même numéro, c'est impossible : Nimble refuse d'enregistrer et en donne la raison.
     Cela vaut aussi pour le numéro d'un article qui se trouve dans la corbeille.
 
-À droite de la fiche figurent les onglets **Stock**, **Tâches**, **Notes**, **Pièces jointes** et
-**Historique** — les mêmes que dans le journal à côté de la liste.
+À droite de la fiche figurent **Stock** et **Journal**, avec les onglets **Tâches**, **Notes**, **Pièces jointes** et
+**Historique** : les mêmes que dans le journal à côté de la liste.
 
 ## Planifier des prix
 
@@ -183,7 +183,7 @@ Là où un type n'est pas possible, il ne figure pas dans la liste de choix. Dan
 
 ### La fiche d'un service
 
-![La fiche du service DIE-9001, Heure de travail installateur : dans la carte Général, le Type est Service avec l'explication en dessous, et la carte Prix contient le Prix de vente et le Prix d'achat. À gauche, les onglets Général et Fournisseurs.](../images/artikel-dienst-fr.png)
+![La fiche du service DIE-9001, Heure de travail installateur : dans la carte Général, le Type est Service avec l'explication en dessous, et la carte Prix contient le Prix de vente et le Prix d'achat, avec sous le prix d'achat la marge sur le prix de vente. À gauche, les onglets Général, Fournisseurs et Prix.](../images/artikel-dienst-fr.png)
 
 La fiche d'un service n'affiche ni **Stock minimum** ni **Stock cible** : un service n'a pas de stock. La carte
 des prix s'appelle **Prix**, et l'onglet **Stock** indique qu'un service n'a pas de stock. L'onglet

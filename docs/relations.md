@@ -19,15 +19,16 @@ Klik in de zijbalk op **CRM → Relaties**.
 | **Type** | Badges Klant / Leverancier |
 | **Aangemaakt** | Wanneer de fiche is aangemaakt |
 
-![De relatielijst met de kolommen Naam, Btw-nummer, Gemeente, Taal en Type.](images/relaties-lijst.png)
+![De relatielijst met de kolommen Naam, Btw-nummer, Gemeente, Taal, Type en Aangemaakt.](images/relaties-lijst.png)
 
 - **Zoeken en filteren** — gebruik de rasterzoekfunctie om snel een relatie te vinden.
 - **Exporteren** — exporteer de lijst naar Excel of CSV.
 - **Nieuw** — klik op **Nieuwe relatie**.
 - **Bewerken** — **dubbelklik** een rij om de fiche te openen.
-- **Journaal** — klik rechts op de rail **Journaal** voor de zijkant van de geselecteerde relatie. Die heeft zes tabbladen:
+- **Journaal** — klik rechts op de rail **Journaal** voor de zijkant van de geselecteerde relatie. Die heeft zeven tabbladen:
     - **Contacten** — wie u bij deze klant moet hebben. E-mailadressen en nummers zijn aanklikbaar, zodat u kunt bellen of mailen zonder de fiche te openen. Klik een kaartje om de contactfiche te openen. Mag u relaties wijzigen, dan maakt **Nieuwe contactpersoon** er meteen een aan die aan deze klant gekoppeld is.
     - **Taken** — wat er nog moet gebeuren.
+    - **Afspraken** — de afspraken met deze klant in de agenda. Zie [Agenda](crm/agenda.md).
     - **Notities** — wat u zelf noteert over deze klant. Zie [Notities](notities.md).
     - **Bijlagen** — documenten en foto's bij deze klant. Zie [Bijlagen](bijlagen.md).
     - **Mails** — wat er naar deze klant gemaild is, zoals aanmaningen. Klik een mail om ze te lezen.

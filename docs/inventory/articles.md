@@ -38,10 +38,10 @@ wat u mag doen.
 
 Klik **Nieuw artikel**, of dubbelklik een bestaande rij.
 
-![De artikelfiche van SAN-1001 op het tabblad Algemeen, met de kaarten Algemeen (waarin Fabrikant en EAN-code), Prijzen en voorraad en Omschrijving. De aankoopprijs staat vast met de uitleg dat ze de voorkeursleverancier volgt.](../images/artikel-fiche.png)
+![De artikelfiche van SAN-1001 op het tabblad Algemeen, naast Leveranciers (2) en Prijzen, met de kaarten Algemeen (waarin Fabrikant en EAN-code) en Prijzen en voorraad. De aankoopprijs staat vast met de uitleg dat ze de voorkeursleverancier volgt, en eronder staat Marge € 77,00 (40,7 %) op de verkoopprijs.](../images/artikel-fiche.png)
 
 Links staan de eigen tabbladen van de fiche: **Algemeen**, en daarnaast **Leveranciers** bij materiaal en bij een
-dienst, of **Samenstelling** bij een offerteartikel. Op **Algemeen** staan drie kaarten.
+dienst, of **Samenstelling** bij een offerteartikel, en **Prijzen** op een bewaard artikel (zie [Prijzen plannen](#prijzen-plannen)). Op **Algemeen** staan drie kaarten.
 
 **Algemeen**
 
@@ -79,8 +79,8 @@ na het bewaren op de fiche.
     Twee artikelen met hetzelfde nummer kan niet: Nimble weigert te bewaren en zegt waarom. Dat geldt ook
     voor een nummer van een artikel in de prullenbak.
 
-Rechts op de fiche staan de tabbladen **Voorraad**, **Taken**, **Notities**, **Bijlagen** en **Logboek** —
-dezelfde als in het journaal naast de lijst.
+Rechts op de fiche staan **Voorraad** en **Journaal**, met de tabbladen **Taken**, **Notities**, **Bijlagen** en
+**Logboek**: dezelfde als in het journaal naast de lijst.
 
 ## Prijzen plannen
 
@@ -182,7 +182,7 @@ Waar een soort niet kan, staat ze niet in de keuzelijst. In het zoekvenster staa
 
 ### De fiche van een dienst
 
-![De fiche van de dienst DIE-9001, Werkuur installateur: in de kaart Algemeen staat de Soort op Dienst met de uitleg eronder, en de kaart Prijzen draagt Verkoopprijs en Aankoopprijs. Links de tabbladen Algemeen en Leveranciers.](../images/artikel-dienst.png)
+![De fiche van de dienst DIE-9001, Werkuur installateur: in de kaart Algemeen staat de Soort op Dienst met de uitleg eronder, en de kaart Prijzen draagt Verkoopprijs en Aankoopprijs, met onder de aankoopprijs de marge op de verkoopprijs. Links de tabbladen Algemeen, Leveranciers en Prijzen.](../images/artikel-dienst.png)
 
 Op de fiche van een dienst staan **Minimumvoorraad** en **Streefvoorraad** niet: een dienst heeft geen
 voorraad. De kaart met de prijzen heet **Prijzen**, en het tabblad **Voorraad** zegt dat een dienst geen voorraad

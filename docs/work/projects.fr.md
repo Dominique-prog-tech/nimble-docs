@@ -102,12 +102,13 @@ et **Réception**, et **États d'avancement** pour un projet avec un devis accep
 **Tâches**, **Rendez-vous**, **Notes**, **Pièces jointes**, **Documents**, **E-mails** et **Historique**. Voir
 [Travailler avec une fiche](../fiches.md#onglets).
 
-En bas se trouve la barre de boutons : **Enregistrer**, **Dossier de projet**, **Dossier de chantier**, **Annuler** et,
+En bas se trouve la barre de boutons : **Enregistrer**, **Dossier de projet**, **Dossier de chantier**, **Facturer en régie**, **Annuler** et,
 à part à droite, **Supprimer**. La barre reste en place pendant que vous faites défiler la fiche.
 
 - **Dossier de projet** n'apparaît que si vous pouvez consulter les chiffres financiers.
 - **Dossier de chantier** figure sur chaque projet enregistré. Il ne contient aucun montant. Voir
   [Le dossier de chantier](#le-dossier-de-chantier).
+- **Facturer en régie** apparaît si vous pouvez facturer et que le projet a un client. Voir [Facturer en régie](#facturer-en-regie).
 - Si vous ne pouvez pas modifier le projet, **Enregistrer**, **Annuler** et **Supprimer** n'apparaissent
   pas. Vous revenez avec **Vers la liste** en haut.
 - **Supprimer** demande d'abord une confirmation. Le projet va dans la corbeille.
@@ -125,7 +126,7 @@ qui manque figure dans l'onglet [Matériel](#onglet-materiel).
 
 ### Onglet Général
 
-![La fiche du projet P2026-001 sur l'onglet Général : la carte Général avec à gauche le numéro, le nom, le client, le responsable, le vendeur et les dates, à droite le statut, le statut de production, le type de projet, la phase commerciale, le budget et la case Commandé, et la description sur toute la largeur ; en dessous la carte Chantier avec le chantier, la rue et le contact sur le chantier à gauche, et le code postal, la commune et le pays à droite.](../images/project-fiche-fr.png)
+![La fiche du projet P2026-001 sur l'onglet Général : la carte Général avec à gauche le numéro, le nom, le client, le responsable, le vendeur avec son explication en dessous et les dates, à droite le statut, le statut de production, le type de projet, la phase commerciale, le budget et la case Commandé, et la description sur toute la largeur ; à côté du titre le signal matériel rouge « Matériel : pas tout commandé », et en bas la barre de boutons avec notamment Dossier de chantier.](../images/project-fiche-fr.png)
 
 Les champs figurent dans deux cartes : **Général** et **Chantier**.
 

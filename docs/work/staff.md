@@ -30,9 +30,9 @@ attest of een contract bij de juiste persoon te bewaren zonder de fiche te opene
 
 U opent een fiche door te dubbelklikken op een rij.
 
-![De fiche van Yves Maertens: links naam, code, type en functie, rechts telefoon, e-mail, uurkost met de uitleg eronder, en Actief; daaronder de kaarten Personeelsgegevens en App-toegang.](../images/medewerker-fiche.png)
+![De fiche van Yves Maertens: links naam, code, type en functie, rechts telefoon, e-mail, uurkost met de uitleg eronder, uurartikel (regie) en Actief; daaronder de kaart Personeelsgegevens met in dienst van en tot, uren per week en statuut links, en het noodcontact met zijn telefoon rechts.](../images/medewerker-fiche.png)
 
-Links staat het tabblad **Algemeen**, rechts **Taken**, **Notities**, **Bijlagen** en **Logboek**.
+Links staat het tabblad **Algemeen**, rechts **Journaal**, met de tabbladen **Taken**, **Notities**, **Bijlagen** en **Logboek**.
 
 | Veld | Opmerking |
 |---|---|

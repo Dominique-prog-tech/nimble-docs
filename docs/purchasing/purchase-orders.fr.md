@@ -45,7 +45,7 @@ Cliquez sur **Nouvelle commande**. Complétez la carte **Données de la commande
 | **Statut** | Une nouvelle commande est en **Brouillon** |
 | **Note** | Accords avec le fournisseur, adresse de livraison, particularités |
 
-Dans la carte **Livraison et confirmation** à côté figurent :
+Dans la carte **Livraison et confirmation** en dessous figurent :
 
 | Champ | Remarque |
 |---|---|
@@ -63,7 +63,7 @@ l'enregistrement, vous restez sur la fiche.
 
 ## Ajouter des lignes
 
-![La fiche de la commande B2026-0003 au statut Commandé : Données de la commande avec le fournisseur Ventura Air Systems SRL et la Date de livraison prévue, deux lignes dont la colonne Encore attendu en orange, et en bas Enregistrer, Réceptionner, Enregistrer une livraison partielle, Annuler et Supprimer.](../images/bestelling-fiche-fr.png)
+![La fiche de la commande B2026-0003 au statut Commandé : Données de la commande avec le fournisseur Ventura Air Systems SRL et la Date de livraison prévue, en dessous la carte Livraison et confirmation avec Adresse de livraison Le chantier du projet, l'adresse Sur le bon de commande, Confirmée par le fournisseur le avec Pas encore confirmée et Numéro de commande du fournisseur, tout en bas l'en-tête de la carte Lignes avec la colonne Encore attendu, et les boutons Enregistrer, Réceptionner, Enregistrer une livraison partielle, Bon de commande, Envoyer au fournisseur, Annuler et Supprimer.](../images/bestelling-fiche-fr.png)
 
 Sous la carte **Lignes** figure une rangée pour ajouter une ligne. Choisissez un **Article**, indiquez la
 **Quantité** et cliquez sur **Ajouter une ligne**. La liste de choix affiche le matériel et les services — un

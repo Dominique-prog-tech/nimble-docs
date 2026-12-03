@@ -34,6 +34,8 @@ Klik bovenaan op **Notitie**. Er opent een venster met drie velden:
 
 ![Het venster Notitie met het verplichte veld Onderwerp, Wanneer met de datum van vandaag, en Tekst, en onderaan Bewaren en Annuleren.](images/notitie-toevoegen-venster.png)
 
+Op een lead staat er een vierde veld, **Type**: voor een telefoongesprek kiest u er de uitkomst, **Gesprek**, **Voicemail** of **Niet bereikbaar**. Zie [Belpogingen noteren](crm/leads.md#belpogingen-noteren).
+
 Klik **Bewaren**. De lijst staat op die datum, de recentste bovenaan.
 
 Rechts in de werkbalk staat het zoekvak **Zoeken in de notities…**.

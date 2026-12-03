@@ -35,6 +35,8 @@ Cliquez en haut sur **Note**. Une fenêtre s'ouvre avec trois champs :
 
 ![La fenêtre Note avec le champ obligatoire Objet, Quand avec la date du jour, et Texte, et en bas Enregistrer et Annuler.](images/notitie-toevoegen-venster-fr.png)
 
+Sur un lead figure un quatrième champ, **Catégorie** : pour un appel téléphonique, vous y choisissez le résultat, **Conversation**, **Messagerie vocale** ou **Injoignable**. Voir [Noter les tentatives d'appel](crm/leads.md#noter-les-tentatives-dappel).
+
 Cliquez sur **Enregistrer**. La liste est triée sur cette date, la plus récente en haut.
 
 À droite dans la barre d'outils se trouve le champ **Rechercher dans les notes…**.

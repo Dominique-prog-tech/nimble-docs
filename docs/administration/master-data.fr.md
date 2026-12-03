@@ -19,7 +19,7 @@ Ces six listes fonctionnent de la même manière.
 1. Cliquez sur **Administration** en bas de la barre latérale.
 2. Dans le groupe **Projets**, **Relations** ou **Leads**, cliquez sur la tuile souhaitée.
 
-![La liste triable Statut de production, avec l'ordre par ligne et un carré de couleur avec son code.](../images/productiestatus-lijst-fr.png)
+![La liste triable Statut de production, avec l'ordre par ligne, un carré de couleur avec son code et à droite la colonne Délai (jours), vide ici.](../images/productiestatus-lijst-fr.png)
 
 ## La liste
 
@@ -30,6 +30,7 @@ Ces six listes fonctionnent de la même manière.
 | **Nom (NL)** | Nom néerlandais |
 | **Nom (FR)** | Nom français |
 | **Couleur** | Uniquement pour les statuts de production : un carré coloré avec son code, p. ex. `#28AB45` |
+| **Délai (jours)** | Uniquement pour les statuts de production : combien de jours un projet peut rester à cette étape. Voir [Le délai d'une étape](production-statuses.md#le-delai-dune-etape) |
 
 Double-cliquez sur une ligne pour la modifier, ou cliquez sur **Nouvelle valeur**. **Exporter** récupère la liste dans un fichier.
 
@@ -40,7 +41,7 @@ Une fenêtre **Nouvelle valeur** ou **Modifier** s'ouvre.
 1. L'**Ordre** est proposé automatiquement (le plus élevé + 10) ; adaptez-le pour déplacer la valeur.
 2. Remplissez le **Code** — obligatoire et unique. Si le code existe déjà, même pour une valeur dans la [corbeille](recycle-bin.md), Nimble indique à quelle valeur il appartient.
 3. Remplissez le nom dans la **langue de base de votre entreprise** — obligatoire. L'autre langue porte la mention **optionnel**, par exemple **Nom (FR, optionnel)**.
-4. Uniquement pour les statuts de production : choisissez une **Couleur** dans la palette, ou **Aucune couleur**.
+4. Uniquement pour les statuts de production : choisissez une **Couleur** dans la palette, ou **Aucune couleur**, et indiquez au besoin un **Délai (jours)**.
 5. Cliquez sur **Enregistrer**, ou sur **Annuler** pour fermer la fenêtre sans enregistrer.
 
 S'il manque quelque chose, un message en haut de la fenêtre indique quels champs sont encore vides.

@@ -8,7 +8,7 @@ matériel, en cours, réceptionné … Vous déterminez vous-même les étapes d
 1. Cliquez en bas de la barre latérale sur **Administration**.
 2. Cliquez dans le groupe **Projets** sur la tuile **Statuts de production**.
 
-![La liste des statuts de production, avec un carré coloré et son code de couleur par étape.](../images/productiestatus-lijst-fr.png)
+![La liste des statuts de production, avec un carré coloré et son code de couleur par étape, et à droite la colonne Délai (jours), remplie ici pour aucune étape.](../images/productiestatus-lijst-fr.png)
 
 ## Où le statut est utilisé
 
@@ -51,7 +51,7 @@ Le délai figure aussi comme colonne **Délai (jours)** dans la liste.
 
 ## La couleur
 
-![La fenêtre de modification avec le palette de couleurs.](../images/productiestatus-bewerken-fr.png)
+![La fenêtre de modification de Préparation avec la palette de couleurs, et en dessous le champ Délai (jours) vide avec son explication.](../images/productiestatus-bewerken-fr.png)
 
 La couleur apparaît sous forme de carré coloré devant le statut dans la **liste des projets**. Vous voyez
 ainsi d'un coup d'œil où en est chaque projet, sans lire chaque ligne.

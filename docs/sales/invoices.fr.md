@@ -222,7 +222,7 @@ une note de crédit.](../images/factuur-knoppen-meer-fr.png)
 Toute personne autorisée à consulter les factures peut utiliser l'aperçu avant impression. Les autres
 boutons demandent le droit de modifier les factures.
 
-![La première page de la facture F-2026-0001 pour Dewez Intérieur SRL, telle que le client la reçoit — en néerlandais, la langue de ce client : vos coordonnées et celles du client avec son numéro de TVA, les dates, les lignes, les totaux avec la TVA, et le bloc de paiement avec le compte, le montant, l'échéance et la communication structurée.](../images/factuur-afdruk-fr.png)
+![La première page de la facture F-2026-0001 pour Dewez Intérieur SRL, telle que le client la reçoit — en français, la langue de ce client : vos coordonnées et celles du client avec son numéro de TVA, les dates, les lignes, les totaux avec la TVA, et le bloc de paiement avec le compte, le montant, l'échéance et la communication structurée.](../images/factuur-afdruk-fr.png)
 
 !!! info "Un brouillon porte la marque BROUILLON"
     L'aperçu fonctionne aussi avant la finalisation. Vous contrôlez ainsi le document tant que vous pouvez
@@ -302,7 +302,7 @@ d'enregistrer d'abord : le client reçoit le document tel qu'il est enregistré.
 
 ![La fenêtre Envoyer la facture pour la facture F-2026-0001 : en haut l'avertissement que le client a un numéro de TVA
 belge et que la facture doit partir via Peppol, ensuite De, l'adresse e-mail du client dans À, l'objet et le texte en
-néerlandais, la langue des documents de ce client, avec le numéro de facture, le montant, l'échéance et la communication,
+français, la langue des documents de ce client, avec le numéro de facture, le montant, l'échéance et la communication,
 la pièce jointe factuur-F-2026-0001.pdf, et les boutons Envoyer et Annuler.](../images/factuur-mail-venster-fr.png)
 
 | Champ | Contenu |

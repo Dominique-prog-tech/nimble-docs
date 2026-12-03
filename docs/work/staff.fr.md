@@ -32,9 +32,9 @@ ouvrir la fiche.
 
 Vous ouvrez une fiche en double-cliquant sur une ligne.
 
-![La fiche d'Yves Martin : à gauche le nom, le code, le type et la fonction, à droite le téléphone, l'e-mail, le coût horaire avec son explication, et Actif ; en dessous, les cartes Données du personnel et Accès à l'app.](../images/medewerker-fiche-fr.png)
+![La fiche d'Yves Martin : à gauche le nom, le code, le type et la fonction, à droite le téléphone, l'e-mail, le coût horaire avec son explication, l'article horaire (régie) et Actif ; en dessous, la carte Données du personnel avec en service depuis et jusqu'au, les heures par semaine et le statut à gauche, et le contact d'urgence avec son téléphone à droite.](../images/medewerker-fiche-fr.png)
 
-À gauche se trouve l'onglet **Général**, à droite **Tâches**, **Notes**, **Pièces jointes** et
+À gauche se trouve l'onglet **Général**, à droite **Journal**, avec les onglets **Tâches**, **Notes**, **Pièces jointes** et
 **Historique**.
 
 | Champ | Remarque |

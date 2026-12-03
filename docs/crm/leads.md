@@ -19,7 +19,7 @@ stelt u zelf in — zie [Leadfases](../administration/lead-status.md). De naam v
 kolom is hertaalbaar via **Platformbeheer → Leadfases**; een status die daar op "Verborgen" staat, mist
 u hier als kolom — tenzij er nog een lead in die status staat.
 
-![Het leadbord met de pijplijnkolommen; kaarten met een verlopen volgende actie zijn gemarkeerd.](../images/leads-bord.png)
+![Het leadbord met de pijplijnkolommen; twee kaarten tonen een verkoper, en kaarten met een verlopen volgende actie zijn gemarkeerd.](../images/leads-bord.png)
 
 - Elke kaart toont: naam, gemeente, verantwoordelijke en budget. Ontbreekt de gemeente, dan blijft die
   regel leeg. Is er op de lead een **verkoper** ingevuld, dan staat **Verkoper:** met zijn naam op een eigen regel.
@@ -114,7 +114,7 @@ Het adres van de lead staat in een eigen kaart: **Straat** en **Nr** links, **Po
 | **Toelichting bij het verlies** | Een vrije uitleg bij de verliesreden |
 | **Heractivatiedatum** | Verschijnt en is **verplicht** zodra de fase *gepauzeerd* betekent (standaard: **In de wacht**) |
 
-![Het blok Opvolging van een verloren lead: de status staat op Verloren en de Verliesreden is zichtbaar.](../images/lead-blok-opvolging.png)
+![Het blok Opvolging van een verloren lead: de status staat op Verloren, met de Verantwoordelijke en een lege Verkoper (dan geldt de verantwoordelijke); rechts het verplichte veld Verliesreden, hier nog leeg, en de Toelichting bij het verlies; onderaan Belpoging noteren met Gesprek, Voicemail en Niet bereikbaar.](../images/lead-blok-opvolging.png)
 
 ### Belpogingen noteren
 

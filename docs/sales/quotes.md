@@ -89,8 +89,9 @@ Bovenaan staan het nummer, de klant, de datum en de status van de offerte. Recht
 dat blijft staan wanneer u naar beneden scrolt. Een factuur en een vorderingsstaat hebben dezelfde kop.
 
 ![De fiche van offerte OFF-2026-0002 voor Familie Peeters-Claes: bovenaan het nummer, de klant, de datum en rechts het
-Totaal incl. btw van € 9.662,96; daaronder de Offertegegevens met nummer, datum, klant, geldig tot, project en uw
-referentie, de balk Versies met v1, v2 en v3, en het eerste blok met de regels. Onderaan de knoppen Bewaren,
+Totaal incl. btw van € 9.662,96; daaronder de Offertegegevens met nummer, datum, klant, geldig tot, verkoper, prijzen
+op het blad, facturatieschema, project en uw referentie, de balk Versies met v1, v2 en v3, het vinkje Marges tonen en het
+eerste blok met de regels. Onderaan de knoppen Bewaren,
 Afdrukvoorbeeld, Mailen, Markeren als aanvaard, Weigeren, Meer…, Annuleren en Verwijderen.](../images/offerte-fiche.png)
 
 De fiche heeft de tabbladen **Offerte** en **Journaal**, met daaronder **Taken**, **Notities**, **Bijlagen**, **Mails** en **Logboek**. Hoe
@@ -284,7 +285,7 @@ dingen om te weten bij dat bedrag:
 ## Marges
 
 Met het recht om marges en kostprijzen te bekijken staat boven de blokken het vinkje **Marges tonen**. Vinkt u het aan, dan
-krijgt elke regel een veld **Kostprijs** (per eenheid) met daarnaast de marge in euro en in procent, bijvoorbeeld *€ 1.290,00 ·
+krijgt elke regel een veld **Kostprijs** (per eenheid) met daarnaast de marge in euro en in procent, bijvoorbeeld *€ 645,00 ·
 32,5 %*. Onder de totalen staat dan de **Marge** van de hele offerte.
 
 ![Een offerte met Marges tonen aangevinkt: per regel de kostprijs en de marge in euro en procent, en onder de totalen de marge van de hele offerte.](../images/offerte-marges.png)

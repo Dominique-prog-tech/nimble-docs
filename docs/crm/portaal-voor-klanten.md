@@ -94,7 +94,7 @@ hebben:
 - **Documenten**: de documenten die u met hem deelt, met de datum. Een klik opent een foto of pdf in de browser; een ander
   bestand wordt gedownload.
 
-![Het project Ventilatie kantoorverdieping in het portaal, met de blokken Gegevens en Contact, het blok Installaties en onderhoud met de ventilatie-unit en de link Storing melden, en het blok Documenten met één gedeelde werffoto.](../images/portaal-project.png)
+![Het project Ventilatie kantoorverdieping in het portaal, met de blokken Gegevens en Contact (met Uw contactpersoon Pieter Janssens), het blok Installaties en onderhoud met de ventilatie-unit en de link Storing melden, en het blok Documenten met één gedeelde werffoto.](../images/portaal-project.png)
 
 ### Mijn facturen
 

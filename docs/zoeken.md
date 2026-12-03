@@ -15,7 +15,7 @@ zoekvak opent dan in het midden van het scherm.
 U kunt ook zonder muis werken. De eerste treffer staat meteen gekozen; met de pijltjes **omhoog** en **omlaag** kiest u een andere, over
 de soorten heen, en met **Enter** opent u de gekozen treffer. De gekozen treffer herkent u aan de blauwe rand links.
 
-![Het zoekvak bovenaan open met de zoekterm wilde: de groepen Relaties met De Wilde Interieur BV, Contactpersonen met Sofie De Wilde, Projecten, Offertes en Facturen en creditnota's, telkens met de naam van de klant rechts.](images/zoeken-paneel.png)
+![Het zoekvak bovenaan open met de zoekterm de wilde: de groepen Relaties met De Wilde Interieur BV, Contactpersonen met Sofie De Wilde, Projecten, Offertes en Facturen en creditnota's, telkens met de naam van de klant rechts.](images/zoeken-paneel.png)
 
 ## Waarop u kunt zoeken
 

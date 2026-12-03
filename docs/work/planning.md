@@ -7,7 +7,7 @@ werf door ze naar een dag te slepen.
 
 Klik in de zijbalk op **Werk → Planning**.
 
-![Het planbord van een week: bovenaan de tellers, links Nog in te plannen, rechts per ploeg de dagen met werven.](../images/planbord.png)
+![Het planbord van een week: bovenaan de tellers, links Nog in te plannen, rechts per ploeg de dagen met werven, op sommige kaarten het rode materiaalsignaal.](../images/planbord.png)
 
 ## De tellers bovenaan
 

@@ -18,7 +18,7 @@ Vous pouvez aussi travailler sans souris. Le premier résultat est sélectionné
 choisissez un autre, d'un type à l'autre, et avec **Entrée**, vous ouvrez le résultat sélectionné. Vous reconnaissez le résultat
 sélectionné à sa bordure bleue à gauche.
 
-![La recherche en haut ouverte avec le terme wilde : les groupes Relations avec Dewez Intérieur SRL, Personnes de contact avec Sophie Dewez, Projets, Devis et Factures et notes de crédit, chaque fois avec le nom du client à droite.](images/zoeken-paneel-fr.png)
+![La recherche en haut ouverte avec le terme dewez : les groupes Relations avec Dewez Intérieur SRL, Personnes de contact avec Sophie Dewez, Projets, Devis et Factures et notes de crédit, chaque fois avec le nom du client à droite.](images/zoeken-paneel-fr.png)
 
 ## Ce que vous pouvez rechercher
 

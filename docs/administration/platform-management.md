@@ -6,7 +6,7 @@ Op het scherm **Platformbeheer** vindt u de gedeelde instellingen en stamgegeven
 
 Klik onderaan in de zijbalk op **Platformbeheer**.
 
-![De hub Platformbeheer met de tegelgroepen Bedrijf, Artikelen, Projecten, Relaties, Verkoop, Leads en Gegevens en toegang. In die laatste groep staan Rollen, App-toegang, Prullenbak en Actielogboek.](../images/platformbeheer-hub.png)
+![De hub Platformbeheer met de tegelgroepen Bedrijf, Artikelen, Projecten, Relaties, Verkoop en Leads; in die laatste groep staan Leadbronnen, Verliesredenen, Types aanvraag, Leadfases en Opvolging. De groep Gegevens en toegang volgt lager op de pagina.](../images/platformbeheer-hub.png)
 
 !!! info "Rechten"
     U ziet enkel de tegels waarvoor u rechten hebt. Ziet u een tegel niet, vraag dan uw beheerder om het bijbehorende recht toe te kennen via **Platformbeheer → Rollen**.
@@ -17,10 +17,10 @@ Klik onderaan in de zijbalk op **Platformbeheer**.
 |---|---|
 | **Bedrijf** | [Bedrijfsfiche](../settings/company-profile.md) |
 | **Artikelen** | [Artikelfamilies](article-families.md), [Eenheden](units.md) |
-| **Projecten** | [Productiestatus](production-statuses.md), [Verkoopfase](pipeline-statuses.md), [Projecttypes](project-types.md), [Werfvoorbereiding](site-preparation.md), [Standaardmappen](default-folders.md) |
+| **Projecten** | [Productiestatus](production-statuses.md), [Verkoopfase](pipeline-statuses.md), [Projecttypes](project-types.md), [Soorten installatie](installation-types.md), [Soorten afwezigheid](absence-types.md), [Soorten onkosten](expense-types.md), [Werfvoorbereiding](site-preparation.md), [Standaardmappen](default-folders.md) |
 | **Relaties** | [Klantcategorieën](account-categories.md), [Contactfuncties](contact-functions.md), [Aansprekingen](contact-salutations.md) |
 | **Verkoop** | [Offertestatus](quote-status.md), [Factuurstatus](invoice-status.md), [Btw-codes](vat-codes.md), [Documentsjablonen](../settings/document-templates.md), [Mailsjablonen](../settings/mail-templates.md), [Mailafzenders](../settings/mail-senders.md) |
-| **Leads** | [Leadbronnen](lead-sources.md), [Types aanvraag](lead-request-types.md), [Leadfases](lead-status.md), [Opvolging van leads en offertes](lead-follow-up.md) |
+| **Leads** | [Leadbronnen](lead-sources.md), [Verliesredenen](loss-reasons.md), [Types aanvraag](lead-request-types.md), [Leadfases](lead-status.md), [Opvolging van leads en offertes](lead-follow-up.md) |
 | **Gegevens en toegang** | [Rollen](roles.md), [App-toegang](app-access.md), [Prullenbak](recycle-bin.md), [Actielogboek](audit-log.md) |
 | **ADM-beheer** | [Tenants](tenants.md), [Gebruikers](users.md), [Conversie](conversion.md) — enkel voor ADM-operators; u ziet deze groep niet |
 

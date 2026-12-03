@@ -97,7 +97,7 @@ montrer :
 - **Documents** : les documents que vous partagez avec lui, avec la date. Un clic ouvre une photo ou un PDF dans le
   navigateur ; un autre fichier est téléchargé.
 
-![Le projet Ventilation étage de bureaux dans le portail, avec les blocs Données et Contact, le bloc Installations et entretien avec l'unité de ventilation et le lien Signaler une panne, et le bloc Documents avec une photo de chantier partagée.](../images/portaal-project-fr.png)
+![Le projet Ventilation étage de bureaux dans le portail, avec les blocs Données et Contact (avec Votre personne de contact Pierre Jadot), le bloc Installations et entretien avec l'unité de ventilation et le lien Signaler une panne, et le bloc Documents avec une photo de chantier partagée.](../images/portaal-project-fr.png)
 
 ### Mes factures
 

@@ -12,7 +12,7 @@ Microsoft 365 (Outlook).
 
 Klik in de zijbalk op **CRM → Agenda**.
 
-![Het agendascherm in de weergave Werkweek: bovenaan Agenda van Iedereen, de knoppen Samen en Per persoon en de collega's Elke Wouters, Pieter Janssens en Sofie Maes elk met hun kleur; in het rooster afspraken in die kleuren, de geannuleerde Offertebespreking architect grijs en doorstreept, en de hele dag Opleiding warmtepompen bovenaan vrijdag.](../images/agenda-scherm.png)
+![Het agendascherm in de weergave Werkweek: bovenaan Agenda van Iedereen, de knoppen Groep bewaren, Samen en Per persoon en de collega's Elke Wouters, Pieter Janssens en Sofie Maes elk met hun kleur; in het rooster afspraken in die kleuren, de geannuleerde Offertebespreking architect grijs en doorstreept, en de hele dag Opleiding warmtepompen bovenaan vrijdag.](../images/agenda-scherm.png)
 
 ## De agenda bekijken
 
@@ -85,7 +85,7 @@ lead bij **Waarover**. Ze staat in de taal van die relatie. Onder het vinkje lee
 
 **Dubbelklik** op een afspraak om ze te openen. U ziet dezelfde velden als bij het plannen.
 
-![Het venster van de afspraak Werfvergadering stookplaats: Titel, Begin en Einde op dezelfde dag van 09:00 tot 10:30, Hele dag uitgevinkt, Verantwoordelijke Pieter Janssens, Andere deelnemers Sofie Maes, Waarover Project P2026-002 Renovatie stookplaats Parkzicht, Plaats en Omschrijving; onderaan Bewaren en Sluiten, rechts Afspraak annuleren en Verwijderen.](../images/agenda-afspraak.png)
+![Het venster van de afspraak Werfvergadering stookplaats: Titel, Begin en Einde op dezelfde dag van 09:00 tot 10:30, Hele dag uitgevinkt, Verantwoordelijke Pieter Janssens, Andere deelnemers Sofie Maes, Waarover Project P2026-002 Renovatie stookplaats Parkzicht, Plaats en Omschrijving, en Klant verwittigen per mail uitgevinkt met de uitleg eronder; onderaan Bewaren en Sluiten, rechts Afspraak annuleren en Verwijderen.](../images/agenda-afspraak.png)
 
 Een afspraak verschuift u ook rechtstreeks in de agenda:
 

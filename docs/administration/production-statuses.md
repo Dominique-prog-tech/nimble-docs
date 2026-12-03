@@ -8,7 +8,7 @@ bezig, opgeleverd … U bepaalt zelf welke stappen uw bedrijf hanteert en hoe ze
 1. Klik onderaan in de zijbalk op **Platformbeheer**.
 2. Klik in de groep **Projecten** op de tegel **Productiestatus**.
 
-![De lijst met productiestatussen, met een gekleurd blokje en de kleurcode per stap.](../images/productiestatus-lijst.png)
+![De lijst met productiestatussen, met een gekleurd blokje en de kleurcode per stap, en rechts de kolom Termijn (dagen), hier bij geen enkele stap ingevuld.](../images/productiestatus-lijst.png)
 
 ## Waar de status gebruikt wordt
 
@@ -51,7 +51,7 @@ De termijn staat ook als kolom **Termijn (dagen)** in de lijst.
 
 ## De kleur
 
-![Het bewerkvenster met het kleurenpalet.](../images/productiestatus-bewerken.png)
+![Het bewerkvenster van Voorbereiding met het kleurenpalet, en daaronder het lege veld Termijn (dagen) met zijn uitleg.](../images/productiestatus-bewerken.png)
 
 De kleur verschijnt als een gekleurd blokje vóór de status in de **projectenlijst**. Zo ziet u in één
 oogopslag waar elk project staat, zonder elke regel te lezen.

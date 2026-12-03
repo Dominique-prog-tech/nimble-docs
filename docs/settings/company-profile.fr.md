@@ -7,7 +7,7 @@ La **fiche d'entreprise** contient les données de votre entreprise : identité,
 1. Cliquez sur **Administration** en bas de la barre latérale.
 2. Dans le groupe **Entreprise**, cliquez sur la tuile **Fiche d'entreprise**.
 
-![La fiche d'entreprise avec en haut les onglets Données de l'entreprise et Historique, les cartes Identité, Adresse, Contact, Banque, Paramètres financiers et Documents et charte graphique, et en bas à droite le bouton Enregistrer.](../images/bedrijfsfiche-fr.png)
+![La fiche d'entreprise avec en haut les onglets Données de l'entreprise et Historique, à gauche les cartes Identité et Contact, à droite Numérotation des projets et Numérotation des factures, et en bas à droite le bouton Enregistrer ; les autres cartes se trouvent en dessous, après défilement.](../images/bedrijfsfiche-fr.png)
 
 !!! info "Le nom figure sur vos devis et factures"
     Vous indiquez vous-même le **nom** de votre entreprise ici. Il figure en tête de chaque devis et facture. Le champ est obligatoire et compte 60 caractères au maximum.
@@ -23,6 +23,7 @@ La fiche a deux onglets : **Données de l'entreprise** avec les cartes ci-dessou
 | **Identité** | Nom (obligatoire), TVA / n° d'entreprise avec le bouton **Récupérer**, Numéro FSMA |
 | **Contact** | Téléphone, Fax, E-mail, Site web, **Leads du site web vers**, **Réponses en ligne aux devis vers**, **E-mail lors de l'attribution d'une tâche** |
 | **Paramètres financiers** | Délai de paiement par défaut (jours), Escompte pour paiement comptant (%), Premier rappel après (jours), Ensuite tous les (jours), Marge verte à partir de (%), Marge orange à partir de (%), Prix sur un nouveau devis, Échéancier de facturation, Article horaire standard (régie), Enregistrer le temps de déplacement, Heures sur le bon de travail, Article pour le déplacement (régie) |
+| **Numérotation des projets** | Préfixe, Année, Séparateur, Numéro d'ordre, L'année de numérotation commence le. Voir [Numérotation des projets](#numerotation-des-projets) |
 | **Numérotation des factures** | Prochain numéro de facture, Prochain numéro de note de crédit |
 | **Planning** | Le samedi est un jour ouvrable, Le dimanche est un jour ouvrable |
 | **Adresse** | Rue, N°, Boîte, Code postal, Commune, Pays |
@@ -108,7 +109,7 @@ compte sur une date qu'il voit : activez-le seulement si votre planning le perme
 
 Cette carte contient les seuils que vous choisissez vous-même pour la facturation et pour la marge des projets.
 
-![La carte Paramètres financiers avec Délai de paiement par défaut (jours) à 30, Escompte pour paiement comptant (%) à 2, Premier rappel après et Ensuite tous les vides avec l'indication 14 (par défaut), Marge verte à partir de 25, Marge orange à partir de 15, Article horaire standard (régie) sur Heure de travail installateur, Enregistrer le temps de déplacement non coché, Heures sur le bon de travail sur Nombre d'heures et Article pour le déplacement (régie) vide.](../images/bedrijfsfiche-blok-financieel-fr.png)
+![La carte Paramètres financiers avec Délai de paiement par défaut (jours) à 30, Escompte pour paiement comptant (%) à 2, Premier rappel après et Ensuite tous les vides avec l'indication 14 (par défaut), Marge verte à partir de 25, Marge orange à partir de 15, Prix sur un nouveau devis sur Par ligne, Échéancier de facturation avec À l'acceptation et Au début vides et Solde à la réception non coché, Article horaire standard (régie) sur Heure de travail installateur, Enregistrer le temps de déplacement non coché et Heures sur le bon de travail sur Les deux.](../images/bedrijfsfiche-blok-financieel-fr.png)
 
 | Champ | Ce qu'il fait |
 |---|---|

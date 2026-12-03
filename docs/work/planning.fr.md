@@ -7,7 +7,7 @@ planifiez un chantier en le faisant glisser vers un jour.
 
 Cliquez dans la barre latérale sur **Travail → Planning**.
 
-![Le planning d'une semaine : en haut les compteurs, à gauche À planifier, à droite les jours par équipe avec les chantiers.](../images/planbord-fr.png)
+![Le planning d'une semaine : en haut les compteurs, à gauche À planifier, à droite les jours par équipe avec les chantiers, certaines cartes portant le signal matériel rouge.](../images/planbord-fr.png)
 
 ## Les compteurs en haut
 

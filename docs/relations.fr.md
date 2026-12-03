@@ -19,15 +19,16 @@ Cliquez sur **CRM → Relations** dans la barre latérale.
 | **Type** | Badges Client / Fournisseur |
 | **Créé le** | Date de création de la fiche |
 
-![La liste des relations avec les colonnes Nom, Numéro de TVA, Commune, Langue et Type.](images/relaties-lijst-fr.png)
+![La liste des relations avec les colonnes Nom, Numéro de TVA, Commune, Langue, Type et Créé le.](images/relaties-lijst-fr.png)
 
 - **Rechercher et filtrer** — utilisez la recherche de la grille pour trouver rapidement une relation.
 - **Exporter** — exportez la liste vers Excel ou CSV.
 - **Nouveau** — cliquez sur **Nouvelle relation**.
 - **Modifier** — **double-cliquez** une ligne pour ouvrir la fiche.
-- **Journal** — cliquez à droite sur le rail **Journal** pour le côté de la relation sélectionnée. Il comporte six onglets :
+- **Journal** — cliquez à droite sur le rail **Journal** pour le côté de la relation sélectionnée. Il comporte sept onglets :
     - **Contacts** — qui contacter chez ce client. Les adresses e-mail et les numéros sont cliquables, ce qui vous permet d'appeler ou d'écrire sans ouvrir la fiche. Cliquez une carte pour ouvrir la fiche de contact. Si vous pouvez modifier les relations, **Nouvelle personne de contact** en crée une directement liée à ce client.
     - **Tâches** — ce qui doit encore être fait.
+    - **Rendez-vous** — les rendez-vous avec ce client dans l'agenda. Voir [Agenda](crm/agenda.md).
     - **Notes** — ce que vous notez vous-même sur ce client. Voir [Notes](notities.fr.md).
     - **Pièces jointes** — documents et photos liés à ce client. Voir [Pièces jointes](bijlagen.fr.md).
     - **E-mails** — ce qui a été envoyé à ce client, comme les rappels. Cliquez sur un e-mail pour le lire.

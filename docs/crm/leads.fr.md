@@ -20,7 +20,7 @@ vous-même ces phases — voir [Phases de lead](../administration/lead-status.md
 est retraduisible via **Administration → Phases de lead** ; un statut marqué « Masqué » là-bas n'apparaît
 pas ici comme colonne — sauf s'il contient encore un lead.
 
-![Le tableau des leads avec les colonnes du pipeline ; les cartes dont la prochaine action est échue sont marquées.](../images/leads-bord-fr.png)
+![Le tableau des leads avec les colonnes du pipeline ; deux cartes indiquent un vendeur, et les cartes dont la prochaine action est échue sont marquées.](../images/leads-bord-fr.png)
 
 - Chaque carte affiche : le nom, la commune, le responsable et le budget. En l'absence de commune,
   cette ligne reste vide. Si un **vendeur** est renseigné sur le lead, **Vendeur :** suivi de son nom figure sur une ligne à part.
@@ -118,7 +118,7 @@ automatiquement.
 | **Précision sur la perte** | Une explication libre du motif de perte |
 | **Date de réactivation** | Apparaît et devient **obligatoire** dès que le statut est **En attente** |
 
-![Le bloc Suivi d'un lead perdu : le statut est Perdu et le Motif de perte est visible.](../images/lead-blok-opvolging-fr.png)
+![Le bloc Suivi d'un lead perdu : le statut est Perdu, avec le Responsable et un Vendeur vide (c'est alors le responsable) ; à droite le champ obligatoire Motif de perte, encore vide ici, et la Précision sur la perte ; en bas Noter un appel avec Conversation, Messagerie vocale et Injoignable.](../images/lead-blok-opvolging-fr.png)
 
 ### Noter les tentatives d'appel
 

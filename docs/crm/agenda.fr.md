@@ -12,7 +12,7 @@ votre agenda Microsoft 365 (Outlook).
 
 Dans la barre latérale, cliquez sur **CRM → Agenda**.
 
-![L'écran Agenda en affichage Semaine de travail : en haut Agenda de Tout le monde, les boutons Ensemble et Par personne et les collègues Élodie Warnier, Pierre Jadot et Sophie Marchal, chacun avec sa couleur ; dans la grille, des rendez-vous à ces couleurs, l'Discussion du devis avec l'architecte annulé grisé et barré, et la journée entière Formation pompes à chaleur en haut du vendredi.](../images/agenda-scherm-fr.png)
+![L'écran Agenda en affichage Semaine de travail : en haut Agenda de Tout le monde, les boutons Enregistrer le groupe, Ensemble et Par personne et les collègues Élodie Warnier, Pierre Jadot et Sophie Marchal, chacun avec sa couleur ; dans la grille, des rendez-vous à ces couleurs, la Discussion du devis avec l'architecte annulée, grisée et barrée, et la journée entière Formation pompes à chaleur en haut du vendredi.](../images/agenda-scherm-fr.png)
 
 ## Consulter l'agenda
 
@@ -89,7 +89,7 @@ lead sous **À propos de**. Il est rédigé dans la langue de cette relation. So
 
 **Double-cliquez** sur un rendez-vous pour l'ouvrir. Vous voyez les mêmes champs que lors de la planification.
 
-![La fenêtre du rendez-vous Réunion de chantier chaufferie : Titre, Début et Fin le même jour de 09:00 à 10:30, Journée entière décochée, Responsable Pierre Jadot, Autres participants Sophie Marchal, À propos de Projet P2026-002 Rénovation chaufferie Bellevue, Lieu et Description ; en bas Enregistrer et Fermer, à droite Annuler le rendez-vous et Supprimer.](../images/agenda-afspraak-fr.png)
+![La fenêtre du rendez-vous Réunion de chantier chaufferie : Titre, Début et Fin le même jour de 09:00 à 10:30, Journée entière décochée, Responsable Pierre Jadot, Autres participants Sophie Marchal, À propos de Projet P2026-002 Rénovation chaufferie Bellevue, Lieu et Description, et Prévenir le client par e-mail décoché avec l'explication en dessous ; en bas Enregistrer et Fermer, à droite Annuler le rendez-vous et Supprimer.](../images/agenda-afspraak-fr.png)
 
 Vous déplacez aussi un rendez-vous directement dans l'agenda :
 
