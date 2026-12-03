@@ -63,7 +63,11 @@ Met **Bord** naast de titel ziet u dezelfde projecten als kaarten, met een kolom
   klant. Klik een kaart om het project te openen.
 - Mag u de planning bekijken, dan staat op de kaart ook de volgende [mijlpaal](#mijlpalen) die nog niet bereikt is, met
   een vlaggetje en de datum. Is ze te laat, dan staat ze in het rood.
-- **Sleep** een kaart naar een andere kolom om de status van het project te wijzigen.
+- Heeft de productiestatus een **termijn** (zie [Productiestatussen](../administration/production-statuses.md)), dan toont de
+  kaart hoe lang het project al in die status staat, bijvoorbeeld *6 d van 10*: groen, oranje vanaf de helft van de termijn
+  en rood wanneer ze voorbij is. Gaat een project over zijn termijn, dan krijgt de verantwoordelijke de volgende ochtend een
+  taak *Fase over tijd*, één keer per keer dat het project in die status komt.
+- **Sleep** een kaart naar een andere kolom om de status van het project te wijzigen. De termijn begint dan opnieuw te lopen.
 - Met de dubbele pijl rechts in de kolomkop klapt u een kolom **in**: ze wordt een smalle strook met haar naam en het
   aantal kaarten. Klik de pijl opnieuw om ze uit te klappen. Welke kolommen ingeklapt zijn, onthoudt Nimble per gebruiker.
 - Met **Zoek project…** vindt u een project op nummer, naam, werfnaam, klant of gemeente. Een kolom toont
@@ -96,17 +100,29 @@ en **Oplevering**, en **Vorderingsstaten** bij een project met een aanvaarde off
 **Taken**, **Afspraken**, **Notities**, **Bijlagen**, **Documenten**, **Mails** en **Logboek**. Zie
 [Werken met een fiche](../fiches.md#tabbladen).
 
-Onderaan staat de knoppenbalk: **Bewaren**, **Projectdossier**, **Annuleren** en, apart rechts,
+Onderaan staat de knoppenbalk: **Bewaren**, **Projectdossier**, **Werfmap**, **Annuleren** en, apart rechts,
 **Verwijderen**. De balk blijft staan terwijl u door de fiche scrolt.
 
 - **Projectdossier** ziet u alleen wanneer u de financiële cijfers mag bekijken.
+- **Werfmap** staat op elk bewaard project. Er staan geen bedragen in. Zie [De werfmap](#de-werfmap).
 - Mag u het project niet wijzigen, dan ziet u geen **Bewaren**, **Annuleren** en **Verwijderen**. U gaat
   terug met **Naar de lijst** bovenaan.
 - **Verwijderen** vraagt eerst een bevestiging. Het project gaat naar de prullenbak.
 
+Naast het nummer en de naam bovenaan staat het **materiaalsignaal** wanneer de werf binnenkort start en er nog
+materiaal ontbreekt:
+
+- **Materiaal: niet alles besteld** (rood): er staan materiaalregels op *te bestellen*, of projectartikelen die niet
+  besteld zijn en niet uit de voorraad komen.
+- **Materiaal: niet alles binnen** (oranje): alles is besteld, maar nog niet alles is geleverd.
+
+De start is de eerste geplande dag op het [planbord](planning.md), anders de startdatum van het project. Hoeveel weken
+vooraf het signaal verschijnt, stelt u in op [Opvolging](../administration/lead-follow-up.md) (standaard 2). Wat er
+ontbreekt, ziet u op het tabblad [Materiaal](#tabblad-materiaal).
+
 ### Tabblad Algemeen
 
-![De projectfiche P2026-001 op het tabblad Algemeen: de kaart Algemeen met links nummer, naam, klant, verantwoordelijke en de datums, rechts status, productiestatus, projecttype, verkoopfase, budget en het vinkje Besteld, en de omschrijving over de volle breedte; daaronder de kaart Werf met werf, straat en werfcontact links en postcode, gemeente en land rechts.](../images/project-fiche.png)
+![De projectfiche P2026-001 op het tabblad Algemeen: de kaart Algemeen met links nummer, naam, klant, verantwoordelijke, verkoper en de datums, rechts status, productiestatus, projecttype, verkoopfase, budget en het vinkje Besteld, en de omschrijving over de volle breedte; daaronder de kaart Werf met werf, straat en werfcontact links en postcode, gemeente en land rechts.](../images/project-fiche.png)
 
 De velden staan in twee kaarten: **Algemeen** en **Werf**.
 
@@ -116,9 +132,10 @@ De velden staan in twee kaarten: **Algemeen** en **Werf**.
 | **Naam** | Verplicht. Waar het project over gaat, in één zin |
 | **Klant** | De relatie waarvoor u werkt. Kies uit de lijst; met het kruisje maakt u het veld weer leeg. Met **Naar de klantfiche** eronder opent u de fiche van die klant |
 | **Verantwoordelijke** | Wie het project opvolgt. Kies uit de gebruikers van uw bedrijf. Dit is ook wie het dossier bij de overdracht overneemt |
+| **Verkoper** | Op wiens naam de omzet en de marge van dit project in de [statistieken](../sales/statistics.md#verkopers) staan. Een project uit een aanvaarde offerte neemt de verkoper van die offerte over |
 | **Omschrijving** | Ruimte voor wat er precies afgesproken is |
 | **Status** | Waar het project staat: **Actief**, **In wacht** of **Afgewerkt** |
-| **Productiestatus** | Waar het werk staat op de werf, bijvoorbeeld **In uitvoering**. Dit staat los van de status |
+| **Productiestatus** | Waar het werk staat op de werf, bijvoorbeeld **In uitvoering**. Dit staat los van de status. Heeft de productiestatus een termijn, dan staat eronder hoe lang het project al in die status staat, in dezelfde kleuren als op [het bord](#het-bord). Kiest u een andere status, dan ziet u de nieuwe termijn pas na het bewaren |
 | **Projecttype** | Wat voor werk het is, bijvoorbeeld **Nieuwbouw** |
 | **Verkoopfase** | Waar de zaak commercieel staat — niet waar het werk staat |
 | **Startdatum** / **Einddatum** | Wanneer het werk loopt |
@@ -493,7 +510,15 @@ Onder de lijst voegt u een punt toe: vul **Wat** in, kies een **Eigenaar**, zet 
 klik **Punt toevoegen**. Als eigenaar kiest u uit de actieve medewerkers. Bij **Vastgesteld op** staat de dag van
 vandaag; stelde u het punt op een andere dag vast op de werf, zet dan die datum.
 
-In de lijst zet u een punt klaar met **Afvinken**; in de kolom **Klaar** staat dan de datum. Met het potlood
+In de lijst zet u een punt klaar met **Afvinken**; in de kolom **Klaar** staat dan de datum. Bij een open punt staan
+nog twee knoppen:
+
+- **Als taak opvolgen** maakt een taak voor de verantwoordelijke van het project, met de datum bij **Tegen** als
+  einddatum. U vindt ze bij de **Taken** in het journaal van het project.
+- **Serviceverzoek maken** maakt een [serviceverzoek](service-requests.md) voor de klant van het project, op
+  het werfadres. Het project moet daarvoor een klant hebben.
+
+Met het potlood
 past u een punt aan: wat er moet gebeuren, de eigenaar, **Vastgesteld op** en **Tegen**. Met het kruisje
 verwijdert u een punt. Afgevinkte punten staan onderaan, in het grijs.
 
@@ -513,6 +538,21 @@ met de gekozen punten, in dezelfde volgorde als hier: per punt wat er moet gebeu
 vastgesteld is, tegen wanneer, de foto's (tot vier per punt) en een vakje **Opgelost** met ruimte voor een opmerking.
 Bovenaan staat de dag van het afdrukken, zodat u twee werfbladen van hetzelfde project uit elkaar houdt. Er staat geen
 enkel bedrag op, dus u kunt het gerust meegeven. Afgevinkte punten staan er niet op.
+
+#### Opleverdocument
+
+Het opleverdocument is de oplevering op papier: de opleverdatum, de open opleverpunten, wat er afgesproken is en de
+handtekening van de klant. Er staan geen bedragen op. Het staat in de taal van de klant.
+
+- **Afdrukvoorbeeld** toont het document. Van daaruit kunt u het afdrukken, als PDF bewaren of met **Doorsturen per
+  mail** naar de klant sturen. Het verzendvenster neemt het adres van de klant en het sjabloon **Opleverdocument (aan de klant)** (zie
+  [Mailsjablonen](../settings/mail-templates.md)).
+- **Laten tekenen** opent een tekenvak. Vul de **Naam van wie tekent** in en laat de klant tekenen met de vinger, een
+  pen of de muis. Na **Bewaren** staat boven de knoppen *Getekend door … op …*, en staat de handtekening op het document.
+- **Handtekening intrekken** maakt het tekenvak op het document weer leeg, bijvoorbeeld wanneer er nog iets veranderde.
+  De afbeelding van de handtekening blijft bij de bijlagen.
+
+**Laten tekenen** en **Handtekening intrekken** ziet u enkel wanneer u het project mag wijzigen.
 
 #### Facturatievrijgave
 
@@ -589,6 +629,19 @@ dan staan die uren weer open.
 
 Met de knop **Projectdossier** opent u een afdrukvoorbeeld van het project, dat u als PDF kunt bewaren. Het
 dossier bevat de gegevens en het werfadres, de financiële stand, de nacalculatie en de werkorders.
+
+## De werfmap
+
+Met de knop **Werfmap** maakt u één PDF voor de ploeg op de werf. Eerst kiest u wat erin komt:
+
+- **Wat er uit te voeren is volgens de aanvaarde offerte (zonder prijzen)**;
+- **De bestellingen met hun leverdatum**;
+- de **Pdf's uit de mappen** van het project: elke map met PDF's staat in de lijst, met hun aantal. Vink de mappen aan
+  die mee moeten.
+
+Klik dan **Werfmap maken**. U krijgt een afdrukvoorbeeld: vooraan een voorblad met de werf, de werkorders en de
+aandachtspunten, daarachter de gekozen PDF's. Er staat geen enkel bedrag in, dus iedereen die het project mag zien, kan
+een werfmap maken.
 
 ## Zie ook
 

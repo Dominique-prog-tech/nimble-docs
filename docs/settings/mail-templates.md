@@ -40,6 +40,11 @@ Bovenaan kiest u het **Sjabloon**:
 | **Onderhoud gepland (aan de klant)** | Zodra het klaargezette onderhoudsbezoek een dag heeft op het planbord |
 | **Serviceverzoek ontvangen (aan de klant)** | Bij een nieuw serviceverzoek, als het vinkje **Ontvangstbevestiging mailen** aanstaat: zie [Serviceverzoeken](../work/service-requests.md#de-klant-verwittigen) |
 | **Serviceverzoek ingepland (aan de klant)** | Zodra de werkorder van een serviceverzoek een dag heeft op het planbord, en opnieuw als die dag verschuift |
+| **Afspraak bevestigd (aan de klant)** | Binnen het kwartier na het bewaren van een afspraak met **Klant verwittigen per mail**: zie [De klant verwittigen](../crm/agenda.md#de-klant-verwittigen) |
+| **Afspraak gewijzigd (aan de klant)** | Wanneer de dag, het uur of de plaats van zo'n afspraak verandert |
+| **Afspraak geannuleerd (aan de klant)** | Wanneer u zo'n afspraak annuleert of verwijdert, als de klant ze bevestigd kreeg |
+| **Herinnering aan een afspraak (aan de klant)** | De dag vóór zo'n afspraak, op het uur van [Opvolging](../administration/lead-follow-up.md#afspraken-met-klanten) |
+| **Opleverdocument (aan de klant)** | Bij **Doorsturen per mail** in het afdrukvoorbeeld van het opleverdocument: zie [Opleverdocument](../work/projects.md#opleverdocument) |
 
 Elke stap van de aanmaningen heeft een eigen sjabloon: een eerste aanmaning schrijft u anders dan een
 ingebrekestelling.
@@ -76,7 +81,7 @@ enkel de variabelen die in het gekozen sjabloon werken.
 
 | Variabele | Wat er in de mail komt | Sjablonen |
 |---|---|---|
-| `{{klant}}` | Naam van de klant | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, onderhoud, serviceverzoeken |
+| `{{klant}}` | Naam van de klant | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, onderhoud, serviceverzoeken, afspraken, opleverdocument |
 | `{{nummer}}` | Nummer van de offerte, factuur, creditnota of bestelling. Bij een prijsaanvraag: het nummer van uw offerte, uw referentie | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, bestelbon, prijsaanvraag |
 | `{{datum}}` | Datum van het document | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, bestelbon, prijsaanvraag |
 | `{{geldig_tot}}` | Geldig tot | Offerte, offerte ondertekenen |
@@ -84,9 +89,9 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | `{{vervaldag}}` | Vervaldag | Factuur, aanmaningen |
 | `{{dagen_te_laat}}` | Dagen te laat | Aanmaningen |
 | `{{werkorder}}` | Werkorder | Getekende werkbon |
-| `{{project}}` | Project | Getekende werkbon, bestelbon, prijsaanvraag, onderhoud |
+| `{{project}}` | Project | Getekende werkbon, bestelbon, prijsaanvraag, onderhoud, opleverdocument |
 | `{{getekend_door}}` | Wie tekende | Getekende werkbon |
-| `{{afzender}}` | Naam van wie verstuurt | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, bestelbon, prijsaanvraag |
+| `{{afzender}}` | Naam van wie verstuurt | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, bestelbon, prijsaanvraag, opleverdocument |
 | `{{bedrijf}}` | Uw bedrijfsnaam | Alle |
 | `{{online_link}}` | Een link naar de online offerte | Offerte |
 | `{{ontvanger}}` | Wie de taak krijgt | Taak toegewezen |
@@ -111,6 +116,10 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | `{{verzoek_nummer}}` | Het nummer van het serviceverzoek | Serviceverzoeken |
 | `{{verzoek}}` | Wat de klant meldde: de eerste regel van de omschrijving | Serviceverzoeken |
 | `{{toestel}}` | De installatie van het verzoek, met merk, model en serienummer (leeg zonder installatie) | Serviceverzoeken |
+| `{{afspraak}}` | De titel van de afspraak | Afspraken |
+| `{{wanneer}}` | De dag en het uur van de afspraak, voluit | Afspraken |
+| `{{plaats}}` | De plaats van de afspraak, of *nog af te spreken* als ze leeg is | Afspraken |
+| `{{opgeleverd_op}}` | De dag van de oplevering | Opleverdocument |
 
 ### De link naar de online offerte
 

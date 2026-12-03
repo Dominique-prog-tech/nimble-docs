@@ -22,7 +22,7 @@ De fiche heeft twee tabbladen: **Bedrijfsgegevens** met de kaarten hieronder, en
 |---|---|
 | **Identiteit** | Naam (verplicht), BTW / ondernemingsnr. met de knop **Ophalen**, FSMA-nummer |
 | **Contact** | Telefoon, Fax, E-mail, Website, **Website-leads naar**, **Online offerte-antwoorden naar**, **Mail bij het toewijzen van een taak** |
-| **Financiële instellingen** | Standaard betalingstermijn (dagen), Korting voor contante betaling (%), Eerste aanmaning na (dagen), Daarna elke (dagen), Marge groen vanaf (%), Marge oranje vanaf (%), Standaard-uurartikel (regie), Reistijd registreren, Uren op de werkbon, Artikel voor reistijd (regie) |
+| **Financiële instellingen** | Standaard betalingstermijn (dagen), Korting voor contante betaling (%), Eerste aanmaning na (dagen), Daarna elke (dagen), Marge groen vanaf (%), Marge oranje vanaf (%), Prijzen op een nieuwe offerte, Facturatieschema, Standaard-uurartikel (regie), Reistijd registreren, Uren op de werkbon, Artikel voor reistijd (regie) |
 | **Factuurnummering** | Volgend factuurnummer, Volgend creditnotanummer |
 | **Planning** | Zaterdag is een werkdag, Zondag is een werkdag |
 | **Adres** | Straat, Nr., Bus, Postcode, Gemeente, Land |
@@ -114,6 +114,8 @@ Deze kaart bevat de grenzen die u zelf kiest voor facturatie en voor de marge va
 | **Daarna elke (dagen)** | De tijd tussen de eerste en de tweede aanmaning, en tussen elke volgende. Leeg betekent veertien dagen — niet: geen aanmaningen. |
 | **Marge groen vanaf (%)** | Vanaf deze marge kleurt een project groen op de projectfiche. |
 | **Marge oranje vanaf (%)** | Vanaf deze marge kleurt een project oranje. Daaronder is het rood. |
+| **Prijzen op een nieuwe offerte** | Hoe een nieuwe offerte haar prijzen op het document toont: **Per regel**, **Enkel per blok** of **Enkel het totaal**. Per offerte aan te passen; enkel het document verandert, de totalen niet. Zie [Offertes](../sales/quotes.md#prijzen-op-het-blad) |
+| **Facturatieschema** | Het standaardschema voor een offerte: een voorschot **Bij aanvaarding** en **Bij de start**, elk een percentage of een bedrag, en **Saldo bij oplevering**. Leeg = geen schema. Het geldt voor offertes die aanvaard worden nadat u het instelt; een al aanvaarde offerte verandert niet. Zie [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
 | **Standaard-uurartikel (regie)** | Het uurartikel voor facturatie in regie, voor elke medewerker zonder eigen uurartikel. Leeg = elke medewerker heeft een eigen uurartikel nodig, anders houdt Nimble de regiefactuur tegen |
 | **Reistijd registreren** | Aangevinkt vraagt de werkbon per persoon ook de uren verplaatsing. Ze tellen mee als kost voor het project en staan apart in de nacalculatie. Zie [Werkbonnen](../work/work-sheets.md) |
 | **Uren op de werkbon** | Hoe de werkbon de uren per persoon vraagt: een **Aantal uren**, een **Begin- en einduur** (Nimble rekent het aantal uit), of **Allebei**. Standaard een aantal uren. Een middagpauze zijn twee regels. Zie [Werkbonnen](../work/work-sheets.md#uren-per-medewerker) |

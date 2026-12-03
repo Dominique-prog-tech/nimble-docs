@@ -1,12 +1,13 @@
 # Statistieken
 
-De **statistieken** tonen uw omzet per klant en per artikel, uw aankopen per leverancier en uw brutowinst per maand, over een periode
-die u kiest.
+De **statistieken** tonen uw omzet per klant en per artikel, uw aankopen per leverancier, uw brutowinst per maand, de omzet en marge
+per verkoper en wat uw leadbronnen opleveren, over een periode die u kiest.
 
 ## Het scherm openen
 
 Klik in de zijbalk op **Verkoop → Statistieken**. U hebt het recht nodig om facturen te bekijken. Het tabblad **Aankoop** ziet u
-enkel met het recht om de inkoop te bekijken, het tabblad **Winst** enkel met het recht om marges en kostprijzen te bekijken.
+enkel met het recht om de inkoop te bekijken, de tabbladen **Winst** en **Verkopers** enkel met het recht om marges en kostprijzen te
+bekijken, en het tabblad **Conversie** enkel met het recht om leads te bekijken.
 
 ![De statistieken op het tabblad Verkoop met de periode Van en Tot en met, de zin met de omzet excl. btw van de periode, en naast elkaar Omzet per klant (klant, facturen, omzet) en Omzet per artikel (artikel, aantal, omzet), elk met Exporteren.](../images/statistieken.png)
 
@@ -53,6 +54,39 @@ Ontbreekt er iets, dan staat er een melding boven de lijst: uren van een medewer
 facturen zonder project. Die laatste tellen niet mee in de winst, want er staat geen kost tegenover. Zolang er een melding over uren
 of materiaal staat, is de winst te hoog.
 
+## Verkopers
+
+**Omzet en marge per verkoper** zet per verkoper het aanbod naast het werk. De verkoper staat op de offerte en op het project (zie
+[Offertes](quotes.md) en [Projecten](../work/projects.md)).
+
+- **Offertes**: de offertes met een offertedatum in de periode. Een aanbod met meerdere versies of varianten telt één keer.
+- **Aanvaard** en **Aanvaard bedrag**: hoeveel daarvan aanvaard zijn, en voor welk bedrag excl. btw.
+- **Geraamde marge**: de marge van de aanvaarde offertes op de kostprijs van hun regels, dezelfde berekening als onderaan een offerte.
+- **Omzet excl. btw**, **Brutowinst** en **Werkelijke marge**: het werk op de projecten van de verkoper in de periode, met dezelfde
+  regels als het tabblad **Winst**. Samen geven alle verkopers het totaal van dat tabblad.
+
+![Het tabblad Verkopers met de uitleg, de meldingen over regels zonder kostprijs en over uren en materiaal zonder prijs, en de lijst Omzet en marge per verkoper met per verkoper de offertes, aanvaard, aanvaard bedrag, geraamde marge, omzet, brutowinst en werkelijke marge, en een rij zonder verkoper.](../images/statistieken-verkopers.png)
+
+Een offerte of project zonder verkoper staat op de rij **zonder verkoper**: de verantwoordelijke wordt hier nooit als verkoper
+geteld. Ontbreekt een kostprijs, dan staat er een melding boven de lijst. Een aanvaarde offerteregel zonder kostprijs telt niet mee in
+de geraamde marge, en voor uren en materiaal zonder prijs gelden dezelfde meldingen als op het tabblad **Winst**.
+
+## Conversie
+
+Het tabblad **Conversie** toont wat uw leadbronnen opleveren, en waarom u verliest.
+
+- **Per leadbron**: de leads die in de periode binnenkwamen, per bron. Per bron het aantal **leads**, hoeveel er een offerte kregen
+  (**Met offerte**), hoeveel er een aanvaarde offerte hebben (**Aanvaard**), de **Conversie** (aanvaard tegenover het aantal leads) en
+  het **Aanvaard bedrag** excl. btw.
+- **Verliesredenen**: per reden het aantal verloren leads en geweigerde offertes. De redenen komen uit de keuzelijst
+  [Verliesredenen](../administration/loss-reasons.md).
+
+![Het tabblad Conversie met links Per leadbron (bron, leads, met offerte, aanvaard, conversie en aanvaard bedrag) en rechts Verliesredenen (reden, leads verloren, offertes geweigerd).](../images/statistieken-conversie.png)
+
+De periode telt op de dag dat een lead binnenkwam: een offerte die een maand later aanvaard wordt, telt bij de maand van de lead. Een
+lead telt één keer, ook met meerdere offertes. Enkel een offerte die uit de lead gemaakt is (de knop **Offerte maken** op de lead),
+telt als offerte van die lead. Een geweigerde offerte telt op haar offertedatum.
+
 ## Exporteren
 
 Elke lijst heeft **Exporteren**, naar Excel of CSV.
@@ -62,4 +96,5 @@ Elke lijst heeft **Exporteren**, naar Excel of CSV.
 - [Facturen](invoices.md)
 - [Aankoopfacturen](../purchasing/purchase-invoices.md)
 - [Orderboek](order-book.md)
+- [Leads](../crm/leads.md): de leadbron en de verliesreden
 - [Projecten](../work/projects.md): de nacalculatie per project

@@ -64,7 +64,11 @@ Votre choix entre **Liste**, **Tableau** et **Chronologie** est conservé.
   le client. Cliquez une carte pour ouvrir le projet.
 - Si vous pouvez consulter le planning, la carte affiche aussi le prochain [jalon](#jalons) non atteint, avec un petit
   drapeau et la date. S'il est en retard, il figure en rouge.
-- **Glissez** une carte vers une autre colonne pour changer le statut du projet.
+- Si le statut de production a un **délai** (voir [Statuts de production](../administration/production-statuses.md)), la
+  carte indique depuis combien de temps le projet est dans ce statut, par exemple *6 j sur 10* : en vert, en orange à partir
+  de la moitié du délai et en rouge lorsqu'il est dépassé. Si un projet dépasse son délai, le responsable reçoit le
+  lendemain matin une tâche *Phase dépassée*, une seule fois chaque fois que le projet arrive dans ce statut.
+- **Glissez** une carte vers une autre colonne pour changer le statut du projet. Le délai recommence alors à courir.
 - Avec la double flèche à droite de l'en-tête, vous **repliez** une colonne : elle devient une bande étroite avec son nom
   et le nombre de cartes. Cliquez à nouveau sur la flèche pour la déplier. Nimble retient par utilisateur les colonnes
   repliées.
@@ -98,17 +102,30 @@ et **Réception**, et **États d'avancement** pour un projet avec un devis accep
 **Tâches**, **Rendez-vous**, **Notes**, **Pièces jointes**, **Documents**, **E-mails** et **Historique**. Voir
 [Travailler avec une fiche](../fiches.md#onglets).
 
-En bas se trouve la barre de boutons : **Enregistrer**, **Dossier de projet**, **Annuler** et, à part à
-droite, **Supprimer**. La barre reste en place pendant que vous faites défiler la fiche.
+En bas se trouve la barre de boutons : **Enregistrer**, **Dossier de projet**, **Dossier de chantier**, **Annuler** et,
+à part à droite, **Supprimer**. La barre reste en place pendant que vous faites défiler la fiche.
 
 - **Dossier de projet** n'apparaît que si vous pouvez consulter les chiffres financiers.
+- **Dossier de chantier** figure sur chaque projet enregistré. Il ne contient aucun montant. Voir
+  [Le dossier de chantier](#le-dossier-de-chantier).
 - Si vous ne pouvez pas modifier le projet, **Enregistrer**, **Annuler** et **Supprimer** n'apparaissent
   pas. Vous revenez avec **Vers la liste** en haut.
 - **Supprimer** demande d'abord une confirmation. Le projet va dans la corbeille.
 
+À côté du numéro et du nom, en haut, figure le **signal matériel** lorsque le chantier commence bientôt et qu'il manque
+encore du matériel :
+
+- **Matériel : pas tout commandé** (rouge) : des lignes de matériel sont sur *À commander*, ou des articles du projet ne
+  sont pas commandés et ne viennent pas du stock.
+- **Matériel : pas tout reçu** (orange) : tout est commandé, mais tout n'est pas encore livré.
+
+Le début est le premier jour planifié dans le [planning](planning.md), sinon la date de début du projet. Vous réglez
+dans [Suivi](../administration/lead-follow-up.md) combien de semaines à l'avance le signal apparaît (2 par défaut). Ce
+qui manque figure dans l'onglet [Matériel](#onglet-materiel).
+
 ### Onglet Général
 
-![La fiche du projet P2026-001 sur l'onglet Général : la carte Général avec à gauche le numéro, le nom, le client, le responsable et les dates, à droite le statut, le statut de production, le type de projet, le phase commerciale, le budget et la case Commandé, et la description sur toute la largeur ; en dessous la carte Chantier avec le chantier, la rue et le contact sur le chantier à gauche, et le code postal, la commune et le pays à droite.](../images/project-fiche-fr.png)
+![La fiche du projet P2026-001 sur l'onglet Général : la carte Général avec à gauche le numéro, le nom, le client, le responsable, le vendeur et les dates, à droite le statut, le statut de production, le type de projet, la phase commerciale, le budget et la case Commandé, et la description sur toute la largeur ; en dessous la carte Chantier avec le chantier, la rue et le contact sur le chantier à gauche, et le code postal, la commune et le pays à droite.](../images/project-fiche-fr.png)
 
 Les champs figurent dans deux cartes : **Général** et **Chantier**.
 
@@ -118,9 +135,10 @@ Les champs figurent dans deux cartes : **Général** et **Chantier**.
 | **Nom** | Obligatoire. L'objet du projet, en une phrase |
 | **Client** | La relation pour laquelle vous travaillez. Choisissez dans la liste ; la croix vide le champ. Le bouton **Vers la fiche client** en dessous ouvre la fiche de ce client |
 | **Responsable** | Qui suit le projet. Choisissez parmi les utilisateurs de votre entreprise. C'est aussi la personne qui reprend le dossier lors de la transmission |
+| **Vendeur** | Au nom de qui le chiffre d'affaires et la marge de ce projet figurent dans les [statistiques](../sales/statistics.md#vendeurs). Un projet issu d'un devis accepté reprend le vendeur de ce devis |
 | **Description** | De la place pour ce qui a été convenu précisément |
 | **Statut** | Où en est le projet : **Actif**, **En attente** ou **Terminé** |
-| **Statut de production** | Où en est le travail sur le chantier, par exemple **En cours**. C'est indépendant du statut |
+| **Statut de production** | Où en est le travail sur le chantier, par exemple **En cours**. C'est indépendant du statut. Si le statut de production a un délai, vous voyez en dessous depuis combien de temps le projet est dans ce statut, dans les mêmes couleurs que sur [le tableau](#le-tableau). Si vous choisissez un autre statut, vous ne voyez le nouveau délai qu'après l'enregistrement |
 | **Type de projet** | Le type de travail |
 | **Phase commerciale** | Où en est l'affaire sur le plan commercial — pas où en est le travail |
 | **Date de début** / **Date de fin** | La période d'exécution |
@@ -510,7 +528,14 @@ collaborateurs actifs. **Constaté le** indique la date du jour ; si vous avez c
 sur le chantier, indiquez cette date.
 
 Dans la liste, vous marquez un point comme fait avec **Cocher** ; la colonne **Terminé** affiche alors la
-date. Le crayon permet de modifier un point : ce qu'il faut faire, le responsable, **Constaté le** et
+date. Un point ouvert a encore deux boutons :
+
+- **Suivre comme tâche** crée une tâche pour le responsable du projet, avec la date sous **Pour le** comme
+  échéance. Vous la retrouvez dans les **Tâches** du journal du projet.
+- **Créer une demande d'intervention** crée une [demande d'intervention](service-requests.md) pour le client du
+  projet, à l'adresse du chantier. Le projet doit pour cela avoir un client.
+
+Le crayon permet de modifier un point : ce qu'il faut faire, le responsable, **Constaté le** et
 **Pour le**. La croix supprime un point. Les points cochés figurent en bas, en gris.
 
 Dans la colonne **Photos**, un point qui a des photos affiche l'icône d'appareil photo avec leur nombre. Un clic
@@ -530,6 +555,22 @@ qu'ici : pour chaque point ce qu'il faut faire, qui s'en charge, quand il a ét�
 quatre par point) et une case **Résolu** avec de la place pour une remarque. En haut figure la date d'impression, pour
 distinguer deux feuilles du même projet. Aucun montant n'y figure : vous pouvez donc la remettre sans souci. Les points
 cochés n'y figurent pas.
+
+#### Procès-verbal de réception
+
+Le procès-verbal de réception est la réception sur papier : la date de réception, les points de réception ouverts, ce qui
+a été convenu et la signature du client. Aucun montant n'y figure. Il suit la langue du client.
+
+- **Aperçu** affiche le document. De là, vous pouvez l'imprimer, l'enregistrer en PDF ou l'envoyer au client avec
+  **Envoyer par courriel**. La fenêtre d'envoi reprend l'adresse du client et le modèle
+  **Procès-verbal de réception (au client)** (voir [Modèles de mail](../settings/mail-templates.md)).
+- **Faire signer** ouvre un cadre de signature. Remplissez le **Nom du signataire** et faites signer le client au doigt,
+  au stylet ou à la souris. Après **Enregistrer**, *Signé par … le …* figure au-dessus des boutons, et la signature figure
+  sur le document.
+- **Retirer la signature** vide à nouveau le cadre de signature sur le document, par exemple lorsque quelque chose a
+  encore changé. L'image de la signature reste dans les pièces jointes.
+
+**Faire signer** et **Retirer la signature** n'apparaissent que si vous pouvez modifier le projet.
 
 #### Autorisation de facturation
 
@@ -613,6 +654,20 @@ brouillon, ces heures redeviennent ouvertes.
 Le bouton **Dossier de projet** ouvre un aperçu avant impression du projet, que vous pouvez enregistrer en
 PDF. Le dossier contient les données et l'adresse du chantier, la situation financière, le post-calcul et
 les ordres de travail.
+
+## Le dossier de chantier
+
+Le bouton **Dossier de chantier** crée un seul PDF pour l'équipe sur le chantier. Vous choisissez d'abord ce qu'il
+contient :
+
+- **Ce qu'il faut exécuter selon le devis accepté (sans prix)** ;
+- **Les commandes avec leur date de livraison** ;
+- les **Pdf des dossiers** du projet : chaque dossier qui contient des PDF figure dans la liste, avec leur nombre. Cochez
+  les dossiers à inclure.
+
+Cliquez ensuite sur **Créer le dossier**. Vous obtenez un aperçu avant impression : d'abord une page de garde avec le
+chantier, les ordres de travail et les points d'attention, ensuite les PDF choisis. Aucun montant n'y figure : toute
+personne qui peut voir le projet peut donc créer un dossier de chantier.
 
 ## Voir aussi
 

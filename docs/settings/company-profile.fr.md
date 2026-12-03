@@ -22,7 +22,7 @@ La fiche a deux onglets : **Données de l'entreprise** avec les cartes ci-dessou
 |---|---|
 | **Identité** | Nom (obligatoire), TVA / n° d'entreprise avec le bouton **Récupérer**, Numéro FSMA |
 | **Contact** | Téléphone, Fax, E-mail, Site web, **Leads du site web vers**, **Réponses en ligne aux devis vers**, **E-mail lors de l'attribution d'une tâche** |
-| **Paramètres financiers** | Délai de paiement par défaut (jours), Escompte pour paiement comptant (%), Premier rappel après (jours), Ensuite tous les (jours), Marge verte à partir de (%), Marge orange à partir de (%), Article horaire standard (régie), Enregistrer le temps de déplacement, Heures sur le bon de travail, Article pour le déplacement (régie) |
+| **Paramètres financiers** | Délai de paiement par défaut (jours), Escompte pour paiement comptant (%), Premier rappel après (jours), Ensuite tous les (jours), Marge verte à partir de (%), Marge orange à partir de (%), Prix sur un nouveau devis, Échéancier de facturation, Article horaire standard (régie), Enregistrer le temps de déplacement, Heures sur le bon de travail, Article pour le déplacement (régie) |
 | **Numérotation des factures** | Prochain numéro de facture, Prochain numéro de note de crédit |
 | **Planning** | Le samedi est un jour ouvrable, Le dimanche est un jour ouvrable |
 | **Adresse** | Rue, N°, Boîte, Code postal, Commune, Pays |
@@ -118,6 +118,8 @@ Cette carte contient les seuils que vous choisissez vous-même pour la facturati
 | **Ensuite tous les (jours)** | Le délai entre le premier et le deuxième rappel, et entre chacun des suivants. Vide signifie quatorze jours — et non : pas de rappels. |
 | **Marge verte à partir de (%)** | À partir de cette marge, un projet s'affiche en vert sur la fiche de projet. |
 | **Marge orange à partir de (%)** | À partir de cette marge, un projet s'affiche en orange. En dessous, c'est rouge. |
+| **Prix sur un nouveau devis** | La manière dont un nouveau devis affiche ses prix sur le document : **Par ligne**, **Uniquement par bloc** ou **Uniquement le total**. Modifiable par devis ; seul le document change, pas les totaux. Voir [Devis](../sales/quotes.md#prix-sur-le-document) |
+| **Échéancier de facturation** | L'échéancier standard pour un devis : un acompte **À l'acceptation** et **Au début**, chacun un pourcentage ou un montant, et **Solde à la réception**. Vide = pas d'échéancier. Il s'applique aux devis acceptés après son réglage ; un devis déjà accepté ne change pas. Voir [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
 | **Article horaire standard (régie)** | L'article horaire pour la facturation en régie, pour chaque collaborateur sans article horaire propre. Vide = chaque collaborateur a besoin de son propre article horaire, sinon Nimble bloque la facture en régie |
 | **Enregistrer le temps de déplacement** | Coché, le bon de travail demande aussi, par personne, les heures de déplacement. Elles comptent comme coût du projet et figurent à part dans le post-calcul. Voir [Bons de travail](../work/work-sheets.md) |
 | **Heures sur le bon de travail** | Comment le bon de travail demande les heures par personne : un **Nombre d'heures**, une **Heure de début et de fin** (Nimble calcule le nombre), ou **Les deux**. Par défaut un nombre d'heures. Une pause de midi, ce sont deux lignes. Voir [Bons de travail](../work/work-sheets.md#heures-par-collaborateur) |

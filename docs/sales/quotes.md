@@ -54,7 +54,9 @@ lijst, met de keuze **Vervangen**.
 
 ## Een nieuwe offerte
 
-Klik op **Nieuwe offerte**. U vult eerst het blok **Offertegegevens** in:
+Klik op **Nieuwe offerte**. U vult eerst het blok **Offertegegevens** in. Links staat voor wie en waarover de offerte gaat (nummer,
+klant, adres, project, lead, uw referentie), rechts wanneer en hoe (datum, geldig tot, verkoper, prijzen op het blad,
+facturatieschema).
 
 | Veld | Betekenis |
 |---|---|
@@ -65,6 +67,11 @@ Klik op **Nieuwe offerte**. U vult eerst het blok **Offertegegevens** in:
 | **Datum** | Verplicht. De datum van het voorstel; staat standaard op vandaag |
 | **Geldig tot** | Optioneel. Tot wanneer uw prijs geldt |
 | **Uw referentie** | Optioneel. Het kenmerk van de klant: zijn bestelbonnummer, dossier of werf. Het staat op de offerte bij de datums en gaat mee naar de factuur. U kunt het ook na het aanvaarden nog invullen — de klant stuurt zijn bestelbon vaak samen met zijn akkoord. Op een aanvaarde offerte wordt het meteen bewaard |
+| **Verkoper** | Op wiens naam de offerte in de [statistieken](statistics.md#verkopers) staat. Een nieuwe offerte krijgt een voorstel: de verkoper van de lead, anders de verantwoordelijke van die lead, anders de verkoper van het gekozen project, anders uzelf. Een nieuwe versie en het project bij de aanvaarding nemen de verkoper over. Op een aanvaarde offerte kunt u hem nog wijzigen; dat wordt meteen bewaard |
+| **Prijzen op het blad** | Hoe de prijzen op het document staan: **Per regel**, **Enkel per blok** of **Enkel het totaal**. Een nieuwe offerte neemt de keuze van de [bedrijfsfiche](../settings/company-profile.md). Zie [Prijzen op het blad](#prijzen-op-het-blad) |
+| **Foto's van de artikelen op de offerte** | Zet bij elke regel met een artikel de foto van dat artikel op het document |
+| **Niet opvolgen** | Geen opvolgtaak voor deze offerte, ook als uw bedrijf verstuurde offertes opvolgt. Zie [Een opvolgtaak en een herinnering](#een-opvolgtaak-en-een-herinnering) |
+| **Facturatieschema** | **Standaard van het bedrijf**, **Eigen schema** of **Geen schema**. Zie [Een facturatieschema](#een-facturatieschema) |
 | **Lead** | Enkel zichtbaar bij een offerte die u met **Offerte maken** op een lead maakte: de lead waaruit ze komt, met een link naar zijn fiche. Wordt deze offerte — of een nieuwe versie ervan — aanvaard, dan gaat die lead vanzelf naar **Gewonnen**. Zie [Leads](../crm/leads.md#een-offerte-maken-voor-een-lead) |
 
 Klik daarna op **Bewaren**.
@@ -214,6 +221,7 @@ Maakt u vaak een gelijkaardige offerte, bewaar dan de blokken en regels als **sj
 |---|---|
 | **Omschrijving** | Wat de klant leest. Vrij aanpasbaar, ook bij een artikel uit de catalogus |
 | **optie** | De regel staat mét prijs op de offerte maar telt **niet** mee in het totaal |
+| **onderdelen op het blad** | Enkel bij een samengesteld artikel. Aangevinkt staan de onderdelen ingesprongen onder de regel op het document, met hun aantal en eenheid maar zonder eigen prijs: de klant ziet waaruit de post bestaat en betaalt de prijs van de post |
 | **+ toelichting** | Een extra tekst onder de omschrijving, bijvoorbeeld een merk of een voorwaarde |
 | **Aantal** | Mag decimalen bevatten (0,25 uur) |
 | **Eenh.** | Stuks, uren, meter — komt mee met het artikel |
@@ -272,6 +280,19 @@ dingen om te weten bij dat bedrag:
   de offerte [online voor](#opties-op-de-online-offerte), dan vinkt de klant de opties daar zelf aan.
 - Het is **inclusief btw**, terwijl de optieregel zelf haar bedrag exclusief btw toont — net als elke
   andere regel. De twee getallen horen dus te verschillen.
+
+## Marges
+
+Met het recht om marges en kostprijzen te bekijken staat boven de blokken het vinkje **Marges tonen**. Vinkt u het aan, dan
+krijgt elke regel een veld **Kostprijs** (per eenheid) met daarnaast de marge in euro en in procent, bijvoorbeeld *€ 1.290,00 ·
+32,5 %*. Onder de totalen staat dan de **Marge** van de hele offerte.
+
+![Een offerte met Marges tonen aangevinkt: per regel de kostprijs en de marge in euro en procent, en onder de totalen de marge van de hele offerte.](../images/offerte-marges.png)
+
+- De kostprijs komt bij het kiezen van een artikel uit zijn aankoopprijs. U kunt ze per regel aanpassen. Ze staat nooit op het
+  document.
+- Een regel zonder kostprijs toont **geen kostprijs** en telt niet mee in de marge onderaan; dat staat er ook bij.
+- Opties tellen niet mee, net zoals in het totaal.
 
 ## De knoppen onderaan
 
@@ -333,6 +354,17 @@ staat het subtotaal eronder, en onderaan de opsplitsing.
 
 Lukt het afdrukken niet, dan opent het venster *De afdruk kon niet gemaakt worden* met de technische
 oorzaak. Geef die tekst door wanneer u hulp vraagt.
+
+### Prijzen op het blad
+
+Het veld **Prijzen op het blad** bij de offertegegevens bepaalt hoe de prijzen op het document staan:
+
+- **Per regel**: elke regel met zijn eenheidsprijs en bedrag.
+- **Enkel per blok**: per blok één bedrag, zonder prijzen per regel.
+- **Enkel het totaal**: geen prijzen per regel of per blok, enkel de totalen onderaan.
+
+Enkel het document verandert: het scherm, de totalen en de online offerte blijven gelijk. Een optie houdt altijd haar bedrag, want
+zonder prijs kan de klant ze niet kiezen.
 
 ## De offerte mailen
 
@@ -527,6 +559,8 @@ de offerte aan, dan klopt ze immers niet meer met wat de klant kreeg. U kiest:
 
 ### Een opvolgtaak en een herinnering
 
+Vinkt u bij de offertegegevens **Niet opvolgen** aan, dan maakt Nimble voor deze offerte geen opvolgtaak.
+
 Staat de offerteopvolging aan, dan maakt Nimble 's nachts een taak **Offerte opvolgen** voor wie de offerte mailde of op Verstuurd zette, zodra een
 offerte een week op **Verstuurd** staat zonder antwoord. Standaard staat ze uit. De taak staat onder **Journaal** › **Taken** van de offerte en in uw [takenlijst](../crm/tasks.md). Mailt u de
 offerte opnieuw, dan begint de telling opnieuw. Aanzetten, en na hoeveel dagen, doet u bij
@@ -539,7 +573,7 @@ met de tekst van de herinnering en de offerte als bijlage; u past de tekst aan e
 ### Het antwoord van de klant vastleggen
 
 Klikt u **Markeren als aanvaard** of **Weigeren**, of sleept u een kaart op het bord naar **Aanvaard** of
-**Geweigerd**, dan vraagt Nimble eerst drie dingen:
+**Geweigerd**, dan vraagt Nimble eerst de gegevens hieronder:
 
 ![Het venster Offerte aanvaarden: de uitleg dat de gegevens als bewijs van het akkoord op de offerte komen, de velden
 Datum van de beslissing en Wie bij de klant, en de knoppen Aanvaarden en Annuleren.](../images/offerte-beslissing-aanvaard.png)
@@ -548,7 +582,8 @@ Datum van de beslissing en Wie bij de klant, en de knoppen Aanvaarden en Annuler
 |---|---|
 | **Datum van de beslissing** | De dag waarop de klant besliste. Staat op vandaag; belde de klant maandag en noteert u het woensdag, zet dan maandag |
 | **Wie bij de klant** | Wie ja of nee zei. Niet verplicht |
-| **Reden** | Enkel bij weigeren: waarom, als u het weet. Niet verplicht |
+| **Reden** | Enkel bij weigeren: een reden uit de keuzelijst [Verliesredenen](../administration/loss-reasons.md), als u ze weet. Niet verplicht. De redenen komen terug in de [statistieken](statistics.md#conversie) |
+| **Toelichting** | Enkel bij weigeren: een vrije uitleg. Niet verplicht |
 
 Daarna staat onder de melding bovenaan de offerte bijvoorbeeld *Aanvaard op 22/09/2026 door Jan Peeters —
 genoteerd door een medewerker.* Beslist de klant online, dan staat er *online, door de klant*; tekende hij via
@@ -639,6 +674,41 @@ gefactureerd is.
 - Een voorschot hoort bij het **aanbod**, niet bij één versie. Maakt u na een voorschot nog een nieuwe versie (v2)
   en aanvaardt de klant die, dan staat het voorschot ook op v2, en trekt de factuur van v2 het af. Een andere
   **variant** (A, B) neemt het niet over: dat is een ander voorstel.
+
+
+### Een facturatieschema
+
+Een facturatieschema laat Nimble de facturen van een aanvaarde offerte op het juiste moment klaarzetten:
+
+- **Bij aanvaarding**: een voorschot, een percentage van de offerte of een vast bedrag excl. btw.
+- **Bij de start**: een voorschot op de eerste dag dat het project op het [planbord](../work/planning.md) staat.
+- **Saldo bij oplevering**: de eindfactuur, die de voorschotten verrekent, op de opleverdatum van het project.
+
+Op elk moment zet Nimble de factuur **als klad** klaar, met een taak **Factuur uitreiken** voor de verantwoordelijke van het project
+(anders voor wie de offerte verstuurde). Uitreiken doet u zelf.
+
+Op de offerte kiest u bij **Facturatieschema**:
+
+- **Standaard van het bedrijf**: het schema op de [bedrijfsfiche](../settings/company-profile.md).
+- **Eigen schema**: een schema voor deze offerte alleen. Een schema dat niet klopt (samen meer dan 100 %), wordt gemeld vóór het
+  bewaren.
+- **Geen schema**: Nimble zet niets klaar.
+
+Bij de aanvaarding wordt het schema op de offerte vastgelegd: wie daarna de standaard op de bedrijfsfiche wijzigt, verandert geen
+aanvaarde offerte meer. Een offerte die aanvaard werd zonder schema, krijgt er ook later geen.
+
+Onder het veld staat welke stappen al klaargezet zijn, met een link naar de factuur, of waarom een stap niet kon.
+
+!!! info "Wat al gefactureerd is, telt mee"
+    - Elke stap gebeurt één keer, ook als de offerte opnieuw bevestigd wordt.
+    - Een voorschot dat er al is, ook met de hand gemaakt of nog als klad, telt mee: de stap vult aan tot het schema. Staat er al
+      30 % en vraagt de stap 30 %, dan maakt Nimble niets en noteert het *Al gedekt*.
+    - De eindfactuur wacht tot geen enkel voorschot nog in klad staat, want ze verrekent enkel definitieve voorschotten.
+    - Kan een stap niet (bijvoorbeeld een project dat per vorderingsstaat gefactureerd wordt), dan staat de reden onder het veld en
+      probeert Nimble het niet elke nacht opnieuw.
+
+Reikt u een factuur uit waarmee het project boven het afgesproken bedrag komt, dan zegt Nimble dat eerst, met het bedrag te veel, en
+vraagt het of u ze **toch uitreikt**. Meerwerk zonder offerte bestaat, dus Nimble waarschuwt maar weigert niet.
 
 ## Versies en varianten
 

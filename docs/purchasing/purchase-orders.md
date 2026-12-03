@@ -10,7 +10,7 @@ Klik in de zijbalk op **Inkoop** en daarna op **Bestellingen**.
 
 ## De lijst
 
-![De lijst met bestellingen, met de kolommen Nummer, Leverancier, Besteldatum, Totaal excl. btw en Status.](../images/bestellingen-lijst.png)
+![De lijst met bestellingen, met de kolommen Nummer, Leverancier, Besteldatum, Totaal excl. btw, Status en Bevestigd.](../images/bestellingen-lijst.png)
 
 | Kolom | Wat het zegt |
 |---|---|
@@ -19,6 +19,7 @@ Klik in de zijbalk op **Inkoop** en daarna op **Bestellingen**.
 | **Besteldatum** | Wanneer u bestelde |
 | **Totaal excl. btw** | Aantal × prijs, opgeteld over de regels. Staat er *onvolledig*, dan heeft minstens één regel geen prijs — vul die in op de bestelling |
 | **Status** | Hoever de bestelling staat — zie [De status](#de-status) |
+| **Bevestigd** | Wanneer de leverancier de bestelling bevestigde. Leeg zolang er geen bevestiging is |
 
 Dubbelklik een rij om de bestelling te openen. U kunt zoeken, sorteren, filteren en exporteren zoals in de
 andere lijsten.
@@ -43,6 +44,19 @@ Klik **Nieuwe bestelling**. Vul in de kaart **Bestelgegevens** in:
 | **Verwachte leverdatum** | Wanneer de leverancier levert. Zo ziet u of kritiek materiaal op tijd binnen is |
 | **Status** | Een nieuwe bestelling staat op **Klad** |
 | **Notitie** | Afspraken met de leverancier, leveradres, bijzonderheden |
+
+In de kaart **Levering en bevestiging** daarnaast staat:
+
+| Veld | Opmerking |
+|---|---|
+| **Leveradres** | **De werf van het project**, **Het magazijn (adres van het bedrijf)** of **Een ander adres**. Heeft de bestelling geen project, dan geldt bij de werf het adres van uw bedrijf |
+| **Adres** | Enkel bij **Een ander adres**, en dan verplicht |
+| **Op de bestelbon** | Het adres zoals het op de bestelbon komt |
+| **Bevestigd door de leverancier op** | Wanneer de leverancier de bestelling bevestigde. Leeg = *Nog niet bevestigd* |
+| **Ordernummer van de leverancier** | Uit zijn bevestiging: om zijn leverbon en factuur terug te vinden |
+
+Een bevestigde bestelling houdt haar status: **Bevestigd door de leverancier op** staat naast de status, ook wanneer er al
+een deel geleverd is.
 
 Klik **Bewaren**. Ontbreekt er een verplicht veld, dan noemt de melding bovenaan het veld bij naam. U blijft
 na het bewaren op de fiche.

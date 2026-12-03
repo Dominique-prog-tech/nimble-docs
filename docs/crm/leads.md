@@ -22,7 +22,9 @@ u hier als kolom — tenzij er nog een lead in die status staat.
 ![Het leadbord met de pijplijnkolommen; kaarten met een verlopen volgende actie zijn gemarkeerd.](../images/leads-bord.png)
 
 - Elke kaart toont: naam, gemeente, verantwoordelijke en budget. Ontbreekt de gemeente, dan blijft die
-  regel leeg.
+  regel leeg. Is er op de lead een **verkoper** ingevuld, dan staat **Verkoper:** met zijn naam op een eigen regel.
+- Werd de lead gebeld, dan staat onderaan **Laatste contact** met de datum, en hoeveel pogingen er sindsdien zonder gesprek waren
+  (bijvoorbeeld **Laatste contact 03/12 · 1× geen gesprek**). Zie [Belpogingen noteren](#belpogingen-noteren).
 - **Sleep** een kaart naar een andere kolom om de status te wijzigen. Klik een kaart om de volledige
   fiche te openen.
 - Met de dubbele pijl rechts in de kolomkop klapt u een kolom **in**: ze wordt een smalle strook met haar naam en het
@@ -104,12 +106,29 @@ Het adres van de lead staat in een eigen kaart: **Straat** en **Nr** links, **Po
 |---|---|
 | **Status** | De pijplijnstatus; verborgen statussen zonder leads verschijnen niet in de lijst |
 | **Verantwoordelijke** | De gebruiker die de lead opvolgt |
+| **Verkoper** | Wie de lead verkoopt, als dat iemand anders is dan de verantwoordelijke. Leeg betekent: de verantwoordelijke. Een offerte uit deze lead krijgt de verkoper als voorstel |
 | **Leadnummer** | Laat u het leeg, dan krijgt de lead bij het bewaren het volgende nummer uit de reeks. Vult u zelf een nummer in, dan blijft dat staan |
 | **Volgende actie** / **Volgende actie tegen** | Wat de volgende stap is en tegen wanneer |
-| **Verliesreden** | Verschijnt en is **verplicht** zodra de status **Verloren** is |
+| **Belpoging noteren** | Drie knoppen: **Gesprek**, **Voicemail** en **Niet bereikbaar**, met daarnaast het laatste contact. Zie [Belpogingen noteren](#belpogingen-noteren) |
+| **Verliesreden** | Verschijnt zodra de status **Verloren** is: een reden uit de keuzelijst [Verliesredenen](../administration/loss-reasons.md), **verplicht**. Heeft uw bedrijf geen verliesredenen, dan is de **Toelichting bij het verlies** verplicht |
+| **Toelichting bij het verlies** | Een vrije uitleg bij de verliesreden |
 | **Heractivatiedatum** | Verschijnt en is **verplicht** zodra de fase *gepauzeerd* betekent (standaard: **In de wacht**) |
 
 ![Het blok Opvolging van een verloren lead: de status staat op Verloren en de Verliesreden is zichtbaar.](../images/lead-blok-opvolging.png)
+
+### Belpogingen noteren
+
+Belt u een lead, dan noteert u de uitkomst met één klik onder **Belpoging noteren**:
+
+- **Gesprek**: u had de lead aan de lijn.
+- **Voicemail**: u sprak een bericht in.
+- **Niet bereikbaar**: niemand nam op.
+
+Nimble zet de poging als oproep bij de **Notities** van de lead, met wie belde en wanneer. Naast de knoppen staat daarna het
+**Laatste contact** en hoeveel pogingen er sindsdien zonder gesprek waren. Ook de kaart op het bord toont het laatste contact. Een
+**Gesprek** zet de teller weer op nul. De fase van de lead verandert niet.
+
+U ziet de knoppen op een bewaarde lead, als u de lead mag bewerken. De regel met het laatste contact ziet iedereen.
 
 ### De journaal-tabbladen
 
@@ -127,6 +146,13 @@ Rechts bovenaan de fiche staan vier tabbladen met alles wat er rond deze lead ge
 
 Die tabbladen verschijnen pas bij een **bestaande** lead — een nieuwe lead heeft nog geen nummer om taken of
 notities aan te hangen. Bewaar ze eerst.
+
+## De fase volgt de afspraak en de offerte
+
+Op **Platformbeheer → Opvolging** kan uw bedrijf instellen dat een lead vanzelf naar een volgende fase gaat na een afspraak of een
+verstuurde offerte (zie [Opvolging](../administration/lead-follow-up.md)). Een lead gaat enkel vooruit: staat hij al verder, of is hij
+gewonnen, verloren of gepauzeerd, dan blijft hij staan. Lukt de wissel niet omdat de nieuwe fase een veld vraagt dat nog leeg is, dan
+staat er een notitie op de lead met de reden.
 
 ## Automatische opvolging
 

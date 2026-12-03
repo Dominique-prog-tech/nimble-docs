@@ -61,7 +61,7 @@ pour un service, ou **Composition** pour un article de devis. L'onglet **Génér
 | Champ | Remarque |
 |---|---|
 | **Prix de vente** | Ce que paie le client. Le lien **Prix dégressifs** en dessous vous permet d'enregistrer un prix plus bas à partir d'une certaine quantité : voir [Prix de vente dégressifs](#prix-de-vente-degressifs) |
-| **Prix d'achat** | Le prix de revient de l'article : c'est avec lui que calculent le pré- et le post-calcul d'un projet et la marge du tableau de bord. Si l'article a des fournisseurs, c'est le prix du **fournisseur préféré** et vous le modifiez dans l'onglet **Fournisseurs** — le champ indique alors de quel fournisseur il s'agit. Sans fournisseur, vous le saisissez vous-même ici |
+| **Prix d'achat** | Le prix de revient de l'article : c'est avec lui que calculent le pré- et le post-calcul d'un projet et la marge du tableau de bord. Si l'article a des fournisseurs, c'est le prix du **fournisseur préféré** et vous le modifiez dans l'onglet **Fournisseurs** — le champ indique alors de quel fournisseur il s'agit. Sans fournisseur, vous le saisissez vous-même ici. En dessous figure la marge, par exemple *Marge 610,00 € (55,7 %) sur le prix de vente* : le prix de vente moins le prix de revient, en euros et en part du prix de vente |
 | **Stock minimum** | En dessous de cette quantité, l'article apparaît dans l'[état du stock](stock-level.md) comme à recommander. Laissez vide pour ne pas suivre l'article — vide n'est pas zéro |
 | **Stock cible** | Niveau jusqu'auquel réapprovisionner. Laissez vide pour compléter jusqu'au minimum |
 
@@ -81,6 +81,40 @@ l'enregistrement, vous restez sur la fiche.
 
 À droite de la fiche figurent les onglets **Stock**, **Tâches**, **Notes**, **Pièces jointes** et
 **Historique** — les mêmes que dans le journal à côté de la liste.
+
+## Planifier des prix
+
+Sur un article enregistré figure à gauche l'onglet **Prix**. Vous y enregistrez un nouveau prix qui ne vaut que plus tard,
+par exemple lorsqu'un fournisseur augmente ses prix au 1er janvier.
+
+1. Sous **Prix**, choisissez le **Prix de vente** ou le **Prix d'achat**.
+2. Remplissez le **Nouveau prix** et choisissez **Valable à partir du** : au plus tôt demain.
+3. Cliquez sur **Planifier**.
+
+Ce jour-là, le tour du matin place le prix sur l'article. Si l'article a un fournisseur préféré, un prix d'achat planifié
+va chez ce fournisseur. Les articles de devis dont l'article est un composant recalculent avec lui leur prix de revient.
+Les devis et les commandes qui existent déjà gardent leur prix.
+
+Un prix pour aujourd'hui, vous le modifiez simplement dans l'onglet **Général**. Si vous planifiez le même jour deux fois un
+prix du même type, c'est le dernier qui vaut.
+
+Le tableau **Prix planifiés** indique pour chaque prix l'**État** :
+
+| État | Signification |
+|---|---|
+| **Planifié** | Le prix attend son jour. Avec **Supprimer**, vous le retirez |
+| **Appliqué le …** | Le tour du matin a placé le prix sur l'article |
+| **Remplacé par un prix ultérieur** | Un prix plus récent attendait pour le même matin |
+| **Non appliqué : …** | Le tour n'a pas pu placer le prix ; la raison figure à côté |
+
+En dessous figure l'**Historique des prix** : chaque modification du prix de vente ou du prix d'achat, avec quand, de quel
+prix vers quel prix et par qui. Ce qui a changé via une liste de prix d'un fournisseur, une composition ou un prix planifié
+y figure aussi. Un prix planifié y figure comme *automatique*.
+
+!!! info "Le prix d'achat demande le droit sur les marges"
+    Planifier le prix d'achat et le voir dans l'historique n'est possible qu'avec le droit *Voir les marges et prix de
+    revient*. Un article de devis avec une composition n'a pas de prix d'achat planifié : son prix de revient découle de
+    ses composants.
 
 ## Prix de vente dégressifs
 

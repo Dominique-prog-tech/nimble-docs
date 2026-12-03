@@ -20,11 +20,26 @@ Klik in de zijbalk op **CRM → Agenda**.
 - **Vandaag** en de pijlen ernaast brengen u naar vandaag, of een stap terug of vooruit.
 - **Agenda van**: wiens afspraken u ziet. Standaard is dat uw eigen agenda. Vink collega's aan om hun afspraken erbij te zien.
   Vinkt u niemand aan, dan ziet u de afspraken van iedereen.
+- **Groep**: kiest u een opgeslagen groep, bijvoorbeeld *Toonzaal* of *Werfleiders*, dan staan haar mensen meteen aangevinkt
+  bij **Agenda van**. De groepen zijn dezelfde voor iedereen van uw bedrijf. Zie [Een groep bewaren](#een-groep-bewaren).
 - **Samen** of **Per persoon**: samen staan alle afspraken in één rooster, in de kleur van de verantwoordelijke. Per persoon
   krijgt elke collega een eigen kolom. Een afspraak met twee collega's staat dan in beide kolommen.
-- Naast de knoppen staat elke getoonde collega met zijn kleur.
+- Naast de knoppen staat elke getoonde collega met zijn kleur. Mag u afspraken bewerken, dan klikt u op een naam om die
+  kleur te kiezen. Iedereen ziet die collega dan in dezelfde kleur. Met **Kleur uit het palet** zet u ze terug.
 
 Een **geannuleerde** afspraak staat er nog, maar grijs en doorstreept. Zo vraagt niemand zich af waar ze bleef.
+
+### Een groep bewaren
+
+1. Vink bij **Agenda van** de mensen aan die in de groep horen.
+2. Klik **Groep bewaren**, geef de groep een **Naam** en klik **Bewaren**.
+
+Had u een groep gekozen, dan bewaart **Groep bewaren** de mensen die nu aangevinkt staan in die groep. Vink **Als nieuwe
+groep bewaren** aan om er een tweede groep van te maken. Met **Verwijderen** in hetzelfde venster verdwijnt enkel de groep;
+de mensen en hun afspraken blijven staan.
+
+**Groep bewaren** ziet u wanneer u afspraken mag bewerken. Een collega die uit dienst gaat, valt uit de selectie maar blijft
+in de groep.
 
 ## Een afspraak plannen
 
@@ -41,12 +56,30 @@ op het volgende hele uur tussen 8 en 18 u; na 18 u op de volgende werkdag om 8 u
 | **Waarover** | De relatie, de lead of het project waarover de afspraak gaat. Typ om te zoeken |
 | **Plaats** | Waar de afspraak doorgaat |
 | **Omschrijving** | De details |
+| **Klant verwittigen per mail** | De klant krijgt een bevestiging, en een mail wanneer de afspraak verandert of geannuleerd wordt. Zie [De klant verwittigen](#de-klant-verwittigen) |
 
 Klik **Bewaren**. Met **Sluiten** gaat het venster dicht zonder te bewaren.
 
 !!! tip "Plan vanaf de fiche"
     Op de fiche van een lead, een relatie of een project staat onder **Journaal** het tabblad **Afspraken**. Een afspraak die u daar plant, heeft
     **Waarover** al ingevuld. Zie [Afspraken op een fiche](#afspraken-op-een-fiche).
+
+### De klant verwittigen
+
+Vinkt u **Klant verwittigen per mail** aan, dan stuurt Nimble de klant binnen het kwartier:
+
+- een **bevestiging** van de afspraak;
+- een mail wanneer de **dag, het uur of de plaats** verandert. Een andere titel of omschrijving stuurt niets;
+- een mail wanneer u de afspraak **annuleert** of **verwijdert**, als de klant ze bevestigd kreeg;
+- de dag vooraf een **herinnering**, op het uur dat op [Opvolging](../administration/lead-follow-up.md) staat (standaard
+  17 uur). Kreeg de klant zijn bevestiging of een wijziging pas na dat uur, dan volgt er geen herinnering meer.
+
+Voor een afspraak die al begonnen of voorbij is, vertrekt er niets meer.
+
+De mail gaat naar de contactpersoon van de afspraak, anders naar de relatie of de klant van het project, anders naar de
+lead bij **Waarover**. Ze staat in de taal van die relatie. Onder het vinkje leest u wat er al vertrok, bijvoorbeeld
+*Bevestiging verstuurd op …*. Het vinkje staat standaard uit. De tekst van de mails past u aan bij
+[Mailsjablonen](../settings/mail-templates.md).
 
 ## Een afspraak openen of verschuiven
 

@@ -55,7 +55,9 @@ dans la liste, avec le choix **Remplacé**.
 
 ## Un nouveau devis
 
-Cliquez sur **Nouveau devis**. Vous complétez d'abord le bloc **Données du devis** :
+Cliquez sur **Nouveau devis**. Vous complétez d'abord le bloc **Données du devis**. À gauche figure pour qui et sur quoi porte le devis
+(numéro, client, adresse, projet, lead, votre référence), à droite quand et comment (date, valable jusqu'au, vendeur, prix sur le
+document, échéancier de facturation).
 
 | Champ | Signification |
 |---|---|
@@ -66,6 +68,11 @@ Cliquez sur **Nouveau devis**. Vous complétez d'abord le bloc **Données du dev
 | **Date** | Obligatoire. La date de la proposition ; aujourd'hui par défaut |
 | **Valable jusqu'au** | Facultatif. Jusqu'à quand votre prix s'applique |
 | **Votre référence** | Facultatif. La référence du client : son numéro de bon de commande, son dossier ou son chantier. Elle figure sur le devis près des dates et suit vers la facture. Vous pouvez encore la compléter après l'acceptation — le client envoie souvent son bon de commande avec son accord. Sur un devis accepté, elle est enregistrée aussitôt |
+| **Vendeur** | La personne au nom de laquelle le devis figure dans les [statistiques](statistics.md#vendeurs). Un nouveau devis reçoit une proposition : le vendeur du lead, sinon le responsable de ce lead, sinon le vendeur du projet choisi, sinon vous-même. Une nouvelle version reprend le vendeur, tout comme le projet lors de l'acceptation. Sur un devis accepté, vous pouvez encore le modifier ; il est enregistré aussitôt |
+| **Prix sur le document** | La manière dont les prix figurent sur le document : **Par ligne**, **Uniquement par bloc** ou **Uniquement le total**. Un nouveau devis reprend le choix de la [fiche d'entreprise](../settings/company-profile.md). Voir [Prix sur le document](#prix-sur-le-document) |
+| **Photos des articles sur le devis** | Place sur le document, pour chaque ligne avec un article, la photo de cet article |
+| **Ne pas suivre** | Pas de tâche de suivi pour ce devis, même si votre entreprise assure le suivi des devis envoyés. Voir [Une tâche de suivi et un rappel](#une-tache-de-suivi-et-un-rappel) |
+| **Échéancier de facturation** | **Standard de l'entreprise**, **Échéancier propre** ou **Pas d'échéancier**. Voir [Un échéancier de facturation](#un-echeancier-de-facturation) |
 | **Lead** | Visible uniquement sur un devis créé avec **Créer un devis** sur un lead : le lead dont il provient, avec un lien vers sa fiche. Lorsque ce devis — ou une nouvelle version — est accepté, ce lead passe automatiquement à **Gagné**. Voir [Leads](../crm/leads.md#creer-un-devis-pour-un-lead) |
 
 Cliquez ensuite sur **Enregistrer**.
@@ -217,6 +224,7 @@ Si vous faites souvent un devis semblable, enregistrez les blocs et les lignes c
 |---|---|
 | **Description** | Ce que le client lit. Librement modifiable, même pour un article du catalogue |
 | **option** | La ligne figure au devis **avec** son prix mais ne compte **pas** dans le total |
+| **composants sur le document** | Uniquement pour un article avec une composition. Coché, les composants figurent en retrait sous la ligne sur le document, avec leur quantité et leur unité mais sans prix propre : le client voit de quoi se compose le poste et paie le prix du poste |
 | **+ note** | Un texte supplémentaire sous la description, par exemple une marque ou une condition |
 | **Quantité** | Peut contenir des décimales (0,25 heure) |
 | **Unité** | Pièces, heures, mètres — reprise de l'article |
@@ -274,6 +282,19 @@ choses à savoir sur ce montant :
   vous [proposez le devis en ligne](#les-options-sur-le-devis-en-ligne), le client y coche lui-même les options.
 - Il est **TVA comprise**, alors que la ligne en option affiche son montant hors TVA — comme toute autre
   ligne. Les deux chiffres diffèrent donc, et c'est normal.
+
+## Marges
+
+Avec le droit de voir les marges et les prix de revient, l'option **Afficher les marges** figure au-dessus des blocs. Si vous
+l'activez, chaque ligne reçoit un champ **Prix de revient** (par unité) avec, à côté, la marge en euros et en pourcentage, par exemple
+*1 290,00 € · 32,5 %*. Sous les totaux figure alors la **Marge** de l'ensemble du devis.
+
+![Un devis avec Afficher les marges activé : par ligne le prix de revient et la marge en euros et en pourcentage, et sous les totaux la marge de l'ensemble du devis.](../images/offerte-marges-fr.png)
+
+- Le prix de revient provient du prix d'achat de l'article lorsque vous le choisissez. Vous pouvez l'adapter par ligne. Il ne figure
+  jamais sur le document.
+- Une ligne sans prix de revient affiche **pas de prix de revient** et ne compte pas dans la marge en bas ; une mention l'indique aussi.
+- Les options ne comptent pas, comme dans le total.
 
 ## Les boutons du bas
 
@@ -337,6 +358,17 @@ quantité ni montant. Le sous-total figure sous chaque bloc, et le détail en ba
 
 Si l'impression échoue, la fenêtre *L'impression n'a pas pu être générée* s'ouvre avec la cause technique.
 Transmettez ce texte lorsque vous demandez de l'aide.
+
+### Prix sur le document
+
+Le champ **Prix sur le document** des données du devis détermine la manière dont les prix figurent sur le document :
+
+- **Par ligne** : chaque ligne avec son prix unitaire et son montant.
+- **Uniquement par bloc** : un montant par bloc, sans prix par ligne.
+- **Uniquement le total** : pas de prix par ligne ni par bloc, uniquement les totaux en bas.
+
+Seul le document change : l'écran, les totaux et le devis en ligne restent identiques. Une option garde toujours son montant, car
+sans prix le client ne peut pas la choisir.
 
 ## Envoyer le devis par e-mail
 
@@ -537,6 +569,8 @@ modifiez le devis, il ne correspond en effet plus à ce que le client a reçu. V
 
 ### Une tâche de suivi et un rappel
 
+Si vous cochez **Ne pas suivre** dans les données du devis, Nimble ne crée pas de tâche de suivi pour ce devis.
+
 Si le suivi des devis est activé, Nimble crée la nuit une tâche **Suivre le devis** pour la personne qui l'a envoyé par e-mail ou passé sur Envoyé, dès qu'un devis
 reste une semaine sur **Envoyé** sans réponse. Par défaut, il est désactivé. La tâche figure sous **Journal** › **Tâches** du devis et dans votre [liste de tâches](../crm/tasks.md). Si vous
 renvoyez le devis, le compte recommence. L'activation, et après combien de jours, se règlent dans
@@ -550,7 +584,7 @@ avec le texte du rappel et le devis en pièce jointe ; adaptez le texte et cliqu
 ### Enregistrer la réponse du client
 
 Si vous cliquez sur **Marquer comme accepté** ou **Refuser**, ou si vous faites glisser une carte du tableau
-vers **Accepté** ou **Refusé**, Nimble vous demande d'abord trois choses :
+vers **Accepté** ou **Refusé**, Nimble vous demande d'abord les données ci-dessous :
 
 ![La fenêtre Accepter le devis : l'explication que ces données figurent sur le devis comme preuve de l'accord, les
 champs Date de la décision et Qui chez le client, et les boutons Accepter et Annuler.](../images/offerte-beslissing-aanvaard-fr.png)
@@ -559,7 +593,8 @@ champs Date de la décision et Qui chez le client, et les boutons Accepter et An
 |---|---|
 | **Date de la décision** | Le jour où le client a décidé. Aujourd'hui par défaut ; si le client a appelé lundi et que vous le notez mercredi, indiquez lundi |
 | **Qui chez le client** | La personne qui a dit oui ou non. Facultatif |
-| **Motif** | Uniquement pour un refus : pourquoi, si vous le savez. Facultatif |
+| **Motif** | Uniquement pour un refus : un motif de la liste [Motifs de perte](../administration/loss-reasons.md), si vous le connaissez. Facultatif. Les motifs reviennent dans les [statistiques](statistics.md#conversion) |
+| **Précision** | Uniquement pour un refus : une explication libre. Facultatif |
 
 Ensuite, sous le message en haut du devis, figure par exemple *Accepté le 22/09/2026 par Jan Piret — noté
 par un collaborateur.* Si le client décide en ligne, vous lisez *en ligne, par le client* ; s'il a signé via
@@ -649,6 +684,43 @@ montant déjà facturé en acompte.
 - Un acompte appartient à l'**offre**, pas à une seule version. Si vous créez une nouvelle version (v2) après un
   acompte et que le client l'accepte, l'acompte figure aussi sur la v2 et la facture de la v2 le déduit. Une autre
   **variante** (A, B) ne le reprend pas : c'est une autre proposition.
+
+
+### Un échéancier de facturation
+
+Un échéancier de facturation permet à Nimble de préparer les factures d'un devis accepté au bon moment :
+
+- **À l'acceptation** : un acompte, un pourcentage du devis ou un montant fixe HTVA.
+- **Au début** : un acompte le premier jour où le projet figure sur le [planning](../work/planning.md).
+- **Solde à la réception** : la facture finale, qui déduit les acomptes, à la date de réception du projet.
+
+À chaque moment, Nimble prépare la facture **en brouillon**, avec une tâche **Facture à émettre** pour le responsable du projet
+(sinon pour la personne qui a envoyé le devis). Vous l'émettez vous-même.
+
+Sur le devis, vous choisissez sous **Échéancier de facturation** :
+
+- **Standard de l'entreprise** : l'échéancier de la [fiche d'entreprise](../settings/company-profile.md).
+- **Échéancier propre** : un échéancier pour ce seul devis. Un échéancier incorrect (plus de 100 % au total) est signalé avant
+  l'enregistrement.
+- **Pas d'échéancier** : Nimble ne prépare rien.
+
+Lors de l'acceptation, l'échéancier est fixé sur le devis : si quelqu'un modifie ensuite le standard sur la fiche d'entreprise, aucun
+devis accepté ne change plus. Un devis accepté sans échéancier n'en reçoit pas non plus par la suite.
+
+Sous le champ figurent les étapes déjà préparées, avec un lien vers la facture, ou la raison pour laquelle une étape n'a pas pu avoir
+lieu.
+
+!!! info "Ce qui est déjà facturé compte"
+    - Chaque étape n'a lieu qu'une fois, même si le devis est reconfirmé.
+    - Un acompte déjà présent, même fait à la main ou encore en brouillon, est pris en compte : l'étape complète jusqu'à l'échéancier.
+      S'il y a déjà 30 % et que l'étape demande 30 %, Nimble ne crée rien et note *Déjà couvert*.
+    - La facture finale attend qu'aucun acompte ne soit plus en brouillon, car elle ne déduit que les acomptes finalisés.
+    - Si une étape n'est pas possible (par exemple pour un projet facturé par état d'avancement), la raison figure sous le champ et
+      Nimble ne réessaie pas chaque nuit.
+
+Si vous émettez une facture qui fait dépasser au projet le montant convenu, Nimble vous le signale d'abord, avec le montant en trop,
+et vous demande si vous voulez l'**émettre quand même**. Les travaux supplémentaires sans devis existent : Nimble avertit donc, mais ne
+refuse pas.
 
 ## Versions et variantes
 

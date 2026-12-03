@@ -46,12 +46,13 @@ conservées — désactiver ne peut pas faire disparaître du travail déjà att
 
 ## Lancer le suivi maintenant
 
-Le bouton **Lancer le suivi maintenant** se trouve à côté d'**Enregistrer**. Vous lancez ainsi un cycle immédiatement au lieu d'attendre le lendemain matin. Pratique juste après avoir
-modifié le délai : vous voyez directement combien de tâches cela donne.
+Le bouton **Lancer le suivi maintenant** se trouve à côté d'**Enregistrer**. Vous lancez ainsi immédiatement toutes les tournées du
+matin au lieu d'attendre le lendemain matin. Pratique juste après avoir modifié le délai : vous voyez directement ce que cela donne.
 
-Le message indique ce que la ronde a fait, par exemple *Leads examinés : 12. Nouvelles tâches : 2. Déjà existantes : 3. Devis, nouvelles tâches : 1.*
-Si la ronde a préparé une visite d'entretien, le message l'indique aussi, par exemple *Entretien : 1 préparé(s), 0 terminé(s).* Si une
-confirmation du jour est partie pour une demande d'intervention, vous voyez par exemple *Demandes d'intervention confirmées : 1. Sans adresse e-mail : 0. Non envoyées : 0.*
+Le message compte ce que les tournées ont fait ensemble, par exemple *Les tournées ont été exécutées : 3 tâches, visites, mails ou factures.*
+Ce que chaque tournée a fait figure dans [le journal](#le-journal-des-tournees) en bas. Si une confirmation du jour est partie pour une
+demande d'intervention, vous voyez aussi par exemple *Demandes d'intervention confirmées : 1. Sans adresse e-mail : 0. Non envoyées : 0.*
+Si une tournée a échoué, le message indique laquelle.
 
 !!! info "Enregistrez d'abord"
     Le bouton s'exécute avec ce qui se trouve dans la base de données, pas avec ce qui est à l'écran. Si
@@ -62,6 +63,27 @@ confirmation du jour est partie pour une demande d'intervention, vous voyez par 
     Si une tâche est déjà ouverte pour un lead, il n'y en a pas de deuxième — même si vous lancez le cycle
     dix fois. Si vous la clôturez et que le lead reste ensuite de nouveau en plan, une nouvelle tâche suit
     bien.
+
+## Le journal des tournées
+
+En bas de l'écran figure **Ce que les tournées automatiques ont fait**. Par tournée, vous voyez la **Dernière fois** qu'elle a été
+exécutée et le **Résultat**, par exemple combien de tâches elle a créées. Si elle a échoué, **Échec** figure en rouge avec la raison.
+
+| Tournée | Ce qu'elle fait |
+|---|---|
+| **Prix d'articles planifiés** | Applique un [prix planifié](../inventory/articles.md#planifier-des-prix) à l'article le jour prévu |
+| **Suivi des leads** | Une tâche pour un lead qui reste en plan |
+| **Suivi des chantiers** | Des tâches pour la préparation d'un ordre de travail, et pour le post-calcul d'un projet réceptionné |
+| **Suivi des devis** | Une tâche pour un devis envoyé sans réponse |
+| **Délai par phase de projet** | Une tâche pour un projet qui dépasse le [délai de son statut de production](production-statuses.md) |
+| **Échéancier de facturation des devis** | Les factures de l'[échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
+| **Préparer l'entretien** | Les visites d'entretien des contrats |
+| **Prévenir les clients de leur entretien** | Les e-mails concernant une visite d'entretien |
+| **Prévenir les clients de leur rendez-vous** | Les e-mails de [Prévenir le client](../crm/agenda.md#prevenir-le-client) |
+| **Factures des contrats d'entretien** | Les factures des contrats d'entretien |
+
+Avec **Exécuter maintenant** à côté d'une tournée, vous n'exécutez que cette tournée. Sous **Historique** figurent les fois
+précédentes, avec l'indication **matin** ou **manuelle**.
 
 ## Devis envoyés
 
@@ -116,6 +138,29 @@ La confirmation du jour ne part pas seulement le matin : Nimble vérifie tous le
 reçu un jour.
 
 Cliquez sur **Enregistrer** après une modification.
+
+## La phase du lead suit
+
+Un lead peut passer automatiquement à une phase suivante :
+
+- **Après un rendez-vous vers** : la phase pour un lead qui a un rendez-vous dans l'agenda.
+- **Après un devis envoyé vers** : la phase pour un lead dont un devis a été envoyé.
+
+Choisissez **pas automatiquement** pour changer la phase vous-même. Un lead ne fait qu'avancer : s'il est déjà plus loin, ou s'il
+est gagné, perdu ou en pause, il ne bouge pas. Le changement figure dans l'historique du lead. Voir aussi
+[La phase suit le rendez-vous et le devis](../crm/leads.md#la-phase-suit-le-rendez-vous-et-le-devis).
+
+## Rendez-vous avec les clients
+
+**Rappel la veille (heure)** est l'heure à laquelle un client reçoit un rappel par e-mail la veille de son rendez-vous, pour un
+rendez-vous avec [Prévenir le client par e-mail](../crm/agenda.md#prevenir-le-client). Par défaut, c'est 17 heures. Vide =
+pas de rappel ; la confirmation et les e-mails en cas de modification ou d'annulation restent.
+
+## Matériel
+
+**Signal (semaines avant le début)** : autant de semaines avant le premier jour planifié, Nimble affiche sur le
+[projet](../work/projects.md#la-fiche-de-projet) et le [tableau de planning](../work/planning.md#le-tableau) *Matériel : pas tout
+commandé* ou *Matériel : pas tout reçu* s'il manque encore du matériel. Par défaut, c'est 2. Avec 0, le signal est désactivé.
 
 ## Où arrivent les tâches
 

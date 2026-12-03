@@ -61,7 +61,7 @@ dienst, of **Samenstelling** bij een offerteartikel. Op **Algemeen** staan drie 
 | Veld | Opmerking |
 |---|---|
 | **Verkoopprijs** | Wat de klant betaalt. Met de link **Staffel** eronder legt u een lagere prijs vanaf een bepaald aantal vast: zie [De verkoopstaffel](#de-verkoopstaffel) |
-| **Aankoopprijs** | De kostprijs van het artikel: ermee rekenen de voor- en nacalculatie van een project en de marge op het dashboard. Heeft het artikel leveranciers, dan is dit de prijs van de **voorkeursleverancier** en wijzigt u ze op het tabblad **Leveranciers** — het veld zegt dan welke leverancier het is. Zonder leveranciers vult u ze hier zelf in |
+| **Aankoopprijs** | De kostprijs van het artikel: ermee rekenen de voor- en nacalculatie van een project en de marge op het dashboard. Heeft het artikel leveranciers, dan is dit de prijs van de **voorkeursleverancier** en wijzigt u ze op het tabblad **Leveranciers** — het veld zegt dan welke leverancier het is. Zonder leveranciers vult u ze hier zelf in. Eronder staat de marge, bijvoorbeeld *Marge € 610,00 (55,7 %) op de verkoopprijs*: de verkoopprijs min de kostprijs, in euro en als deel van de verkoopprijs |
 | **Minimumvoorraad** | Onder dit aantal verschijnt het artikel op de [Voorraadstand](stock-level.md) als bij te bestellen. Laat leeg om het artikel niet op te volgen — leeg is iets anders dan nul |
 | **Streefvoorraad** | Tot hier wordt er aangevuld wanneer u bijbestelt. Laat leeg om tot het minimum aan te vullen |
 
@@ -81,6 +81,39 @@ na het bewaren op de fiche.
 
 Rechts op de fiche staan de tabbladen **Voorraad**, **Taken**, **Notities**, **Bijlagen** en **Logboek** —
 dezelfde als in het journaal naast de lijst.
+
+## Prijzen plannen
+
+Op een bewaard artikel staat links het tabblad **Prijzen**. Daar legt u een nieuwe prijs vast die pas later geldt,
+bijvoorbeeld wanneer een leverancier zijn prijzen op 1 januari verhoogt.
+
+1. Kies bij **Prijs** de **Verkoopprijs** of de **Aankoopprijs**.
+2. Vul de **Nieuwe prijs** in en kies **Geldig vanaf**: ten vroegste morgen.
+3. Klik **Plannen**.
+
+Op die dag zet de ochtendronde de prijs op het artikel. Heeft het artikel een voorkeursleverancier, dan komt een
+geplande aankoopprijs bij die leverancier. Offerteartikelen waarin het artikel een onderdeel is, rekenen hun kostprijs
+mee opnieuw. Offertes en bestellingen die al bestaan, houden hun prijs.
+
+Een prijs voor vandaag past u gewoon aan op het tabblad **Algemeen**. Plant u op dezelfde dag twee keer een prijs van
+dezelfde soort, dan geldt de laatste.
+
+De tabel **Geplande prijzen** toont per prijs de **Stand**:
+
+| Stand | Betekenis |
+|---|---|
+| **Gepland** | De prijs wacht op zijn dag. Met **Schrappen** haalt u hem weg |
+| **Toegepast op …** | De ochtendronde zette de prijs op het artikel |
+| **Vervangen door een latere prijs** | Er stond voor dezelfde ochtend een recentere prijs klaar |
+| **Niet toegepast: …** | De ronde kon de prijs niet zetten; de reden staat erbij |
+
+Daaronder staat de **Prijshistoriek**: elke wijziging van de verkoop- of aankoopprijs, met wanneer, van welke naar
+welke prijs en door wie. Ook wat via een leverancierslijst, een samenstelling of een geplande prijs veranderde, staat
+erin. Een geplande prijs staat er als *automatisch*.
+
+!!! info "De aankoopprijs vraagt het recht op marges"
+    De aankoopprijs plannen en in de historiek zien kan enkel met het recht *Marges en kostprijzen bekijken*. Een
+    offerteartikel met een samenstelling heeft geen geplande aankoopprijs: zijn kostprijs volgt uit de onderdelen.
 
 ## De verkoopstaffel
 

@@ -14,6 +14,7 @@ matériel, en cours, réceptionné … Vous déterminez vous-même les étapes d
 
 - Sur la **fiche projet**, dans la colonne de droite sous Statut.
 - Comme **colonne dans la liste des projets**, où vous pouvez trier et filtrer dessus.
+- Comme **colonne sur le tableau des projets**, avec le délai sur la carte si l'étape en a un.
 
 ## Ajouter ou modifier une étape
 
@@ -25,6 +26,24 @@ Cliquez sur **Nouvelle valeur**, ou double-cliquez sur une ligne existante. Une 
 | **Code** | Votre propre clé courte — obligatoire et unique |
 | **Nom (NL)** et **Nom (FR)** | Le nom dans la langue de base de votre entreprise est obligatoire ; l'autre langue porte la mention *optionnel*. Si elle reste vide, le nom dans la langue de base s'affiche |
 | **Couleur** | Facultatif ; choisissez une case de la palette ou cliquez sur **Aucune couleur** en bas de la palette |
+| **Délai (jours)** | Combien de jours un projet peut rester dans cette étape. Vide = pas de délai. Voir ci-dessous |
+
+## Le délai d'une étape
+
+Si vous donnez un **Délai (jours)** à une étape, le [tableau des projets](../work/projects.md#le-tableau) affiche sur la carte depuis
+combien de temps le projet se trouve dans cette étape, par exemple *6 j sur 10*, et la fiche projet aussi, sous le statut de production :
+
+- **vert** tant que moins de la moitié du délai est écoulée ;
+- **orange** à partir de la moitié ;
+- **rouge** lorsque le délai est dépassé. Le lendemain matin, le responsable du projet reçoit une tâche *Phase dépassée*, avec la
+  priorité Haute. Une seule fois chaque fois que le projet arrive dans cette étape : si vous clôturez la tâche et que le projet reste
+  où il est, il n'y en a pas de nouvelle.
+
+Le délai se compte en jours calendrier à partir du jour où le projet est arrivé dans l'étape : à sa création, à l'enregistrement avec
+un autre statut de production ou par un glisser-déposer sur le tableau. Si vous enregistrez le projet avec la même étape, le compteur
+continue. Si Nimble ne sait pas depuis quand un projet se trouve dans son étape, il n'affiche pas de couleur et ne crée pas de tâche.
+
+Le délai figure aussi comme colonne **Délai (jours)** dans la liste.
 
 !!! tip "Classez les étapes dans l'ordre du travail"
     Utilisez l'ordre du déroulement — préparation, exécution, réception. La liste de choix se lit alors

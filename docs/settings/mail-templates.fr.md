@@ -40,6 +40,11 @@ En haut, vous choisissez le **Modèle** :
 | **Entretien planifié (au client)** | Dès que la visite d'entretien préparée a un jour au planning |
 | **Demande d'intervention reçue (au client)** | Pour une nouvelle demande d'intervention, si la case **Envoyer un accusé de réception** est cochée : voir [Demandes d'intervention](../work/service-requests.md#avertir-le-client) |
 | **Demande d'intervention planifiée (au client)** | Dès que l'ordre de travail d'une demande d'intervention a un jour au planning, et à nouveau si ce jour change |
+| **Rendez-vous confirmé (au client)** | Dans le quart d'heure qui suit l'enregistrement d'un rendez-vous avec **Prévenir le client par e-mail** : voir [Prévenir le client](../crm/agenda.md#prevenir-le-client) |
+| **Rendez-vous modifié (au client)** | Lorsque le jour, l'heure ou le lieu d'un tel rendez-vous change |
+| **Rendez-vous annulé (au client)** | Lorsque vous annulez ou supprimez un tel rendez-vous, si le client en a reçu la confirmation |
+| **Rappel de rendez-vous (au client)** | La veille d'un tel rendez-vous, à l'heure réglée dans [Suivi](../administration/lead-follow-up.md#rendez-vous-avec-les-clients) |
+| **Procès-verbal de réception (au client)** | Avec **Envoyer par courriel** dans l'aperçu avant impression du procès-verbal de réception : voir [Procès-verbal de réception](../work/projects.md#proces-verbal-de-reception) |
 
 Chaque étape des rappels a son propre modèle : un premier rappel ne s'écrit pas comme une mise en demeure.
 
@@ -74,7 +79,7 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 
 | Variable | Ce qui figure dans le mail | Modèles |
 |---|---|---|
-| `{{klant}}` | Nom du client | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, entretien, demandes d'intervention |
+| `{{klant}}` | Nom du client | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, entretien, demandes d'intervention, rendez-vous, procès-verbal de réception |
 | `{{nummer}}` | Numéro du devis, de la facture, de la note de crédit ou de la commande. Pour une demande de prix : le numéro de votre devis, votre référence | Devis, devis à signer, facture, note de crédit, rappels, bon de commande, demande de prix |
 | `{{datum}}` | Date du document | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, bon de commande, demande de prix |
 | `{{geldig_tot}}` | Valable jusqu'au | Devis, devis à signer |
@@ -82,9 +87,9 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | `{{vervaldag}}` | Échéance | Facture, rappels |
 | `{{dagen_te_laat}}` | Jours de retard | Rappels |
 | `{{werkorder}}` | Ordre de travail | Bon de travail signé |
-| `{{project}}` | Projet | Bon de travail signé, bon de commande, demande de prix, entretien |
+| `{{project}}` | Projet | Bon de travail signé, bon de commande, demande de prix, entretien, procès-verbal de réception |
 | `{{getekend_door}}` | Signataire | Bon de travail signé |
-| `{{afzender}}` | Nom de la personne qui envoie | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, bon de commande, demande de prix |
+| `{{afzender}}` | Nom de la personne qui envoie | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, bon de commande, demande de prix, procès-verbal de réception |
 | `{{bedrijf}}` | Nom de votre entreprise | Tous |
 | `{{online_link}}` | Un lien vers le devis en ligne | Devis |
 | `{{ontvanger}}` | Destinataire de la tâche | Tâche attribuée |
@@ -109,6 +114,10 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | `{{verzoek_nummer}}` | Le numéro de la demande d'intervention | Demandes d'intervention |
 | `{{verzoek}}` | Ce que le client a signalé : la première ligne de la description | Demandes d'intervention |
 | `{{toestel}}` | L'installation de la demande, avec marque, modèle et numéro de série (vide sans installation) | Demandes d'intervention |
+| `{{afspraak}}` | Le titre du rendez-vous | Rendez-vous |
+| `{{wanneer}}` | Le jour et l'heure du rendez-vous, en toutes lettres | Rendez-vous |
+| `{{plaats}}` | Le lieu du rendez-vous, ou *à convenir* s'il est vide | Rendez-vous |
+| `{{opgeleverd_op}}` | Le jour de la réception | Procès-verbal de réception |
 
 ### Le lien vers le devis en ligne
 

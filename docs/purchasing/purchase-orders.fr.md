@@ -10,7 +10,7 @@ Cliquez dans la barre latérale sur **Achats** puis sur **Commandes**.
 
 ## La liste
 
-![La liste des commandes, avec les colonnes Numéro, Fournisseur, Date de commande, Total HTVA et Statut.](../images/bestellingen-lijst-fr.png)
+![La liste des commandes, avec les colonnes Numéro, Fournisseur, Date de commande, Total HTVA, Statut et Confirmée.](../images/bestellingen-lijst-fr.png)
 
 | Colonne | Ce qu'elle indique |
 |---|---|
@@ -19,6 +19,7 @@ Cliquez dans la barre latérale sur **Achats** puis sur **Commandes**.
 | **Date de commande** | Quand vous avez commandé |
 | **Total HTVA** | Quantité × prix, additionnés sur les lignes. Si *incomplet* s'affiche, au moins une ligne n'a pas de prix — complétez-le sur la commande |
 | **Statut** | Où en est la commande — voir [Le statut](#le-statut) |
+| **Confirmée** | Quand le fournisseur a confirmé la commande. Vide tant qu'il n'y a pas de confirmation |
 
 Double-cliquez une ligne pour ouvrir la commande. Vous pouvez rechercher, trier, filtrer et exporter comme
 dans les autres listes.
@@ -43,6 +44,19 @@ Cliquez sur **Nouvelle commande**. Complétez la carte **Données de la commande
 | **Date de livraison prévue** | Quand le fournisseur livre. Vous voyez ainsi si le matériel critique arrive à temps |
 | **Statut** | Une nouvelle commande est en **Brouillon** |
 | **Note** | Accords avec le fournisseur, adresse de livraison, particularités |
+
+Dans la carte **Livraison et confirmation** à côté figurent :
+
+| Champ | Remarque |
+|---|---|
+| **Adresse de livraison** | **Le chantier du projet**, **L'entrepôt (adresse de l'entreprise)** ou **Une autre adresse**. Si la commande n'a pas de projet, le chantier prend l'adresse de votre entreprise |
+| **Adresse** | Uniquement avec **Une autre adresse**, et alors obligatoire |
+| **Sur le bon de commande** | L'adresse telle qu'elle figure sur le bon de commande |
+| **Confirmée par le fournisseur le** | Quand le fournisseur a confirmé la commande. Vide = *Pas encore confirmée* |
+| **Numéro de commande du fournisseur** | Repris de sa confirmation : pour retrouver son bon de livraison et sa facture |
+
+Une commande confirmée garde son statut : **Confirmée par le fournisseur le** figure à côté du statut, même lorsqu'une
+partie a déjà été livrée.
 
 Cliquez sur **Enregistrer**. S'il manque un champ obligatoire, le message en haut le cite par son nom. Après
 l'enregistrement, vous restez sur la fiche.

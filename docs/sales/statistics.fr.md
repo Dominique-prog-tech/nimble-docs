@@ -1,13 +1,13 @@
 # Statistiques
 
-Les **statistiques** montrent votre chiffre d'affaires par client et par article, vos achats par fournisseur et votre marge brute par
-mois, sur une période que vous choisissez.
+Les **statistiques** montrent votre chiffre d'affaires par client et par article, vos achats par fournisseur, votre marge brute par
+mois, le chiffre d'affaires et la marge par vendeur et ce que rapportent vos sources de leads, sur une période que vous choisissez.
 
 ## Ouvrir l'écran
 
 Dans la barre latérale, cliquez sur **Ventes → Statistiques**. Vous avez besoin du droit de consulter les factures. L'onglet
-**Achats** n'apparaît qu'avec le droit de consulter les achats, l'onglet **Bénéfice** qu'avec le droit de voir les marges et les prix de
-revient.
+**Achats** n'apparaît qu'avec le droit de consulter les achats, les onglets **Bénéfice** et **Vendeurs** qu'avec le droit de voir les
+marges et les prix de revient, et l'onglet **Conversion** qu'avec le droit de consulter les leads.
 
 ![Les statistiques dans l'onglet Ventes avec la période Du et Au, la phrase avec le chiffre d'affaires hors TVA de la période, et côte à côte Chiffre d'affaires par client (client, factures, chiffre d'affaires) et Chiffre d'affaires par article (article, quantité, chiffre d'affaires), chacun avec Exporter.](../images/statistieken-fr.png)
 
@@ -56,6 +56,39 @@ S'il manque quelque chose, un message apparaît au-dessus de la liste : des heur
 d'achat, ou des factures sans projet. Ces dernières ne comptent pas dans la marge, car aucun coût ne leur fait face. Tant qu'un message
 sur des heures ou du matériel est affiché, la marge est trop élevée.
 
+## Vendeurs
+
+**Chiffre d'affaires et marge par vendeur** met en regard, par vendeur, les devis et le travail. Le vendeur figure sur le devis et sur
+le projet (voir [Devis](quotes.md) et [Projets](../work/projects.md)).
+
+- **Devis** : les devis dont la date de devis tombe dans la période. Un devis avec plusieurs versions ou variantes compte une fois.
+- **Accepté** et **Montant accepté** : combien d'entre eux ont été acceptés, et pour quel montant HTVA.
+- **Marge estimée** : la marge des devis acceptés sur le prix de revient de leurs lignes, le même calcul qu'en bas d'un devis.
+- **CA hors TVA**, **Marge brute** et **Marge réelle** : le travail sur les projets du vendeur pendant la période, avec les mêmes
+  règles que l'onglet **Bénéfice**. Ensemble, tous les vendeurs donnent le total de cet onglet.
+
+![L'onglet Vendeurs avec l'explication, les messages sur les lignes sans prix de revient et sur les heures et le matériel sans prix, et la liste Chiffre d'affaires et marge par vendeur avec par vendeur les devis, acceptés, montant accepté, marge estimée, CA hors TVA, marge brute et marge réelle, et une ligne sans vendeur.](../images/statistieken-verkopers-fr.png)
+
+Un devis ou un projet sans vendeur figure sur la ligne **sans vendeur** : le responsable n'est jamais compté ici comme vendeur. S'il
+manque un prix de revient, un message apparaît au-dessus de la liste. Une ligne de devis acceptée sans prix de revient ne compte pas
+dans la marge estimée, et pour les heures et le matériel sans prix, les mêmes messages que dans l'onglet **Bénéfice** s'appliquent.
+
+## Conversion
+
+L'onglet **Conversion** montre ce que rapportent vos sources de leads, et pourquoi vous perdez.
+
+- **Par source de lead** : les leads arrivés pendant la période, par source. Par source, le nombre de **leads**, combien ont reçu un
+  devis (**Avec devis**), combien ont un devis accepté (**Accepté**), la **Conversion** (les acceptés par rapport au nombre de leads)
+  et le **Montant accepté** HTVA.
+- **Motifs de perte** : par motif, le nombre de leads perdus et de devis refusés. Les motifs proviennent de la liste
+  [Motifs de perte](../administration/loss-reasons.md).
+
+![L'onglet Conversion avec à gauche Par source de lead (source, leads, avec devis, accepté, conversion et montant accepté) et à droite Motifs de perte (motif, leads perdus, devis refusés).](../images/statistieken-conversie-fr.png)
+
+La période se base sur le jour d'arrivée d'un lead : un devis accepté un mois plus tard compte dans le mois du lead. Un lead compte
+une fois, même avec plusieurs devis. Seul un devis créé à partir du lead (le bouton **Créer un devis** sur le lead) compte comme devis
+de ce lead. Un devis refusé compte à sa date de devis.
+
 ## Exporter
 
 Chaque liste a **Exporter**, vers Excel ou CSV.
@@ -65,4 +98,5 @@ Chaque liste a **Exporter**, vers Excel ou CSV.
 - [Factures](invoices.md)
 - [Factures d'achat](../purchasing/purchase-invoices.md)
 - [Carnet de commandes](order-book.md)
+- [Leads](../crm/leads.md) : la source du lead et le motif de perte
 - [Projets](../work/projects.md) : le post-calcul par projet

@@ -23,7 +23,9 @@ pas ici comme colonne — sauf s'il contient encore un lead.
 ![Le tableau des leads avec les colonnes du pipeline ; les cartes dont la prochaine action est échue sont marquées.](../images/leads-bord-fr.png)
 
 - Chaque carte affiche : le nom, la commune, le responsable et le budget. En l'absence de commune,
-  cette ligne reste vide.
+  cette ligne reste vide. Si un **vendeur** est renseigné sur le lead, **Vendeur :** suivi de son nom figure sur une ligne à part.
+- Si le lead a été appelé, **Dernier contact** figure en bas avec la date, et le nombre de tentatives sans conversation depuis
+  (par exemple **Dernier contact 03/12 · 1× sans conversation**). Voir [Noter les tentatives d'appel](#noter-les-tentatives-dappel).
 - **Glissez** une carte vers une autre colonne pour changer le statut. Cliquez une carte pour ouvrir la
   fiche complète.
 - Avec la double flèche à droite de l'en-tête, vous **repliez** une colonne : elle devient une bande étroite avec son nom
@@ -108,12 +110,29 @@ automatiquement.
 |---|---|
 | **Statut** | Le statut du pipeline ; les statuts masqués sans lead n'apparaissent pas dans la liste |
 | **Responsable** | L'utilisateur qui suit le lead |
+| **Vendeur** | Qui vend le lead, si c'est quelqu'un d'autre que le responsable. Vide signifie : le responsable. Un devis issu de ce lead reçoit ce vendeur comme proposition |
 | **Numéro de lead** | Si vous le laissez vide, le lead reçoit le numéro suivant de la série à l'enregistrement. Si vous saisissez vous-même un numéro, il est conservé |
 | **Prochaine action** / **Prochaine action pour le** | Quelle est la prochaine étape et pour quand |
-| **Motif de perte** | Apparaît et devient **obligatoire** dès que le statut est **Perdu** |
+| **Noter un appel** | Trois boutons : **Conversation**, **Messagerie vocale** et **Injoignable**, avec à côté le dernier contact. Voir [Noter les tentatives d'appel](#noter-les-tentatives-dappel) |
+| **Motif de perte** | Apparaît dès que le statut est **Perdu** : un motif de la liste de choix [Motifs de perte](../administration/loss-reasons.md), **obligatoire**. Si votre entreprise n'a pas de motifs de perte, c'est la **Précision sur la perte** qui est obligatoire |
+| **Précision sur la perte** | Une explication libre du motif de perte |
 | **Date de réactivation** | Apparaît et devient **obligatoire** dès que le statut est **En attente** |
 
 ![Le bloc Suivi d'un lead perdu : le statut est Perdu et le Motif de perte est visible.](../images/lead-blok-opvolging-fr.png)
+
+### Noter les tentatives d'appel
+
+Si vous appelez un lead, vous notez le résultat d'un seul clic sous **Noter un appel** :
+
+- **Conversation** : vous avez eu le lead au bout du fil.
+- **Messagerie vocale** : vous avez laissé un message.
+- **Injoignable** : personne n'a décroché.
+
+Nimble enregistre la tentative comme appel dans les **Notes** du lead, avec qui a appelé et quand. À côté des boutons figurent
+ensuite le **Dernier contact** et le nombre de tentatives sans conversation depuis. La carte du tableau affiche elle aussi le dernier contact.
+Une **Conversation** remet le compteur à zéro. La phase du lead ne change pas.
+
+Vous voyez les boutons sur un lead enregistré, si vous pouvez modifier le lead. Tout le monde voit la ligne du dernier contact.
 
 ### Les onglets du journal
 
@@ -131,6 +150,13 @@ En haut à droite de la fiche, quatre onglets rassemblent tout ce qui se passe a
 
 Ces onglets n'apparaissent que pour un lead **existant** — un nouveau lead n'a pas encore de numéro auquel
 rattacher des tâches ou des notes. Enregistrez-le d'abord.
+
+## La phase suit le rendez-vous et le devis
+
+Sur **Administration → Suivi**, votre entreprise peut régler qu'un lead passe automatiquement à une phase suivante après un
+rendez-vous ou un devis envoyé (voir [Suivi](../administration/lead-follow-up.md)). Un lead ne fait qu'avancer : s'il est déjà plus
+loin, ou s'il est gagné, perdu ou en pause, il ne bouge pas. Si le changement échoue parce que la nouvelle phase demande un champ
+encore vide, une note avec la raison figure sur le lead.
 
 ## Suivi automatique
 

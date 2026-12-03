@@ -41,6 +41,12 @@ jours suivants indiquent *suite de* avec le jour de début. La petite barre en b
 remplissage** de ce jour ; si elle devient rouge, il y a plus de travail que le jour n'en compte. Un jour ouvrable où une équipe n'a encore rien est **hachuré
 en gris** : vous voyez ainsi d'un coup d'œil où il reste de la place.
 
+Si un chantier commence bientôt et qu'il manque encore du matériel, la carte affiche **Matériel : pas tout commandé** (rouge)
+ou **Matériel : pas tout reçu** (orange). Le premier indique qu'il reste quelque chose à commander, le second que tout est
+commandé mais pas encore livré. Vous réglez dans [Suivi](../administration/lead-follow-up.md) combien de semaines à
+l'avance le signal apparaît (2 par défaut). Ce qui manque figure dans l'onglet [Matériel](projects.md#onglet-materiel) du
+projet.
+
 Si un collaborateur fait partie de deux équipes et qu'il est planifié un jour pour plus d'une journée complète
 au total, une marque orange figure sous la date de ce jour, par exemple *Jan Piret est planifié 2×*. Survolez-la
 pour lire l'explication. C'est un avertissement : la planification reste possible. Deux demi-journées dans deux
@@ -62,6 +68,14 @@ momentanément pas récupérer les jours fériés, un message s'affiche au-dessu
 un jour ouvrable.
 
 ![Le tableau de planning d'une semaine avec un jour férié : ce jour est grisé, avec le nom du jour férié sous la date.](../images/planbord-feestdag-fr.png)
+
+## Sur un grand écran
+
+Avec **Grand écran** en haut à droite du tableau, vous affichez le tableau pour une télévision, par exemple dans l'atelier :
+sans menu, sans compteurs et sans la liste de ce qui reste à planifier, avec de plus grandes lettres. Sur le grand écran,
+vous ne déplacez rien, même si vous pouvez modifier le planning. Le tableau se met à jour tout seul toutes les 5 minutes.
+Enregistrez l'adresse en favori sur la télévision ; elle s'ouvre ainsi directement sur le grand écran. Avec
+**Quitter le grand écran**, vous revenez au tableau habituel.
 
 ## Planifier un chantier
 

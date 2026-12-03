@@ -30,7 +30,7 @@ attest of een contract bij de juiste persoon te bewaren zonder de fiche te opene
 
 U opent een fiche door te dubbelklikken op een rij.
 
-![De fiche van Yves Maertens: links naam, code, type en functie, rechts telefoon, e-mail, uurkost met de uitleg eronder, en Actief; daaronder het blok App-toegang.](../images/medewerker-fiche.png)
+![De fiche van Yves Maertens: links naam, code, type en functie, rechts telefoon, e-mail, uurkost met de uitleg eronder, en Actief; daaronder de kaarten Personeelsgegevens en App-toegang.](../images/medewerker-fiche.png)
 
 Links staat het tabblad **Algemeen**, rechts **Taken**, **Notities**, **Bijlagen** en **Logboek**.
 
@@ -45,6 +45,17 @@ Links staat het tabblad **Algemeen**, rechts **Taken**, **Notities**, **Bijlagen
 | **Uurkost** | Zie hieronder — dit veld verdient aandacht |
 | **Uurartikel (regie)** | Het artikel met de verkoopprijs per uur waarmee zijn uren in regie gefactureerd worden, bijvoorbeeld *Werkuur installateur*. Leeg = het standaard-uurartikel uit de [bedrijfsgegevens](../settings/company-profile.md). Niet te verwarren met de uurkost: dat is wat een uur kost, dit is wat een uur de klant kost |
 | **Actief** | Zie hieronder |
+
+Onder de algemene gegevens staat de kaart **Personeelsgegevens**. Alle velden zijn vrij te laten:
+
+| Veld | Opmerking |
+|---|---|
+| **In dienst van** | De eerste werkdag |
+| **In dienst tot** | De laatste werkdag. Dezelfde dag als **In dienst van** mag, eerder niet. Dit zet de medewerker niet vanzelf op inactief: dat doet u met **Actief** |
+| **Uren per week** | De werkweek in uren: meer dan 0 en hoogstens 80 |
+| **Statuut** | **Arbeider** of **Bediende** |
+| **Noodcontact** | Wie u verwittigt als er iets gebeurt |
+| **Telefoon noodcontact** | Het nummer van die persoon |
 
 Is het telefoonnummer of het e-mailadres ongeldig, dan staat dat bovenaan naast de naam. Klikt u dan op
 **Bewaren**, of is de naam leeg, dan zegt de fiche bovenaan wat er ontbreekt.

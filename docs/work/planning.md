@@ -40,6 +40,12 @@ wanneer u met de muis over de kaart gaat. Loopt een werf over meer dagen, dan st
 staat er meer werk op dan de dag telt. Een werkdag waarop een ploeg nog niets heeft, is **grijs gearceerd**: zo
 ziet u in één oogopslag waar er nog plaats is.
 
+Start een werf binnenkort en ontbreekt er nog materiaal, dan staat op de kaart **Materiaal: niet alles besteld** (rood) of
+**Materiaal: niet alles binnen** (oranje). Het eerste zegt dat er nog iets besteld moet worden, het tweede dat alles besteld
+is maar nog niet geleverd. Hoeveel weken vooraf het signaal verschijnt, stelt u in op
+[Opvolging](../administration/lead-follow-up.md) (standaard 2). Wat er ontbreekt, ziet u op het tabblad
+[Materiaal](projects.md#tabblad-materiaal) van het project.
+
 Zit een medewerker in twee ploegen en staat hij op een dag samen meer dan een volle dag gepland, dan staat onder de
 datum van die dag een oranje markering, bijvoorbeeld *Jan Peeters staat 2× gepland*. Beweeg de muis erover voor de
 uitleg. Het is een waarschuwing: plannen blijft mogelijk. Twee halve dagen in twee ploegen zijn samen één dag en
@@ -61,6 +67,13 @@ staat getint op het bord, met haar naam onder de datum. Kan Nimble de feestdagen
 er een melding boven het bord en telt die dag als gewone werkdag.
 
 ![Het planbord in een week met een feestdag: die dag is getint, met de naam van de feestdag onder de datum.](../images/planbord-feestdag.png)
+
+## Op een groot scherm
+
+Met **Groot scherm** rechts boven het bord toont u het bord voor een tv, bijvoorbeeld in het atelier: zonder menu, zonder
+tellers en zonder de lijst met wat nog in te plannen is, met grotere letters. Op het groot scherm verschuift u niets, ook
+niet wanneer u de planning mag bewerken. Het bord ververst zichzelf elke 5 minuten. Bewaar het adres als bladwijzer op de
+tv; zo opent het meteen op het groot scherm. Met **Groot scherm verlaten** gaat u terug naar het gewone bord.
 
 ## Een werf inplannen
 

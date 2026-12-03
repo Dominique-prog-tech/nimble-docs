@@ -32,7 +32,7 @@ ouvrir la fiche.
 
 Vous ouvrez une fiche en double-cliquant sur une ligne.
 
-![La fiche d'Yves Martin : à gauche le nom, le code, le type et la fonction, à droite le téléphone, l'e-mail, le coût horaire avec son explication, et Actif ; en dessous, le bloc Accès à l'app.](../images/medewerker-fiche-fr.png)
+![La fiche d'Yves Martin : à gauche le nom, le code, le type et la fonction, à droite le téléphone, l'e-mail, le coût horaire avec son explication, et Actif ; en dessous, les cartes Données du personnel et Accès à l'app.](../images/medewerker-fiche-fr.png)
 
 À gauche se trouve l'onglet **Général**, à droite **Tâches**, **Notes**, **Pièces jointes** et
 **Historique**.
@@ -48,6 +48,17 @@ Vous ouvrez une fiche en double-cliquant sur une ligne.
 | **Coût horaire** | Voir ci-dessous — ce champ mérite votre attention |
 | **Article horaire (régie)** | L'article avec le prix de vente horaire utilisé pour facturer ses heures en régie, par exemple *Heure de travail installateur*. Vide = l'article horaire standard des [données de l'entreprise](../settings/company-profile.md). À ne pas confondre avec le coût horaire : celui-ci est ce qu'une heure coûte, l'article est ce qu'une heure coûte au client |
 | **Actif** | Voir ci-dessous |
+
+Sous les données générales figure la carte **Données du personnel**. Tous les champs peuvent rester vides :
+
+| Champ | Remarque |
+|---|---|
+| **En service depuis** | Le premier jour de travail |
+| **En service jusqu'au** | Le dernier jour de travail. Le même jour que **En service depuis** est permis, un jour antérieur non. Cela ne rend pas le collaborateur inactif automatiquement : vous le faites avec **Actif** |
+| **Heures par semaine** | La semaine de travail en heures : plus de 0 et au maximum 80 |
+| **Statut** | **Ouvrier** ou **Employé** |
+| **Contact d'urgence** | Qui vous prévenez s'il se passe quelque chose |
+| **Téléphone du contact d'urgence** | Le numéro de cette personne |
 
 Si le téléphone ou l'e-mail n'est pas valide, cela s'affiche en haut à côté du nom. Si vous cliquez alors
 sur **Enregistrer**, ou si le nom est vide, la fiche indique en haut ce qui manque.

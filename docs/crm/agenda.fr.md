@@ -21,12 +21,28 @@ Dans la barre latérale, cliquez sur **CRM → Agenda**.
 - **Aujourd'hui** et les flèches à côté vous ramènent à aujourd'hui, ou font un pas en arrière ou en avant.
 - **Agenda de** : les rendez-vous de qui vous voyez. Par défaut, c'est votre propre agenda. Cochez des collègues pour voir
   aussi leurs rendez-vous. Si vous ne cochez personne, vous voyez les rendez-vous de tout le monde.
+- **Groupe** : si vous choisissez un groupe enregistré, par exemple *Showroom* ou *Chefs de chantier*, ses membres sont aussitôt
+  cochés dans **Agenda de**. Les groupes sont les mêmes pour tout le monde dans votre entreprise. Voir [Enregistrer un groupe](#enregistrer-un-groupe).
 - **Ensemble** ou **Par personne** : ensemble, tous les rendez-vous figurent dans une seule grille, à la couleur du
   responsable. Par personne, chaque collègue a sa propre colonne. Un rendez-vous avec deux collègues figure alors dans les deux
   colonnes.
-- À côté des boutons figure chaque collègue affiché, avec sa couleur.
+- À côté des boutons figure chaque collègue affiché, avec sa couleur. Si vous pouvez modifier les rendez-vous, vous cliquez sur un
+  nom pour choisir cette couleur. Tout le monde voit alors ce collègue dans la même couleur. Avec **Couleur de la palette**, vous la
+  rétablissez.
 
 Un rendez-vous **annulé** reste visible, mais grisé et barré. Ainsi, personne ne se demande où il est passé.
+
+### Enregistrer un groupe
+
+1. Dans **Agenda de**, cochez les personnes qui font partie du groupe.
+2. Cliquez sur **Enregistrer le groupe**, donnez au groupe un **Nom** et cliquez sur **Enregistrer**.
+
+Si vous aviez choisi un groupe, **Enregistrer le groupe** enregistre dans ce groupe les personnes cochées à ce moment. Cochez
+**Enregistrer comme nouveau groupe** pour en faire un deuxième groupe. Avec **Supprimer** dans la même fenêtre, seul le groupe
+disparaît ; les personnes et leurs rendez-vous restent.
+
+Vous voyez **Enregistrer le groupe** si vous pouvez modifier les rendez-vous. Un collègue qui quitte l'entreprise disparaît de la
+sélection, mais reste dans le groupe.
 
 ## Planifier un rendez-vous
 
@@ -44,12 +60,30 @@ vous avez cliqué.
 | **À propos de** | La relation, le lead ou le projet concerné. Tapez pour chercher |
 | **Lieu** | Où le rendez-vous a lieu |
 | **Description** | Les détails |
+| **Prévenir le client par e-mail** | Le client reçoit une confirmation, et un e-mail lorsque le rendez-vous change ou est annulé. Voir [Prévenir le client](#prevenir-le-client) |
 
 Cliquez sur **Enregistrer**. Avec **Fermer**, la fenêtre se ferme sans enregistrer.
 
 !!! tip "Planifiez depuis la fiche"
     Sur la fiche d'un lead, d'une relation ou d'un projet figure sous **Journal** l'onglet **Rendez-vous**. Un rendez-vous planifié à partir de
     là a déjà **À propos de** rempli. Voir [Les rendez-vous sur une fiche](#les-rendez-vous-sur-une-fiche).
+
+### Prévenir le client
+
+Si vous cochez **Prévenir le client par e-mail**, Nimble envoie au client dans le quart d'heure :
+
+- une **confirmation** du rendez-vous ;
+- un e-mail lorsque le **jour, l'heure ou le lieu** change. Un autre titre ou une autre description n'envoie rien ;
+- un e-mail lorsque vous **annulez** ou **supprimez** le rendez-vous, si le client en avait reçu la confirmation ;
+- la veille, un **rappel**, à l'heure indiquée dans [Suivi](../administration/lead-follow-up.fr.md) (par défaut
+  17 heures). Si le client n'a reçu sa confirmation ou une modification qu'après cette heure, aucun rappel ne suit plus.
+
+Pour un rendez-vous déjà commencé ou passé, plus rien ne part.
+
+L'e-mail part vers la personne de contact du rendez-vous, sinon vers la relation ou le client du projet, sinon vers le
+lead sous **À propos de**. Il est rédigé dans la langue de cette relation. Sous la case, vous lisez ce qui est déjà parti, par exemple
+*Confirmation envoyée le …*. La case est décochée par défaut. Vous adaptez le texte des e-mails dans
+[Modèles de mail](../settings/mail-templates.fr.md).
 
 ## Ouvrir ou déplacer un rendez-vous
 

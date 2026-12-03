@@ -14,6 +14,7 @@ bezig, opgeleverd … U bepaalt zelf welke stappen uw bedrijf hanteert en hoe ze
 
 - Op de **projectfiche**, in de rechterkolom onder Status.
 - Als **kolom in de projectenlijst**, waar u erop kunt sorteren en filteren.
+- Als **kolom op het projectbord**, met de termijn op de kaart als de stap er een heeft.
 
 ## Een stap toevoegen of wijzigen
 
@@ -25,6 +26,24 @@ Klik op **Nieuwe waarde**, of dubbelklik op een bestaande rij. Er opent een vens
 | **Code** | Uw eigen korte sleutel — verplicht en uniek |
 | **Naam (NL)** en **Naam (FR)** | De naam in de basistaal van uw bedrijf is verplicht; de andere taal draagt het label *optioneel*. Blijft die leeg, dan verschijnt de naam in de basistaal |
 | **Kleur** | Optioneel; kies een tegel uit het palet of klik onderaan het palet op **Geen kleur** |
+| **Termijn (dagen)** | Hoeveel dagen een project in deze stap mag staan. Leeg = geen termijn. Zie hieronder |
+
+## De termijn van een stap
+
+Geeft u een stap een **Termijn (dagen)**, dan toont het [projectbord](../work/projects.md#het-bord) op de kaart hoe lang het
+project al in die stap staat, bijvoorbeeld *6 d van 10*, en de projectfiche onder de productiestatus ook:
+
+- **groen** zolang minder dan de helft van de termijn voorbij is;
+- **oranje** vanaf de helft;
+- **rood** wanneer de termijn voorbij is. De volgende ochtend krijgt de verantwoordelijke van het project een taak *Fase over
+  tijd*, met prioriteit Hoog. Eén keer per keer dat het project in die stap komt: vinkt u de taak af en blijft het project
+  staan, dan volgt er geen nieuwe.
+
+De termijn telt in kalenderdagen vanaf de dag dat het project in de stap kwam: bij het aanmaken, bij het bewaren met een
+andere productiestatus of door te slepen op het bord. Bewaart u het project met dezelfde stap, dan loopt de klok door.
+Weet Nimble niet sinds wanneer een project in zijn stap staat, dan toont het geen kleur en maakt het geen taak.
+
+De termijn staat ook als kolom **Termijn (dagen)** in de lijst.
 
 !!! tip "Zet de stappen in de volgorde van het werk"
     Gebruik de volgorde zoals het werk verloopt — voorbereiding, uitvoering, oplevering. Dan leest de

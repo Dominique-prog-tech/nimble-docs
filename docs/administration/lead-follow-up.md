@@ -46,12 +46,13 @@ gewoon staan — uitzetten mag geen werk laten verdwijnen dat al aan iemand toeg
 
 ## Opvolging nu draaien
 
-De knop **Opvolging nu draaien** staat naast **Bewaren**. Hiermee draait u meteen een ronde in plaats van tot morgenochtend te wachten. Handig net nadat u de termijn
-gewijzigd hebt: u ziet direct hoeveel taken dat oplevert.
+De knop **Opvolging nu draaien** staat naast **Bewaren**. Hiermee draait u meteen alle rondes van de ochtend in plaats van tot
+morgenochtend te wachten. Handig net nadat u de termijn gewijzigd hebt: u ziet direct wat dat oplevert.
 
-De melding toont wat de ronde deed, bijvoorbeeld *Leads bekeken: 12. Nieuwe taken: 2. Al aanwezig: 3. Offertes, nieuwe taken: 1.*
-Zette de ronde een onderhoudsbezoek klaar, dan staat dat er ook bij, bijvoorbeeld *Onderhoud: 1 klaargezet, 0 afgewerkt.* Vertrok er een
-bevestiging van de dag voor een serviceverzoek, dan ziet u bijvoorbeeld *Serviceverzoeken bevestigd: 1. Zonder e-mailadres: 0. Niet verstuurd: 0.*
+De melding telt wat de rondes samen deden, bijvoorbeeld *De rondes zijn gedraaid: 3 taken, bezoeken, mails of facturen.* Wat
+elke ronde deed, staat in [het logboek](#het-logboek-van-de-rondes) onderaan. Vertrok er een bevestiging van de dag voor een
+serviceverzoek, dan ziet u ook bijvoorbeeld *Serviceverzoeken bevestigd: 1. Zonder e-mailadres: 0. Niet verstuurd: 0.* Liep een
+ronde mis, dan noemt de melding welke.
 
 !!! info "Bewaar eerst"
     De knop draait met wat er in de databank staat, niet met wat er op het scherm staat. Wijzigt u de
@@ -61,6 +62,27 @@ bevestiging van de dag voor een serviceverzoek, dan ziet u bijvoorbeeld *Service
 !!! info "U krijgt nooit twee keer dezelfde herinnering"
     Staat een taak al open voor een lead, dan komt er geen tweede bij — ook niet als u de ronde tien keer
     draait. Werkt u de taak af en blijft de lead daarna opnieuw liggen, dan volgt er wél een nieuwe.
+
+## Het logboek van de rondes
+
+Onderaan het scherm staat **Wat de automatische rondes deden**. Per ronde ziet u de **Laatste keer** dat ze draaide en de
+**Uitkomst**, bijvoorbeeld hoeveel taken ze maakte. Liep ze mis, dan staat er **Mislukt** met de reden in het rood.
+
+| Ronde | Wat ze doet |
+|---|---|
+| **Geplande artikelprijzen** | Zet een [geplande prijs](../inventory/articles.md#prijzen-plannen) op zijn dag op het artikel |
+| **Opvolging van leads** | Een taak voor een lead die stil ligt |
+| **Werfopvolging** | Taken voor de voorbereiding van een werkorder, en voor de nacalculatie van een opgeleverd project |
+| **Opvolging van offertes** | Een taak voor een verstuurde offerte zonder antwoord |
+| **Termijn per projectfase** | Een taak voor een project dat over de [termijn van zijn productiestatus](production-statuses.md) gaat |
+| **Facturatieschema van offertes** | De facturen van het [facturatieschema](../sales/quotes.md#een-facturatieschema) |
+| **Onderhoud klaarzetten** | De onderhoudsbezoeken van de contracten |
+| **Klanten verwittigen over hun onderhoud** | De mails over een onderhoudsbezoek |
+| **Klanten verwittigen over hun afspraak** | De mails van [Klant verwittigen](../crm/agenda.md#de-klant-verwittigen) |
+| **Facturen van onderhoudscontracten** | De facturen van de onderhoudscontracten |
+
+Met **Nu draaien** naast een ronde draait u enkel die ronde. Onder **Geschiedenis** staan de vorige keren, met erbij of het
+de **ochtend** was of **met de hand**.
 
 ## Verstuurde offertes
 
@@ -113,6 +135,29 @@ De bevestiging van de dag vertrekt niet enkel 's ochtends: Nimble kijkt elk kwar
 kreeg.
 
 Klik op **Bewaren** na een wijziging.
+
+## De leadfase volgt
+
+Een lead kan vanzelf naar een volgende fase gaan:
+
+- **Na een afspraak naar**: de fase voor een lead met een afspraak in de agenda.
+- **Na een verstuurde offerte naar**: de fase voor een lead waarvan een offerte verstuurd is.
+
+Kies **niet automatisch** om de fase met de hand te laten. Een lead gaat enkel vooruit: staat hij al verder, of is hij
+gewonnen, verloren of gepauzeerd, dan blijft hij staan. De wijziging staat in het logboek van de lead. Zie ook
+[De fase volgt de afspraak en de offerte](../crm/leads.md#de-fase-volgt-de-afspraak-en-de-offerte).
+
+## Afspraken met klanten
+
+**Herinnering de dag vooraf (uur)** is het uur waarop een klant de dag vóór zijn afspraak een herinnering per mail krijgt,
+bij een afspraak met [Klant verwittigen per mail](../crm/agenda.md#de-klant-verwittigen). Standaard is dat 17 uur. Leeg =
+geen herinnering; de bevestiging en de mails bij een wijziging of annulering blijven.
+
+## Materiaal
+
+**Signaal (weken vóór de start)**: zoveel weken vóór de eerste geplande dag toont Nimble op het
+[project](../work/projects.md#de-projectfiche) en het [planbord](../work/planning.md#het-bord) *Materiaal: niet alles
+besteld* of *Materiaal: niet alles binnen* als er nog materiaal ontbreekt. Standaard is dat 2. Met 0 staat het signaal uit.
 
 ## Waar de taken terechtkomen
 
