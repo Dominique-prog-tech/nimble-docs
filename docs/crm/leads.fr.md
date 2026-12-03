@@ -118,7 +118,7 @@ automatiquement.
 | **Précision sur la perte** | Une explication libre du motif de perte |
 | **Date de réactivation** | Apparaît et devient **obligatoire** dès que le statut est **En attente** |
 
-![Le bloc Suivi d'un lead perdu : le statut est Perdu, avec le Responsable et un Vendeur vide (c'est alors le responsable) ; à droite le champ obligatoire Motif de perte, encore vide ici, et la Précision sur la perte ; en bas Noter un appel avec Conversation, Messagerie vocale et Injoignable.](../images/lead-blok-opvolging-fr.png)
+![Le bloc Suivi d'un lead perdu : le statut est Perdu, avec le Responsable et un Vendeur vide (c'est alors le responsable) ; à droite le champ obligatoire Motif de perte sur Autre fournisseur choisi, et la Précision sur la perte ; en bas Noter un appel avec Conversation, Messagerie vocale et Injoignable.](../images/lead-blok-opvolging-fr.png)
 
 ### Noter les tentatives d'appel
 

@@ -109,7 +109,7 @@ compte sur une date qu'il voit : activez-le seulement si votre planning le perme
 
 Cette carte contient les seuils que vous choisissez vous-même pour la facturation et pour la marge des projets.
 
-![La carte Paramètres financiers avec Délai de paiement par défaut (jours) à 30, Escompte pour paiement comptant (%) à 2, Premier rappel après et Ensuite tous les vides avec l'indication 14 (par défaut), Marge verte à partir de 25, Marge orange à partir de 15, Prix sur un nouveau devis sur Par ligne, Échéancier de facturation avec À l'acceptation et Au début vides et Solde à la réception non coché, Article horaire standard (régie) sur Heure de travail installateur, Enregistrer le temps de déplacement non coché et Heures sur le bon de travail sur Les deux.](../images/bedrijfsfiche-blok-financieel-fr.png)
+![La carte Paramètres financiers avec Délai de paiement par défaut (jours) à 30, Escompte pour paiement comptant (%) à 2, Premier rappel après et Ensuite tous les vides avec l'indication 14 (par défaut), Marge verte à partir de 25, Marge orange à partir de 15, Prix sur un nouveau devis sur Par ligne, Échéancier de facturation avec À l'acceptation et Au début vides et Solde à la réception non coché, Article horaire standard (régie) sur Heure de travail installateur, Enregistrer le temps de déplacement non coché, Heures sur le bon de travail sur Les deux et Article pour le déplacement (régie) vide.](../images/bedrijfsfiche-blok-financieel-fr.png)
 
 | Champ | Ce qu'il fait |
 |---|---|

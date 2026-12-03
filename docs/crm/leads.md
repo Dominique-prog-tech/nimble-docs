@@ -114,7 +114,7 @@ Het adres van de lead staat in een eigen kaart: **Straat** en **Nr** links, **Po
 | **Toelichting bij het verlies** | Een vrije uitleg bij de verliesreden |
 | **Heractivatiedatum** | Verschijnt en is **verplicht** zodra de fase *gepauzeerd* betekent (standaard: **In de wacht**) |
 
-![Het blok Opvolging van een verloren lead: de status staat op Verloren, met de Verantwoordelijke en een lege Verkoper (dan geldt de verantwoordelijke); rechts het verplichte veld Verliesreden, hier nog leeg, en de Toelichting bij het verlies; onderaan Belpoging noteren met Gesprek, Voicemail en Niet bereikbaar.](../images/lead-blok-opvolging.png)
+![Het blok Opvolging van een verloren lead: de status staat op Verloren, met de Verantwoordelijke en een lege Verkoper (dan geldt de verantwoordelijke); rechts het verplichte veld Verliesreden op Andere leverancier gekozen, en de Toelichting bij het verlies; onderaan Belpoging noteren met Gesprek, Voicemail en Niet bereikbaar.](../images/lead-blok-opvolging.png)
 
 ### Belpogingen noteren
 
