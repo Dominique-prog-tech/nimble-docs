@@ -9,7 +9,7 @@ Klik in de zijbalk op **Werk → Medewerkers**.
 
 ## De lijst
 
-![De lijst Medewerkers met de kolommen Naam, Type, Functie, Telefoon, E-mail en Actief; interne medewerkers en onderaannemers staan door elkaar, en rechts staat de dichtgeklapte lade Journaal.](../images/medewerkers-lijst.png)
+![De lijst Medewerkers met de kolommen Naam, Type, Functie, Telefoon, E-mail, Actief en Werksoorten; interne medewerkers en onderaannemers staan door elkaar, en rechts staat de dichtgeklapte lade Journaal.](../images/medewerkers-lijst.png)
 
 De lijst toont zes kolommen: **Naam**, **Type**, **Functie**, **Telefoon**, **E-mail** en **Actief**. In
 **Type** ziet u het onderscheid dat overal doorwerkt:

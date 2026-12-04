@@ -10,7 +10,7 @@ Dans la barre latérale, cliquez sur **Travail → Collaborateurs**.
 
 ## La liste
 
-![La liste Collaborateurs avec les colonnes Nom, Type, Fonction, Téléphone, E-mail et Actif ; collaborateurs internes et sous-traitants s'y côtoient, et à droite figure le tiroir Journal replié.](../images/medewerkers-lijst-fr.png)
+![La liste Collaborateurs avec les colonnes Nom, Type, Fonction, Téléphone, E-mail, Actif et Types de travail ; collaborateurs internes et sous-traitants s'y côtoient, et à droite figure le tiroir Journal replié.](../images/medewerkers-lijst-fr.png)
 
 La liste affiche six colonnes : **Nom**, **Type**, **Fonction**, **Téléphone**, **E-mail** et **Actif**.
 Sous **Type** figure la distinction qui se répercute partout :

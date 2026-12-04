@@ -347,7 +347,7 @@ tot wanneer het blok loopt (**Tot**, in werkdagen: weekend en feestdagen tellen 
 **Ploeg**, de **Omschrijving** en de **Werkorder**. Klik op een datum om die week op het planbord te openen.
 Helemaal bovenaan staat het blok [Mijlpalen](#mijlpalen).
 
-![Het tabblad Planning van een project: bovenaan de geplande periode en het aantal ploegdagen, daaronder een blok met dag, ploeg en werkorder, en een klaargezet blok zonder dag.](../images/project-planning.png)
+![Het tabblad Planning van een project: bovenaan Uren per werksoort, met per werksoort de uren uit de offertes, de correcties, begroot, gepland, open en gepresteerd; daaronder de mijlpalen, de geplande periode en het aantal ploegdagen, en de lijst met een blok met dag, ploeg en werkorder, en een klaargezet blok zonder dag.](../images/project-planning.png)
 
 - Met **Blok toevoegen** zet u een blok voor dit project klaar. Laat de **Dag** leeg als u nog niet weet
   wanneer: het blok staat dan op het planbord bij **Nog in te plannen**, met zijn duur, tot u het op een dag zet.

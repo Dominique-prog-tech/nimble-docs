@@ -23,7 +23,7 @@ Dans la barre latérale, cliquez sur **Stock → Articles**.
 | **Actif** | Une coche pour les articles que vous utilisez encore |
 | **Créé le** | Le jour où l'article a été créé |
 
-![La liste des articles avec les colonnes Numéro, Nom, Famille, Type, Fournisseur préféré, Unité, Stock, Prix d'achat, Prix de vente, Actif et Créé le, et en haut les listes de choix Toutes les familles, Tous les types et Tous les fournisseurs et le bouton Importer. En haut figurent les services : leur colonne Stock est vide.](../images/artikelen-lijst-fr.png)
+![La liste des articles avec les colonnes Numéro, Nom, Famille, Type, Fournisseur préféré, Unité, Stock, Prix d'achat, Prix de vente, Actif, Créé le, Type de travail et Libre, et en haut les listes de choix Toutes les familles, Tous les types, Tous les types de travail et Tous les fournisseurs et le bouton Importer. En haut figurent les services : leur colonne Stock est vide.](../images/artikelen-lijst-fr.png)
 
 Les listes de choix **Toutes les familles** et **Tous les types** en haut limitent la liste aux articles
 d'une seule famille ou d'un seul type. **Tous les fournisseurs** affiche chaque article qu'un fournisseur livre,

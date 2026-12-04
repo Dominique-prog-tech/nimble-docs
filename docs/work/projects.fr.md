@@ -360,7 +360,7 @@ le **Jour**, jusqu'à quand le bloc dure (**Jusqu'au**, en jours ouvrables : le 
 comptent pas), la **Durée**, l'**Équipe**, la **Description** et l'**Ordre de travail**. Cliquez sur une date pour
 ouvrir cette semaine dans le planning. Tout en haut figure le bloc [Jalons](#jalons).
 
-![L'onglet Planning d'un projet : en haut la période planifiée et le nombre de jours d'équipe, en dessous un bloc avec jour, équipe et ordre de travail, et un bloc préparé sans jour.](../images/project-planning-fr.png)
+![L'onglet Planning d'un projet : en haut Heures par type de travail, avec par type de travail les heures des devis, les corrections, le prévu, le planifié, le reste et le presté ; en dessous les jalons, la période planifiée et le nombre de jours d'équipe, et la liste avec un bloc avec jour, équipe et ordre de travail, et un bloc préparé sans jour.](../images/project-planning-fr.png)
 
 - Avec **Ajouter un bloc**, vous préparez un bloc pour ce projet. Laissez le **Jour** vide si vous ne savez pas
   encore quand : le bloc figure alors dans **À planifier** sur le tableau de planning, avec sa durée, jusqu'à ce

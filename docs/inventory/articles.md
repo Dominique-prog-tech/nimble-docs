@@ -23,7 +23,7 @@ Klik in de zijbalk op **Voorraad → Artikelen**.
 | **Actief** | Een vinkje bij artikelen die u nog gebruikt |
 | **Aangemaakt** | De dag waarop het artikel is aangemaakt |
 
-![De artikellijst met de kolommen Nummer, Naam, Familie, Soort, Voorkeursleverancier, Eenheid, Voorraad, Aankoopprijs, Verkoopprijs, Actief en Aangemaakt, en bovenaan de keuzelijsten Alle families, Alle soorten en Alle leveranciers en de knop Inlezen. Bovenaan staan de diensten: hun kolom Voorraad is leeg.](../images/artikelen-lijst.png)
+![De artikellijst met de kolommen Nummer, Naam, Familie, Soort, Voorkeursleverancier, Eenheid, Voorraad, Aankoopprijs, Verkoopprijs, Actief, Aangemaakt, Werksoort en Vrij, en bovenaan de keuzelijsten Alle families, Alle soorten, Alle werksoorten en Alle leveranciers en de knop Inlezen. Bovenaan staan de diensten: hun kolom Voorraad is leeg.](../images/artikelen-lijst.png)
 
 Met de keuzelijsten **Alle families** en **Alle soorten** bovenaan toont u enkel de artikelen van één familie
 of van één soort. Met **Alle leveranciers** toont u elk artikel dat één leverancier levert, ook als een andere

@@ -8,7 +8,7 @@ défini, avec en tête ceux qu'il faut encore commander.
 
 Cliquez dans la barre latérale sur **Stock** puis sur **État du stock**.
 
-![L'état du stock avec en haut quatre tuiles, et en dessous un article sous son minimum.](../images/voorraadstand-fr.png)
+![L'état du stock avec en haut cinq tuiles, dont Manque pour des projets, et en dessous les articles qui demandent de l'attention, avec les colonnes En stock, Réservé, Libre, En route, Minimum, Cible et À recommander.](../images/voorraadstand-fr.png)
 
 ## D'abord : quels articles sont concernés ?
 

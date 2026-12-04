@@ -8,7 +8,7 @@ besteld moet worden bovenaan.
 
 Klik in de zijbalk op **Voorraad** en daarna op **Voorraadstand**.
 
-![De voorraadstand met bovenaan vier tegels, en daaronder één artikel onder zijn minimum.](../images/voorraadstand.png)
+![De voorraadstand met bovenaan vijf tegels, waaronder Tekort voor projecten, en daaronder de artikelen die aandacht vragen, met de kolommen In voorraad, Gereserveerd, Vrij, Onderweg, Minimum, Streef en Bij te bestellen.](../images/voorraadstand.png)
 
 ## Eerst: welke artikelen doen mee?
 

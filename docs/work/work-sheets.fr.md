@@ -119,7 +119,7 @@ manque.
 
 ### Heures par collaborateur
 
-![Le bloc Heures par collaborateur avec trois lignes : Kevin Dubois de 08:00 à 12:00 et de 12:30 à 16:30, chaque fois 4 heures, et Yves Martin de 07:30 à 13:30, 6 heures, avec le Total 14 ; en dessous les champs Collaborateur, De, À, Heures et Note avec le bouton Ajouter.](../images/werkbon-blok-uren-fr.png)
+![Le bloc Heures par collaborateur avec trois lignes, chacune avec un type de travail : Kevin Dubois de 08:00 à 12:00 et de 12:30 à 16:30, chaque fois 4 heures, et Yves Martin de 07:30 à 13:30, 6 heures, avec le Total 14 ; en dessous les champs Collaborateur, De, À, Heures et Note avec le bouton Ajouter.](../images/werkbon-blok-uren-fr.png)
 
 Sous la liste, vous ajoutez une ligne : choisissez un **Collaborateur**, saisissez les **Heures** (24 au
 maximum), ou **De** et **À** si le bon de travail les demande (voir ci-dessous), et éventuellement une **Note**, puis cliquez sur **Ajouter**. Vous choisissez parmi les
