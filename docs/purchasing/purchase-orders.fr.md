@@ -140,6 +140,39 @@ inchangée. Par ligne, vous choisissez dans la colonne **Projet** un autre proje
     dans le stock passerait sinon vers un projet sans écriture, ou inversement. Annulez d'abord la livraison dans ce cas
     (voir [Annuler une livraison](#annuler-une-livraison)).
 
+## Pour un projet, à l'entrepôt
+
+Cette partie ne vaut que si la fonction **Réservation de stock** est activée sur la page
+[Fonctions](../administration/features.md).
+
+Si vous choisissez **L'entrepôt (adresse de l'entreprise)** comme **Adresse de livraison**, une ligne avec un projet ne va
+pas directement au chantier. Elle entre en stock à la réception et y est réservée pour ce projet. L'équipe prend le
+matériel au magasin avec un bon de travail. Dans l'onglet [Matériel](../work/projects.md#onglet-materiel) du projet, cette
+ligne indique combien se trouve à l'entrepôt, par exemple *2 en entrepôt*.
+
+L'écran le dit à deux endroits :
+
+- sous **Projet** : *Pour les nouvelles lignes. L'adresse de livraison est l'entrepôt : une ligne avec un projet entre en
+  stock à la réception, elle ne va pas directement au chantier.*
+- sous **Adresse de livraison**, dès que la commande a une ligne avec un projet : *Les lignes pour un projet entrent en
+  stock à la réception et y sont réservées pour ce projet ; leur coût passe par le bon de travail.*
+
+Pour une telle ligne :
+
+- Jusqu'à la réception, elle ne compte pas comme **En route** dans l'[état du stock](../inventory/stock-level.md). Après
+  la réception, elle y compte comme **Réservé** pour le projet, jusqu'à ce que le projet consomme le matériel.
+- Le coût arrive sur le projet via le [bon de travail](../work/work-sheets.md). **Reprendre de la commande** sur la
+  [facture d'achat](purchase-invoices.md#attribuer-une-facture-a-un-projet) ne reprend donc pas une telle ligne.
+- Le fait qu'une ligne réceptionnée soit entrée en stock est fixé à la réception. Si vous désactivez la fonction plus
+  tard, cela ne change rien à ce qui est déjà réceptionné.
+- Si vous annulez la livraison, ce qui est entré en stock est contre-passé, comme pour une ligne sans projet.
+
+!!! info "Après une réception, l'adresse de livraison et le projet sont fixés"
+    Dès que quelque chose a été réceptionné sur une ligne avec un projet, l'**Adresse de livraison** ne peut plus passer de
+    ou vers l'entrepôt. Passer du chantier à une autre adresse reste possible. Si l'adresse de livraison était l'entrepôt,
+    la carte l'affiche comme texte. Le projet d'une ligne réceptionnée est fixé, comme pour toute réception. S'il faut
+    malgré tout changer, annulez d'abord la livraison (voir [Annuler une livraison](#annuler-une-livraison)).
+
 ## Réceptionner des marchandises
 
 Sur une commande enregistrée qui n'est ni **Reçu** ni **Annulé**, deux boutons figurent en bas de la fiche.

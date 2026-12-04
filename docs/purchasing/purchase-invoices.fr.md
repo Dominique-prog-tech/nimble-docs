@@ -220,6 +220,17 @@ aussi possible sur une facture payée.
     attribuez aussi au projet la facture de ce même matériel, il compte deux fois. Sur le projet, Nimble avertit lorsqu'une
     ligne attribuée porte le même article qu'un bon de travail de ce projet.
 
+#### Une commande pour un projet, à l'entrepôt
+
+Cette partie ne vaut que si la fonction **Réservation de stock** est activée sur la page
+[Fonctions](../administration/features.md).
+
+Si une commande est livrée à l'entrepôt, ses lignes avec un projet entrent en stock à la réception (voir
+[Pour un projet, à l'entrepôt](purchase-orders.md#pour-un-projet-a-lentrepot)). Leur coût arrive sur le projet via le bon
+de travail. **Reprendre de la commande …** ne reprend donc pas une telle ligne, et la fenêtre dit pourquoi, par exemple
+*1 ligne pour un projet est entrée en stock : son coût passe par le bon de travail.* Si toutes les lignes de projet sont
+allées à l'entrepôt, il n'y a rien à reprendre et la fenêtre n'affiche que cette phrase.
+
 ## Archiver une facture
 
 Une facture a été saisie par erreur ? Cliquez sur **Archiver** sur la fiche et confirmez. La facture

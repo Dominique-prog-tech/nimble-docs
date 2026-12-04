@@ -50,6 +50,45 @@ corrigez-le sur le bon de travail de ce jour-là. S'il est déjà signé, demand
 **Mes heures** n'apparaît que pour les collaborateurs. Qui utilise l'app avec un
 [Accès à l'app](../administration/app-access.md) ne saisit pas d'heures.
 
+### Par type de travail
+
+Si votre entreprise utilise les types de travail (la fonction **Types de travail** est activée sur la page
+[Fonctions](../administration/features.md)), la partie **Par type de travail** figure sous le **Total** : vos heures de
+travail de la semaine par [type de travail](../administration/work-types.md), avec la couleur du planning, les plus
+nombreuses d'abord. Les heures de travail sans type figurent en bas sous **Sans type de travail**. Les trajets ne comptent
+pas ici.
+
+### D'où vient le type de travail
+
+Si votre entreprise n'utilise pas les types de travail, rien n'en apparaît sur le bon de travail, au chronomètre ou dans
+Mes heures.
+
+**Sur le bon de travail.** Sous le nom de chaque membre de l'équipe, dans **Heures par collaborateur**, figure son type de
+travail : un seul type par personne, pour toutes ses heures de travail de la journée sur cet ordre de travail.
+
+- S'il n'en a pas encore, Nimble en propose un, avec *(proposé)* après le nom : le type de travail avec lequel l'équipe est
+  planifiée ce jour-là sur ce projet, ou à défaut son type de travail principal. S'il n'y a pas de proposition,
+  **Choisir le type de travail** s'affiche.
+- Touchez le type de travail pour en choisir un autre dans **Quel type de travail ?**, puis touchez **Enregistrer**. Si vous
+  êtes chef d'équipe, vous le faites pour toute l'équipe ; sinon, uniquement pour vous.
+- Si le bureau a réparti les heures de quelqu'un sur plusieurs types de travail, **Plusieurs types de travail** s'affiche.
+  Si vous en choisissez un, toutes ses heures passent sous ce type. Avec **Garder la répartition du bureau**, la
+  répartition du bureau reste en place.
+
+Sur un bon de travail signé, vous voyez le type de travail, mais vous ne le modifiez pas.
+
+**Avec le chronomètre.** Si vous êtes chef d'équipe, le chronomètre affiche avant le démarrage le type de travail avec
+lequel il tournera : la proposition, ou **Choisir le type de travail** s'il n'y en a pas. Touchez-le pour en choisir un
+autre, puis démarrez le chronomètre. Ce choix vaut aussi si vous commencez par **Démarrer le déplacement** : après
+**Arrivé : démarrer le travail**, le chronomètre continue avec ce type de travail.
+
+- Pendant que le chronomètre tourne, son type de travail y figure.
+- Avec **Autre type de travail**, vous changez de type pendant que l'équipe travaille : les heures jusqu'ici comptent sous
+  l'ancien type, et le chronomètre continue avec le nouveau. Pendant un déplacement, ce bouton n'apparaît pas : un trajet
+  n'a pas de type de travail.
+- Quand vous touchez **Arrêter**, les heures de l'équipe vont sur le bon de travail sous le type de travail du
+  chronomètre.
+
 ## Erreurs fréquentes
 
 !!! warning "Un jour sans heures"

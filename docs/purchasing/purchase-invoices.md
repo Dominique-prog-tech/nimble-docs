@@ -219,6 +219,17 @@ op een betaalde factuur.
     factuur van datzelfde materiaal ook nog aan het project toe, dan telt het twee keer. Op het project waarschuwt Nimble
     wanneer een toegewezen regel hetzelfde artikel draagt als een werkbon van dat project.
 
+#### Een bestelling voor een project, in het magazijn
+
+Dit deel geldt enkel als de functie **Voorraadreservatie** aan staat op de pagina
+[Functies](../administration/features.md).
+
+Levert een bestelling in het magazijn, dan gaan haar regels met een project bij ontvangst in de voorraad (zie
+[Voor een project, in het magazijn](purchase-orders.md#voor-een-project-in-het-magazijn)). Hun kost komt op het project
+via de werkbon. **Overnemen uit bestelling …** neemt zo'n regel daarom niet over, en het venster zegt waarom, bijvoorbeeld
+*1 regel voor een project ging naar het magazijn: haar kost komt via de werkbon.* Gingen alle projectregels naar het
+magazijn, dan valt er niets over te nemen en staat enkel die zin in het venster.
+
 ## Een factuur archiveren
 
 Is een factuur verkeerd ingebracht, klik dan op de fiche op **Archiveren** en bevestig. De factuur

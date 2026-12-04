@@ -49,6 +49,17 @@ Vijf kaarten, in de volgorde van het Dashboard:
 
 Een kaart toont de eerste regels; met **en nog … andere** klapt u ze open. Een lege kaart zegt in woorden dat er niets is.
 
+#### Met voorraadreservatie
+
+Dit deel geldt enkel als de functie **Voorraadreservatie** aan staat op de pagina
+[Functies](../administration/features.md). Projecten houden dan materiaal opzij; dat reserveren gebeurt op kantoor, op
+het tabblad [Materiaal](../work/projects.md#tabblad-materiaal) van een project.
+
+De kaart **Onder minimumvoorraad** heet dan **Voorraad te kort**, zoals op het
+[Dashboard](../getting-started/dashboard.md#de-kaart-voorraad-te-kort). Ze rekent op wat vrij ligt: ook een artikel
+zonder minimum staat erop zodra zijn reservaties niet gedekt zijn. Bij een artikel met een reservatie staat rechts wat
+vrij ligt, bijvoorbeeld *-9 vrij*, of *14 vrij / 25* bij een artikel met een minimum.
+
 ## De planning
 
 **Planning** toont de week van de ploegen die u volgt, met dezelfde tellers als het planbord: geplande ploegdagen,

@@ -72,7 +72,7 @@ document, échéancier de facturation).
 | **Prix sur le document** | La manière dont les prix figurent sur le document : **Par ligne**, **Uniquement par bloc** ou **Uniquement le total**. Un nouveau devis reprend le choix de la [fiche d'entreprise](../settings/company-profile.md). Voir [Prix sur le document](#prix-sur-le-document) |
 | **Photos des articles sur le devis** | Place sur le document, pour chaque ligne avec un article, la photo de cet article |
 | **Ne pas suivre** | Pas de tâche de suivi pour ce devis, même si votre entreprise assure le suivi des devis envoyés. Voir [Une tâche de suivi et un rappel](#une-tache-de-suivi-et-un-rappel) |
-| **Échéancier de facturation** | **Standard de l'entreprise**, **Échéancier propre** ou **Pas d'échéancier**. Voir [Un échéancier de facturation](#un-echeancier-de-facturation) |
+| **Échéancier de facturation** | **Standard de l'entreprise**, **Échéancier propre** ou **Pas d'échéancier**. Uniquement avec la fonction **Échéancier de facturation** activée. Voir [Un échéancier de facturation](#un-echeancier-de-facturation) |
 | **Lead** | Visible uniquement sur un devis créé avec **Créer un devis** sur un lead : le lead dont il provient, avec un lien vers sa fiche. Lorsque ce devis — ou une nouvelle version — est accepté, ce lead passe automatiquement à **Gagné**. Voir [Leads](../crm/leads.md#creer-un-devis-pour-un-lead) |
 
 Cliquez ensuite sur **Enregistrer**.
@@ -296,6 +296,33 @@ l'activez, chaque ligne reçoit un champ **Prix de revient** (par unité) avec, 
   jamais sur le document.
 - Une ligne sans prix de revient affiche **pas de prix de revient** et ne compte pas dans la marge en bas ; une mention l'indique aussi.
 - Les options ne comptent pas, comme dans le total.
+
+## Heures par type de travail
+
+Si la fonction **Types de travail** est activée sur la page [Fonctions](../administration/features.md), le bloc
+**Heures par type de travail** figure à droite au-dessus des totaux : le nombre d'heures de travail que ce devis vend, par
+[type de travail](../administration/work-types.md), précédé de la couleur du type. Le bloc calcule avec les lignes telles
+qu'elles figurent à l'écran, même avant l'enregistrement. Si la fonction est désactivée, ou si le devis ne contient aucun
+service, le bloc n'apparaît pas.
+
+- Une ligne avec un **service** qui a un type de travail compte pour la quantité × les **Heures par unité** de ce service.
+  Ces deux champs se remplissent sur la fiche du service, dans les [articles](../inventory/articles.md).
+- Un **article de devis** avec une composition compte pour les services de cette composition.
+- Une option ne compte que si elle a été choisie. Le matériel et les lignes vides ne portent pas d'heures.
+- Un service **sans type de travail** ne compte pas, mais figure en bas du bloc sous **Services sans type de travail (non
+  comptés)**. Un type de travail oublié saute ainsi aux yeux.
+- Si une ligne de service porte une autre unité que celle du service, par exemple *jour* sur un service à l'heure, le
+  bloc affiche un avertissement et indique combien d'heures cette ligne compte.
+
+Si le devis contient bien un service, mais aucun avec un type de travail, le bloc indique *Aucun service avec un type de
+travail sur ce devis.*
+
+Avec le droit de voir les marges et les prix de revient et **Afficher les marges** activé, le bloc reçoit aussi une colonne
+**Coût** : ce que ces heures coûtent selon les prix de revient. Une ligne sans prix de revient n'y est pas comptée ; un
+astérisque et une phrase sous le bloc le signalent.
+
+Le bloc ne figure jamais sur le document que reçoit le client. Les heures d'un devis accepté comptent dans les heures
+prévues du projet, dans l'onglet [Planning](../work/projects.md#onglet-planning) de la fiche du projet.
 
 ## Les boutons du bas
 
@@ -688,6 +715,12 @@ montant déjà facturé en acompte.
 
 
 ### Un échéancier de facturation
+
+!!! info "Uniquement avec la fonction Échéancier de facturation"
+    Le champ **Échéancier de facturation** n'apparaît sur le devis et sur la fiche de l'entreprise que si la fonction
+    **Échéancier de facturation** est activée sur la page [Fonctions](../administration/features.md). Si elle est désactivée,
+    Nimble ne prépare rien. Un échéancier déjà enregistré reste enregistré : si vous réactivez la fonction, Nimble reprend là où il
+    en était.
 
 Un échéancier de facturation permet à Nimble de préparer les factures d'un devis accepté au bon moment :
 

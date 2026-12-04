@@ -76,7 +76,9 @@ exécutée et le **Résultat**, par exemple combien de tâches elle a créées. 
 | **Suivi des chantiers** | Des tâches pour la préparation d'un ordre de travail, et pour le post-calcul d'un projet réceptionné |
 | **Suivi des devis** | Une tâche pour un devis envoyé sans réponse |
 | **Délai par phase de projet** | Une tâche pour un projet qui dépasse le [délai de son statut de production](production-statuses.md) |
-| **Échéancier de facturation des devis** | Les factures de l'[échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
+| **Heures dépassées par type de travail** | Une tâche pour un projet dont un type de travail dépasse ses [heures budgétées](../work/projects.md#heures-par-type-de-travail). Uniquement avec la fonction **Types de travail** activée |
+| **Échéancier de facturation des devis** | Les factures de l'[échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation). Uniquement avec la fonction **Échéancier de facturation** activée |
+| **Factures vers la comptabilité** | Chaque facture et note de crédit émise vers l'[adresse comptable](../settings/company-profile.md#adresse-comptable). Uniquement avec la fonction **Adresse comptable** activée |
 | **Préparer l'entretien** | Les visites d'entretien des contrats |
 | **Prévenir les clients de leur entretien** | Les e-mails concernant une visite d'entretien |
 | **Prévenir les clients de leur rendez-vous** | Les e-mails de [Prévenir le client](../crm/agenda.md#prevenir-le-client) |

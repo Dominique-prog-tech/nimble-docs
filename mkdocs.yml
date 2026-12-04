@@ -195,6 +195,7 @@ plugins:
             Conversie: Conversion
             Platformbeheer: Administration
             Bedrijfsfiche: Fiche d'entreprise
+            Functies: Fonctions
             Documentsjablonen: Modèles de documents
             Mailsjablonen: Modèles de mail
             Mailafzenders: Expéditeurs de mail
@@ -222,6 +223,7 @@ plugins:
             Soorten installatie: Types d'installation
             Soorten afwezigheid: Types d'absence
             Soorten onkosten: Types de dépenses
+            Werksoorten: Types de travail
             Afwezigheden: Absences
             Onkosten: Dépenses
             Onderhoud: Entretien
@@ -355,6 +357,7 @@ nav:
   - Platformbeheer:
     - Platformbeheer: administration/platform-management.md
     - Bedrijfsfiche: settings/company-profile.md
+    - Functies: administration/features.md
     - Documentsjablonen: settings/document-templates.md
     - Mailsjablonen: settings/mail-templates.md
     - Mailafzenders: settings/mail-senders.md
@@ -366,6 +369,7 @@ nav:
     - Soorten installatie: administration/installation-types.md
     - Soorten afwezigheid: administration/absence-types.md
     - Soorten onkosten: administration/expense-types.md
+    - Werksoorten: administration/work-types.md
     - Werfvoorbereiding: administration/site-preparation.md
     - Standaardmappen: administration/default-folders.md
     - Verkoopfases: administration/pipeline-statuses.md

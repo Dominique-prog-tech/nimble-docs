@@ -22,12 +22,12 @@ La fiche a deux onglets : **Données de l'entreprise** avec les cartes ci-dessou
 |---|---|
 | **Identité** | Nom (obligatoire), TVA / n° d'entreprise avec le bouton **Récupérer**, Numéro FSMA |
 | **Contact** | Téléphone, Fax, E-mail, Site web, **Leads du site web vers**, **Réponses en ligne aux devis vers**, **E-mail lors de l'attribution d'une tâche** |
-| **Paramètres financiers** | Délai de paiement par défaut (jours), Escompte pour paiement comptant (%), Premier rappel après (jours), Ensuite tous les (jours), Marge verte à partir de (%), Marge orange à partir de (%), Prix sur un nouveau devis, Échéancier de facturation, Article horaire standard (régie), Enregistrer le temps de déplacement, Heures sur le bon de travail, Article pour le déplacement (régie) |
+| **Paramètres financiers** | Délai de paiement par défaut (jours), Escompte pour paiement comptant (%), Premier rappel après (jours), Ensuite tous les (jours), Marge verte à partir de (%), Marge orange à partir de (%), Prix sur un nouveau devis, Échéancier de facturation (avec la fonction Échéancier de facturation activée), Article horaire standard (régie), Enregistrer le temps de déplacement, Heures sur le bon de travail, Article pour le déplacement (régie) |
 | **Numérotation des projets** | Préfixe, Année, Séparateur, Numéro d'ordre, L'année de numérotation commence le. Voir [Numérotation des projets](#numerotation-des-projets) |
 | **Numérotation des factures** | Prochain numéro de facture, Prochain numéro de note de crédit |
 | **Planning** | Le samedi est un jour ouvrable, Le dimanche est un jour ouvrable |
 | **Adresse** | Rue, N°, Boîte, Code postal, Commune, Pays |
-| **Banque** | IBAN, BIC, Compte — et un second compte : IBAN (2), BIC (2), Compte (2) |
+| **Banque** | IBAN, BIC, Compte, et un second compte : IBAN (2), BIC (2), Compte (2). Avec la fonction Adresse comptable activée, aussi **Adresse comptable** et **À partir de la date de facture** |
 | **Documents et charte graphique** | Logo |
 
 L'adresse **E-mail** de la carte **Contact** est l'adresse de réponse des mails envoyés par Nimble : si un client répond à un
@@ -86,6 +86,35 @@ fenêtre **Facture électronique (Peppol)**, le bouton **Envoyer via Peppol**, s
 Par défaut, c'est **désactivé**. Laissez-le désactivé tant que votre comptable ou un autre logiciel envoie déjà vos factures via
 Peppol : sinon la même facture part par deux chemins.
 
+## Adresse comptable
+
+Si la fonction **Adresse comptable** est activée sur la page [Fonctions](../administration/features.md), la carte
+**Banque** affiche, sous **Envoyer les factures de vente via Peppol**, les champs **Adresse comptable** et **À partir de la
+date de facture**. Si la fonction est désactivée, ils n'apparaissent pas ; ce qui y était saisi reste enregistré.
+
+| Champ | Ce qu'il fait |
+|---|---|
+| **Adresse comptable** | L'adresse e-mail à laquelle votre comptabilité reçoit vos factures de vente, par exemple le journal des ventes chez Clearfacts. Une seule adresse. Vide : rien ne part |
+| **À partir de la date de facture** | À partir de quelle date de facture les documents partent vers cette adresse. Si vous saisissez une adresse sans date, Nimble y met la date du jour. Si vous choisissez une date antérieure, les factures plus anciennes partent aussi |
+
+Chaque nuit, l'adresse comptable reçoit chaque facture et note de crédit émise la veille ou plus tôt, dont la date de
+facture est égale ou postérieure à **À partir de la date de facture** :
+
+- Chaque document part dans un seul e-mail, avec le pdf et la facture électronique (UBL) en pièces jointes.
+- Un document parti par Peppol vers le client part aussi vers la comptabilité.
+- Si la facture électronique n'a pas pu être créée, le pdf part seul, et l'e-mail l'indique.
+- Chaque document part une seule fois. Si l'e-mail échoue, Nimble réessaie la nuit suivante.
+
+**Ce qui est parti est figé.** Jusqu'à cette nuit, une facture émise peut encore repasser en brouillon. Une fois partie vers
+la comptabilité, elle ne peut plus repasser en brouillon ni être annulée : la correction se fait par une note de crédit. La
+facture affiche alors la ligne [Vers la comptabilité](../sales/invoices.md#vers-la-comptabilite).
+
+Ce que la tournée a fait chaque nuit figure dans [Suivi](../administration/lead-follow-up.md#le-journal-des-tournees), à la
+tournée **Factures vers la comptabilité**.
+
+L'écran refuse d'enregistrer si l'adresse comptable contient plus d'une adresse ou n'est pas une adresse e-mail valide, ou si
+une adresse figure sans **À partir de la date de facture**.
+
 ## Lier l'agenda à Google ou Outlook
 
 Dans la carte **Banque** figure **Les collaborateurs peuvent envoyer leurs rendez-vous vers leur agenda Google ou Outlook**. Si
@@ -120,7 +149,7 @@ Cette carte contient les seuils que vous choisissez vous-même pour la facturati
 | **Marge verte à partir de (%)** | À partir de cette marge, un projet s'affiche en vert sur la fiche de projet. |
 | **Marge orange à partir de (%)** | À partir de cette marge, un projet s'affiche en orange. En dessous, c'est rouge. |
 | **Prix sur un nouveau devis** | La manière dont un nouveau devis affiche ses prix sur le document : **Par ligne**, **Uniquement par bloc** ou **Uniquement le total**. Modifiable par devis ; seul le document change, pas les totaux. Voir [Devis](../sales/quotes.md#prix-sur-le-document) |
-| **Échéancier de facturation** | L'échéancier standard pour un devis : un acompte **À l'acceptation** et **Au début**, chacun un pourcentage ou un montant, et **Solde à la réception**. Vide = pas d'échéancier. Il s'applique aux devis acceptés après son réglage ; un devis déjà accepté ne change pas. Voir [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
+| **Échéancier de facturation** | L'échéancier standard pour un devis : un acompte **À l'acceptation** et **Au début**, chacun un pourcentage ou un montant, et **Solde à la réception**. Vide = pas d'échéancier. Il s'applique aux devis acceptés après son réglage ; un devis déjà accepté ne change pas. Voir [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation). Le champ n'apparaît que si la fonction **Échéancier de facturation** est activée sur la page [Fonctions](../administration/features.md) |
 | **Article horaire standard (régie)** | L'article horaire pour la facturation en régie, pour chaque collaborateur sans article horaire propre. Vide = chaque collaborateur a besoin de son propre article horaire, sinon Nimble bloque la facture en régie |
 | **Enregistrer le temps de déplacement** | Coché, le bon de travail demande aussi, par personne, les heures de déplacement. Elles comptent comme coût du projet et figurent à part dans le post-calcul. Voir [Bons de travail](../work/work-sheets.md) |
 | **Heures sur le bon de travail** | Comment le bon de travail demande les heures par personne : un **Nombre d'heures**, une **Heure de début et de fin** (Nimble calcule le nombre), ou **Les deux**. Par défaut un nombre d'heures. Une pause de midi, ce sont deux lignes. Voir [Bons de travail](../work/work-sheets.md#heures-par-collaborateur) |

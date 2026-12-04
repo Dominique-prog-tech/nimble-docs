@@ -1,0 +1,68 @@
+# Functies
+
+Op de pagina **Functies** zet u aan wat uw bedrijf van Nimble gebruikt. Wat uit staat, ziet niemand in uw bedrijf: geen
+tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichtelijk voor wie een functie niet nodig heeft.
+
+## Het scherm openen
+
+1. Klik onderaan in de zijbalk op **Platformbeheer**.
+2. Klik in de groep **Bedrijf** op de tegel **Functies**.
+
+U ziet de pagina als u de bedrijfsfiche mag bekijken.
+
+![De pagina Functies met drie groepen. Werk met Werksoorten en Capaciteit, Verkoop met Facturatieschema en Boekhoudadres, en Voorraad met Voorraadreservatie. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+
+## Een functie aan- of uitzetten
+
+De functies staan per groep: **Werk**, **Verkoop** en **Voorraad**. Elke functie heeft een schakelaar, haar naam en één
+zin uitleg. Lees die zin voor u een functie aanzet.
+
+- Klik op de **schakelaar** van een functie. Er is geen knop **Bewaren**: de klik bewaart meteen.
+- De stand geldt meteen voor iedereen in uw bedrijf. De pagina laadt opnieuw, zodat het menu en de tegels de nieuwe
+  stand tonen.
+- Lukt het bewaren niet, dan springt de schakelaar terug en zegt een melding waarom.
+- Elke functie staat standaard **uit**.
+- Elke keer dat iemand een functie aan- of uitzet, staat in het [actielogboek](audit-log.md).
+
+## Wat uit betekent
+
+- **Niemand ziet de functie.** Geen tegel op Platformbeheer, geen tabblad, veld, kolom of knop op een fiche of in een lijst.
+  Ook de mobiele app toont ze niet.
+- **De automatische ronde van de functie draait niet.** Ze staat dan ook niet bij
+  [Opvolging](lead-follow-up.md#het-logboek-van-de-rondes).
+- **Uitzetten wist niets.** Wat er al ingevuld is, blijft bewaard. Zet u de functie later weer aan, dan staat alles er
+  nog.
+- **Opent iemand het adres van een scherm van een functie die uit staat**, dan staat er *Deze functie staat uit.* Wie de
+  functies mag aanzetten, ziet eronder de link **Zet ze aan in Platformbeheer › Functies**.
+
+## Wie mag een functie aanzetten
+
+Aan- en uitzetten mag wie de **bedrijfsfiche** mag wijzigen. Wie de bedrijfsfiche enkel mag bekijken, ziet de stand van
+elke functie, met bovenaan *U kunt de functies bekijken, maar niet aan- of uitzetten. Dat vraagt het recht om de
+bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
+
+## De functies
+
+| Functie | Groep | Wat ze doet | Meer uitleg |
+|---|---|---|---|
+| **Werksoorten** | Werk | Deelt het werk in per vakgebied, zoals montage of sanitair. Een dienst telt uren voor een werksoort, bij elke medewerker staat waarin hij gespecialiseerd is, en op het project volgt u de uren per werksoort | [Werksoorten](work-types.md) |
+| **Capaciteit** | Werk | Een weergave op de planning die per week zet wat er gepland staat tegenover de uren die uw mensen beschikbaar zijn, met de werkvoorraad in weken. Met **Werksoorten** aan komt de verdeling per werksoort erbij | [Planning](../work/planning.md) |
+| **Facturatieschema** | Verkoop | Nimble zet de facturen van een aanvaarde offerte op het juiste moment als klad klaar: een voorschot bij de aanvaarding en bij de start van de werken, en het saldo bij de oplevering | [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
+| **Boekhoudadres** | Verkoop | Elke nacht krijgt het adres van uw boekhouding elke uitgereikte factuur en creditnota, als pdf en als e-factuur. Ook wat via Peppol naar de klant vertrok | [Boekhoudadres](../settings/company-profile.md#boekhoudadres) |
+| **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
+
+Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
+
+- **Facturatieschema**: het veld verdwijnt van de offerte en de bedrijfsfiche, een offerte die dan aanvaard wordt, legt
+  geen schema vast, en de nachtelijke ronde doet niets. Een schema dat al bewaard is, blijft staan.
+- **Boekhoudadres**: er vertrekt niets meer naar de boekhouding. Het adres blijft bewaard. Een factuur die al naar de
+  boekhouding vertrok, blijft vast: ze kan niet meer terug naar klad. Zet u de functie weer aan, dan gaat Nimble verder
+  waar het stond; wat al vertrok, vertrekt geen tweede keer.
+- **Voorraadreservatie**: de reservaties blijven bewaard, maar tellen niet meer mee. Zet u de functie weer aan, dan staan
+  ze er terug, met wat er intussen verbruikt is.
+
+## Zie ook
+
+- [Platformbeheer](platform-management.md)
+- [Bedrijfsfiche](../settings/company-profile.md)
+- [Rollen](roles.md)

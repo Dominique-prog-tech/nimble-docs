@@ -35,6 +35,18 @@ uren, of de klant de werkbon getekend heeft, en de notitie bij die uren. U zoekt
 
 Een verwijderde werkbon telt niet mee.
 
+## De werksoort
+
+Staat de functie **Werksoorten** aan op de pagina [Functies](../administration/features.md), dan heeft de lijst een kolom
+**Werksoort**, tussen de soort en de uren: de [werksoort](../administration/work-types.md) van die urenregel, zoals ze op de
+werkbon staat. Verplaatsing krijgt nooit een werksoort; werkuren zonder werksoort laten de kolom leeg.
+
+Naast **Medewerker** staat dan ook de keuze **Werksoort**; leeg is **Alle werksoorten**. Kiest u een werksoort, dan tonen
+de lijst en het **Totaal per medewerker** enkel de uren van die werksoort. Zo ziet u bijvoorbeeld wie er deze maand hoeveel
+uren sanitair werkte.
+
+Staat de functie uit, dan staan de kolom en de keuze er niet.
+
 ## Veelgemaakte fouten
 
 !!! warning

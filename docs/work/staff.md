@@ -19,6 +19,10 @@ De lijst toont zes kolommen: **Naam**, **Type**, **Functie**, **Telefoon**, **E-
 | **Intern** | Iemand op uw loonlijst |
 | **Onderaannemer** | Een externe partij die u inschakelt |
 
+Staat de functie **Werksoorten** aan op de pagina [Functies](../administration/features.md), dan staat er ook een kolom
+**Werksoorten**: de hoofdwerksoort van de medewerker eerst, dan de werksoorten waarvoor hij ook inzetbaar is. Zie
+[Werksoorten](#werksoorten) hieronder.
+
 - **Nieuwe medewerker** opent een lege fiche.
 - De drie knoppen naast Zoeken zijn de filter, de kolomkiezer en **Exporteren**.
 
@@ -85,6 +89,28 @@ Zijn uren op oude werkbonnen blijven kloppen.
 Een inactieve medewerker wordt niet meer voorgesteld in de keuzelijsten: bij de uren op een werkbon, bij de
 leden van een ploeg en bij de eigenaar van een opleverpunt. Staat hij ergens al ingevuld, dan blijft die
 keuze gewoon staan.
+
+### Werksoorten
+
+Staat de functie **Werksoorten** aan op de pagina [Functies](../administration/features.md), dan staan op de kaart
+**Personeelsgegevens**, rechts onder het noodcontact, twee velden met de specialisaties van de medewerker. Staat de functie
+uit, dan staan ze er niet; wat er al ingevuld was, blijft bewaard.
+
+| Veld | Opmerking |
+|---|---|
+| **Hoofdwerksoort** | Waarin deze medewerker in de eerste plaats werkt, gekozen uit de keuzelijst [Werksoorten](../administration/work-types.md) |
+| **Ook inzetbaar voor** | De andere werksoorten die hij ook kan, zoveel als nodig. De hoofdwerksoort staat hier niet bij: kiest u als hoofdwerksoort een werksoort die hier stond, dan verdwijnt ze uit dit veld |
+
+Nimble gebruikt de specialisaties op drie plaatsen:
+
+- **Het voorstel voor de duur** van een planningsblok met een werksoort: Nimble rekent met de ploegleden die die werksoort
+  kunnen, als hoofdwerksoort of als *ook inzetbaar voor*. Zie [Planning](planning.md#werksoorten-op-het-planbord).
+- **De weergave Capaciteit** van de planning: elke medewerker telt bij zijn hoofdwerksoort, en per werksoort staat apart
+  hoeveel uren er bijkomen van wie ze ook kan. Zie [Capaciteit](planning.md#capaciteit).
+- **Het voorstel op de werkbon**: zegt de planning van die dag niet welke werksoort het werk was, dan stelt Nimble de
+  hoofdwerksoort voor.
+
+Voor de duur en de capaciteit tellen enkel interne medewerkers mee, en enkel als hun **Uren per week** ingevuld is.
 
 ## App-toegang
 

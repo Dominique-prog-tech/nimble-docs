@@ -22,12 +22,12 @@ De fiche heeft twee tabbladen: **Bedrijfsgegevens** met de kaarten hieronder, en
 |---|---|
 | **Identiteit** | Naam (verplicht), BTW / ondernemingsnr. met de knop **Ophalen**, FSMA-nummer |
 | **Contact** | Telefoon, Fax, E-mail, Website, **Website-leads naar**, **Online offerte-antwoorden naar**, **Mail bij het toewijzen van een taak** |
-| **Financiële instellingen** | Standaard betalingstermijn (dagen), Korting voor contante betaling (%), Eerste aanmaning na (dagen), Daarna elke (dagen), Marge groen vanaf (%), Marge oranje vanaf (%), Prijzen op een nieuwe offerte, Facturatieschema, Standaard-uurartikel (regie), Reistijd registreren, Uren op de werkbon, Artikel voor reistijd (regie) |
+| **Financiële instellingen** | Standaard betalingstermijn (dagen), Korting voor contante betaling (%), Eerste aanmaning na (dagen), Daarna elke (dagen), Marge groen vanaf (%), Marge oranje vanaf (%), Prijzen op een nieuwe offerte, Facturatieschema (met de functie Facturatieschema aan), Standaard-uurartikel (regie), Reistijd registreren, Uren op de werkbon, Artikel voor reistijd (regie) |
 | **Projectnummering** | Voorvoegsel, Jaartal, Scheidingsteken, Volgnummer, Nummerjaar begint op. Zie [Projectnummering](#projectnummering) |
 | **Factuurnummering** | Volgend factuurnummer, Volgend creditnotanummer |
 | **Planning** | Zaterdag is een werkdag, Zondag is een werkdag |
 | **Adres** | Straat, Nr., Bus, Postcode, Gemeente, Land |
-| **Bank** | IBAN, BIC, Rekening — en een tweede rekening: IBAN (2), BIC (2), Rekening (2) |
+| **Bank** | IBAN, BIC, Rekening, en een tweede rekening: IBAN (2), BIC (2), Rekening (2). Met de functie Boekhoudadres aan ook **Boekhoudadres** en **Vanaf factuurdatum** |
 | **Documenten & huisstijl** | Logo |
 
 Het **E-mail**-adres van de kaart **Contact** is het antwoordadres van de mails die Nimble verstuurt: antwoordt een klant
@@ -83,6 +83,35 @@ venster **E-factuur (Peppol)**, de knop **Versturen via Peppol**, als de klant o
 Standaard staat het **uit**. Laat het uit zolang uw boekhouder of een ander pakket uw facturen al via Peppol verstuurt: anders
 vertrekt dezelfde factuur langs twee wegen.
 
+## Boekhoudadres
+
+Staat de functie **Boekhoudadres** aan op de pagina [Functies](../administration/features.md), dan staan in de kaart
+**Bank**, onder **Verkoopfacturen via Peppol versturen**, de velden **Boekhoudadres** en **Vanaf factuurdatum**. Staat de
+functie uit, dan staan ze er niet; wat er ingevuld was, blijft bewaard.
+
+| Veld | Wat het doet |
+|---|---|
+| **Boekhoudadres** | Het e-mailadres waarop uw boekhouding uw verkoopfacturen ontvangt, bijvoorbeeld het verkoopboek bij Clearfacts. Precies één adres. Leeg: er vertrekt niets |
+| **Vanaf factuurdatum** | Vanaf welke factuurdatum de stukken naar dit adres gaan. Vult u een adres in zonder datum, dan zet Nimble er de datum van vandaag. Kiest u een vroegere datum, dan gaan ook de oudere facturen mee |
+
+Elke nacht krijgt het boekhoudadres elke factuur en creditnota die gisteren of vroeger uitgereikt werd, met een
+factuurdatum vanaf **Vanaf factuurdatum**:
+
+- Per stuk vertrekt één mail, met de pdf en de e-factuur (UBL) als bijlage.
+- Ook een stuk dat via Peppol naar de klant vertrok, gaat naar de boekhouding.
+- Kan de e-factuur niet gemaakt worden, dan vertrekt de pdf alleen, en zegt de mail dat.
+- Elk stuk vertrekt één keer. Lukt de mail niet, dan probeert Nimble het de volgende nacht opnieuw.
+
+**Wat vertrok, ligt vast.** Tot die nacht kan een uitgereikte factuur nog terug naar klad. Is ze naar de boekhouding
+vertrokken, dan kan ze niet meer terug naar klad en niet meer geannuleerd worden: rechtzetten gaat met een creditnota. Op de
+factuur staat dan de regel [Naar de boekhouding](../sales/invoices.md#naar-de-boekhouding).
+
+Wat de ronde elke nacht deed, ziet u bij [Opvolging](../administration/lead-follow-up.md#het-logboek-van-de-rondes), bij de
+ronde **Facturen naar de boekhouding**.
+
+Het scherm weigert te bewaren als het boekhoudadres meer dan één adres of geen geldig e-mailadres is, of als er een adres
+staat zonder **Vanaf factuurdatum**.
+
 ## Agenda koppelen met Google of Outlook
 
 In de kaart **Bank** staat **Medewerkers mogen hun afspraken naar hun Google- of Outlook-agenda laten gaan**. Staat het aan, dan
@@ -116,7 +145,7 @@ Deze kaart bevat de grenzen die u zelf kiest voor facturatie en voor de marge va
 | **Marge groen vanaf (%)** | Vanaf deze marge kleurt een project groen op de projectfiche. |
 | **Marge oranje vanaf (%)** | Vanaf deze marge kleurt een project oranje. Daaronder is het rood. |
 | **Prijzen op een nieuwe offerte** | Hoe een nieuwe offerte haar prijzen op het document toont: **Per regel**, **Enkel per blok** of **Enkel het totaal**. Per offerte aan te passen; enkel het document verandert, de totalen niet. Zie [Offertes](../sales/quotes.md#prijzen-op-het-blad) |
-| **Facturatieschema** | Het standaardschema voor een offerte: een voorschot **Bij aanvaarding** en **Bij de start**, elk een percentage of een bedrag, en **Saldo bij oplevering**. Leeg = geen schema. Het geldt voor offertes die aanvaard worden nadat u het instelt; een al aanvaarde offerte verandert niet. Zie [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
+| **Facturatieschema** | Het standaardschema voor een offerte: een voorschot **Bij aanvaarding** en **Bij de start**, elk een percentage of een bedrag, en **Saldo bij oplevering**. Leeg = geen schema. Het geldt voor offertes die aanvaard worden nadat u het instelt; een al aanvaarde offerte verandert niet. Zie [Een facturatieschema](../sales/quotes.md#een-facturatieschema). Het veld staat er enkel als de functie **Facturatieschema** aan staat op de pagina [Functies](../administration/features.md) |
 | **Standaard-uurartikel (regie)** | Het uurartikel voor facturatie in regie, voor elke medewerker zonder eigen uurartikel. Leeg = elke medewerker heeft een eigen uurartikel nodig, anders houdt Nimble de regiefactuur tegen |
 | **Reistijd registreren** | Aangevinkt vraagt de werkbon per persoon ook de uren verplaatsing. Ze tellen mee als kost voor het project en staan apart in de nacalculatie. Zie [Werkbonnen](../work/work-sheets.md) |
 | **Uren op de werkbon** | Hoe de werkbon de uren per persoon vraagt: een **Aantal uren**, een **Begin- en einduur** (Nimble rekent het aantal uit), of **Allebei**. Standaard een aantal uren. Een middagpauze zijn twee regels. Zie [Werkbonnen](../work/work-sheets.md#uren-per-medewerker) |

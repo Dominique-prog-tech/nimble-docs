@@ -247,6 +247,25 @@ Staat er een aanvaarde offerte op het project, dan volgen nog drie bedragen:
     Ook regels op de aanvaarde offerte zonder aankoopprijs worden gemeld: de geraamde kost staat dan te
     laag. Vul de ontbrekende gegevens aan op de medewerker- of artikelfiche, dan klopt de nacalculatie.
 
+#### Nacalculatie per werksoort
+
+Dit blok staat er enkel als de functie **Werksoorten** aan staat op de pagina [Functies](../administration/features.md),
+en enkel voor wie de cijfers van het project mag zien, zoals het blok Nacalculatie. Het staat net boven dat blok en zet
+per werksoort de begroting naast wat er gewerkt is. De bedragen zijn exclusief btw.
+
+| Kolom | Wat ze toont |
+|---|---|
+| **Werksoort** | De werksoort, met haar kleur. Werkuren zonder werksoort op de werkbon staan op een aparte regel **Zonder werksoort** |
+| **Begroot** | De begrote uren: uit de aanvaarde offertes en de correcties. Zie [Uren per werksoort](#uren-per-werksoort) |
+| **Begrote kost** | De begrote uren maal de kostprijs op de offerte |
+| **Gepresteerd** | De werkuren op de werkbonnen met die werksoort |
+| **Loonkost** | Die uren maal de **Uurkost** van elke medewerker |
+| **Verschil** | Begrote kost min loonkost. In het rood als de loonkost hoger is |
+| **Signaal** | Hetzelfde signaal als op het tabblad Planning: **Binnen budget**, **Dreigt** of **Overschreden** |
+
+Onder de tabel zegt een melding wanneer een cijfer te laag staat: begrote posten zonder kostprijs op de offerte, uren van
+medewerkers zonder uurkost, of correcties, die geen kostprijs hebben en dus enkel in de uren meetellen.
+
 #### Het blok Aankopen voor dit project
 
 Is er een deel van een aankoopfactuur aan het project toegewezen, dan staat onder de nacalculatie het blok **Aankopen voor
@@ -345,6 +364,50 @@ vanzelf aan: die vult u zelf in.
 
 Het tabblad ziet u enkel wanneer u de planning mag bekijken; blokken toevoegen of wijzigen vraagt het recht
 om de planning te bewerken.
+
+#### Uren per werksoort
+
+Dit blok staat er enkel als de functie **Werksoorten** aan staat op de pagina [Functies](../administration/features.md).
+Het staat helemaal bovenaan het tabblad, boven de mijlpalen, en zet per werksoort de uren van het project naast elkaar.
+
+| Kolom | Wat ze toont |
+|---|---|
+| **Werksoort** | De werksoort, met haar kleur |
+| **Uit de offertes** | De uren uit de aanvaarde offertes van dit project. Een dienst met een werksoort telt voor zijn aantal maal de **Uren per eenheid** van de [dienst](../inventory/articles.md#werksoort-en-uren-per-eenheid); een offerteartikel telt de diensten uit zijn samenstelling. Een optie telt enkel als ze gekozen is |
+| **Correcties** | Wat er met de hand bij kwam of af ging |
+| **Begroot** | Uit de offertes plus de correcties |
+| **Gepland** | De uren van de planningsblokken met die werksoort, ook de klaargezette. Eronder staat hoeveel daarvan klaargezet is, bijvoorbeeld *waarvan 8 u klaargezet* |
+| **Open** | Begroot min gepland. In het rood als er meer gepland is dan begroot |
+| **Gepresteerd** | De werkuren op de werkbonnen van dit project met die werksoort |
+| **Signaal** | Of de werksoort binnen de begroting blijft, zie hieronder. Zonder begroting staat er geen signaal |
+
+Het signaal:
+
+- **Binnen budget** (groen): wat gepresteerd is plus wat er vanaf vandaag nog gepland staat, blijft binnen de begroting.
+- **Dreigt** (oranje): wat gepresteerd is blijft binnen de begroting, maar met wat er nog gepland staat erbij komt het
+  erboven.
+- **Overschreden** (rood): er is meer gepresteerd dan begroot.
+
+Onder de tabel staat, als dat voorkomt, hoeveel uren er op de werkbonnen zonder werksoort staan, en welke diensten op de
+offertes geen werksoort hebben: die tellen niet mee. Staat er nog geen begroting, dan leest u *Nog geen begrote uren: geen
+aanvaarde offerte met diensten met een werksoort, en geen correcties.*
+
+- **Inplannen** staat bij elke werksoort met open uren. Het opent het venster van het [planbord](planning.md) met de
+  werksoort en de open uren al ingevuld; zodra u een ploeg kiest, stelt Nimble een duur voor. Daarvoor hebt u het recht
+  nodig om de planning te bewerken.
+- **Correctie** voegt uren toe aan de begroting of trekt ze af, bijvoorbeeld voor extra werk dat na het plaatsbezoek
+  afgesproken is. Vul de **Werksoort**, de **Uren** (meer dan 0 telt erbij, minder dan 0 trekt af) en een **Toelichting**
+  in; alle drie zijn verplicht. Daarvoor hebt u het recht nodig om projecten te bewerken.
+
+De correcties staan onder de tabel, bij **Correcties**, met de datum, wie ze maakte, de werksoort, de uren en de
+toelichting. Met **Verwijderen** gaat een correctie naar de [prullenbak](../administration/recycle-bin.md).
+
+**De taak Uren overschreden.** Komt een werksoort op **Overschreden**, dan maakt de ochtendronde een taak voor de
+verantwoordelijke van het project: *Uren overschreden*, met de werksoort, het nummer en de naam van het project. De taak zegt
+hoeveel uren er gepresteerd zijn tegenover hoeveel er begroot zijn, en vraagt de begroting of het vervolg van de werf na
+te kijken. Ze staat in [Taken](../crm/tasks.md) en in het journaal van het project. Per werksoort en project komt die taak
+één keer. Wat de ronde deed, staat bij [Opvolging](../administration/lead-follow-up.md#het-logboek-van-de-rondes), ronde
+**Uren overschreden per werksoort**.
 
 #### Mijlpalen
 
@@ -478,6 +541,48 @@ blijft zoals het is, en een tekstregel die er al staat, komt er niet nog eens bi
     Nimble maakt geen onderscheid tussen een werkuur en een container of een onderaannemer: het zijn allemaal
     diensten, en ze komen niet op de lijst. Bestelt u een dienst, zet hem dan met **Artikel toevoegen** bij de
     projectartikelen.
+
+#### Materiaal reserveren
+
+Dit deel geldt enkel als de functie **Voorraadreservatie** aan staat op de pagina
+[Functies](../administration/features.md). Met een reservatie houdt u materiaal uit het magazijn opzij voor dit project.
+Gereserveerd is wat het project nog uit het magazijn moet halen: wat de werkbonnen en de geleverde leverbonnen van dit
+project verbruiken, gaat er vanzelf af. Een project dat **Afgewerkt** is, houdt niets meer opzij; een project **In wacht**
+houdt zijn reservatie.
+
+Reserveren, splitsen en opheffen mag wie het project mag bewerken.
+
+**Eén regel reserveren.** Dubbelklik een projectartikel van materiaal. Vink **Voorraadartikel** aan en daarna
+**Reserveren**: reserveren kan enkel voor een voorraadartikel. Onder het vinkje staat **Vrij in het magazijn**: wat er na
+alle bewaarde reservaties vrij ligt. Klik op **Bewaren**.
+
+**Te weinig vrij.** Ligt er minder vrij dan de regel vraagt, dan vraagt Nimble bij het bewaren **Niet genoeg vrij in het
+magazijn**, bijvoorbeeld *Er ligt niet genoeg vrij. 4 reserveren en 2 als nieuwe regel om te bestellen?* Met **Splitsen**
+wordt het vrije deel gereserveerd en komt de rest op een nieuwe regel om te bestellen. Ligt er niets vrij, dan vraagt
+Nimble of de hele regel te bestellen wordt, zonder reservatie, met de knop **Te bestellen**. Met **Annuleren** wordt er
+niets bewaard.
+
+**Reserveren wat vrij ligt.** Met deze knop boven de projectartikelen reserveert u in één keer voor alle regels van
+materiaal die nog niet besteld of gereserveerd zijn. Er opent eerst een voorbeeld, met per artikel het **Aantal**, wat er
+**Vrij** ligt, wat er gereserveerd wordt (**Reserveren**) en wat **Te bestellen** blijft. Een regel waarvoor niets vrij
+ligt, staat grijs met *niets vrij* en verandert niet. Pas met **Bevestigen** wordt er iets bewaard. Ligt er voor geen enkele
+regel iets vrij, dan opent er geen voorbeeld en zegt een melding *Er ligt niets vrij voor de open regels van materiaal.*
+Na [Overnemen uit offerte](#overnemen-uit-offerte) opent hetzelfde voorbeeld vanzelf, als er iets vrij ligt.
+
+**Opheffen.** De reservatie van één regel heft u op door **Reserveren** uit te vinken in het venster van de regel. Met
+**Reservaties opheffen** boven de projectartikelen heft u na bevestiging alle reservaties van dit project op. De regels
+blijven voorraadartikel; wat opzij lag, is weer vrij voor andere projecten.
+
+**Wat u in de lijst ziet.** Een gereserveerde regel draagt in de kolom **Besteld** het merkteken **Gereserveerd**, naast
+**Voorraadartikel**. De kolom **Gereserveerd** toont wat er voor die regel nog opzij ligt van wat gereserveerd is,
+bijvoorbeeld *4 van 6*: er werden er al 2 verbruikt. Bracht een
+[bestelling voor dit project materiaal in het magazijn](../purchasing/purchase-orders.md#voor-een-project-in-het-magazijn),
+dan staat bij de bestelde regel van dat artikel bijvoorbeeld *2 in het magazijn*: die liggen opzij voor dit project.
+
+Neemt een werkbon of een leverbon van een ander project wat hier opzij ligt, dan krijgt die een waarschuwing. Zie
+[Werkbonnen](work-sheets.md#materiaal-dat-opzij-ligt-voor-een-ander-project) en
+[Leveringsbonnen](../inventory/delivery-notes.md#materiaal-dat-opzij-ligt-voor-een-ander-project). Op het tabblad **Voorraad** van een
+[artikel](../inventory/articles.md#gereserveerd-en-vrij) ziet u welke projecten het reserveren.
 
 ### Tabblad Oplevering
 

@@ -31,6 +31,14 @@ leverancier er de voorkeur heeft. U kunt ook zoeken, sorteren, filteren en expor
 zoeken vindt ook de naam van de voorkeursleverancier. Dubbelklik een rij om het artikel te
 openen.
 
+Twee kolommen staan er enkel als een functie aan staat op de pagina [Functies](../administration/features.md):
+
+- **Werksoort**, naast **Soort**, met de functie **Werksoorten** aan: de werksoort van een dienst. Met de keuzelijst
+  **Alle werksoorten** toont u enkel de diensten van één werksoort. Zie [Werksoort en uren per eenheid](#werksoort-en-uren-per-eenheid).
+- **Vrij**, naast **Voorraad**, met de functie **Voorraadreservatie** aan: de voorraad min wat er opzij ligt voor lopende
+  projecten. Onder nul staat het getal in het rood: de voorraad dekt de reservaties niet. Zie
+  [Gereserveerd en vrij](#gereserveerd-en-vrij).
+
 Onder de knop **Inlezen** staan **Prijslijst inlezen**, **Samenstellingen inlezen** en **Soorten nakijken**. U ziet er enkel
 wat u mag doen.
 
@@ -188,6 +196,23 @@ Op de fiche van een dienst staan **Minimumvoorraad** en **Streefvoorraad** niet:
 voorraad. De kaart met de prijzen heet **Prijzen**, en het tabblad **Voorraad** zegt dat een dienst geen voorraad
 heeft. Het tabblad **Leveranciers** blijft: bestelt u een dienst bij een onderaannemer of een verhuurder, dan legt
 u die daar vast, zoals bij materiaal.
+
+#### Werksoort en uren per eenheid
+
+Staat de functie **Werksoorten** aan op de pagina [Functies](../administration/features.md), dan staan op de fiche van
+een dienst twee velden meer. Staat de functie uit, dan staan ze er niet; wat er ingevuld was, blijft bewaard.
+
+| Veld | Wat het doet |
+|---|---|
+| **Werksoort** | Voor welk vakgebied deze dienst uren telt, gekozen uit de keuzelijst [Werksoorten](../administration/work-types.md). Zonder werksoort telt de dienst nergens voor |
+| **Uren per eenheid** | Hoeveel uren één eenheid van deze dienst telt, bijvoorbeeld 8 bij een dienst per dag. Naast het veld staat de eenheid erbij, bijvoorbeeld *u per dag*. Leeg telt als 1 uur; 0 of minder weigert het scherm |
+
+Met deze twee velden telt een offerte de uren per werksoort: een regel met deze dienst telt voor *aantal × uren per
+eenheid*. Zo krijgt het project zijn begrote uren per werksoort (zie [Projecten](../work/projects.md#uren-per-werksoort)).
+
+Telt de dienst al mee in de begroting van een project, dan zegt de fiche het, bijvoorbeeld *Deze dienst telt mee in de
+urenbegroting van 2 projecten: P2026-001, P2026-004.* Wijzigt u de soort, de werksoort of de uren per eenheid, dan staat
+er in het oranje bij dat die begroting meeschuift na het bewaren, ook in de nacalculatie.
 
 ### De fiche van een offerteartikel
 
@@ -531,6 +556,22 @@ niet via een bestelling of een werkbon liep.
 Een geboekte beweging wijzigt of verwijdert u niet: een vergissing zet u recht met een nieuwe beweging in de andere
 richting. U ziet **Mutatie boeken** enkel als u artikelen en voorraad mag bewerken. Bij een dienst of een
 offerteartikel staat het er niet: die hebben geen voorraad.
+
+### Gereserveerd en vrij
+
+Staat de functie **Voorraadreservatie** aan op de pagina [Functies](../administration/features.md), en houdt een project
+iets van dit artikel opzij, dan staat op het tabblad **Voorraad**, onder de huidige voorraad:
+
+- **Gereserveerd**: wat de lopende projecten samen nog uit het magazijn moeten halen;
+- **Vrij**: de huidige voorraad min wat gereserveerd is. Onder nul staat het getal in het rood: de voorraad dekt de
+  reservaties niet;
+- daaronder de projecten die reserveren, elk met wat het nog opzij houdt en wanneer het start, bijvoorbeeld *start op
+  15/12/2026*, *loopt al* of *geen start gekend*. Een project dat in wacht staat, draagt *in wacht*. Ze staan in de
+  volgorde waarin ze starten: wat al loopt bovenaan, een project zonder start onderaan.
+
+Klik op een project om het te openen op het tabblad **Materiaal**. Reserveren zelf gebeurt op het project: zie
+[Materiaal reserveren](../work/projects.md#materiaal-reserveren). Staat de functie uit, dan toont het tabblad enkel de
+voorraad en de bewegingen.
 
 ## Veelgemaakte fouten
 

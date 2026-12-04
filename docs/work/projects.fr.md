@@ -255,6 +255,27 @@ S'il y a un devis accepté sur le projet, trois montants suivent :
     sous-évalué. Complétez les données manquantes sur la fiche du collaborateur ou de l'article, et le
     post-calcul sera juste.
 
+#### Post-calcul par type de travail
+
+Ce bloc n'apparaît que si la fonction **Types de travail** est activée sur la page
+[Fonctions](../administration/features.md), et seulement pour qui peut voir les chiffres du projet, comme le bloc
+Post-calcul. Il figure juste au-dessus de ce bloc et met, par type de travail, le budget en regard du travail effectué. Les
+montants sont hors TVA.
+
+| Colonne | Ce qu'elle indique |
+|---|---|
+| **Type de travail** | Le type de travail, avec sa couleur. Les heures de travail sans type de travail sur le bon de travail figurent sur une ligne à part **Sans type de travail** |
+| **Budgété** | Les heures prévues : à partir des devis acceptés et des corrections. Voir [Heures par type de travail](#heures-par-type-de-travail) |
+| **Coût budgété** | Les heures prévues multipliées par le prix de revient sur le devis |
+| **Presté** | Les heures de travail des bons de travail de ce type de travail |
+| **Coût salarial** | Ces heures multipliées par le **Coût horaire** de chaque collaborateur |
+| **Écart** | Coût budgété moins coût salarial. En rouge si le coût salarial est plus élevé |
+| **Signal** | Le même signal que dans l'onglet Planning : **Dans le budget**, **Menace** ou **Dépassé** |
+
+Sous le tableau, un message indique quand un chiffre est sous-estimé : des postes budgétés sans prix de revient sur le
+devis, des heures de collaborateurs sans coût horaire, ou des corrections, qui n'ont pas de prix de revient et ne comptent
+donc que dans les heures.
+
 #### Le bloc Achats pour ce projet
 
 Si une partie d'une facture d'achat est attribuée au projet, le bloc **Achats pour ce projet** figure sous le post-calcul :
@@ -358,6 +379,52 @@ vous les remplissez vous-même.
 
 Vous ne voyez cet onglet que si vous pouvez consulter le planning ; ajouter ou modifier des blocs demande le droit
 de modifier le planning.
+
+#### Heures par type de travail
+
+Ce bloc n'apparaît que si la fonction **Types de travail** est activée sur la page
+[Fonctions](../administration/features.md). Il figure tout en haut de l'onglet, au-dessus des jalons, et met côte à côte,
+par type de travail, les heures du projet.
+
+| Colonne | Ce qu'elle indique |
+|---|---|
+| **Type de travail** | Le type de travail, avec sa couleur |
+| **Dans les devis** | Les heures des devis acceptés de ce projet. Un service avec un type de travail compte pour sa quantité multipliée par les **Heures par unité** du [service](../inventory/articles.md#type-de-travail-et-heures-par-unite) ; un article de devis compte les services de sa composition. Une option ne compte que si elle a été choisie |
+| **Corrections** | Ce qui a été ajouté ou retiré à la main |
+| **Prévu** | Les heures des devis plus les corrections |
+| **Planifié** | Les heures des blocs de planning de ce type de travail, y compris les blocs préparés. En dessous figure la part préparée, par exemple *dont 8 h préparé(es)* |
+| **Reste** | Prévu moins planifié. En rouge s'il y a plus de planifié que de prévu |
+| **Presté** | Les heures de travail des bons de travail de ce projet pour ce type de travail |
+| **Signal** | Si le type de travail reste dans le budget, voir ci-dessous. Sans budget, aucun signal |
+
+Le signal :
+
+- **Dans le budget** (vert) : ce qui est presté, plus ce qui est encore planifié à partir d'aujourd'hui, reste dans le
+  budget.
+- **Menace** (orange) : ce qui est presté reste dans le budget, mais en y ajoutant ce qui est encore planifié, il le
+  dépasse.
+- **Dépassé** (rouge) : plus d'heures ont été prestées que prévu.
+
+Sous le tableau figurent, le cas échéant, les heures des bons de travail sans type de travail, et les services des devis
+sans type de travail : ceux-ci ne comptent pas. S'il n'y a pas encore de budget, vous lisez *Pas encore d'heures prévues :
+aucun devis accepté avec des services liés à un type de travail, et aucune correction.*
+
+- **Planifier** figure à côté de chaque type de travail qui a des heures restantes. Le bouton ouvre la fenêtre du
+  [tableau de planning](planning.md) avec le type de travail et les heures restantes déjà remplis ; dès que vous
+  choisissez une équipe, Nimble propose une durée. Il faut pour cela le droit de modifier le planning.
+- **Correction** ajoute des heures au budget ou en retire, par exemple pour un travail supplémentaire convenu après la
+  visite. Indiquez le **Type de travail**, les **Heures** (plus de 0 ajoute des heures, moins de 0 en retire) et une
+  **Explication** ; les trois sont obligatoires. Il faut pour cela le droit de modifier les projets.
+
+Les corrections figurent sous le tableau, sous **Corrections**, avec la date, leur auteur, le type de travail, les heures
+et l'explication. Avec **Supprimer**, une correction va dans la [corbeille](../administration/recycle-bin.md).
+
+**La tâche Heures dépassées.** Si un type de travail passe à **Dépassé**, la tournée du matin crée une tâche pour le
+responsable du projet : *Heures dépassées*, avec le type de travail, le numéro et le nom du projet. La tâche indique combien
+d'heures ont été prestées par rapport aux heures budgétées, et demande de vérifier le budget ou la suite du chantier. Elle
+figure dans [Tâches](../crm/tasks.md) et dans le journal du projet. Cette tâche n'est créée qu'une fois par type de travail
+et par projet. Ce que la tournée a fait figure dans [Suivi](../administration/lead-follow-up.md#le-journal-des-tournees),
+tournée **Heures dépassées par type de travail**.
 
 #### Jalons
 
@@ -494,6 +561,49 @@ correct reste tel quel, et une ligne de texte qui y figure déjà n'est pas ajou
     Nimble ne distingue pas une heure de travail d'un conteneur ou d'un sous-traitant : ce sont tous des
     services, et ils ne figurent pas sur la liste. Si vous commandez un service, ajoutez-le aux articles du
     projet avec **Ajouter un article**.
+
+#### Réserver du matériel
+
+Cette partie ne vaut que si la fonction **Réservation de stock** est activée sur la page
+[Fonctions](../administration/features.md). Une réservation met du matériel du magasin de côté pour ce projet. Réservé
+signifie ce que le projet doit encore prendre au magasin : ce que les bons de travail et les bons de livraison livrés de
+ce projet consomment s'en déduit automatiquement. Un projet **Terminé** ne garde plus rien de côté ; un projet
+**En attente** garde sa réservation.
+
+Réserver, scinder et lever une réservation est permis à qui peut modifier le projet.
+
+**Réserver une ligne.** Double-cliquez un article du projet de type matériel. Cochez **Article en stock**, puis
+**Réserver** : seul un article en stock peut être réservé. Sous la case figure **Libre au magasin** : ce qui est libre
+après toutes les réservations enregistrées. Cliquez sur **Enregistrer**.
+
+**Pas assez de stock libre.** Si le stock libre est inférieur à ce que demande la ligne, Nimble demande à
+l'enregistrement **Pas assez de stock libre au magasin**, par exemple *Le stock libre ne suffit pas. Réserver 4 et ajouter
+2 comme nouvelle ligne à commander ?* Avec **Scinder**, la partie libre est réservée et le reste passe sur une nouvelle ligne
+à commander. Si rien n'est libre, Nimble demande si toute la ligne doit être commandée, sans réservation, avec le bouton
+**À commander**. Avec **Annuler**, rien n'est enregistré.
+
+**Réserver ce qui est libre.** Avec ce bouton au-dessus des articles du projet, vous réservez en une fois pour toutes les
+lignes de matériel qui ne sont ni commandées ni réservées. Un aperçu s'ouvre d'abord, avec par article la **Quantité**, ce
+qui est **Libre**, ce qui est réservé (**Réserver**) et ce qui reste **À commander**. Une ligne pour laquelle rien n'est
+libre apparaît en grisé avec *rien de libre* et ne change pas. Rien n'est enregistré avant **Confirmer**. Si rien n'est
+libre pour aucune ligne, aucun aperçu ne s'ouvre et un message indique *Rien n'est libre pour les lignes de matériel
+ouvertes.* Après [Reprendre du devis](#reprendre-du-devis), le même aperçu s'ouvre automatiquement si quelque chose est
+libre.
+
+**Lever une réservation.** Vous levez la réservation d'une ligne en décochant **Réserver** dans la fenêtre de la ligne.
+Avec **Lever les réservations** au-dessus des articles du projet, vous levez après confirmation toutes les réservations de
+ce projet. Les lignes restent des articles en stock ; ce qui était mis de côté redevient libre pour d'autres projets.
+
+**Ce que vous voyez dans la liste.** Une ligne réservée porte dans la colonne **Commandé** la mention **Réservé**, à côté
+de **Article en stock**. La colonne **Réservé** indique ce qui reste de côté pour cette ligne par rapport à ce qui a été
+réservé, par exemple *4 sur 6* : 2 ont déjà été consommés. Si une
+[commande pour ce projet a amené du matériel à l'entrepôt](../purchasing/purchase-orders.md#pour-un-projet-a-lentrepot),
+la ligne commandée de cet article affiche par exemple *2 en entrepôt* : ils sont mis de côté pour ce projet.
+
+Si un bon de travail ou un bon de livraison d'un autre projet prend ce qui est mis de côté ici, il reçoit un
+avertissement. Voir [Bons de travail](work-sheets.md#materiel-reserve-pour-un-autre-projet) et
+[Bons de livraison](../inventory/delivery-notes.md#du-materiel-reserve-pour-un-autre-projet). L'onglet **Stock** d'un
+[article](../inventory/articles.md#reserve-et-libre) montre quels projets le réservent.
 
 ### Onglet Réception
 

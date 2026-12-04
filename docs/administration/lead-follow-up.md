@@ -75,7 +75,9 @@ Onderaan het scherm staat **Wat de automatische rondes deden**. Per ronde ziet u
 | **Werfopvolging** | Taken voor de voorbereiding van een werkorder, en voor de nacalculatie van een opgeleverd project |
 | **Opvolging van offertes** | Een taak voor een verstuurde offerte zonder antwoord |
 | **Termijn per projectfase** | Een taak voor een project dat over de [termijn van zijn productiestatus](production-statuses.md) gaat |
-| **Facturatieschema van offertes** | De facturen van het [facturatieschema](../sales/quotes.md#een-facturatieschema) |
+| **Uren overschreden per werksoort** | Een taak voor een project waarvan een werksoort over haar [begrote uren](../work/projects.md#uren-per-werksoort) gaat. Enkel met de functie **Werksoorten** aan |
+| **Facturatieschema van offertes** | De facturen van het [facturatieschema](../sales/quotes.md#een-facturatieschema). Enkel met de functie **Facturatieschema** aan |
+| **Facturen naar de boekhouding** | Elke uitgereikte factuur en creditnota naar het [boekhoudadres](../settings/company-profile.md#boekhoudadres). Enkel met de functie **Boekhoudadres** aan |
 | **Onderhoud klaarzetten** | De onderhoudsbezoeken van de contracten |
 | **Klanten verwittigen over hun onderhoud** | De mails over een onderhoudsbezoek |
 | **Klanten verwittigen over hun afspraak** | De mails van [Klant verwittigen](../crm/agenda.md#de-klant-verwittigen) |

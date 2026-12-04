@@ -37,6 +37,19 @@ ou déplacement), les heures, si le client a signé le bon et la note de ces heu
 
 Un bon de travail supprimé ne compte pas.
 
+## Le type de travail
+
+Si la fonction **Types de travail** est activée sur la page [Fonctions](../administration/features.md), la liste a une
+colonne **Type de travail**, entre le type et les heures : le [type de travail](../administration/work-types.md) de cette
+ligne d'heures, tel qu'il figure sur le bon de travail. Un déplacement ne reçoit jamais de type de travail ; les heures de
+travail sans type de travail laissent la colonne vide.
+
+À côté de **Collaborateur** figure alors aussi le choix **Type de travail** ; vide, c'est **Tous les types de travail**. Si
+vous choisissez un type de travail, la liste et le **Total par collaborateur** n'affichent que les heures de ce type. Vous
+voyez ainsi, par exemple, qui a presté combien d'heures de sanitaire ce mois-ci.
+
+Si la fonction est désactivée, la colonne et le choix n'apparaissent pas.
+
 ## Erreurs fréquentes
 
 !!! warning

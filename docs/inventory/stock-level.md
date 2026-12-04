@@ -74,6 +74,33 @@ van elke week een handvol.
 
 Heeft een artikel geen streefwaarde, dan wordt er aangevuld tot het minimum.
 
+## Met voorraadreservatie
+
+Dit deel geldt enkel als de functie **Voorraadreservatie** aan staat op de pagina
+[Functies](../administration/features.md). Projecten houden dan materiaal opzij; dat reserveren gebeurt op het tabblad
+[Materiaal](../work/projects.md#tabblad-materiaal) van een project.
+
+Het scherm rekent dan met wat **vrij** ligt. Na **In voorraad** staan de kolommen **Gereserveerd** en **Vrij**:
+
+| Kolom | Wat het zegt |
+|---|---|
+| **Gereserveerd** | Wat de projecten die niet **Afgewerkt** zijn nog uit het magazijn moeten halen: wat ze reserveerden, min wat ze al verbruikten met een werkbon of een geleverde leverbon. Wat een [bestelling voor een project in het magazijn](../purchasing/purchase-orders.md#voor-een-project-in-het-magazijn) bracht, telt ook mee. Een streepje als er niets opzij ligt |
+| **Vrij** | **In voorraad** min **Gereserveerd**. Onder nul staat het getal in het rood: de voorraad dekt de reservaties niet |
+
+Het bestelsignaal rekent op wat vrij ligt:
+
+- Een artikel met een minimum staat op de lijst zodra **Vrij** onder het minimum zakt. **Bij te bestellen** vult aan tot
+  de streefwaarde, bovenop wat gereserveerd is. Staat een artikel op 24 met 10 gereserveerd, minimum 25 en streef 100, dan
+  ligt er 14 vrij en is het voorstel 86.
+- Een artikel **zonder minimum** staat er ook op zodra zijn reservaties niet gedekt zijn. **Bij te bestellen** is dan wat
+  nodig is om ze te dekken: liggen er 24 en houden projecten er 33 opzij, dan staat **Vrij** op -9 en is het voorstel 9.
+- Wat onderweg is, telt in beide gevallen mee.
+
+De tegel **Tekort voor projecten** telt de artikelen waarvan de reservaties niet gedekt zijn. Draagt nog geen enkel
+artikel een minimum maar is er zo'n tekort, dan toont het scherm toch de lijst.
+
+Dubbelklik een rij: de [artikelfiche](articles.md) toont bij de voorraad welke projecten hoeveel opzij houden.
+
 ## Wat u met dit scherm doet
 
 De lijst zegt wat er moet gebeuren; het bestellen zelf doet u onder **Inkoop → Bestellingen**. De tegel

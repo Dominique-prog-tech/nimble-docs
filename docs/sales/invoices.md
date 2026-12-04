@@ -140,6 +140,7 @@ staan de mails waarmee u de factuur naar de klant stuurde en de [aanmaningen](re
 | **Openstaand** | Wat de klant nog moet betalen, in het rood met **Vervallen** erbij als de vervaldatum voorbij is — niet op een creditnota. Is alles binnen, dan staat er **Betaald**. Zijn er betalingen, dan staat eronder *Al betaald* met het bedrag; op een creditnota *Terugbetaald* of *Verrekend*. Hield de klant een borg in, dan staat eronder *Waarvan ingehouden borg* met het bedrag en de datum waarop hij vrijkomt |
 | **Gestructureerde mededeling** | Het nummer waarmee de klant betaalt. Nimble kent het automatisch toe bij het bewaren; het is niet te wijzigen |
 | **Verstuurd** | Wanneer, langs welke weg en naar wie de factuur vertrokken is. Staat het veld er niet, dan is ze nog niet als verstuurd gemarkeerd |
+| **Naar de boekhouding** | Enkel met de functie **Boekhoudadres** aan, zodra de factuur naar het boekhoudadres vertrok: wanneer en naar welk adres. Zie [Naar de boekhouding](#naar-de-boekhouding) |
 | **Creditnota's** | De creditnota's die bij deze factuur horen, met hun bedrag. Klik een nummer om ze te openen |
 | **Bij factuur** | Alleen op een creditnota: naar welke factuur ze verwijst |
 
@@ -207,8 +208,8 @@ de klant, Betaling registreren en Meer…, en het menu Meer… open met Opnieuw 
 | **Meer…** → **Creditnota maken** | Factuur met een nummer | Maakt een creditnota bij deze factuur |
 | **Meer…** → **Btw voor alle regels…** | Klad | Zet één btw-code op alle regels. Bewaar daarna om het vast te leggen |
 | **Meer…** → **Ingehouden borg…** | Uitgereikt | Zet, wijzigt of wist de borg die de klant inhield. Zie [Een ingehouden borg](#een-ingehouden-borg) |
-| **Meer…** → **Terug naar klad** | Uitgereikt, nooit verstuurd, zonder betalingen | Maakt er opnieuw een klad van, met hetzelfde nummer. Zie [Een factuur terug naar klad zetten](#een-factuur-terug-naar-klad-zetten) |
-| **Meer…** → **Factuur annuleren** | Uitgereikt, nooit verstuurd, zonder betalingen | Annuleert de factuur. Zie [Een factuur annuleren](#een-factuur-annuleren) |
+| **Meer…** → **Terug naar klad** | Uitgereikt, nooit verstuurd, zonder betalingen, niet naar de boekhouding | Maakt er opnieuw een klad van, met hetzelfde nummer. Zie [Een factuur terug naar klad zetten](#een-factuur-terug-naar-klad-zetten) |
+| **Meer…** → **Factuur annuleren** | Uitgereikt, nooit verstuurd, zonder betalingen, niet naar de boekhouding | Annuleert de factuur. Zie [Een factuur annuleren](#een-factuur-annuleren) |
 | **Meer…** → **Markeren als betaald** | Uitgereikt, totaal € 0,00, zonder betalingen | Zet de factuur op Betaald. Zie [Een factuur zonder bedrag afsluiten](#een-factuur-zonder-bedrag-afsluiten) |
 | **Terug naar openstaand** | Betaald | Zet de factuur terug op Uitgereikt |
 | **Annuleren** | Klad | Laat uw wijzigingen vallen. Op een uitgereikte of betaalde factuur staat de knop er niet: er valt niets te bewaren, en u gaat terug met **Naar de lijst** bovenaan |
@@ -395,6 +396,21 @@ Het bestand wordt niet gebouwd, en u leest waarom, wanneer:
 !!! tip "De e-factuur weigert een geraden btw-regime"
     Een geraden btw-regime op een elektronische factuur is een fout die pas bij uw boekhouder opvalt. Vul de
     btw-code dus in op de factuur zelf.
+
+### Naar de boekhouding
+
+Dit deel geldt enkel als de functie **Boekhoudadres** aan staat op de pagina [Functies](../administration/features.md).
+Staat er een [boekhoudadres](../settings/company-profile.md#boekhoudadres) op de bedrijfsfiche, dan gaat elke uitgereikte
+factuur en creditnota de nacht na het uitreiken vanzelf naar uw boekhouding, met de pdf en de e-factuur. U hoeft er niets
+voor te doen.
+
+Daarna staat in het blok **Betaling en verzending** de regel **Naar de boekhouding**, met de datum en het uur, het adres
+en *terug naar klad of annuleren kan niet meer: de boekhouder heeft het stuk*. Vertrok enkel de pdf, dan staat er ook
+*enkel de pdf (de e-factuur kon niet gemaakt worden)*. Terwijl Nimble het stuk verstuurt, staat er *Wordt nu verstuurd*.
+
+Een factuur die naar de boekhouding vertrok, kan niet meer terug naar klad en niet meer geannuleerd worden: **Meer…** →
+**Terug naar klad** en **Factuur annuleren** staan er niet meer. Rechtzetten gaat met een [creditnota](#creditnotas).
+Tot de nacht na het uitreiken kan de factuur nog terug naar klad.
 
 ## Betalingen registreren
 
@@ -595,7 +611,8 @@ De knop staat er enkel wanneer het mag:
 - ze werd in Nimble gemaakt: een overgezette factuur ging destijds naar de klant, dus die corrigeert u met een creditnota;
 - ze werd nooit verstuurd: niet gemarkeerd als verstuurd en niet via Peppol;
 - er staat geen betaling op, en er hangt geen creditnota aan;
-- ze werd niet als voorschot afgetrokken op een andere factuur.
+- ze werd niet als voorschot afgetrokken op een andere factuur;
+- ze ging niet naar de boekhouding (zie [Naar de boekhouding](#naar-de-boekhouding)).
 
 Ging de factuur wél naar de klant, maak dan een [creditnota](#creditnotas). Een creditnota die nooit vertrok,
 annuleert u op dezelfde manier, met **Meer…** → **Creditnota annuleren**.

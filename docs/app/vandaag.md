@@ -29,6 +29,16 @@ van de ploeg.
 
 Tik op de kaart om het **project** te openen: de werfgegevens, de contactpersonen, de documenten en de voorbereiding.
 
+### De werksoort
+
+Gebruikt uw bedrijf werksoorten (de functie **Werksoorten** staat aan op de pagina
+[Functies](../administration/features.md)), dan staat op de kaart ook de [werksoort](../administration/work-types.md) van
+het blok, in de kleur van het planbord en met de geplande uren, bijvoorbeeld *Sanitair · 16 u gepland*. Zonder geplande uren
+staat enkel de naam er. Een blok zonder werksoort toont niets extra.
+
+Op de werkbon stelt Nimble die werksoort voor bij uw uren: zie
+[Waar de werksoort vandaan komt](taken-en-uren.md#waar-de-werksoort-vandaan-komt).
+
 ## De werkbon openen
 
 Tik op een kaart met een werkorder op **Werkbon**. U opent de werkbon van de dag die bovenaan staat: zie

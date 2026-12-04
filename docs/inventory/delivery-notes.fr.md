@@ -73,6 +73,21 @@ Sur un bon livré figurent les boutons **Annuler la livraison**, **Imprimer**, *
 pour que vous puissiez l'adapter. L'adresse suit alors à nouveau la fiche de relation, jusqu'à la prochaine livraison. Si le
 bon figure sur une facture, ce n'est pas possible.
 
+### Du matériel réservé pour un autre projet
+
+Cette partie ne vaut que si la fonction **Réservation de stock** est activée sur la page
+[Fonctions](../administration/features.md). Les projets mettent alors du matériel de côté ; cette réservation se fait
+dans l'onglet [Matériel](../work/projects.md#onglet-materiel) d'un projet.
+
+Si le bon prend plus que ce qui est libre, et que la différence est réservée pour un autre projet, la confirmation de
+**Livrer** affiche un avertissement : *Attention, cette livraison prend du matériel réservé pour un autre projet.* Une
+phrase suit par article, par exemple *Lavabo céramique 60 cm : 2 des 4 sont réservés pour P2026-002.* Nimble ne refuse
+pas : si vous confirmez, la livraison a lieu.
+
+- Ce qui est réservé pour le projet du bon lui-même compte comme disponible. Un bon livré avec un projet diminue la
+  réservation de ce projet.
+- Un bon sans projet considère chaque réservation comme celle d'un autre projet.
+
 ## Les boutons
 
 | Bouton | Quand | Ce qu'il fait |

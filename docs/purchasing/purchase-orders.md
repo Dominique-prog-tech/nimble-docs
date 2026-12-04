@@ -139,6 +139,39 @@ in de kolom **Project** een ander project, of **Magazijn**.
     zit, zou anders zonder boeking naar een project verhuizen, of omgekeerd. Maak in dat geval eerst de levering
     ongedaan (zie [Een levering ongedaan maken](#een-levering-ongedaan-maken)).
 
+## Voor een project, in het magazijn
+
+Dit deel geldt enkel als de functie **Voorraadreservatie** aan staat op de pagina
+[Functies](../administration/features.md).
+
+Kiest u als **Leveradres** **Het magazijn (adres van het bedrijf)**, dan gaat een regel met een project niet rechtstreeks
+naar de werf. Hij gaat bij ontvangst in de voorraad en ligt daar opzij voor dat project. De ploeg haalt het materiaal met
+een werkbon uit het magazijn. Op het tabblad [Materiaal](../work/projects.md#tabblad-materiaal) van het project staat bij
+die regel hoeveel er in het magazijn ligt, bijvoorbeeld *2 in het magazijn*.
+
+Het scherm zegt dat op twee plaatsen:
+
+- onder **Project**: *Voor nieuwe regels. Het leveradres is het magazijn: een regel met een project gaat bij ontvangst in
+  de voorraad, niet rechtstreeks naar de werf.*
+- onder **Leveradres**, zodra de bestelling een regel met een project heeft: *De regels voor een project gaan bij
+  ontvangst in de voorraad en liggen daar opzij voor dat project; hun kost komt via de werkbon.*
+
+Voor zo'n regel geldt:
+
+- Tot de ontvangst telt hij op de [voorraadstand](../inventory/stock-level.md) niet als **Onderweg**. Na de ontvangst
+  telt hij er als **Gereserveerd** voor het project, tot het project het materiaal verbruikt.
+- De kost komt op het project via de [werkbon](../work/work-sheets.md). **Overnemen uit bestelling** op de
+  [aankoopfactuur](purchase-invoices.md#een-factuur-aan-een-project-toewijzen) neemt zo'n regel daarom niet over.
+- Of een ontvangen regel in de voorraad ging, ligt vast bij de ontvangst. Zet u de functie later uit, dan verandert dat
+  niets aan wat al ontvangen is.
+- Maakt u de levering ongedaan, dan wordt wat in de voorraad ging teruggeboekt, zoals bij een regel zonder project.
+
+!!! info "Na een ontvangst liggen het leveradres en het project vast"
+    Is er op een regel met een project al iets ontvangen, dan kan het **Leveradres** niet meer van of naar het magazijn.
+    Tussen de werf en een ander adres wisselen kan wel. Lag het leveradres op het magazijn, dan toont de kaart het als
+    tekst. Het project van een ontvangen regel ligt vast, zoals bij elke ontvangst. Moet het toch anders, maak dan eerst
+    de levering ongedaan (zie [Een levering ongedaan maken](#een-levering-ongedaan-maken)).
+
 ## Goederen ontvangen
 
 Op een bewaarde bestelling die niet **Ontvangen** of **Geannuleerd** is, staan onderaan de fiche twee

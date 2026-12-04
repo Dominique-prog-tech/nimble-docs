@@ -143,6 +143,7 @@ facture au client et les [rappels](reminders.md) pour cette facture.
 | **Solde ouvert** | Ce que le client doit encore payer, en rouge avec **Échue** si l'échéance est dépassée — pas sur une note de crédit. Si tout est rentré, il indique **Payée**. S'il y a des paiements, *Déjà payé* et le montant figurent en dessous ; sur une note de crédit, *Remboursé* ou *Compensé*. Si le client a retenu une garantie, *Dont garantie retenue* figure en dessous, avec le montant et la date de libération |
 | **Communication structurée** | Le numéro avec lequel le client paie. Nimble l'attribue automatiquement à l'enregistrement ; il n'est pas modifiable |
 | **Envoyée** | Quand, par quelle voie et à qui la facture est partie. Si le champ n'apparaît pas, elle n'a pas encore été marquée comme envoyée |
+| **Vers la comptabilité** | Uniquement avec la fonction **Adresse comptable** activée, dès que la facture est partie vers l'adresse comptable : quand et vers quelle adresse. Voir [Vers la comptabilité](#vers-la-comptabilite) |
 | **Notes de crédit** | Les notes de crédit rattachées à cette facture, avec leur montant. Cliquez un numéro pour l'ouvrir |
 | **Relative à la facture** | Uniquement sur une note de crédit : la facture à laquelle elle renvoie |
 
@@ -212,8 +213,8 @@ une note de crédit.](../images/factuur-knoppen-meer-fr.png)
 | **Plus…** → **Créer une note de crédit** | Facture numérotée | Crée une note de crédit pour cette facture |
 | **Plus…** → **TVA pour toutes les lignes…** | Brouillon | Applique un seul code TVA à toutes les lignes. Enregistrez ensuite pour le confirmer |
 | **Plus…** → **Garantie retenue…** | Émise | Définit, modifie ou supprime la garantie retenue par le client. Voir [Une garantie retenue](#une-garantie-retenue) |
-| **Plus…** → **Repasser en brouillon** | Émise, jamais envoyée, sans paiements | En refait un brouillon, avec le même numéro. Voir [Repasser une facture en brouillon](#repasser-une-facture-en-brouillon) |
-| **Plus…** → **Annuler la facture** | Émise, jamais envoyée, sans paiements | Annule la facture. Voir [Annuler une facture](#annuler-une-facture) |
+| **Plus…** → **Repasser en brouillon** | Émise, jamais envoyée, sans paiements, pas partie vers la comptabilité | En refait un brouillon, avec le même numéro. Voir [Repasser une facture en brouillon](#repasser-une-facture-en-brouillon) |
+| **Plus…** → **Annuler la facture** | Émise, jamais envoyée, sans paiements, pas partie vers la comptabilité | Annule la facture. Voir [Annuler une facture](#annuler-une-facture) |
 | **Plus…** → **Marquer comme payée** | Émise, total 0,00 €, sans paiements | Passe la facture à Payée. Voir [Clôturer une facture sans montant](#cloturer-une-facture-sans-montant) |
 | **Remettre en ouverte** | Payée | Remet la facture sur Émise |
 | **Annuler** | Brouillon | Abandonne vos modifications. Sur une facture émise ou payée, le bouton n'y figure pas : il n'y a rien à enregistrer, et vous revenez avec **Vers la liste** en haut |
@@ -408,6 +409,22 @@ Le fichier n'est pas construit, et vous lisez pourquoi, lorsque :
     Un régime de TVA deviné sur une facture électronique est une erreur qui n'apparaît que chez votre
     comptable. Complétez donc le code TVA sur la facture elle-même.
 
+### Vers la comptabilité
+
+Cette partie ne vaut que si la fonction **Adresse comptable** est activée sur la page
+[Fonctions](../administration/features.md). Si une [adresse comptable](../settings/company-profile.md#adresse-comptable)
+figure sur la fiche d'entreprise, chaque facture et note de crédit émise part automatiquement vers votre comptabilité la nuit
+qui suit son émission, avec le pdf et la facture électronique. Vous n'avez rien à faire.
+
+Ensuite, le bloc **Paiement et envoi** affiche la ligne **Vers la comptabilité**, avec la date et l'heure, l'adresse et
+*retour en brouillon ou annulation impossible : le comptable a le document*. Si seul le pdf est parti, vous lisez aussi
+*uniquement le pdf (la facture électronique n'a pas pu être créée)*. Pendant que Nimble envoie le document, la ligne indique
+*En cours d'envoi*.
+
+Une facture partie vers la comptabilité ne peut plus repasser en brouillon ni être annulée : **Plus…** →
+**Repasser en brouillon** et **Annuler la facture** n'apparaissent plus. La correction se fait par une
+[note de crédit](#notes-de-credit). Jusqu'à la nuit qui suit l'émission, la facture peut encore repasser en brouillon.
+
 ## Enregistrer des paiements
 
 Cliquez sur **Enregistrer un paiement**. La fenêtre demande :
@@ -567,7 +584,8 @@ Le bouton n'apparaît que lorsque c'est permis :
 - elle a été créée dans Nimble : une facture transférée a été envoyée au client à l'époque, vous la corrigez donc par une note de crédit ;
 - elle n'a jamais été envoyée : ni marquée comme envoyée, ni via Peppol ;
 - elle ne porte aucun paiement et aucune note de crédit ne s'y rapporte ;
-- elle n'a pas été déduite comme acompte sur une autre facture.
+- elle n'a pas été déduite comme acompte sur une autre facture ;
+- elle n'est pas partie vers la comptabilité (voir [Vers la comptabilité](#vers-la-comptabilite)).
 
 La facture a bien été envoyée au client ? Créez alors une [note de crédit](#notes-de-credit). Une note de crédit
 jamais envoyée s'annule de la même manière, avec **Plus…** → **Annuler la note de crédit**.

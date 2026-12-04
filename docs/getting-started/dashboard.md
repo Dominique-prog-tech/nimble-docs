@@ -60,6 +60,25 @@ al een bestelling onderweg is. Het artikel blijft op de kaart staan zolang er te
     minimumvoorraad — er wordt dus niets bewaakt.* Stel dan op de artikelfiche een minimumvoorraad in voor
     de artikelen die u wilt opvolgen.
 
+### De kaart Voorraad te kort
+
+Dit deel geldt enkel als de functie **Voorraadreservatie** aan staat op de pagina
+[Functies](../administration/features.md). Projecten houden dan materiaal opzij; dat reserveren gebeurt op het tabblad
+[Materiaal](../work/projects.md#tabblad-materiaal) van een project.
+
+De kaart **Onder minimumvoorraad** heet dan **Voorraad te kort**, en ze rekent op wat **vrij** ligt: de voorraad min wat
+lopende projecten nog opzij houden.
+
+- Een artikel met een minimum staat erop zodra wat vrij ligt onder het minimum zakt.
+- Een artikel zonder minimum staat erop zodra zijn reservaties niet gedekt zijn: er ligt minder dan de projecten opzij
+  houden.
+- Bij een artikel met een reservatie staat rechts wat vrij ligt, met het woord *vrij*: bijvoorbeeld *-9 vrij*, of
+  *14 vrij / 25* bij een artikel met een minimum. Zonder reservatie blijft het *huidige voorraad / minimum*.
+
+Een lege kaart zegt *Geen artikel met te weinig voorraad.* Draagt nog geen enkel artikel een minimum, dan staat er *Nog
+geen enkel artikel draagt een minimumvoorraad; enkel de reservaties van projecten worden bewaakt.* Wat er bij te
+bestellen is, ziet u op de [voorraadstand](../inventory/stock-level.md#met-voorraadreservatie).
+
 ## Hoe het gaat
 
 Onderaan staan drie grafieken.

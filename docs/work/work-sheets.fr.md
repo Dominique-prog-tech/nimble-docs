@@ -148,6 +148,22 @@ travail sur chantier. Une telle ligne porte l'étiquette *Déplacement*. Le dép
 le projet, figure à part dans le post-calcul et, en facturation en régie, va vers l'article pour le
 déplacement.
 
+#### Type de travail par ligne d'heures
+
+Si la fonction **Types de travail** est activée sur la page [Fonctions](../administration/features.md), la liste affiche
+la colonne **Type de travail**. Elle détermine pour quel type de travail les heures comptent comme prestées sur le projet
+(voir [Heures par type de travail](projects.md#heures-par-type-de-travail)).
+
+- Pour une nouvelle ligne, Nimble propose un type de travail : celui des blocs de planning de l'équipe sur ce projet ce
+  jour-là, s'il n'y en a qu'un ; sinon le type de travail principal du [collaborateur](staff.md#types-de-travail).
+- Vous modifiez le type de travail dans la liste de choix de la ligne, ou le laissez vide. Les heures sans type de travail
+  comptent sur le projet comme *sans type de travail*.
+- Une ligne **Déplacement** ne reçoit pas de type de travail : un tiret y figure.
+- Même sur un bon signé, vous pouvez encore choisir le type de travail : il ne figure pas sur la feuille signée par le
+  client.
+
+Si la fonction est désactivée, la colonne n'apparaît pas ; un type de travail déjà présent sur une ligne reste enregistré.
+
 ### Dépenses
 
 Vous indiquez ici ce que l'équipe a avancé ce jour-là : un parking au chantier, du carburant, un repas, du petit matériel.
@@ -217,6 +233,18 @@ Sur un bon enregistré, vous ne pouvez donc plus modifier le matériel. La fiche
 de la création du bon. Lorsque vous choisissez un article à ajouter, le stock figure aussi sous la liste de choix. Sur un
 nouveau bon, **insuffisant** figure à côté d'une ligne si les lignes de cet article demandent ensemble plus que le stock ; sur
 un bon enregistré, où le matériel est déjà déduit, si le stock est négatif. L'enregistrement reste possible dans les deux cas.
+
+#### Matériel réservé pour un autre projet
+
+Cette partie ne vaut que si la fonction **Réservation de stock** est activée sur la page
+[Fonctions](../administration/features.md). Si un nouveau bon prend du matériel mis de côté pour un autre projet, un
+avertissement figure à côté de **En stock actuellement**, par exemple *2 des 4 sont réservés pour P2026-002* : sur les 4
+que demande ce bon, 2 sont mis de côté pour le projet P2026-002. Ce qui est réservé pour le projet de ce bon lui-même compte
+comme disponible.
+
+Nimble avertit, mais ne refuse pas : vous pouvez enregistrer le bon normalement. L'avertissement n'apparaît qu'avant
+l'enregistrement, et seulement si un ordre de travail est choisi. La manière dont un projet réserve du matériel est décrite
+dans [Réserver du matériel](projects.md#reserver-du-materiel).
 
 !!! warning "Le matériel ne se corrige pas après coup sur le bon"
     Le stock a déjà bougé. Si quelque chose ne va pas, corrigez-le par un mouvement de stock distinct plutôt

@@ -62,6 +62,26 @@ est déjà en route pour cet article. L'article reste sur la carte tant que le s
     minimum — rien n'est donc surveillé.* Définissez alors un stock minimum sur la fiche des articles que
     vous voulez suivre.
 
+### La carte Stock insuffisant
+
+Cette partie ne vaut que si la fonction **Réservation de stock** est activée sur la page
+[Fonctions](../administration/features.md). Les projets mettent alors du matériel de côté ; cette réservation se fait
+dans l'onglet [Matériel](../work/projects.md#onglet-materiel) d'un projet.
+
+La carte **Sous le stock minimum** s'appelle alors **Stock insuffisant**, et elle compte sur ce qui est **libre** : le
+stock moins ce que les projets en cours réservent encore.
+
+- Un article avec un minimum y figure dès que ce qui est libre passe sous le minimum.
+- Un article sans minimum y figure dès que ses réservations ne sont pas couvertes : il y en a moins que ce que les
+  projets réservent.
+- Pour un article avec une réservation, la droite de la ligne indique ce qui est libre, avec le mot *libre* : par
+  exemple *-9 libre*, ou *14 libre / 25* pour un article avec un minimum. Sans réservation, elle reste *stock actuel /
+  minimum*.
+
+Une carte vide indique *Aucun article en manque de stock.* Si aucun article ne porte encore de minimum, elle indique
+*Aucun article ne porte encore de stock minimum ; seules les réservations des projets sont surveillées.* Ce qu'il faut
+recommander figure sur l'[état du stock](../inventory/stock-level.md#avec-la-reservation-de-stock).
+
 ## Comment cela évolue
 
 En bas figurent trois graphiques.

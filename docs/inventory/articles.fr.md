@@ -31,6 +31,15 @@ même si un autre fournisseur en est le préféré. Vous pouvez aussi rechercher
 les autres listes ; la recherche trouve aussi le nom du fournisseur préféré. Double-cliquez une ligne
 pour ouvrir l'article.
 
+Deux colonnes n'apparaissent que si une fonction est activée sur la page [Fonctions](../administration/features.md) :
+
+- **Type de travail**, à côté de **Type**, avec la fonction **Types de travail** activée : le type de travail d'un service.
+  Avec la liste de choix **Tous les types de travail**, vous n'affichez que les services d'un seul type de travail. Voir
+  [Type de travail et heures par unité](#type-de-travail-et-heures-par-unite).
+- **Libre**, à côté de **Stock**, avec la fonction **Réservation de stock** activée : le stock moins ce qui est mis de côté
+  pour des projets en cours. Sous zéro, le nombre s'affiche en rouge : le stock ne couvre pas les réservations. Voir
+  [Réservé et libre](#reserve-et-libre).
+
 Sous le bouton **Importer** figurent **Importer une liste de prix**, **Importer des compositions** et **Vérifier les
 types**. Vous n'y voyez que ce que vous pouvez faire.
 
@@ -189,6 +198,25 @@ La fiche d'un service n'affiche ni **Stock minimum** ni **Stock cible** : un ser
 des prix s'appelle **Prix**, et l'onglet **Stock** indique qu'un service n'a pas de stock. L'onglet
 **Fournisseurs** reste : si vous commandez un service chez un sous-traitant ou un loueur, vous l'y indiquez,
 comme pour le matériel.
+
+#### Type de travail et heures par unité
+
+Si la fonction **Types de travail** est activée sur la page [Fonctions](../administration/features.md), la fiche d'un
+service affiche deux champs de plus. Si la fonction est désactivée, ils n'apparaissent pas ; ce qui y était saisi reste
+enregistré.
+
+| Champ | Ce qu'il fait |
+|---|---|
+| **Type de travail** | Le métier pour lequel ce service compte des heures, choisi dans la liste [Types de travail](../administration/work-types.md). Sans type de travail, le service ne compte pour rien |
+| **Heures par unité** | Le nombre d'heures que compte une unité de ce service, par exemple 8 pour un service à la journée. L'unité figure à côté du champ, par exemple *h par jour*. Vide compte pour 1 heure ; l'écran refuse 0 ou moins |
+
+Avec ces deux champs, un devis compte les heures par type de travail : une ligne avec ce service compte pour *quantité ×
+heures par unité*. Le projet reçoit ainsi ses heures prévues par type de travail (voir
+[Projets](../work/projects.md#heures-par-type-de-travail)).
+
+Si le service compte déjà dans le budget d'un projet, la fiche l'indique, par exemple *Ce service compte dans le budget
+d'heures de 2 projets : P2026-001, P2026-004.* Si vous modifiez le type, le type de travail ou les heures par unité, un
+cadre orange précise que ce budget change aussi après l'enregistrement, y compris dans le post-calcul.
 
 ### La fiche d'un article de devis
 
@@ -543,6 +571,22 @@ enregistrez ce qui n'est pas passé par une commande ou un bon de travail.
 Vous ne modifiez ni ne supprimez un mouvement enregistré : une erreur se corrige par un nouveau mouvement dans
 l'autre sens. Vous ne voyez **Enregistrer un mouvement** que si vous pouvez modifier les articles et le stock. Pour
 un service ou un article de devis, il n'y figure pas : ils n'ont pas de stock.
+
+### Réservé et libre
+
+Si la fonction **Réservation de stock** est activée sur la page [Fonctions](../administration/features.md), et qu'un projet
+met de côté une partie de cet article, l'onglet **Stock** affiche sous le stock actuel :
+
+- **Réservé** : ce que les projets en cours doivent encore prendre au magasin ;
+- **Libre** : le stock actuel moins ce qui est réservé. Sous zéro, le nombre s'affiche en rouge : le stock ne couvre pas
+  les réservations ;
+- en dessous, les projets qui réservent, chacun avec ce qu'il garde encore de côté et quand il commence, par exemple
+  *début le 15/12/2026*, *en cours* ou *pas de début connu*. Un projet en attente porte *en attente*. Ils figurent dans
+  l'ordre de leur début : ce qui est en cours en haut, un projet sans début en bas.
+
+Cliquez sur un projet pour l'ouvrir sur l'onglet **Matériel**. La réservation elle-même se fait sur le projet : voir
+[Réserver du matériel](../work/projects.md#reserver-du-materiel). Si la fonction est désactivée, l'onglet n'affiche que le
+stock et les mouvements.
 
 ## Erreurs fréquentes
 

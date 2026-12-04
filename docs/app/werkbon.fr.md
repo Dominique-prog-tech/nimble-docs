@@ -33,6 +33,12 @@ Si un chronomètre tourne depuis un jour précédent ou depuis plus de 16 heures
 qu'en haut d'Aujourd'hui. Un tel chronomètre ne s'arrête qu'avec l'heure de fin : touchez
 **Indiquer l'heure de fin** et choisissez quand l'équipe s'est arrêtée. Les heures sont alors correctes.
 
+Si votre entreprise utilise les types de travail, le chef d'équipe choisit avant **Démarrer le travail** avec quel type de
+travail le chronomètre démarre ; s'il n'y en a pas encore, il touche **Choisir le type de travail**. Pendant le travail, il
+change de type avec **Autre type de travail**. Quand il touche **Arrêter**, les heures vont sous le type de travail du
+chronomètre.
+Voir [Type de travail](#type-de-travail) ci-dessous.
+
 ## Le rapport journalier et la fin de journée
 
 - **Rapport journalier** — ce qui s'est passé aujourd'hui et ce que vous avez remarqué.
@@ -61,6 +67,20 @@ Si votre entreprise enregistre les trajets, un champ pour le trajet figure aussi
 Le total figure en haut. Une personne avec la mention *ajouté au bon par le bureau* est visible, mais seul le bureau
 modifie ses heures.
 
+### Type de travail
+
+Cette partie ne vaut que si la fonction **Types de travail** est activée sur la page
+[Fonctions](../administration/features.md). Sous le nom de chaque personne figure alors un type de travail : le métier pour
+lequel ses heures comptent.
+
+- Nimble propose un type de travail ; *(proposé)* figure alors après le nom du type de travail.
+- Touchez le type de travail pour en choisir un autre, sous **Quel type de travail ?**. S'il n'y en a pas encore,
+  **Choisir le type de travail** s'affiche.
+- Si le bureau a réparti les heures de quelqu'un sur plusieurs types de travail, **Plusieurs types de travail** s'affiche.
+  Si vous en choisissez un, toutes ses heures passent sous ce type ; avec **Garder la répartition du bureau**, la
+  répartition reste.
+- Sur un bon signé, et pour une personne ajoutée par le bureau, l'app affiche seulement le type de travail.
+
 ## Matériel consommé
 
 1. Touchez **Ajouter du matériel**.
@@ -71,6 +91,12 @@ modifie ses heures.
 Après un scan, l'app passe directement à la quantité s'il y a exactement un article avec ce code-barres, même sans
 connexion pour les articles proposés. Si elle ne trouve rien, **Aucun article avec l'EAN …** s'affiche : recherchez
 alors par nom ou code.
+
+Si la fonction **Réservation de stock** est activée sur la page [Fonctions](../administration/features.md), et qu'une
+partie d'un article est mise de côté pour un autre projet, l'app affiche pour cet article par exemple *En stock : 24 (libre
+4)* : il y en a 24, dont 4 libres pour votre projet. Si vous demandez plus que ce qui est libre, un message figure sous la
+quantité, par exemple *2 des 6 sont réservés pour un autre projet*. L'app avertit, mais ne refuse pas : vous pouvez
+ajouter le matériel normalement.
 
 Le matériel est aussitôt déduit du stock et figure ensuite sur le bon de travail. Modifier ou retirer une ligne
 n'est pas possible dans l'app : une erreur se corrige au bureau.

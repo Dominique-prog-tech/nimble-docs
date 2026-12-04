@@ -71,7 +71,7 @@ facturatieschema).
 | **Prijzen op het blad** | Hoe de prijzen op het document staan: **Per regel**, **Enkel per blok** of **Enkel het totaal**. Een nieuwe offerte neemt de keuze van de [bedrijfsfiche](../settings/company-profile.md). Zie [Prijzen op het blad](#prijzen-op-het-blad) |
 | **Foto's van de artikelen op de offerte** | Zet bij elke regel met een artikel de foto van dat artikel op het document |
 | **Niet opvolgen** | Geen opvolgtaak voor deze offerte, ook als uw bedrijf verstuurde offertes opvolgt. Zie [Een opvolgtaak en een herinnering](#een-opvolgtaak-en-een-herinnering) |
-| **Facturatieschema** | **Standaard van het bedrijf**, **Eigen schema** of **Geen schema**. Zie [Een facturatieschema](#een-facturatieschema) |
+| **Facturatieschema** | **Standaard van het bedrijf**, **Eigen schema** of **Geen schema**. Enkel met de functie **Facturatieschema** aan. Zie [Een facturatieschema](#een-facturatieschema) |
 | **Lead** | Enkel zichtbaar bij een offerte die u met **Offerte maken** op een lead maakte: de lead waaruit ze komt, met een link naar zijn fiche. Wordt deze offerte — of een nieuwe versie ervan — aanvaard, dan gaat die lead vanzelf naar **Gewonnen**. Zie [Leads](../crm/leads.md#een-offerte-maken-voor-een-lead) |
 
 Klik daarna op **Bewaren**.
@@ -294,6 +294,33 @@ krijgt elke regel een veld **Kostprijs** (per eenheid) met daarnaast de marge in
   document.
 - Een regel zonder kostprijs toont **geen kostprijs** en telt niet mee in de marge onderaan; dat staat er ook bij.
 - Opties tellen niet mee, net zoals in het totaal.
+
+## Uren per werksoort
+
+Staat de functie **Werksoorten** aan op de pagina [Functies](../administration/features.md), dan staat rechts boven de
+totalen het blok **Uren per werksoort**: hoeveel uren werk deze offerte verkoopt, per
+[werksoort](../administration/work-types.md), met de kleur van de werksoort ervoor. Het blok rekent met de regels zoals ze op
+het scherm staan, ook vóór u bewaart. Staat de functie uit, of staat er geen enkele dienst op de offerte, dan staat het blok
+er niet.
+
+- Een regel met een **dienst** die een werksoort heeft, telt voor het aantal × de **Uren per eenheid** van die dienst. Die
+  twee velden vult u in op de fiche van de dienst, bij de [artikelen](../inventory/articles.md).
+- Een **offerteartikel** met een samenstelling telt voor de diensten in die samenstelling.
+- Een optie telt enkel als ze gekozen is. Materiaal en witregels dragen geen uren.
+- Een dienst **zonder werksoort** telt niet mee, maar staat onderaan het blok bij **Diensten zonder werksoort (tellen niet
+  mee)**. Zo valt een vergeten werksoort op.
+- Staat er op een dienstregel een andere eenheid dan die van de dienst, bijvoorbeeld *dag* op een dienst per uur, dan
+  waarschuwt het blok en zegt het hoeveel uren die regel telt.
+
+Staat er wel een dienst op de offerte, maar geen met een werksoort, dan zegt het blok *Geen diensten met een werksoort op
+deze offerte.*
+
+Met het recht om marges en kostprijzen te bekijken en **Marges tonen** aangevinkt, krijgt het blok ook een kolom **Kost**:
+wat die uren kosten volgens de kostprijzen. Een regel zonder kostprijs telt daar niet mee; een sterretje en een zin onder
+het blok zeggen dat.
+
+Het blok staat nooit op het document dat de klant krijgt. De uren van een aanvaarde offerte tellen mee in de begrote uren
+van het project, op het tabblad [Planning](../work/projects.md#tabblad-planning) van de projectfiche.
 
 ## De knoppen onderaan
 
@@ -678,6 +705,11 @@ gefactureerd is.
 
 
 ### Een facturatieschema
+
+!!! info "Enkel met de functie Facturatieschema"
+    Het veld **Facturatieschema** staat op de offerte en op de bedrijfsfiche enkel als de functie **Facturatieschema** aan staat
+    op de pagina [Functies](../administration/features.md). Staat ze uit, dan zet Nimble niets klaar. Een schema dat al bewaard is,
+    blijft bewaard: zet u de functie weer aan, dan gaat Nimble verder waar het stond.
 
 Een facturatieschema laat Nimble de facturen van een aanvaarde offerte op het juiste moment klaarzetten:
 

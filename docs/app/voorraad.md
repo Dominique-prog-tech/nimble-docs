@@ -40,6 +40,24 @@ hun minimum zakken. Ze opent op **Bij te bestellen**; met **Alle** ziet u ook wa
 Per artikel staan de stand, het minimum en wat onderweg is, en rechts hoeveel er bijbesteld moet worden. Een tik opent
 het artikel.
 
+## Met voorraadreservatie
+
+Dit deel geldt enkel als de functie **Voorraadreservatie** aan staat op de pagina
+[Functies](../administration/features.md). De app toont dan ook wat projecten opzij houden. Reserveren zelf gebeurt op
+kantoor, op het tabblad [Materiaal](../work/projects.md#tabblad-materiaal) van een project.
+
+- Op de **artikelfiche** staan onder **In voorraad** ook **Gereserveerd**, wat lopende projecten nog uit het magazijn
+  moeten halen, en **Vrij**, wat er dan nog vrij ligt. Vrij onder nul staat in het rood: de voorraad dekt de reservaties
+  niet.
+- Het bestelsignaal rekent op wat vrij ligt, zoals de [voorraadstand](../inventory/stock-level.md#met-voorraadreservatie)
+  in de backoffice. **Onder het minimum** betekent dat wat vrij ligt onder het minimum zakt.
+- Heeft het artikel geen minimum, dan zegt de fiche *Geen minimum ingesteld: enkel de reservaties van projecten worden
+  bewaakt.* Zijn die reservaties niet gedekt, dan draagt het artikel **Voorraad te kort**, en is **Bij te bestellen** wat
+  nodig is om ze te dekken.
+- In de **voorraadstand** staat in elke regel ook *vrij* met het aantal, bijvoorbeeld
+  *24 in voorraad · vrij -9 · minimum — · onderweg 0*. Een artikel zonder minimum staat erin zodra zijn reservaties niet
+  gedekt zijn.
+
 ## Veelgemaakte fouten
 
 !!! warning "De voorraadstand is leeg"

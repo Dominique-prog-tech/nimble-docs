@@ -30,6 +30,16 @@ couleur de l'équipe.
 Touchez la carte pour ouvrir le **projet** : les données du chantier, les personnes de contact, les documents et la
 préparation.
 
+### Le type de travail
+
+Si votre entreprise utilise les types de travail (la fonction **Types de travail** est activée sur la page
+[Fonctions](../administration/features.md)), la carte affiche aussi le [type de travail](../administration/work-types.md)
+du bloc, dans la couleur du planning et avec les heures prévues, par exemple *Sanitaire · 16 h prévues*. Sans heures
+prévues, seul le nom s'affiche. Un bloc sans type de travail n'affiche rien de plus.
+
+Sur le bon de travail, Nimble propose ce type de travail pour vos heures : voir
+[D'où vient le type de travail](taken-en-uren.md#dou-vient-le-type-de-travail).
+
 ## Ouvrir le bon de travail
 
 Sur une carte avec un ordre de travail, touchez **Bon de travail**. Vous ouvrez le bon du jour affiché en haut : voir

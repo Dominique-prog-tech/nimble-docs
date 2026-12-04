@@ -127,6 +127,66 @@ dezelfde week uit. Een vrij blok hoort bij geen project; daar doet een dubbelkli
 
 **Vrij blok** bovenaan het bord maakt meteen een blok zonder project.
 
+## Werksoorten op het planbord
+
+Staat de functie **Werksoorten** aan op de pagina [Functies](../administration/features.md), dan draagt een blok een
+[werksoort](../administration/work-types.md) en de uren werk die erbij horen. De duur blijft in dagen: de uren zijn het werk
+dat het blok bevat. Staat de functie uit, dan ziet het bord eruit zoals hierboven beschreven, ook voor blokken die al een
+werksoort dragen.
+
+### Op de kaart
+
+Een blok met een werksoort krijgt rechts op de kaart een streep in de kleur van de werksoort, en naast de duur de uren,
+bijvoorbeeld *1,5 d · 24 u*. Gaat u met de muis over de kaart, dan staat de werksoort met haar uren erbij. Een blok zonder
+werksoort toont enkel de duur.
+
+### De legende en de filter
+
+Boven het bord, onder de knoppen om te bladeren, staat **Werksoorten** met elke werksoort in haar kleur. Klik op een
+werksoort om haar kaarten te laten opvallen: alle andere kaarten worden gedimd, ook die zonder werksoort en de vrije
+blokken. Bij **Nog in te plannen** wordt een project gedimd als het niets van die werksoort draagt. Klik nog eens op dezelfde
+werksoort, of op **Alle werksoorten**, om alles weer gewoon te tonen.
+
+### Open uren inplannen
+
+Bij **Nog in te plannen** staan onder elk project de werksoorten waarvan er nog uren open zijn, elk in haar kleur, met
+bijvoorbeeld *24 u open*. Open uren zijn de begrote uren van het project min wat er al gepland staat, ook in klaargezette
+blokken. De begrote uren komen uit de aanvaarde offertes: zie [Uren per werksoort](../sales/quotes.md#uren-per-werksoort).
+Een project met open uren staat in deze lijst, ook als het al verder gepland is.
+
+- **Slepen:** sleep de werksoort naar een dag in de rij van een ploeg. Nimble maakt een blok met die werksoort, alle open
+  uren en een voorgestelde duur.
+- **Klikken:** klik de werksoort aan en klik dan een dag.
+- Kan Nimble voor die ploeg geen duur voorstellen, dan maakt het bord nog niets: het **Planningsblok** opent met het
+  project, de werksoort, de uren, de ploeg en de dag ingevuld. Het venster zegt waarom er geen voorstel is; vul de duur zelf
+  in en bewaar.
+
+Inplannen vraagt het recht om de planning te bewerken.
+
+### In het blokvenster
+
+In het **Planningsblok** staan **Werksoort** en **Uren** op dezelfde regel als **Dag** en **Duur (dagen)**. Kiest u een
+werksoort, dan zijn de uren verplicht. Zonder werksoort blijft het veld **Uren** leeg.
+
+Met een werksoort, uren en een ploeg stelt Nimble onder de duur een duur voor, bijvoorbeeld *Deze ploeg doet 24 u in 1,5 d.*
+Ernaast staat waaruit dat volgt: hoeveel ploegleden die werksoort kunnen en hoeveel uren per dag ze samen werken. Nimble
+rekent met de interne ploegleden die de werksoort als **Hoofdwerksoort** of bij **Ook inzetbaar voor** hebben op hun
+[medewerkersfiche](staff.md#werksoorten): hun uren per week gedeeld door 5. Het rondt af naar boven, op een tiende dag.
+
+- Bij een nieuw blok volgt de duur het voorstel, tot u de duur zelf invult.
+- Bij een bestaand blok verandert de duur nooit vanzelf. Verschilt het voorstel van de duur, dan zet **Overnemen** het
+  voorstel in de duur.
+
+Komt er geen voorstel, dan zegt het venster waarom: er is geen ploeg gekozen, de ploeg heeft geen actieve leden, niemand in
+de ploeg kan die werksoort, enkel onderaannemers kunnen ze (en die tellen niet mee), of wie ze kan, heeft geen uren per week
+op zijn medewerkersfiche. Vul de duur dan zelf in.
+
+### Op de tijdlijn
+
+Op de **Tijdlijn** van het tabblad [Planning](projects.md#tabblad-planning) van een project heeft de balk van een blok met
+een werksoort de kleur van die werksoort. Een blok zonder werksoort, of met een werksoort zonder kleur, houdt de kleur van de
+ploeg. Gaat u met de muis over een balk, dan staan de werksoort en haar uren erbij.
+
 ## Exporteren naar Excel
 
 Met **Exporteren** op de balk boven het bord haalt u de planning binnen in Excel. U kiest de **week** die op het bord
@@ -158,6 +218,40 @@ Met **Bord | Grafieken** bovenaan schakelt u naar twee grafieken over één jaar
 !!! note "Dagen, geen uren"
     De planning rekent in dagen. Hoeveel uren een ploegdag telt, legt Nimble niet vast; een blok van een halve
     dag vult dus een halve dag, ongeacht het uur.
+
+## Capaciteit
+
+Staat de functie **Capaciteit** aan op de pagina [Functies](../administration/features.md), dan staat bovenaan naast
+**Bord** en **Grafieken** een derde knop: **Capaciteit**. Die weergave zet per week wat er gepland staat tegenover de uren
+die uw mensen beschikbaar zijn. Staat ook de functie **Werksoorten** aan, dan staat er een rij per werksoort, een rij
+**Zonder werksoort** en een rij **Totaal**; anders enkel het totaal. Wie de planning mag bekijken, ziet ook deze weergave.
+
+![De weergave Capaciteit over vier weken: bovenaan Vooruit met 4 weken gekozen, het vinkje Ook evenveel weken terugkijken en de knop Exporteren; daaronder de melding Deze cijfers zijn onvolledig, met een ploeg zonder actieve leden en blokken zonder werksoort; dan per werksoort (Montage, Sanitair, Inregeling, Elektriciteit) en voor Zonder werksoort en Totaal de geplande tegenover de beschikbare uren per week, met een balkje en de uren van wie het ook kan, en rechts Nog in te plannen en de Werkvoorraad in weken.](../images/planning-capaciteit.png)
+
+- **Vooruit:** kies **4 weken**, **8 weken** of **13 weken**, te beginnen bij deze week.
+- **Ook evenveel weken terugkijken** zet evenveel voorbije weken ervoor.
+- **Exporteren** opent de tabel als Excel-bestand, zonder kleuren.
+
+In elke cel van deze of een komende week staat *gepland / beschikbaar*, met een balkje dat rood wordt boven 100 %. Gaat u met
+de muis over de cel, dan staat het percentage erbij. Voor een voorbije week staat er *gepresteerd / gepland*: de werkuren op
+de werkbonnen tegenover wat er gepland stond.
+
+| Getal | Hoe Nimble het telt |
+|---|---|
+| **Beschikbaar** | De **Uren per week** van elke actieve interne medewerker gedeeld door 5, op maandag tot vrijdag, binnen zijn periode in dienst. Feestdagen en [afwezigheden](absences.md) gaan ervan af. Een zaterdag of zondag die bij u een werkdag is, telt geen beschikbare uren |
+| **Gepland** | De uren van de blokken met een werksoort, verdeeld over hun dagen. Een blok zonder werksoort telt voor zijn dagen × de uren van zijn ploegleden. Blokken zonder ploeg en klaargezette blokken tellen niet mee |
+| **Nog in te plannen** | De verkochte uren die nog in geen blok staan |
+| **Werkvoorraad** | Wat gepland staat plus wat nog in te plannen is, gedeeld door de beschikbare uren per week |
+
+Met de functie **Werksoorten** aan telt elke medewerker bij zijn **Hoofdwerksoort**. Onder de cel van een werksoort staat
+apart hoeveel uren er bijkomen van wie ze bij **Ook inzetbaar voor** heeft, bijvoorbeeld *+ 40 u van wie het ook kan*. In
+het totaal telt iedereen één keer. De rij **Zonder werksoort** toont enkel de geplande uren: die blokken zetten de hele ploeg
+in, dus er is geen eigen noemer.
+
+Ontbreekt er iets, dan staat boven de tabel **Deze cijfers zijn onvolledig:** met wat er ontbreekt: medewerkers zonder uren
+per week (zij tellen niet mee), ploegen met blokken maar zonder actieve leden, blokken zonder werksoort, of feestdagen die
+Nimble niet kon ophalen. Vul de **Uren per week** aan op de [medewerkersfiche](staff.md) en de leden op de
+[ploegenfiche](teams.md); dan worden de cijfers volledig.
 
 ## Zie ook
 

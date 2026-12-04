@@ -1,0 +1,71 @@
+# Fonctions
+
+La page **Fonctions** vous permet d'activer ce que votre entreprise utilise dans Nimble. Ce qui est désactivé n'apparaît
+pour personne dans votre entreprise : ni tuile, ni onglet, ni champ, ni colonne, ni bouton de cette fonction. Nimble reste
+ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
+
+## Ouvrir l'écran
+
+1. Cliquez sur **Administration** en bas de la barre latérale.
+2. Dans le groupe **Entreprise**, cliquez sur la tuile **Fonctions**.
+
+Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
+
+![La page Fonctions avec trois groupes. Travail avec Types de travail et Capacité, Vente avec Échéancier de facturation et Adresse comptable, et Stock avec Réservation de stock. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+
+## Activer ou désactiver une fonction
+
+Les fonctions sont classées par groupe : **Travail**, **Vente** et **Stock**. Chaque fonction a un interrupteur, son nom
+et une phrase d'explication. Lisez cette phrase avant d'activer une fonction.
+
+- Cliquez sur l'**interrupteur** d'une fonction. Il n'y a pas de bouton **Enregistrer** : le clic enregistre
+  immédiatement.
+- Le réglage s'applique immédiatement à toute votre entreprise. La page se recharge, pour que le menu et les tuiles
+  affichent le nouveau réglage.
+- Si l'enregistrement échoue, l'interrupteur revient en arrière et un message en indique la raison.
+- Chaque fonction est **désactivée** par défaut.
+- Chaque activation ou désactivation figure dans le [journal d'audit](audit-log.md).
+
+## Ce que signifie désactivé
+
+- **Personne ne voit la fonction.** Pas de tuile dans l'Administration, pas d'onglet, de champ, de colonne ni de bouton
+  sur une fiche ou dans une liste. L'application mobile ne l'affiche pas non plus.
+- **La tournée automatique de la fonction ne s'exécute pas.** Elle ne figure donc pas non plus dans
+  [Suivi](lead-follow-up.md#le-journal-des-tournees).
+- **Désactiver n'efface rien.** Ce qui a déjà été saisi est conservé. Si vous réactivez la fonction plus tard, tout est
+  encore là.
+- **Si quelqu'un ouvre l'adresse d'un écran d'une fonction désactivée**, il lit *Cette fonction est désactivée.* Celui
+  qui peut activer les fonctions voit en dessous le lien **Activez-la dans Administration › Fonctions**.
+
+## Qui peut activer une fonction
+
+Seul qui peut modifier la **fiche d'entreprise** peut activer ou désactiver une fonction. Celui qui peut seulement
+consulter la fiche d'entreprise voit l'état de chaque fonction, avec en haut *Vous pouvez consulter les fonctions, mais
+pas les activer ou les désactiver. Il faut pour cela le droit de modifier la fiche d'entreprise.* Vous attribuez les
+droits dans [Rôles](roles.md).
+
+## Les fonctions
+
+| Fonction | Groupe | Ce qu'elle fait | En savoir plus |
+|---|---|---|---|
+| **Types de travail** | Travail | Classe le travail par métier, par exemple le montage ou le sanitaire. Un service compte ses heures dans un type de travail, chaque collaborateur indique ses spécialités, et vous suivez sur le projet les heures par type de travail | [Types de travail](work-types.md) |
+| **Capacité** | Travail | Une vue du planning qui met, semaine par semaine, le travail planifié en regard des heures disponibles de vos équipes, avec la charge de travail en semaines. Avec **Types de travail** activé, la répartition par type de travail s'y ajoute | [Planning](../work/planning.md) |
+| **Échéancier de facturation** | Vente | Nimble prépare en brouillon les factures d'un devis accepté au bon moment : un acompte à l'acceptation et au début des travaux, puis le solde à la réception | [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
+| **Adresse comptable** | Vente | Chaque nuit, l'adresse de votre comptabilité reçoit chaque facture et note de crédit émise, en pdf et en facture électronique. Y compris ce qui est parti par Peppol | [Adresse comptable](../settings/company-profile.md#adresse-comptable) |
+| **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
+
+Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
+
+- **Échéancier de facturation** : le champ disparaît du devis et de la fiche d'entreprise, un devis accepté à ce moment-là
+  n'enregistre pas d'échéancier, et la tournée de nuit ne fait rien. Un échéancier déjà enregistré reste en place.
+- **Adresse comptable** : plus rien ne part vers la comptabilité. L'adresse reste enregistrée. Une facture déjà partie
+  vers la comptabilité reste figée : elle ne peut plus repasser en brouillon. Si vous réactivez la fonction, Nimble
+  reprend là où il en était ; ce qui est déjà parti ne repart pas une seconde fois.
+- **Réservation de stock** : les réservations restent enregistrées, mais ne comptent plus. Si vous réactivez la fonction,
+  elles réapparaissent, avec ce qui a été consommé entre-temps.
+
+## Voir aussi
+
+- [Administration](platform-management.md)
+- [Fiche d'entreprise](../settings/company-profile.md)
+- [Rôles](roles.md)

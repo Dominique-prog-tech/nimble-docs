@@ -20,6 +20,10 @@ Sous **Type** figure la distinction qui se répercute partout :
 | **Interne** | Quelqu'un sur votre liste de paie |
 | **Sous-traitant** | Une partie externe à laquelle vous faites appel |
 
+Si la fonction **Types de travail** est activée sur la page [Fonctions](../administration/features.md), une colonne
+**Types de travail** s'ajoute : d'abord le type de travail principal du collaborateur, puis ceux dans lesquels il peut
+aussi intervenir. Voir [Types de travail](#types-de-travail) plus bas.
+
 - **Nouveau collaborateur** ouvre une fiche vide.
 - Les trois boutons à côté de Rechercher sont le filtre, le sélecteur de colonnes et **Exporter**.
 
@@ -89,6 +93,30 @@ cette liste. Ses heures sur d'anciens bons de travail restent correctes.
 Un collaborateur inactif n'est plus proposé dans les listes de choix : pour les heures d'un bon de travail,
 pour les membres d'une équipe et pour le responsable d'un point de réception. S'il est déjà choisi quelque
 part, ce choix reste simplement en place.
+
+### Types de travail
+
+Si la fonction **Types de travail** est activée sur la page [Fonctions](../administration/features.md), la carte
+**Données du personnel** contient à droite, sous le contact d'urgence, deux champs avec les spécialités du collaborateur.
+Si la fonction est désactivée, ils n'apparaissent pas ; ce qui était déjà rempli reste enregistré.
+
+| Champ | Remarque |
+|---|---|
+| **Type de travail principal** | Le métier principal de ce collaborateur, choisi dans la liste [Types de travail](../administration/work-types.md) |
+| **Peut aussi intervenir en** | Les autres types de travail qu'il maîtrise, autant que nécessaire. Le type principal n'y figure pas : si vous choisissez comme type principal un type qui figurait ici, il disparaît de ce champ |
+
+Nimble utilise ces spécialités à trois endroits :
+
+- **La durée proposée** pour un bloc de planning avec un type de travail : Nimble compte avec les membres de l'équipe qui
+  font ce type de travail, comme type principal ou en *peut aussi intervenir en*. Voir
+  [Planning](planning.md#les-types-de-travail-dans-le-planning).
+- **La vue Capacité** du planning : chaque collaborateur compte dans son type principal, et pour chaque type figure à part
+  le nombre d'heures qu'apportent ceux qui peuvent aussi le faire. Voir [Capacité](planning.md#capacite).
+- **La proposition sur le bon de travail** : si le planning du jour ne dit pas de quel type de travail il s'agissait,
+  Nimble propose le type principal.
+
+Pour la durée et la capacité, seuls les collaborateurs internes comptent, et seulement si leurs **Heures par semaine**
+sont remplies.
 
 ## Accès à l'app
 

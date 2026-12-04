@@ -47,6 +47,39 @@ van die dag. Is die al getekend, vraag dan kantoor om het aan te passen.
 **Mijn uren** staat er enkel voor medewerkers. Wie de app met [App-toegang](../administration/app-access.md) gebruikt,
 schrijft zelf geen uren.
 
+### Per werksoort
+
+Gebruikt uw bedrijf werksoorten (de functie **Werksoorten** staat aan op de pagina
+[Functies](../administration/features.md)), dan staat onder het **Totaal** het deel **Per werksoort**: uw werkuren van die
+week per [werksoort](../administration/work-types.md), met de kleur van het planbord, de grootste eerst. Werkuren zonder
+werksoort staan onderaan bij **Zonder werksoort**. Reistijd telt hier niet mee.
+
+### Waar de werksoort vandaan komt
+
+Gebruikt uw bedrijf geen werksoorten, dan staat er niets van op de werkbon, bij de klok of in Mijn uren.
+
+**Op de werkbon.** Onder de naam van elk ploeglid bij **Uren per medewerker** staat zijn werksoort: één werksoort per
+persoon, voor al zijn werkuren van die dag op die werkorder.
+
+- Heeft hij er nog geen, dan stelt Nimble er een voor, met *(voorstel)* achter de naam: de werksoort waarmee de ploeg die
+  dag op dit project gepland staat, of anders zijn hoofdwerksoort. Is er geen voorstel, dan staat er **Werksoort kiezen**.
+- Tik op de werksoort om een andere te kiezen uit **Welke werksoort?**, en tik daarna op **Bewaren**. Bent u ploegbaas, dan
+  doet u dat voor iedereen van de ploeg; anders enkel voor uzelf.
+- Verdeelde kantoor iemands uren over verschillende werksoorten, dan staat er **Meerdere werksoorten**. Kiest u er dan één,
+  dan komen al zijn uren onder die werksoort. Met **Laten zoals kantoor het verdeelde** blijft de verdeling van kantoor
+  staan.
+
+Op een getekende werkbon ziet u de werksoort, maar wijzigt u ze niet.
+
+**Met de klok.** Bent u ploegbaas, dan staat op de klok vóór de start de werksoort waarmee ze zal lopen: het voorstel, of
+**Werksoort kiezen** als er geen is. Tik erop om een andere te kiezen, en start dan de klok. Die keuze geldt ook als u met
+**Start verplaatsing** begint: na **Aangekomen: start werk** loopt de klok verder met die werksoort.
+
+- Terwijl de klok loopt, staat haar werksoort erop.
+- Met **Andere werksoort** wisselt u terwijl de ploeg werkt: de uren tot nu tellen onder de vorige werksoort, en de klok
+  loopt verder met de nieuwe. Tijdens een verplaatsing staat die knop er niet: reistijd heeft geen werksoort.
+- Bij **Stop** komen de uren van de ploeg op de werkbon onder de werksoort van de klok.
+
 ## Veelgemaakte fouten
 
 !!! warning "Een dag zonder uren"

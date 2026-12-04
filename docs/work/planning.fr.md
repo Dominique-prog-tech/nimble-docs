@@ -130,6 +130,70 @@ navigateur, vous revenez à la même semaine. Un bloc libre n'appartient à aucu
 
 **Bloc libre** en haut du tableau crée directement un bloc sans projet.
 
+## Les types de travail dans le planning
+
+Si la fonction **Types de travail** est activée sur la page [Fonctions](../administration/features.md), un bloc porte un
+[type de travail](../administration/work-types.md) et les heures de travail correspondantes. La durée reste en jours : les
+heures sont le travail que contient le bloc. Si la fonction est désactivée, le tableau se présente comme décrit plus haut,
+même pour les blocs qui portent déjà un type de travail.
+
+### Sur la carte
+
+Un bloc avec un type de travail reçoit, à droite de la carte, un trait de la couleur du type, et à côté de la durée les
+heures, par exemple *1,5 j · 24 h*. Si vous survolez la carte, le type de travail et ses heures s'affichent aussi. Un bloc
+sans type de travail n'affiche que la durée.
+
+### La légende et le filtre
+
+Au-dessus du tableau, sous les boutons de navigation, figure **Types de travail** avec chaque type dans sa couleur. Cliquez
+sur un type pour faire ressortir ses cartes : toutes les autres cartes sont estompées, y compris celles sans type de travail
+et les blocs libres. Sous **À planifier**, un projet est estompé s'il ne porte rien de ce type. Cliquez à nouveau sur le même
+type, ou sur **Tous les types de travail**, pour tout afficher normalement.
+
+### Planifier les heures restantes
+
+Sous **À planifier**, chaque projet affiche les types de travail dont il reste des heures à planifier, chacun dans sa
+couleur, avec par exemple *24 h à planifier*. Ces heures sont les heures prévues du projet moins ce qui est déjà planifié, y
+compris dans des blocs préparés. Les heures prévues proviennent des devis acceptés : voir
+[Heures par type de travail](../sales/quotes.md#heures-par-type-de-travail). Un projet avec des heures restantes figure dans
+cette liste, même s'il est déjà planifié plus loin.
+
+- **Glisser :** faites glisser le type de travail vers un jour, sur la ligne d'une équipe. Nimble crée un bloc avec ce
+  type, toutes les heures restantes et une durée proposée.
+- **Cliquer :** cliquez le type de travail, puis cliquez un jour.
+- Si Nimble ne peut pas proposer de durée pour cette équipe, le tableau ne crée encore rien : le **Bloc de planning**
+  s'ouvre avec le projet, le type de travail, les heures, l'équipe et le jour déjà remplis. La fenêtre indique pourquoi il
+  n'y a pas de proposition ; indiquez vous-même la durée et enregistrez.
+
+Planifier demande le droit de modifier le planning.
+
+### Dans la fenêtre du bloc
+
+Dans le **Bloc de planning**, **Type de travail** et **Heures** figurent sur la même ligne que **Jour** et
+**Durée (jours)**. Si vous choisissez un type de travail, les heures sont obligatoires. Sans type de travail, le champ
+**Heures** reste vide.
+
+Avec un type de travail, des heures et une équipe, Nimble propose une durée sous le champ de la durée, par exemple
+*Cette équipe fait 24 h en 1,5 j.* À côté figure l'origine de ce calcul : combien de membres de l'équipe font ce type de
+travail et combien d'heures par jour ils travaillent ensemble. Nimble compte avec les membres internes de l'équipe qui ont ce
+type comme **Type de travail principal** ou sous **Peut aussi intervenir en** sur leur
+[fiche de collaborateur](staff.md#types-de-travail) : leurs heures par semaine divisées par 5. Il arrondit vers le haut, au
+dixième de jour.
+
+- Pour un nouveau bloc, la durée suit la proposition, jusqu'à ce que vous indiquiez vous-même la durée.
+- Pour un bloc existant, la durée ne change jamais d'elle-même. Si la proposition diffère de la durée, **Reprendre** place
+  la proposition dans la durée.
+
+S'il n'y a pas de proposition, la fenêtre indique pourquoi : aucune équipe n'est choisie, l'équipe n'a pas de membres
+actifs, personne dans l'équipe ne fait ce type de travail, seuls des sous-traitants le font (et ils ne sont pas comptés), ou
+ceux qui le font n'ont pas d'heures par semaine sur leur fiche. Indiquez alors vous-même la durée.
+
+### Dans la chronologie
+
+Dans la **Chronologie** de l'onglet [Planning](projects.md#onglet-planning) d'un projet, la barre d'un bloc avec un type de
+travail prend la couleur de ce type. Un bloc sans type de travail, ou avec un type sans couleur, garde la couleur de
+l'équipe. Si vous survolez une barre, le type de travail et ses heures s'affichent.
+
 ## Exporter vers Excel
 
 Avec **Exporter** sur la barre au-dessus du tableau, vous récupérez le planning dans Excel. Vous choisissez la
@@ -162,6 +226,41 @@ Avec **Tableau | Graphiques** en haut, vous passez à deux graphiques sur une an
 !!! note "Des jours, pas des heures"
     Le planning compte en jours. Nimble ne fixe pas combien d'heures compte une journée d'équipe ; un bloc d'une
     demi-journée remplit donc une demi-journée, quelle que soit l'heure.
+
+## Capacité
+
+Si la fonction **Capacité** est activée sur la page [Fonctions](../administration/features.md), un troisième bouton
+figure en haut à côté de **Tableau** et **Graphiques** : **Capacité**. Cette vue met, semaine par semaine, le travail
+planifié en regard des heures disponibles de vos équipes. Si la fonction **Types de travail** est aussi activée, elle
+affiche une ligne par type de travail, une ligne **Sans type de travail** et une ligne **Total** ; sinon, seulement le
+total. Qui peut consulter le planning voit aussi cette vue.
+
+![La vue Capacité sur quatre semaines : en haut En avant avec 4 semaines choisi, la case Voir aussi autant de semaines passées et le bouton Exporter ; en dessous le message Ces chiffres sont incomplets, avec une équipe sans membres actifs et des blocs sans type de travail ; puis par type de travail (Montage, Sanitaire, Mise en service, Électricité) et pour Sans type de travail et Total les heures planifiées en regard des heures disponibles par semaine, avec une petite barre et les heures de qui peut aussi, et à droite Reste à planifier et la Charge en semaines.](../images/planning-capaciteit-fr.png)
+
+- **En avant :** choisissez **4 semaines**, **8 semaines** ou **13 semaines**, à partir de cette semaine.
+- **Voir aussi autant de semaines passées** ajoute devant autant de semaines écoulées.
+- **Exporter** ouvre le tableau sous forme de fichier Excel, sans couleurs.
+
+Chaque case de cette semaine ou d'une semaine à venir affiche *planifié / disponible*, avec une petite barre qui devient
+rouge au-delà de 100 %. Si vous survolez la case, le pourcentage s'affiche. Pour une semaine passée figure *presté /
+planifié* : les heures de travail des bons de travail en regard de ce qui était planifié.
+
+| Chiffre | Comment Nimble le calcule |
+|---|---|
+| **Disponible** | Les **Heures par semaine** de chaque collaborateur interne actif divisées par 5, du lundi au vendredi, pendant sa période en service. Les jours fériés et les [absences](absences.md) sont déduits. Un samedi ou un dimanche qui est un jour ouvrable chez vous ne compte pas d'heures disponibles |
+| **Planifié** | Les heures des blocs avec un type de travail, réparties sur leurs jours. Un bloc sans type de travail compte pour ses jours × les heures des membres de son équipe. Les blocs sans équipe et les blocs préparés ne comptent pas |
+| **Reste à planifier** | Les heures vendues qui ne figurent encore dans aucun bloc |
+| **Charge** | Ce qui est planifié plus ce qui reste à planifier, divisé par les heures disponibles par semaine |
+
+Avec la fonction **Types de travail** activée, chaque collaborateur compte dans son **Type de travail principal**. Sous la
+case d'un type de travail figure à part le nombre d'heures qu'apportent ceux qui l'ont sous **Peut aussi intervenir en**, par
+exemple *+ 40 h de qui peut aussi*. Dans le total, chacun compte une fois. La ligne **Sans type de travail** n'affiche que
+les heures planifiées : ces blocs mobilisent toute l'équipe, il n'y a donc pas de dénominateur propre.
+
+S'il manque quelque chose, **Ces chiffres sont incomplets :** figure au-dessus du tableau avec ce qui manque : des
+collaborateurs sans heures par semaine (ils ne sont pas comptés), des équipes avec des blocs mais sans membres actifs, des
+blocs sans type de travail, ou des jours fériés que Nimble n'a pas pu récupérer. Complétez les **Heures par semaine** sur la
+[fiche du collaborateur](staff.md) et les membres sur la [fiche d'équipe](teams.md) ; les chiffres deviennent alors complets.
 
 ## Voir aussi
 

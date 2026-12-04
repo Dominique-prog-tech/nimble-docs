@@ -49,6 +49,18 @@ Cinq cartes, dans l'ordre du tableau de bord :
 
 Une carte affiche les premières lignes ; **et … autres** la déplie. Une carte vide dit en toutes lettres qu'il n'y a rien.
 
+#### Avec la réservation de stock
+
+Cette partie ne vaut que si la fonction **Réservation de stock** est activée sur la page
+[Fonctions](../administration/features.md). Les projets mettent alors du matériel de côté ; cette réservation se fait
+au bureau, dans l'onglet [Matériel](../work/projects.md#onglet-materiel) d'un projet.
+
+La carte **Sous le stock minimum** s'appelle alors **Stock insuffisant**, comme sur le
+[tableau de bord](../getting-started/dashboard.md#la-carte-stock-insuffisant). Elle compte sur ce qui est libre : un
+article sans minimum y figure aussi dès que ses réservations ne sont pas couvertes. Pour un article avec une réservation,
+la droite de la ligne indique ce qui est libre, par exemple *-9 libre*, ou *14 libre / 25* pour un article avec un
+minimum.
+
 ## La planification
 
 **Planification** affiche la semaine des équipes que vous suivez, avec les mêmes compteurs que le tableau de

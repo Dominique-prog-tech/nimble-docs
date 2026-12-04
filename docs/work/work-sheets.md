@@ -142,6 +142,21 @@ het toevoegen ook een vinkje **Verplaatsing**: de uren zijn dan reistijd en geen
 regel draagt het label *Verplaatsing*. Reistijd telt mee als kost voor het project, staat apart in de
 nacalculatie en gaat bij facturatie in regie naar het artikel voor reistijd.
 
+#### Werksoort per urenregel
+
+Staat de functie **Werksoorten** aan op de pagina [Functies](../administration/features.md), dan staat in de lijst de
+kolom **Werksoort**. Ze bepaalt bij welke werksoort de uren als gepresteerd tellen op het project (zie
+[Uren per werksoort](projects.md#uren-per-werksoort)).
+
+- Bij een nieuwe regel stelt Nimble een werksoort voor: die van de planningsblokken van de ploeg op dit project die dag,
+  als dat er precies één is; anders de hoofdwerksoort van de [medewerker](staff.md#werksoorten).
+- U wijzigt de werksoort in de keuzelijst van de regel, of laat ze leeg. Uren zonder werksoort tellen op het project als
+  *zonder werksoort*.
+- Een regel **Verplaatsing** krijgt geen werksoort: daar staat een streepje.
+- Ook op een getekende werkbon kunt u de werksoort nog kiezen: ze staat niet op het blad dat de klant tekende.
+
+Staat de functie uit, dan staat de kolom er niet; een werksoort die al op een regel stond, blijft bewaard.
+
 ### Onkosten
 
 Hier zet u wat de ploeg die dag voorschoot: een parking aan de werf, brandstof, een maaltijd, klein materiaal.
@@ -208,6 +223,18 @@ Naast elke regel staat **Nu in voorraad**: wat er op dit moment van dat artikel 
 gemaakt werd. Kiest u een artikel om toe te voegen, dan staat de voorraad ook onder de keuzelijst. Op een nieuwe werkbon
 staat **te weinig** bij een regel als de regels van dat artikel samen meer vragen dan er ligt; op een bewaarde werkbon,
 waar het materiaal al afgeboekt is, als de voorraad onder nul staat. Bewaren kan in beide gevallen.
+
+#### Materiaal dat opzij ligt voor een ander project
+
+Dit deel geldt enkel als de functie **Voorraadreservatie** aan staat op de pagina
+[Functies](../administration/features.md). Neemt een nieuwe werkbon materiaal dat voor een ander project opzij ligt, dan
+staat bij **Nu in voorraad** een waarschuwing, bijvoorbeeld *2 van de 4 liggen opzij voor P2026-002*: van de 4 die deze
+werkbon vraagt, liggen er 2 opzij voor project P2026-002. Wat voor het project van deze werkbon zelf gereserveerd is, telt
+als beschikbaar.
+
+Nimble waarschuwt, maar weigert niet: u kunt de werkbon gewoon bewaren. De waarschuwing staat er enkel vóór het bewaren,
+en enkel als er een werkorder gekozen is. Hoe een project materiaal reserveert, leest u bij
+[Materiaal reserveren](projects.md#materiaal-reserveren).
 
 !!! warning "Materiaal wijzigt u niet achteraf op de bon"
     De voorraad is al bewogen. Klopt er iets niet, corrigeer dat dan met een aparte voorraadcorrectie in

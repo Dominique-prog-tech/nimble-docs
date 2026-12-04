@@ -40,6 +40,24 @@ leur minimum. Elle s'ouvre sur **À recommander** ; avec **Tous**, vous voyez au
 livraison. Pour chaque article figurent le stock, le minimum et ce qui est en route, et à droite la quantité à
 recommander. Un appui ouvre l'article.
 
+## Avec la réservation de stock
+
+Cette partie ne vaut que si la fonction **Réservation de stock** est activée sur la page
+[Fonctions](../administration/features.md). L'app montre alors aussi ce que les projets mettent de côté. La réservation
+elle-même se fait au bureau, dans l'onglet [Matériel](../work/projects.md#onglet-materiel) d'un projet.
+
+- Sur la **fiche article**, sous **En stock**, figurent aussi **Réservé**, ce que les projets en cours doivent encore
+  prendre au magasin, et **Libre**, ce qui reste alors libre. Libre sous zéro s'affiche en rouge : le stock ne couvre pas
+  les réservations.
+- Le signal de commande compte sur ce qui est libre, comme l'[état du stock](../inventory/stock-level.md#avec-la-reservation-de-stock)
+  du back-office. **Sous le minimum** signifie que ce qui est libre passe sous le minimum.
+- Si l'article n'a pas de minimum, la fiche indique *Aucun minimum défini : seules les réservations des projets sont
+  surveillées.* Si ces réservations ne sont pas couvertes, l'article porte **Stock insuffisant**, et **À recommander**
+  indique ce qu'il faut pour les couvrir.
+- Dans l'**état du stock**, chaque ligne indique aussi *libre* avec la quantité, par exemple
+  *24 en stock · libre -9 · minimum — · en route 0*. Un article sans minimum y figure dès que ses réservations ne sont
+  pas couvertes.
+
 ## Erreurs fréquentes
 
 !!! warning "L'état du stock est vide"

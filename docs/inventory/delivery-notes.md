@@ -73,6 +73,21 @@ Op een geleverde leverbon staan de knoppen **Levering ongedaan maken**, **Afdruk
 weer op **Te leveren**, zodat u hem kunt aanpassen. Het adres volgt dan weer de relatiefiche, tot u opnieuw levert. Staat de
 leverbon op een factuur, dan kan dat niet.
 
+### Materiaal dat opzij ligt voor een ander project
+
+Dit deel geldt enkel als de functie **Voorraadreservatie** aan staat op de pagina
+[Functies](../administration/features.md). Projecten houden dan materiaal opzij; dat reserveren gebeurt op het tabblad
+[Materiaal](../work/projects.md#tabblad-materiaal) van een project.
+
+Neemt de leverbon meer dan er vrij ligt, en ligt het verschil opzij voor een ander project, dan staat er in de bevestiging
+van **Leveren** een waarschuwing: *Let op, deze levering neemt materiaal dat opzij ligt voor een ander project.* Per
+artikel volgt een zin zoals *Wastafel keramiek 60 cm: 2 van de 4 liggen opzij voor P2026-002.* Nimble weigert niet:
+bevestigt u, dan wordt er geleverd.
+
+- Wat voor het project van de leverbon zelf opzij ligt, telt als beschikbaar. Een geleverde leverbon met een project
+  vermindert de reservatie van dat project.
+- Een leverbon zonder project ziet elke reservatie als die van een ander project.
+
 ## De knoppen
 
 | Knop | Wanneer | Wat ze doet |

@@ -30,6 +30,10 @@ Loopt een klok sinds een vorige dag of langer dan 16 uur, dan staat er **Vergete
 Vandaag. Zo'n klok stopt u enkel met het einduur: tik op **Einduur invullen** en kies wanneer de ploeg stopte.
 Zo tellen de uren correct.
 
+Gebruikt uw bedrijf werksoorten, dan kiest de ploegbaas vóór **Start werk** met welke werksoort de klok start; staat er nog
+geen, dan tikt hij op **Werksoort kiezen**. Terwijl er gewerkt wordt, wisselt hij met **Andere werksoort**. Bij **Stop**
+komen de uren onder de werksoort van de klok. Zie [Werksoort](#werksoort) hieronder.
+
 ## Het dagrapport en het einde van de dag
 
 - **Dagrapport** — wat er vandaag gebeurd is en wat opviel.
@@ -57,6 +61,19 @@ Meet uw bedrijf reistijd, dan staat er per persoon ook een veld voor de reistijd
 Bovenaan ziet u het totaal. Een persoon met de vermelding *door kantoor op de werkbon gezet* ziet u wel, maar
 zijn uren past enkel kantoor aan.
 
+### Werksoort
+
+Dit deel geldt enkel als de functie **Werksoorten** aan staat op de pagina
+[Functies](../administration/features.md). Onder de naam van elke persoon staat dan één werksoort: het vakgebied waarvoor
+zijn uren tellen.
+
+- Nimble stelt een werksoort voor; dan staat er *(voorstel)* achter de naam van de werksoort.
+- Tik op de werksoort om een andere te kiezen, onder **Welke werksoort?**. Staat er nog geen, dan staat er **Werksoort
+  kiezen**.
+- Verdeelde kantoor de uren van iemand over meer dan één werksoort, dan staat er **Meerdere werksoorten**. Kiest u er één,
+  dan komen al zijn uren onder die werksoort; met **Laten zoals kantoor het verdeelde** blijft de verdeling staan.
+- Op een getekende werkbon, en bij wie kantoor op de werkbon zette, toont de app de werksoort enkel.
+
 ## Verbruikt materiaal
 
 1. Tik op **Materiaal toevoegen**.
@@ -66,6 +83,12 @@ zijn uren past enkel kantoor aan.
 
 Na een scan gaat de app meteen naar de hoeveelheid als er precies één artikel met die barcode is, ook zonder bereik
 voor de artikelen uit het voorstel. Vindt ze niets, dan staat er **Geen artikel met EAN …**: zoek dan op naam of code.
+
+Staat de functie **Voorraadreservatie** aan op de pagina [Functies](../administration/features.md), en ligt er iets van
+een artikel opzij voor een ander project, dan toont de app bij dat artikel bijvoorbeeld *In voorraad: 24 (vrij 4)*: er
+liggen er 24, en daarvan zijn er 4 vrij voor uw project. Vraagt u meer dan er vrij ligt, dan staat onder de hoeveelheid
+bijvoorbeeld *2 van de 6 liggen opzij voor een ander project*. De app waarschuwt, maar weigert niet: u kunt het materiaal
+gewoon toevoegen.
 
 Het materiaal wordt meteen van de voorraad afgeboekt en staat daarna op de werkbon. Een regel wijzigen of
 weghalen kan in de app niet: een vergissing corrigeert kantoor.
