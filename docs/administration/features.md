@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met vier groepen. Werk met Werksoorten en Capaciteit, Verkoop met Facturatieschema en Boekhoudadres, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vier groepen. Werk met Werksoorten en Capaciteit, Verkoop met Facturatieschema en Boekhoudadres, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen en Inkoopopvolging. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 
@@ -51,6 +51,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Boekhoudadres** | Verkoop | Elke nacht krijgt het adres van uw boekhouding elke uitgereikte factuur en creditnota, als pdf en als e-factuur. Ook wat via Peppol naar de klant vertrok | [Boekhoudadres](../settings/company-profile.md#boekhoudadres) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
 | **Prijsaanvragen** | Inkoop | Vraagt dezelfde posten van een offerte of een project aan meerdere leveranciers of onderaannemers, elk in een eigen mail. U legt per partij haar antwoord vast, vergelijkt de prijzen en neemt de gekozen prijs over in de offerte of in een bestelling | [Prijsaanvragen](../purchasing/price-requests.md) |
+| **Inkoopopvolging** | Inkoop | Toont welke leveringen hun verwachte datum voorbij zijn, met een kaart op het dashboard. De ochtendronde maakt een taak bij een levering die te laat is, en een taak om materiaal te bestellen wanneer een werf die binnenkort start nog niet alles besteld heeft | [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 
@@ -64,6 +65,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Prijsaanvragen**: de lijst verdwijnt uit de zijbalk, het tabblad uit het journaal van offerte en project, en de ochtendronde
   maakt geen opvolgtaken meer. Op een offerte mailt **Prijsaanvraag naar een leverancier…** dan weer zonder eigen nummer. De
   aanvragen blijven bewaard, en een kostprijs die al in een offerte overgenomen werd, blijft staan.
+- **Inkoopopvolging**: de kolom **Verwacht**, de vermelding op de bestelling, de dashboardkaart en het blok **Inkoop** op Opvolging
+  verdwijnen, en de ochtendronde maakt geen taken meer. Taken die er al staan, blijven staan.
 
 ## Zie ook
 

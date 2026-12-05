@@ -9,7 +9,7 @@ gebeurt, en hoe serviceverzoeken binnenkomen.
 1. Klik onderaan in de zijbalk op **Platformbeheer**.
 2. Klik in de groep **Leads** op de tegel **Opvolging**.
 
-![Het instellingenscherm Opvolging met het vinkje Automatische opvolging aan, het veld Stil na (dagen), het blok Verstuurde offertes met Offertes zonder antwoord opvolgen en Opvolgen na (dagen), het blok Prijsaanvragen met het vinkje Prijsaanvragen zonder antwoord opvolgen, het blok De leadfase volgt met Na een afspraak naar en Na een verstuurde offerte naar, allebei op niet automatisch, het blok Onderhoudscontracten met Klaarzetten (dagen vooraf) en het vinkje De klant verwittigen over zijn onderhoudsbezoek, het blok Materiaal met Signaal (weken vóór de start), het blok Afspraken met klanten met Herinnering de dag vooraf (uur), het blok Serviceverzoeken met Projecttype voor een nieuw project, het vinkje De klant verwittigen over zijn serviceverzoek en het vinkje Klanten kunnen een storing melden in het portaal, het vinkje Iedereen met de sticker kan een storing melden en het veld Verantwoordelijke voor verzoeken uit het portaal en via de sticker, en onderaan de knoppen Bewaren en Opvolging nu draaien.](../images/leadopvolging-scherm.png)
+![Het instellingenscherm Opvolging met het vinkje Automatische opvolging aan, het veld Stil na (dagen), het blok Verstuurde offertes met Offertes zonder antwoord opvolgen en Opvolgen na (dagen), het blok Prijsaanvragen met het vinkje Prijsaanvragen zonder antwoord opvolgen, het blok Inkoop met de vinkjes Leveringen te laat opvolgen en Materiaal bestellen opvolgen en het veld Verantwoordelijke voor bestellingen, het blok De leadfase volgt met Na een afspraak naar en Na een verstuurde offerte naar, allebei op niet automatisch, het blok Onderhoudscontracten met Klaarzetten (dagen vooraf) en het vinkje De klant verwittigen over zijn onderhoudsbezoek, het blok Materiaal met Signaal (weken vóór de start), het blok Afspraken met klanten met Herinnering de dag vooraf (uur), het blok Serviceverzoeken met Projecttype voor een nieuw project, het vinkje De klant verwittigen over zijn serviceverzoek en het vinkje Klanten kunnen een storing melden in het portaal, het vinkje Iedereen met de sticker kan een storing melden en het veld Verantwoordelijke voor verzoeken uit het portaal en via de sticker, en onderaan de knoppen Bewaren en Opvolging nu draaien.](../images/leadopvolging-scherm.png)
 
 ## De drie regels
 
@@ -75,6 +75,7 @@ Onderaan het scherm staat **Wat de automatische rondes deden**. Per ronde ziet u
 | **Werfopvolging** | Taken voor de voorbereiding van een werkorder, en voor de nacalculatie van een opgeleverd project |
 | **Opvolging van offertes** | Een taak voor een verstuurde offerte zonder antwoord |
 | **Opvolging van prijsaanvragen** | Een taak voor een leverancier die niet antwoordde op een [prijsaanvraag](../purchasing/price-requests.md#opvolging). Enkel met de functie **Prijsaanvragen** aan |
+| **Inkoopopvolging** | Een taak bij een [levering die te laat is](../purchasing/purchase-orders.md#leveringen-te-laat), en een taak om materiaal te bestellen bij het [materiaalsignaal](../work/projects.md#de-projectfiche) *niet alles besteld*. Enkel met de functie **Inkoopopvolging** aan |
 | **Termijn per projectfase** | Een taak voor een project dat over de [termijn van zijn productiestatus](production-statuses.md) gaat |
 | **Uren overschreden per werksoort** | Een taak voor een project waarvan een werksoort over haar [begrote uren](../work/projects.md#uren-per-werksoort) gaat. Enkel met de functie **Werksoorten** aan |
 | **Facturatieschema van offertes** | De facturen van het [facturatieschema](../sales/quotes.md#een-facturatieschema). Enkel met de functie **Facturatieschema** aan |
@@ -115,6 +116,20 @@ partij, bij een keuze en bij annuleren. Nimble mailt de leverancier zelf niet.
   staan.
 
 Klik op **Bewaren** na een wijziging.
+
+## Inkoop
+
+Dit blok staat er enkel als de functie **Inkoopopvolging** aan staat op [Functies](features.md).
+
+- **Leveringen te laat opvolgen**: een bestelling die de dag na haar verwachte leverdatum nog niet volledig binnen is, geeft één
+  taak. Zie [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat). **Standaard staat het aan.**
+- **Materiaal bestellen opvolgen**: zodra een project het signaal *Materiaal: niet alles besteld* krijgt (zie [Materiaal](#materiaal)),
+  krijgt de verantwoordelijke van het project één taak **Materiaal bestellen**. Ze vinkt vanzelf af wanneer alles besteld is.
+  **Standaard staat het aan.**
+- **Verantwoordelijke voor bestellingen**: krijgt de taak bij een levering te laat van een bestelling zonder project. Leeg = een
+  taak zonder verantwoordelijke.
+
+Taken die er al staan, blijven staan als u een vinkje uitzet. Klik op **Bewaren** na een wijziging.
 
 ## Onderhoudscontracten
 

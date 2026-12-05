@@ -11,7 +11,7 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions avec quatre groupes. Travail avec Types de travail et Capacité, Vente avec Échéancier de facturation et Adresse comptable, Stock avec Réservation de stock, et Achats avec Demandes de prix. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions avec quatre groupes. Travail avec Types de travail et Capacité, Vente avec Échéancier de facturation et Adresse comptable, Stock avec Réservation de stock, et Achats avec Demandes de prix et Suivi des achats. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 
@@ -54,6 +54,7 @@ droits dans [Rôles](roles.md).
 | **Adresse comptable** | Vente | Chaque nuit, l'adresse de votre comptabilité reçoit chaque facture et note de crédit émise, en pdf et en facture électronique. Y compris ce qui est parti par Peppol | [Adresse comptable](../settings/company-profile.md#adresse-comptable) |
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
 | **Demandes de prix** | Achats | Demande les mêmes postes d'un devis ou d'un projet à plusieurs fournisseurs ou sous-traitants, chacun dans son propre e-mail. Vous enregistrez la réponse de chacun, comparez les prix et reprenez le prix choisi dans le devis ou dans une commande | [Demandes de prix](../purchasing/price-requests.md) |
+| **Suivi des achats** | Achats | Montre quelles livraisons ont dépassé leur date prévue, avec une carte sur le tableau de bord. La tournée du matin crée une tâche pour une livraison en retard, et une tâche pour commander le matériel quand un chantier qui démarre bientôt n'a pas encore tout commandé | [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 
@@ -67,6 +68,8 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Demandes de prix** : la liste disparaît de la barre latérale, l'onglet du journal du devis et du projet, et la tournée du
   matin ne crée plus de tâches de suivi. Sur un devis, **Demande de prix à un fournisseur…** envoie alors de nouveau sans
   numéro propre. Les demandes restent enregistrées, et un prix de revient déjà repris dans un devis reste en place.
+- **Suivi des achats** : la colonne **Prévue**, la mention sur la commande, la carte du tableau de bord et le bloc **Achats** dans
+  Suivi disparaissent, et la tournée du matin ne crée plus de tâches. Les tâches existantes restent en place.
 
 ## Voir aussi
 

@@ -126,6 +126,9 @@ Le début est le premier jour planifié dans le [planning](planning.md), sinon l
 dans [Suivi](../administration/lead-follow-up.md) combien de semaines à l'avance le signal apparaît (2 par défaut). Ce
 qui manque figure dans l'onglet [Matériel](#onglet-materiel).
 
+Si la fonction **Suivi des achats** est activée, le responsable du projet reçoit aussi, avec *pas tout commandé*, une tâche
+**Commander le matériel**. Elle se coche d'elle-même quand tout est commandé (voir [Suivi](../administration/lead-follow-up.md#achats)).
+
 ### Onglet Général
 
 ![La fiche du projet P2026-001 sur l'onglet Général : la carte Général avec à gauche le numéro, le nom, le client, le responsable, le vendeur avec son explication en dessous et les dates, à droite le statut, le statut de production, le type de projet, la phase commerciale, le budget et la case Commandé, et la description sur toute la largeur ; à côté du titre le signal matériel rouge « Matériel : pas tout commandé », et en bas la barre de boutons avec notamment Dossier de chantier.](../images/project-fiche-fr.png)

@@ -9,7 +9,7 @@ arrivent les demandes d'intervention.
 1. Cliquez sur **Administration** en bas de la barre latérale.
 2. Dans le groupe **Leads**, cliquez sur la tuile **Suivi**.
 
-![L'écran de réglages Suivi avec la case Suivi automatique activé, le champ Silencieux après (jours), le bloc Devis envoyés avec Suivre les devis sans réponse et Suivre après (jours), le bloc Demandes de prix avec la case Suivre les demandes de prix sans réponse, le bloc La phase du lead suit avec Après un rendez-vous vers et Après un devis envoyé vers, tous deux sur pas automatiquement, le bloc Contrats d'entretien avec Préparer (jours avant) et la case Avertir le client de sa visite d'entretien, le bloc Matériel avec Signal (semaines avant le début), le bloc Rendez-vous avec les clients avec Rappel la veille (heure), le bloc Demandes d'intervention avec Type de projet pour un nouveau projet et la case Avertir le client de sa demande d'intervention, la case Les clients peuvent signaler une panne dans le portail, la case Toute personne disposant de l'autocollant peut signaler une panne et le champ Responsable des demandes du portail et de l'autocollant, et en bas les boutons Enregistrer et Lancer le suivi maintenant.](../images/leadopvolging-scherm-fr.png)
+![L'écran de réglages Suivi avec la case Suivi automatique activé, le champ Silencieux après (jours), le bloc Devis envoyés avec Suivre les devis sans réponse et Suivre après (jours), le bloc Demandes de prix avec la case Suivre les demandes de prix sans réponse, le bloc Achats avec les cases Suivre les livraisons en retard et Suivre les commandes de matériel et le champ Responsable des commandes, le bloc La phase du lead suit avec Après un rendez-vous vers et Après un devis envoyé vers, tous deux sur pas automatiquement, le bloc Contrats d'entretien avec Préparer (jours avant) et la case Avertir le client de sa visite d'entretien, le bloc Matériel avec Signal (semaines avant le début), le bloc Rendez-vous avec les clients avec Rappel la veille (heure), le bloc Demandes d'intervention avec Type de projet pour un nouveau projet et la case Avertir le client de sa demande d'intervention, la case Les clients peuvent signaler une panne dans le portail, la case Toute personne disposant de l'autocollant peut signaler une panne et le champ Responsable des demandes du portail et de l'autocollant, et en bas les boutons Enregistrer et Lancer le suivi maintenant.](../images/leadopvolging-scherm-fr.png)
 
 ## Les trois règles
 
@@ -76,6 +76,7 @@ exécutée et le **Résultat**, par exemple combien de tâches elle a créées. 
 | **Suivi des chantiers** | Des tâches pour la préparation d'un ordre de travail, et pour le post-calcul d'un projet réceptionné |
 | **Suivi des devis** | Une tâche pour un devis envoyé sans réponse |
 | **Suivi des demandes de prix** | Une tâche pour un fournisseur qui n'a pas répondu à une [demande de prix](../purchasing/price-requests.md#suivi). Uniquement avec la fonction **Demandes de prix** activée |
+| **Suivi des achats** | Une tâche pour une [livraison en retard](../purchasing/purchase-orders.md#livraisons-en-retard), et une tâche pour commander le matériel avec le [signal matériel](../work/projects.md#la-fiche-de-projet) *pas tout commandé*. Uniquement avec la fonction **Suivi des achats** activée |
 | **Délai par phase de projet** | Une tâche pour un projet qui dépasse le [délai de son statut de production](production-statuses.md) |
 | **Heures dépassées par type de travail** | Une tâche pour un projet dont un type de travail dépasse ses [heures budgétées](../work/projects.md#heures-par-type-de-travail). Uniquement avec la fonction **Types de travail** activée |
 | **Échéancier de facturation des devis** | Les factures de l'[échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation). Uniquement avec la fonction **Échéancier de facturation** activée |
@@ -116,6 +117,20 @@ participant, à un choix et à une annulation. Nimble n'envoie rien au fournisse
   existantes sont conservées.
 
 Cliquez sur **Enregistrer** après une modification.
+
+## Achats
+
+Ce bloc n'apparaît que si la fonction **Suivi des achats** est activée dans [Fonctions](features.md).
+
+- **Suivre les livraisons en retard** : une commande qui n'est pas entièrement reçue le lendemain de sa date de livraison prévue
+  donne une tâche. Voir [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard). **Activé par défaut.**
+- **Suivre les commandes de matériel** : dès qu'un projet reçoit le signal *Matériel : pas tout commandé* (voir [Matériel](#materiel)),
+  le responsable du projet reçoit une tâche **Commander le matériel**. Elle se coche d'elle-même quand tout est commandé.
+  **Activé par défaut.**
+- **Responsable des commandes** : reçoit la tâche pour une livraison en retard d'une commande sans projet. Vide = une tâche sans
+  responsable.
+
+Les tâches existantes restent en place si vous décochez une case. Cliquez sur **Enregistrer** après une modification.
 
 ## Contrats d'entretien
 

@@ -123,6 +123,9 @@ De start is de eerste geplande dag op het [planbord](planning.md), anders de sta
 vooraf het signaal verschijnt, stelt u in op [Opvolging](../administration/lead-follow-up.md) (standaard 2). Wat er
 ontbreekt, ziet u op het tabblad [Materiaal](#tabblad-materiaal).
 
+Staat de functie **Inkoopopvolging** aan, dan krijgt de verantwoordelijke van het project bij *niet alles besteld* ook een taak
+**Materiaal bestellen**. Ze vinkt vanzelf af wanneer alles besteld is (zie [Opvolging](../administration/lead-follow-up.md#inkoop)).
+
 ### Tabblad Algemeen
 
 ![De projectfiche P2026-001 op het tabblad Algemeen: de kaart Algemeen met links nummer, naam, klant, verantwoordelijke, verkoper met de uitleg eronder en de datums, rechts status, productiestatus, projecttype, verkoopfase, budget en het vinkje Besteld, en de omschrijving over de volle breedte; naast de titel het rode materiaalsignaal Materiaal: niet alles besteld, en onderaan de knoppenbalk met onder meer Werfmap.](../images/project-fiche.png)

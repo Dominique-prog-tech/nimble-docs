@@ -11,7 +11,7 @@ klant; zolang dat niet gebeurd is, toont het scherm daar een melding over.
 
 ![Het dashboard: bovenaan vier kerncijfers in euro, daaronder de kaarten met wat vandaag aandacht vraagt —
 werven die niet startklaar zijn, meerwerk dat op een beslissing wacht, vervallen facturen, vervallen
-opleverpunten en artikelen onder hun minimum.](../images/dashboard.png)
+opleverpunten, artikelen onder hun minimum en leveringen die te laat zijn.](../images/dashboard.png)
 
 ## De vier kerncijfers
 
@@ -35,7 +35,7 @@ Bovenaan staan vier **bedragen**. Klik een tegel om naar de bijhorende module te
 
 ## Wat vandaag aandacht vraagt
 
-Onder de kerncijfers staan vijf kaarten. Ze tonen **de zaken zelf**, niet een aantal: u ziet welke werf,
+Onder de kerncijfers staan vijf kaarten, met de functie **Inkoopopvolging** zes. Ze tonen **de zaken zelf**, niet een aantal: u ziet welke werf,
 welke factuur, welk artikel. Elke regel is een link naar het dossier.
 
 | Kaart | Wat erin staat |
@@ -45,6 +45,7 @@ welke factuur, welk artikel. Elke regel is een link naar het dossier.
 | **Vervallen facturen** | Onbetaalde facturen waarvan de vervaldag voorbij is, met de klant, het openstaande bedrag en hoeveel dagen te laat |
 | **Vervallen opleverpunten** | Punten van een oplevering waarvan de afgesproken datum voorbij is |
 | **Onder minimumvoorraad** | Artikelen waarvan de voorraad onder het ingestelde minimum ligt. Rechts staat *huidige voorraad / minimum* |
+| **Leveringen te laat** | Enkel met de functie **Inkoopopvolging** aan en het recht om de inkoop te bekijken: bestellingen die hun verwachte leverdatum voorbij zijn, met de leverancier, de datum en hoeveel dagen te laat. Zie [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
 
 Elke kaart toont vijf regels. Zijn er meer, dan staat er onderaan **en nog … andere** — die knop klapt de
 volledige lijst open in de kaart zelf. Met **minder tonen** klapt u ze weer dicht.

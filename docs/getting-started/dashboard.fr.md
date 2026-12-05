@@ -12,7 +12,7 @@ entreprises, choisissez d'abord un client ; tant que ce n'est pas fait, l'écran
 
 ![Le tableau de bord : en haut quatre chiffres clés en euros, en dessous les cartes de ce qui demande
 attention aujourd'hui — chantiers pas prêts à démarrer, travaux supplémentaires en attente de décision,
-factures échues, points de réception échus et articles sous leur minimum.](../images/dashboard-fr.png)
+factures échues, points de réception échus, articles sous leur minimum et livraisons en retard.](../images/dashboard-fr.png)
 
 ## Les quatre chiffres clés
 
@@ -37,7 +37,7 @@ En haut figurent quatre **montants**. Cliquez sur une tuile pour ouvrir le modul
 
 ## Ce qui demande attention aujourd'hui
 
-Sous les chiffres clés figurent cinq cartes. Elles montrent **les éléments eux-mêmes**, pas un nombre : vous
+Sous les chiffres clés figurent cinq cartes, six avec la fonction **Suivi des achats**. Elles montrent **les éléments eux-mêmes**, pas un nombre : vous
 voyez quel chantier, quelle facture, quel article. Chaque ligne est un lien vers le dossier.
 
 | Carte | Ce qu'elle contient |
@@ -47,6 +47,7 @@ voyez quel chantier, quelle facture, quel article. Chaque ligne est un lien vers
 | **Factures échues** | Factures impayées dont l'échéance est dépassée, avec le client, le montant restant dû et le retard en jours |
 | **Points de réception échus** | Points de réception dont la date convenue est dépassée |
 | **Sous le stock minimum** | Articles dont le stock est inférieur au minimum défini. À droite figure *stock actuel / minimum* |
+| **Livraisons en retard** | Uniquement avec la fonction **Suivi des achats** activée et le droit de consulter les achats : les commandes qui ont dépassé leur date de livraison prévue, avec le fournisseur, la date et le retard en jours. Voir [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
 
 Chaque carte affiche cinq lignes. S'il y en a davantage, **et … autres** apparaît en bas — ce bouton déplie
 la liste complète dans la carte. Le bouton **afficher moins** la replie.

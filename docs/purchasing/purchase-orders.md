@@ -10,7 +10,7 @@ Klik in de zijbalk op **Inkoop** en daarna op **Bestellingen**.
 
 ## De lijst
 
-![De lijst met bestellingen, met de kolommen Nummer, Leverancier, Besteldatum, Totaal excl. btw, Status en Bevestigd.](../images/bestellingen-lijst.png)
+![De lijst met bestellingen, met de kolommen Nummer, Leverancier, Besteldatum, Totaal excl. btw, Status, Bevestigd en Verwacht. Bij een bestelling die te laat is, staat de verwachte datum in het rood met het aantal dagen te laat.](../images/bestellingen-lijst.png)
 
 | Kolom | Wat het zegt |
 |---|---|
@@ -20,6 +20,7 @@ Klik in de zijbalk op **Inkoop** en daarna op **Bestellingen**.
 | **Totaal excl. btw** | Aantal × prijs, opgeteld over de regels. Staat er *onvolledig*, dan heeft minstens één regel geen prijs — vul die in op de bestelling |
 | **Status** | Hoever de bestelling staat — zie [De status](#de-status) |
 | **Bevestigd** | Wanneer de leverancier de bestelling bevestigde. Leeg zolang er geen bevestiging is |
+| **Verwacht** | Enkel met de functie **Inkoopopvolging** aan: de verwachte leverdatum, in het rood met het aantal dagen te laat zodra ze voorbij is. Zie [Leveringen te laat](#leveringen-te-laat) |
 
 Dubbelklik een rij om de bestelling te openen. U kunt zoeken, sorteren, filteren en exporteren zoals in de
 andere lijsten.
@@ -224,6 +225,23 @@ Tikte u een levering verkeerd in (een verkeerd aantal, de verkeerde bestelling),
 
 Het actielogboek noteert wie welke levering ongedaan maakte. Heeft u onbewaarde wijzigingen op de fiche,
 bewaar die dan eerst.
+
+## Leveringen te laat
+
+Staat de functie **Inkoopopvolging** aan op [Functies](../administration/features.md), dan volgt Nimble de **Verwachte
+leverdatum** op. Een bestelling is te laat wanneer die datum voorbij is en ze nog op **Besteld** of **Deels geleverd** staat. De
+verwachte dag zelf is nog op tijd.
+
+- In de lijst staat de datum in de kolom **Verwacht** in het rood, met bijvoorbeeld *2 d te laat*.
+- Op de bestelling staat **… d te laat** naast de status.
+- Het [dashboard](../getting-started/dashboard.md) toont de kaart **Leveringen te laat**.
+- De ochtend na de verwachte datum krijgt de verantwoordelijke van het project van de bestelling een taak **Levering te laat**.
+  Hangt de bestelling aan geen project, dan gaat de taak naar de **Verantwoordelijke voor bestellingen** op
+  [Opvolging](../administration/lead-follow-up.md#inkoop). De taak vinkt vanzelf af bij de volledige ontvangst, het annuleren, het
+  verwijderen of een nieuwe verwachte datum. Gaat ook die datum voorbij, dan komt er een nieuwe taak. Nimble mailt de leverancier niet.
+
+Zonder verwachte leverdatum volgt Nimble niets op. Vul ze in bij het bestellen, en zet de nieuwe datum op de bestelling wanneer de
+leverancier een andere belooft.
 
 ## De bestelbon afdrukken en mailen
 

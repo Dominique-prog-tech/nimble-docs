@@ -10,7 +10,7 @@ Cliquez dans la barre latérale sur **Achats** puis sur **Commandes**.
 
 ## La liste
 
-![La liste des commandes, avec les colonnes Numéro, Fournisseur, Date de commande, Total HTVA, Statut et Confirmée.](../images/bestellingen-lijst-fr.png)
+![La liste des commandes, avec les colonnes Numéro, Fournisseur, Date de commande, Total HTVA, Statut, Confirmée et Prévue. Pour une commande en retard, la date prévue figure en rouge avec le nombre de jours de retard.](../images/bestellingen-lijst-fr.png)
 
 | Colonne | Ce qu'elle indique |
 |---|---|
@@ -20,6 +20,7 @@ Cliquez dans la barre latérale sur **Achats** puis sur **Commandes**.
 | **Total HTVA** | Quantité × prix, additionnés sur les lignes. Si *incomplet* s'affiche, au moins une ligne n'a pas de prix — complétez-le sur la commande |
 | **Statut** | Où en est la commande — voir [Le statut](#le-statut) |
 | **Confirmée** | Quand le fournisseur a confirmé la commande. Vide tant qu'il n'y a pas de confirmation |
+| **Prévue** | Uniquement avec la fonction **Suivi des achats** activée : la date de livraison prévue, en rouge avec le nombre de jours de retard dès qu'elle est dépassée. Voir [Livraisons en retard](#livraisons-en-retard) |
 
 Double-cliquez une ligne pour ouvrir la commande. Vous pouvez rechercher, trier, filtrer et exporter comme
 dans les autres listes.
@@ -226,6 +227,23 @@ livraison sur **Annuler la réception** et confirmez. Vous annulez toujours une 
 
 Le journal des actions note qui a annulé quelle livraison. Si la fiche contient des modifications non
 enregistrées, enregistrez-les d'abord.
+
+## Livraisons en retard
+
+Si la fonction **Suivi des achats** est activée dans [Fonctions](../administration/features.md), Nimble suit la **Date de livraison
+prévue**. Une commande est en retard quand cette date est dépassée et qu'elle est encore **Commandé** ou **Partiellement livré**. Le
+jour prévu lui-même est encore à temps.
+
+- Dans la liste, la date figure en rouge dans la colonne **Prévue**, avec par exemple *2 j de retard*.
+- Sur la commande, **… j de retard** figure à côté du statut.
+- Le [tableau de bord](../getting-started/dashboard.md) affiche la carte **Livraisons en retard**.
+- Le lendemain de la date prévue, le responsable du projet de la commande reçoit une tâche **Livraison en retard**. Si la commande
+  n'est liée à aucun projet, la tâche va au **Responsable des commandes** dans [Suivi](../administration/lead-follow-up.md#achats). La
+  tâche se coche d'elle-même à la réception complète, à l'annulation, à la suppression ou avec une nouvelle date prévue. Si cette date
+  est aussi dépassée, une nouvelle tâche suit. Nimble n'envoie rien au fournisseur.
+
+Sans date de livraison prévue, Nimble ne suit rien. Indiquez-la à la commande, et mettez la nouvelle date sur la commande quand le
+fournisseur en promet une autre.
 
 ## Imprimer et envoyer le bon de commande
 
