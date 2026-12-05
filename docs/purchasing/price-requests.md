@@ -13,7 +13,7 @@ zet u de antwoorden naast elkaar en kiest u. Daarna neemt u de prijzen over in u
 Klik in de zijbalk op **Inkoop → Prijsaanvragen**. U hebt het recht nodig om offertes of de inkoop te bekijken. De bedragen ziet u met
 het recht **Marges en kostprijzen bekijken**.
 
-<!-- AFBEELDING: prijsaanvragen — de lijst met een lopende en een gekozen aanvraag -->
+![De lijst Prijsaanvragen met twee aanvragen. PA-2026-0002 staat op Lopend: Sanitair badkamer eerste verdieping, op project P2026-001, 1 van 2 beantwoord. PA-2026-0001 staat op Gekozen: Ketel, pompen en thermostaat, op offerte OFF-2026-0011, 2 van 3 beantwoord.](../images/prijsaanvragen.png)
 
 ## De lijst
 
@@ -55,7 +55,7 @@ Op het tabblad **Algemeen**:
 - De **Offerte** of het **Project**, en de **Bestellingen** die uit de aanvraag kwamen.
 - **Interne notitie**: gaat niet naar de leveranciers.
 
-<!-- AFBEELDING: prijsaanvraag-fiche — een gekozen aanvraag met drie deelnemers en de vergelijking -->
+![De fiche van PA-2026-0001 op Gekozen, met bovenaan dat Sanitair Depot België BV gekozen is en door wie. Onder Deelnemers drie leveranciers met hun stand, de verzending en hun antwoord. Onder Vergelijking per post de eenheidsprijs van Thermotech Groothandel NV, bij Sanitair Depot in totaal, en onderaan de totalen, met het laagste totaal met bijkomende kosten in het groen. Onderaan de knoppen Overnemen in de offerte, Bestelling maken, Keuze intrekken en Verwijderen.](../images/prijsaanvraag-fiche.png)
 
 ### De posten
 
@@ -85,7 +85,7 @@ Klik bij de deelnemer op **Antwoord vastleggen** (of **Antwoord aanpassen**).
   prijzen per post als zijn offerte regel voor regel aansluit op de posten. Kijk ze na en klik **Bewaren**. Het bestand komt bij de
   **Bijlagen** van de aanvraag.
 
-<!-- AFBEELDING: prijsaanvraag-antwoord — het antwoordvenster met de prijzen per post en het berekende totaal -->
+![Het venster Antwoord van Sanitair Depot België BV: per post het aantal, de eenheid, een eenheidsprijs en een opmerking. Daaronder het Totaal excl. btw, berekend uit de prijzen per post, en de velden Bijkomende kosten, Levertermijn, Geldig tot en Opmerking.](../images/prijsaanvraag-antwoord.png)
 
 ## Vergelijken en kiezen
 
@@ -93,8 +93,8 @@ De **Vergelijking** zet de antwoorden naast elkaar: per post de eenheidsprijs va
 bijkomende kosten, het totaal met bijkomende kosten, de levertermijn en de geldigheid. De laagste prijs per post en het laagste
 totaal met bijkomende kosten staan in het groen. Gaf een partij enkel een totaal, dan staat bij de posten **in totaal**.
 
-Klik boven een deelnemer met een antwoord op **Kiezen**. Daarna liggen de deelnemers en hun antwoorden vast. **Keuze intrekken** maakt
-de aanvraag weer lopend.
+Klik boven een deelnemer met een antwoord op **Kiezen**. Daarna liggen de deelnemers en hun antwoorden vast. Kiest u later een andere
+deelnemer met **Kiezen** boven zijn kolom, dan vervangt die de keuze. **Keuze intrekken** maakt de aanvraag weer lopend.
 
 ## Overnemen in de offerte
 
@@ -113,7 +113,7 @@ offerteregels. U hebt het recht **Marges en kostprijzen bekijken** nodig.
 Is de offerte al verstuurd en veranderden enkel kostprijzen, dan bewaart Nimble ze zonder te vragen naar een nieuwe versie: de klant ziet
 geen kostprijzen. Een aanvaarde of afgesloten offerte verandert niet meer; bestel dan bij de gekozen partij.
 
-<!-- AFBEELDING: prijsaanvraag-overnemen — het overnamevenster op de offerte -->
+![Het venster om de prijzen van Sanitair Depot België BV over te nemen uit PA-2026-0001. Bovenaan de melding dat een deel van de prijzen verdeeld is, omdat de partij enkel een totaal gaf. Per post de regel in de offerte, de huidige en de nieuwe kostprijs met de vermelding verdeeld, en de verkoopprijs.](../images/prijsaanvraag-overnemen.png)
 
 ## Een bestelling maken
 
@@ -128,7 +128,7 @@ Op een gekozen aanvraag maakt **Bestelling maken** een bestelling bij de gekozen
 
 De prijs op de artikelfiche verandert niet. De bestelling staat daarna bij **Bestellingen** op de aanvraag.
 
-<!-- AFBEELDING: prijsaanvraag-bestellen — het bestelvenster bij de gekozen partij -->
+![Het venster Bestellen bij Sanitair Depot België BV met de melding dat de prijs per post verdeeld is. Drie aangevinkte posten met hun aantal, de verdeelde eenheidsprijs en het artikel. Onderaan Naar de bestelling en Annuleren.](../images/prijsaanvraag-bestellen.png)
 
 ## Opvolging
 

@@ -14,7 +14,7 @@ commande.
 Cliquez dans la barre latérale sur **Achats → Demandes de prix**. Il vous faut le droit de consulter les devis ou les achats. Les
 montants sont visibles avec le droit **Voir les marges et prix de revient**.
 
-<!-- AFBEELDING: prijsaanvragen — de lijst met een lopende en een gekozen aanvraag -->
+![La liste Demandes de prix avec deux demandes. PA-2026-0002 est En cours : Sanitaire salle de bain premier étage, sur le projet P2026-001, 1 sur 2 ont répondu. PA-2026-0001 est Choisie : Chaudière, pompes et thermostat, sur le devis OFF-2026-0011, 2 sur 3 ont répondu.](../images/prijsaanvragen-fr.png)
 
 ## La liste
 
@@ -57,7 +57,7 @@ Dans l'onglet **Général** :
 - Le **Devis** ou le **Projet**, et les **Commandes** issues de la demande.
 - **Note interne** : n'est pas envoyée aux fournisseurs.
 
-<!-- AFBEELDING: prijsaanvraag-fiche — een gekozen aanvraag met drie deelnemers en de vergelijking -->
+![La fiche de PA-2026-0001 au statut Choisie, avec en haut que Sanitaire Dépôt Belgique SRL a été choisi et par qui. Sous Participants, trois fournisseurs avec leur statut, l'envoi et leur réponse. Sous Comparaison, par poste le prix unitaire de Thermotech Distribution SA, dans le total chez Sanitaire Dépôt, et en bas les totaux, avec le total le plus bas avec frais supplémentaires en vert. En bas les boutons Reprendre dans le devis, Créer une commande, Retirer le choix et Supprimer.](../images/prijsaanvraag-fiche-fr.png)
 
 ### Les postes
 
@@ -87,7 +87,7 @@ Cliquez chez le participant sur **Enregistrer la réponse** (ou **Modifier la r�
   les prix par poste si son offre correspond ligne par ligne aux postes. Vérifiez-les et cliquez sur **Enregistrer**. Le fichier
   rejoint les **Pièces jointes** de la demande.
 
-<!-- AFBEELDING: prijsaanvraag-antwoord — het antwoordvenster met de prijzen per post en het berekende totaal -->
+![La fenêtre Réponse de Sanitaire Dépôt Belgique SRL : par poste la quantité, l'unité, un prix unitaire et une remarque. En dessous le Total HTVA, calculé à partir des prix par poste, et les champs Frais supplémentaires, Délai de livraison, Valable jusqu'au et Remarque.](../images/prijsaanvraag-antwoord-fr.png)
 
 ## Comparer et choisir
 
@@ -95,8 +95,9 @@ La **Comparaison** met les réponses côte à côte : par poste le prix unitaire
 supplémentaires, le total avec frais supplémentaires, le délai de livraison et la validité. Le prix le plus bas par poste et le total le
 plus bas avec frais supplémentaires sont en vert. Si un participant n'a donné qu'un total, les postes indiquent **dans le total**.
 
-Cliquez au-dessus d'un participant qui a répondu sur **Choisir**. Les participants et leurs réponses sont ensuite figés. **Retirer le
-choix** remet la demande en cours.
+Cliquez au-dessus d'un participant qui a répondu sur **Choisir**. Les participants et leurs réponses sont ensuite figés. Si vous
+choisissez plus tard un autre participant avec **Choisir** au-dessus de sa colonne, il remplace le choix. **Retirer le choix** remet la
+demande en cours.
 
 ## Reprendre dans le devis
 
@@ -116,7 +117,7 @@ les lignes du devis. Il vous faut le droit **Voir les marges et prix de revient*
 Si le devis est déjà envoyé et que seuls des prix de revient ont changé, Nimble l'enregistre sans demander de nouvelle version : le
 client ne voit pas les prix de revient. Un devis accepté ou clôturé ne change plus ; commandez alors chez le participant choisi.
 
-<!-- AFBEELDING: prijsaanvraag-overnemen — het overnamevenster op de offerte -->
+![La fenêtre pour reprendre les prix de Sanitaire Dépôt Belgique SRL depuis PA-2026-0001. En haut le message qu'une partie des prix est répartie, parce que le participant n'a donné qu'un total. Par poste la ligne du devis, le prix de revient actuel et le nouveau avec la mention réparti, et le prix de vente.](../images/prijsaanvraag-overnemen-fr.png)
 
 ## Créer une commande
 
@@ -133,7 +134,7 @@ Sur une demande choisie, **Créer une commande** crée une commande chez le part
 
 Le prix sur la fiche article ne change pas. La commande figure ensuite sous **Commandes** sur la demande.
 
-<!-- AFBEELDING: prijsaanvraag-bestellen — het bestelvenster bij de gekozen partij -->
+![La fenêtre Commander chez Sanitaire Dépôt Belgique SRL avec le message que le prix par poste est réparti. Trois postes cochés avec leur quantité, le prix unitaire réparti et l'article. En bas Vers la commande et Annuler.](../images/prijsaanvraag-bestellen-fr.png)
 
 ## Suivi
 
