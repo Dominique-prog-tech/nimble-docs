@@ -193,7 +193,7 @@ la fenêtre (PDF, JPG, PNG ou WebP).
 
 - L'IA lit pour chaque ligne la description, la quantité, l'unité et le prix net. Vous les voyez dans une liste, avec le
   **prix d'achat** et le **prix de vente**.
-- Indiquez votre **marge** en pour cent : le prix de vente est le prix d'achat plus la marge. Décochez ce qui ne doit pas suivre.
+- Indiquez votre **marge** en pour cent : Nimble calcule le prix de vente de sorte que cette marge reste sur le prix de vente, la même marge que vous voyez avec *Afficher les marges*. Nimble propose la **Marge verte à partir de (%)** de la fiche de votre entreprise. Décochez ce qui ne doit pas suivre.
 - Avec **Ajouter au devis**, les lignes arrivent dans un bloc portant le nom du fournisseur et le numéro de son offre (vous
   pouvez adapter ce nom). Elles reçoivent le taux de TVA de la dernière ligne, comme avec **+ ligne**.
 - **Rien n'est enregistré avant que vous enregistriez le devis.** Vérifiez les lignes : l'IA peut se tromper. Si la somme des

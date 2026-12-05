@@ -190,7 +190,7 @@ leverancier in het venster (pdf, JPG, PNG of WebP).
 
 - De AI leest per regel de omschrijving, het aantal, de eenheid en de netto prijs. U ziet ze in een lijst, met de
   **inkoopprijs** en de **verkoopprijs**.
-- Vul uw **marge** in procent in: de verkoopprijs is de inkoopprijs plus de marge. Vink af wat niet mee moet.
+- Vul uw **marge** in procent in: Nimble rekent de verkoopprijs zo dat die marge op de verkoopprijs overblijft, dezelfde marge die u bij *Marges tonen* ziet. Nimble stelt **Marge groen vanaf (%)** van uw bedrijfsfiche voor. Vink af wat niet mee moet.
 - Met **Toevoegen aan de offerte** komen de regels in een blok met de naam van de leverancier en zijn offertenummer
   (die naam kunt u aanpassen). Ze krijgen het btw-tarief van de laatste regel, zoals bij **+ regel**.
 - **Niets wordt bewaard tot u de offerte bewaart.** Kijk de regels na: de AI kan zich vergissen. Wijkt de som van de
