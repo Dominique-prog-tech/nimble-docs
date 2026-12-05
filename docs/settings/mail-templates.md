@@ -34,7 +34,7 @@ Bovenaan kiest u het **Sjabloon**:
 | **Bestelbon naar de leverancier** | Bij **Mailen naar de leverancier** op een bestelling — zie [De bestelbon](../purchasing/purchase-orders.md#de-bestelbon-afdrukken-en-mailen) |
 | **Leverbon naar de klant** | Bij **Mailen naar de klant** op een leverbon: zie [Afdrukken en mailen](../inventory/delivery-notes.md#afdrukken-en-mailen) |
 | **Vorderingsstaat naar de klant** | Bij **Mailen naar de klant** op een vorderingsstaat: zie [Mailen naar de klant](../sales/progress-reports.md#mailen-naar-de-klant) |
-| **Prijsaanvraag naar een leverancier** | Bij **Meer…** → **Prijsaanvraag naar een leverancier** op een offerte — zie [Een prijsaanvraag](../sales/quotes.md#een-prijsaanvraag-naar-een-leverancier) |
+| **Prijsaanvraag naar een leverancier** | Bij **Meer…** → **Prijsaanvraag naar een leverancier** op een offerte — zie [Een prijsaanvraag](../sales/quotes.md#een-prijsaanvraag-naar-een-leverancier). Met de functie **Prijsaanvragen** aan: bij **Mailen** naast een deelnemer van een [prijsaanvraag](../purchasing/price-requests.md#de-deelnemers) |
 | **Taak toegewezen** | Wanneer iemand een taak toegewezen krijgt — enkel als dat aanstaat op de [Bedrijfsfiche](company-profile.md#mail-bij-het-toewijzen-van-een-taak) |
 | **Onderhoud komt eraan (aan de klant)** | Wanneer Nimble een onderhoudsbezoek klaarzet, als u de klant verwittigt: zie [Onderhoud](../work/maintenance.md#de-klant-verwittigen) |
 | **Onderhoud gepland (aan de klant)** | Zodra het klaargezette onderhoudsbezoek een dag heeft op het planbord |
@@ -82,7 +82,7 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | Variabele | Wat er in de mail komt | Sjablonen |
 |---|---|---|
 | `{{klant}}` | Naam van de klant | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, onderhoud, serviceverzoeken, afspraken, opleverdocument |
-| `{{nummer}}` | Nummer van de offerte, factuur, creditnota of bestelling. Bij een prijsaanvraag: het nummer van uw offerte, uw referentie | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, bestelbon, prijsaanvraag |
+| `{{nummer}}` | Nummer van de offerte, factuur, creditnota of bestelling. Bij een prijsaanvraag op een offerte: het nummer van uw offerte, uw referentie. Met de functie **Prijsaanvragen** aan: het nummer van de prijsaanvraag | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, bestelbon, prijsaanvraag |
 | `{{datum}}` | Datum van het document | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, bestelbon, prijsaanvraag |
 | `{{geldig_tot}}` | Geldig tot | Offerte, offerte ondertekenen |
 | `{{bedrag}}` | Bedrag. Bij een creditnota zonder minteken | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen |

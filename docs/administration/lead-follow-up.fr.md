@@ -75,6 +75,7 @@ exécutée et le **Résultat**, par exemple combien de tâches elle a créées. 
 | **Suivi des leads** | Une tâche pour un lead qui reste en plan |
 | **Suivi des chantiers** | Des tâches pour la préparation d'un ordre de travail, et pour le post-calcul d'un projet réceptionné |
 | **Suivi des devis** | Une tâche pour un devis envoyé sans réponse |
+| **Suivi des demandes de prix** | Une tâche pour un fournisseur qui n'a pas répondu à une [demande de prix](../purchasing/price-requests.md#suivi). Uniquement avec la fonction **Demandes de prix** activée |
 | **Délai par phase de projet** | Une tâche pour un projet qui dépasse le [délai de son statut de production](production-statuses.md) |
 | **Heures dépassées par type de travail** | Une tâche pour un projet dont un type de travail dépasse ses [heures budgétées](../work/projects.md#heures-par-type-de-travail). Uniquement avec la fonction **Types de travail** activée |
 | **Échéancier de facturation des devis** | Les factures de l'[échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation). Uniquement avec la fonction **Échéancier de facturation** activée |
@@ -99,6 +100,20 @@ Nimble n'envoie rien au client ; vous envoyez le rappel depuis le devis avec **P
 - Un devis qui dépasse ce délai de plus de 30 jours ne reçoit plus de tâche : ce n'est plus un suivi mais un devis oublié. Vérifiez-le
   dans la [liste des devis](../sales/quotes.md).
 - Chaque envoi donne une seule tâche, même si vous la terminez sans que le client réponde.
+
+Cliquez sur **Enregistrer** après une modification.
+
+## Demandes de prix
+
+Ce bloc n'apparaît que si la fonction **Demandes de prix** est activée dans [Fonctions](features.md).
+
+Si un fournisseur ou un sous-traitant ne répond pas avant la date **Réponse avant le** d'une
+[demande de prix](../purchasing/price-requests.md), la personne qui a envoyé la demande reçoit le lendemain une tâche, par
+exemple *Demande de prix PA-2026-0001 sans réponse de Ventura Air Systems SRL*. La tâche se coche d'elle-même à la réponse ou au refus de ce
+participant, à un choix et à une annulation. Nimble n'envoie rien au fournisseur.
+
+- **Suivre les demandes de prix sans réponse** active ou désactive ce suivi. **Par défaut, il est activé.** Les tâches
+  existantes sont conservées.
 
 Cliquez sur **Enregistrer** après une modification.
 

@@ -95,7 +95,8 @@ eerste blok met de regels. Onderaan de knoppen Bewaren,
 Afdrukvoorbeeld, Mailen, Markeren als aanvaard, Weigeren, Meer…, Annuleren en Verwijderen.](../images/offerte-fiche.png)
 
 De fiche heeft de tabbladen **Offerte** en **Journaal**, met daaronder **Taken**, **Notities**, **Bijlagen**, **Mails** en **Logboek**. Hoe
-die laatste vijf werken, leest u in [Werken met een fiche](../fiches.md).
+die laatste vijf werken, leest u in [Werken met een fiche](../fiches.md). Staat de functie **Prijsaanvragen** aan, dan staat na
+**Taken** ook **Prijsaanvragen**: de [prijsaanvragen](../purchasing/price-requests.md) van deze offerte met hun stand.
 
 Kwam de offerte binnen via de koppeling met een ander programma (de API), dan staat na de status **Aangemaakt via** met de naam van dat programma. Zo'n offerte staat altijd in klad: u werkt ze verder af en verstuurt ze zelf. Zolang niemand die offertes mag bewerken de fiche opende, meldt het belletje rechtsboven hoeveel zulke offertes er zijn.
 
@@ -181,6 +182,11 @@ offerte staat erop als uw referentie, met de werf als het project een werfadres 
 
 De mail staat daarna onder **Journaal** › **Mails** van de offerte, en een kopie van de pdf bij de **Bijlagen**. Bewaar de
 offerte eerst: de prijsaanvraag komt uit de bewaarde offerte. Het antwoord van de leverancier leest u in zoals hieronder.
+
+Staat de functie **Prijsaanvragen** aan op [Functies](../administration/features.md), dan heet de handeling **Prijsaanvraag…**.
+Ze maakt dan een prijsaanvraag met een eigen nummer: u stuurt dezelfde posten naar meerdere leveranciers of onderaannemers,
+vergelijkt hun antwoorden en neemt de gekozen prijs over als kostprijs op de offerteregels. Zie
+[Prijsaanvragen](../purchasing/price-requests.md).
 
 ### Een leveranciersofferte inlezen
 

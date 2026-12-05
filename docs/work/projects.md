@@ -99,6 +99,8 @@ Bovenaan staan links de tabbladen **Algemeen**, **Overdracht**, **Voorbereiding*
 en **Oplevering**, en **Vorderingsstaten** bij een project met een aanvaarde offerte. Rechts staat **Journaal**, met
 **Taken**, **Afspraken**, **Notities**, **Bijlagen**, **Documenten**, **Mails** en **Logboek**. Zie
 [Werken met een fiche](../fiches.md#tabbladen).
+Staat de functie **Prijsaanvragen** aan, dan staat na **Afspraken** ook **Prijsaanvragen**: de
+[prijsaanvragen](../purchasing/price-requests.md) van dit project met hun stand. Klik een aanvraag om ze te openen.
 
 Onderaan staat de knoppenbalk: **Bewaren**, **Projectdossier**, **Werfmap**, **Factureren in regie**, **Annuleren** en, apart rechts,
 **Verwijderen**. De balk blijft staan terwijl u door de fiche scrolt.
@@ -472,6 +474,9 @@ Elke regel heeft een **status**: waar het materiaal op dit moment is.
 - Sleep een regel aan het handvat links om de volgorde te wijzigen.
 - **Overnemen uit offerte** haalt het materiaal uit de aanvaarde offertes van dit project — zie
   [Overnemen uit offerte](#overnemen-uit-offerte).
+- **Prijsaanvraag** vraagt prijzen aan meerdere leveranciers of onderaannemers, uit een aanvaarde offerte van dit project of
+  met eigen posten. Zie [Prijsaanvragen](../purchasing/price-requests.md#op-een-project). U ziet de knop wanneer de functie
+  **Prijsaanvragen** aan staat en u het project en de inkoop mag bewerken.
 
 #### Projectartikelen
 

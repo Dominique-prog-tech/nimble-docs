@@ -248,6 +248,7 @@ plugins:
             Orderboek: Carnet de commandes
             Statistieken: Statistiques
             Te bestellen: À commander
+            Prijsaanvragen: Demandes de prix
             Urenstaat: Relevé des heures
             Btw-codes: Codes TVA
             Offertestatus: Statuts de devis
@@ -316,6 +317,7 @@ nav:
   - Inkoop:
     - Bestellingen: purchasing/purchase-orders.md
     - Te bestellen: purchasing/to-order.md
+    - Prijsaanvragen: purchasing/price-requests.md
     - Binnengekomen documenten: purchasing/peppol-inbox.md
     - Aankoopfacturen: purchasing/purchase-invoices.md
   - Werk:

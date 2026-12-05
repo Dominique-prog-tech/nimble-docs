@@ -101,6 +101,8 @@ En haut figurent à gauche les onglets **Général**, **Transmission**, **Prépa
 et **Réception**, et **États d'avancement** pour un projet avec un devis accepté. À droite figure **Journal**, avec
 **Tâches**, **Rendez-vous**, **Notes**, **Pièces jointes**, **Documents**, **E-mails** et **Historique**. Voir
 [Travailler avec une fiche](../fiches.md#onglets).
+Si la fonction **Demandes de prix** est activée, **Demandes de prix** y figure aussi après **Rendez-vous** : les
+[demandes de prix](../purchasing/price-requests.md) de ce projet avec leur statut. Cliquez sur une demande pour l'ouvrir.
 
 En bas se trouve la barre de boutons : **Enregistrer**, **Dossier de projet**, **Dossier de chantier**, **Facturer en régie**, **Annuler** et,
 à part à droite, **Supprimer**. La barre reste en place pendant que vous faites défiler la fiche.
@@ -490,6 +492,9 @@ Chaque ligne a un **statut** : l'endroit où se trouve le matériel à ce moment
 - Faites glisser une ligne par la poignée à gauche pour modifier l'ordre.
 - **Reprendre du devis** reprend le matériel des devis acceptés de ce projet — voir
   [Reprendre du devis](#reprendre-du-devis).
+- **Demande de prix** demande des prix à plusieurs fournisseurs ou sous-traitants, à partir d'un devis accepté de ce projet
+  ou avec vos propres postes. Voir [Demandes de prix](../purchasing/price-requests.md#depuis-un-projet). Vous voyez le bouton
+  quand la fonction **Demandes de prix** est activée et que vous pouvez modifier le projet et les achats.
 
 #### Articles du projet
 

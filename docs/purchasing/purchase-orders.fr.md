@@ -61,6 +61,9 @@ partie a déjà été livrée.
 Cliquez sur **Enregistrer**. S'il manque un champ obligatoire, le message en haut le cite par son nom. Après
 l'enregistrement, vous restez sur la fiche.
 
+Une commande peut aussi venir d'une [demande de prix](price-requests.md#creer-une-commande) choisie. Le fournisseur et les
+lignes avec les prix de la réponse sont alors déjà remplis, et la commande figure ensuite sous **Commandes** sur la demande.
+
 ## Ajouter des lignes
 
 ![La fiche de la commande B2026-0003 au statut Commandé : Données de la commande avec le fournisseur Ventura Air Systems SRL et la Date de livraison prévue, en dessous la carte Livraison et confirmation avec Adresse de livraison Le chantier du projet, l'adresse Sur le bon de commande, Confirmée par le fournisseur le avec Pas encore confirmée et Numéro de commande du fournisseur, en dessous la carte Lignes avec les articles commandés et la colonne Encore attendu, et les boutons Enregistrer, Réceptionner, Enregistrer une livraison partielle, Bon de commande, Envoyer au fournisseur, Annuler et Supprimer.](../images/bestelling-fiche-fr.png)
@@ -279,5 +282,6 @@ Chaque réception y figure comme *Ontvangst bestelling* suivi du numéro de comm
 
 - [État du stock](../inventory/stock-level.md)
 - [Factures d'achat](purchase-invoices.md)
+- [Demandes de prix](price-requests.md)
 - [Corbeille](../administration/recycle-bin.md)
 - [Travailler avec une fiche](../fiches.md)

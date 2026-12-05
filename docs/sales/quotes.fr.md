@@ -98,6 +98,8 @@ Supprimer.](../images/offerte-fiche-fr.png)
 
 La fiche comporte les onglets **Devis** et **Journal**, avec en dessous **Tâches**, **Notes**, **Pièces jointes**,
 **E-mails** et **Historique**. Le fonctionnement des cinq derniers est décrit dans [Travailler avec une fiche](../fiches.md).
+Si la fonction **Demandes de prix** est activée, **Demandes de prix** y figure aussi après **Tâches** : les
+[demandes de prix](../purchasing/price-requests.md) de ce devis avec leur statut.
 
 Si le devis est arrivé via la connexion avec un autre logiciel (l'API), **Créé via** suivi du nom de ce logiciel figure après le statut. Un tel devis est toujours en brouillon : vous le finalisez et l'envoyez vous-même. Tant que personne pouvant modifier les devis n'a ouvert la fiche, la cloche en haut à droite indique combien de devis de ce type il y a.
 
@@ -184,6 +186,11 @@ de ce devis y figure comme votre référence, avec le chantier si le projet a un
 
 L'e-mail figure ensuite sous **Journal** › **E-mails** du devis, et une copie du pdf dans les **Pièces jointes**. Enregistrez
 d'abord le devis : la demande de prix vient du devis enregistré. Vous importez la réponse du fournisseur comme ci-dessous.
+
+Si la fonction **Demandes de prix** est activée dans [Fonctions](../administration/features.md), l'action s'appelle
+**Demande de prix…**. Elle crée alors une demande de prix avec son propre numéro : vous envoyez les mêmes postes à plusieurs
+fournisseurs ou sous-traitants, comparez leurs réponses et reprenez le prix choisi comme prix de revient sur les lignes du
+devis. Voir [Demandes de prix](../purchasing/price-requests.md).
 
 ### Importer une offre fournisseur
 

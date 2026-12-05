@@ -74,6 +74,7 @@ Onderaan het scherm staat **Wat de automatische rondes deden**. Per ronde ziet u
 | **Opvolging van leads** | Een taak voor een lead die stil ligt |
 | **Werfopvolging** | Taken voor de voorbereiding van een werkorder, en voor de nacalculatie van een opgeleverd project |
 | **Opvolging van offertes** | Een taak voor een verstuurde offerte zonder antwoord |
+| **Opvolging van prijsaanvragen** | Een taak voor een leverancier die niet antwoordde op een [prijsaanvraag](../purchasing/price-requests.md#opvolging). Enkel met de functie **Prijsaanvragen** aan |
 | **Termijn per projectfase** | Een taak voor een project dat over de [termijn van zijn productiestatus](production-statuses.md) gaat |
 | **Uren overschreden per werksoort** | Een taak voor een project waarvan een werksoort over haar [begrote uren](../work/projects.md#uren-per-werksoort) gaat. Enkel met de functie **Werksoorten** aan |
 | **Facturatieschema van offertes** | De facturen van het [facturatieschema](../sales/quotes.md#een-facturatieschema). Enkel met de functie **Facturatieschema** aan |
@@ -98,6 +99,20 @@ mailde of op Verstuurd zette. Nimble stuurt de klant zelf niets; de herinnering 
 - Een offerte die al meer dan 30 dagen over die termijn is, krijgt geen taak meer: dat is geen opvolging meer maar een vergeten
   offerte. Kijk die na in de [offertelijst](../sales/quotes.md).
 - Per verzending komt er één taak, ook als u ze afwerkt zonder dat de klant antwoordt.
+
+Klik op **Bewaren** na een wijziging.
+
+## Prijsaanvragen
+
+Dit blok staat er enkel als de functie **Prijsaanvragen** aan staat op [Functies](features.md).
+
+Antwoordt een leverancier of onderaannemer niet vóór de datum **Antwoord vóór** van een
+[prijsaanvraag](../purchasing/price-requests.md), dan krijgt wie de aanvraag verstuurde de dag erna één taak, bijvoorbeeld
+*Prijsaanvraag PA-2026-0001 zonder antwoord van Ventura Air Systems BV*. De taak vinkt vanzelf af bij het antwoord of de afzegging van die
+partij, bij een keuze en bij annuleren. Nimble mailt de leverancier zelf niet.
+
+- **Prijsaanvragen zonder antwoord opvolgen** zet dit aan of uit. **Standaard staat het aan.** Taken die er al staan, blijven
+  staan.
 
 Klik op **Bewaren** na een wijziging.
 

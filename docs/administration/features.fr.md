@@ -15,7 +15,7 @@ Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
 ## Activer ou désactiver une fonction
 
-Les fonctions sont classées par groupe : **Travail**, **Vente** et **Stock**. Chaque fonction a un interrupteur, son nom
+Les fonctions sont classées par groupe : **Travail**, **Vente**, **Stock** et **Achats**. Chaque fonction a un interrupteur, son nom
 et une phrase d'explication. Lisez cette phrase avant d'activer une fonction.
 
 - Cliquez sur l'**interrupteur** d'une fonction. Il n'y a pas de bouton **Enregistrer** : le clic enregistre
@@ -53,6 +53,7 @@ droits dans [Rôles](roles.md).
 | **Échéancier de facturation** | Vente | Nimble prépare en brouillon les factures d'un devis accepté au bon moment : un acompte à l'acceptation et au début des travaux, puis le solde à la réception | [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
 | **Adresse comptable** | Vente | Chaque nuit, l'adresse de votre comptabilité reçoit chaque facture et note de crédit émise, en pdf et en facture électronique. Y compris ce qui est parti par Peppol | [Adresse comptable](../settings/company-profile.md#adresse-comptable) |
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
+| **Demandes de prix** | Achats | Demande les mêmes postes d'un devis ou d'un projet à plusieurs fournisseurs ou sous-traitants, chacun dans son propre e-mail. Vous enregistrez la réponse de chacun, comparez les prix et reprenez le prix choisi dans le devis ou dans une commande | [Demandes de prix](../purchasing/price-requests.md) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 
@@ -63,6 +64,9 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   reprend là où il en était ; ce qui est déjà parti ne repart pas une seconde fois.
 - **Réservation de stock** : les réservations restent enregistrées, mais ne comptent plus. Si vous réactivez la fonction,
   elles réapparaissent, avec ce qui a été consommé entre-temps.
+- **Demandes de prix** : la liste disparaît de la barre latérale, l'onglet du journal du devis et du projet, et la tournée du
+  matin ne crée plus de tâches de suivi. Sur un devis, **Demande de prix à un fournisseur…** envoie alors de nouveau sans
+  numéro propre. Les demandes restent enregistrées, et un prix de revient déjà repris dans un devis reste en place.
 
 ## Voir aussi
 

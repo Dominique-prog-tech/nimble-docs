@@ -34,7 +34,7 @@ En haut, vous choisissez le **Modèle** :
 | **Bon de commande au fournisseur** | Avec **Envoyer au fournisseur** sur une commande — voir [Le bon de commande](../purchasing/purchase-orders.md#imprimer-et-envoyer-le-bon-de-commande) |
 | **Bon de livraison au client** | Avec **Envoyer au client** sur un bon de livraison : voir [Imprimer et envoyer](../inventory/delivery-notes.md#imprimer-et-envoyer) |
 | **État d'avancement au client** | Avec **Envoyer au client** sur un état d'avancement : voir [Envoyer au client](../sales/progress-reports.md#envoyer-au-client) |
-| **Demande de prix à un fournisseur** | Avec **Plus…** → **Demande de prix à un fournisseur** sur un devis — voir [Une demande de prix](../sales/quotes.md#une-demande-de-prix-a-un-fournisseur) |
+| **Demande de prix à un fournisseur** | Avec **Plus…** → **Demande de prix à un fournisseur** sur un devis — voir [Une demande de prix](../sales/quotes.md#une-demande-de-prix-a-un-fournisseur). Avec la fonction **Demandes de prix** activée : avec **Envoyer** à côté d'un participant d'une [demande de prix](../purchasing/price-requests.md#les-participants) |
 | **Tâche attribuée** | Quand une tâche est attribuée à quelqu'un — uniquement si c'est activé dans la [Fiche entreprise](company-profile.md#e-mail-lors-de-lattribution-dune-tache) |
 | **Entretien à venir (au client)** | Quand Nimble prépare une visite d'entretien, si vous avertissez le client : voir [Entretien](../work/maintenance.md#avertir-le-client) |
 | **Entretien planifié (au client)** | Dès que la visite d'entretien préparée a un jour au planning |
@@ -80,7 +80,7 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | Variable | Ce qui figure dans le mail | Modèles |
 |---|---|---|
 | `{{klant}}` | Nom du client | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, entretien, demandes d'intervention, rendez-vous, procès-verbal de réception |
-| `{{nummer}}` | Numéro du devis, de la facture, de la note de crédit ou de la commande. Pour une demande de prix : le numéro de votre devis, votre référence | Devis, devis à signer, facture, note de crédit, rappels, bon de commande, demande de prix |
+| `{{nummer}}` | Numéro du devis, de la facture, de la note de crédit ou de la commande. Pour une demande de prix sur un devis : le numéro de votre devis, votre référence. Avec la fonction **Demandes de prix** activée : le numéro de la demande de prix | Devis, devis à signer, facture, note de crédit, rappels, bon de commande, demande de prix |
 | `{{datum}}` | Date du document | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, bon de commande, demande de prix |
 | `{{geldig_tot}}` | Valable jusqu'au | Devis, devis à signer |
 | `{{bedrag}}` | Montant. Pour une note de crédit, sans signe moins | Devis, devis à signer, facture, note de crédit, rappels |
