@@ -174,6 +174,38 @@ qui manque.
 Sous les données figurent jusqu'à quatre blocs que Nimble remplit lui-même. Vous ne pouvez pas les modifier.
 Ils apparaissent sur un projet enregistré, et les trois derniers uniquement s'il y a quelque chose à montrer.
 
+#### Le début de chantier au client
+
+Avec la fonction **Début de chantier au client** activée, un bandeau apparaît en haut de l'onglet dès que le chantier reçoit
+un début que le client ne connaît pas encore, par exemple *Le chantier commence le mardi 8 décembre 2026. Le client connaît le mardi 15
+décembre 2026.* Si le client n'a encore reçu aucune date, le bandeau indique *Le chantier est planifié à partir du …*.
+
+![Le bandeau en haut de l'onglet Général de P2026-003 : le chantier commence un autre jour que celui que le client connaît, avec les boutons Prévenir le client et Pas nécessaire.](../images/project-werfstart-fr.png)
+
+- **Prévenir le client…** ouvre un e-mail au client, dans sa langue, avec le jour de début et l'adresse du chantier : le
+  modèle *Chantier planifié* ou *Chantier déplacé* des [Modèles d'e-mail](../settings/mail-templates.md). Vous adaptez ce que
+  vous voulez et envoyez. Nimble ne retient le début qu'après l'envoi ; l'e-mail figure sous **E-mails** dans le journal du
+  projet.
+- **Pas nécessaire** note que le client le sait déjà, par exemple après un coup de fil. Aucun e-mail ne part.
+
+Les boutons sont visibles pour qui peut modifier le projet. Le début est le premier jour au [planning](planning.md), ou sans
+bloc planifié la **Date de début** de la fiche. Dans le quart d'heure qui suit un début nouveau ou déplacé, le
+**Responsable** du projet reçoit aussi une tâche *Début de chantier P2026-003 : prévenir le client ?*. Les deux boutons
+cochent cette tâche. Si le début est encore déplacé avant qu'une décision soit prise, une nouvelle tâche la remplace.
+
+Il n'y a ni bandeau ni tâche :
+
+- dès que le chantier a commencé : le début est passé, ou un bon de travail figure déjà sur le projet ;
+- pour un projet avec un [contrat d'entretien](maintenance.md) : celui-ci prévient le client à chaque visite ;
+- pour un projet terminé.
+
+À l'activation de la fonction, le début qui figure alors est considéré comme connu : seul ce qui est planifié ou déplacé
+ensuite donne un bandeau. L'**Historique** montre quand le début connu a changé, et par qui.
+
+!!! tip "Un rendez-vous avec le client sur le chantier"
+    Si vous planifiez une visite de chantier ou le dernier contrôle avec le client, créez un rendez-vous avec **Prévenir le
+    client par e-mail** : le client reçoit une confirmation et un rappel. Voir [Prévenir le client](../crm/agenda.md#prevenir-le-client).
+
 #### Le bloc Financier
 
 ![Le bloc Financier de P2026-001 : Convenu 5 442,04 €, composé des devis 4 933,24 € et des travaux supplémentaires 508,80 € TVA incl., Facturé 0,00 € soit 0 % du montant convenu, Reste à facturer 5 442,04 € et Solde ouvert 0,00 €.](../images/project-financieel-fr.png)

@@ -44,6 +44,8 @@ En haut, vous choisissez le **Modèle** :
 | **Rendez-vous modifié (au client)** | Lorsque le jour, l'heure ou le lieu d'un tel rendez-vous change |
 | **Rendez-vous annulé (au client)** | Lorsque vous annulez ou supprimez un tel rendez-vous, si le client en a reçu la confirmation |
 | **Rappel de rendez-vous (au client)** | La veille d'un tel rendez-vous, à l'heure réglée dans [Suivi](../administration/lead-follow-up.md#rendez-vous-avec-les-clients) |
+| **Chantier planifié (au client)** | Avec **Prévenir le client…** sur un projet dont le client n'a pas encore reçu de date de début. Uniquement avec la fonction **Début de chantier au client** activée : voir [Le début de chantier au client](../work/projects.md#le-debut-de-chantier-au-client) |
+| **Chantier déplacé (au client)** | Idem, quand le début a changé par rapport à ce que le client connaît |
 | **Procès-verbal de réception (au client)** | Avec **Envoyer par courriel** dans l'aperçu avant impression du procès-verbal de réception : voir [Procès-verbal de réception](../work/projects.md#proces-verbal-de-reception) |
 
 Chaque étape des rappels a son propre modèle : un premier rappel ne s'écrit pas comme une mise en demeure.
@@ -118,6 +120,9 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | `{{wanneer}}` | Le jour et l'heure du rendez-vous, en toutes lettres | Rendez-vous |
 | `{{plaats}}` | Le lieu du rendez-vous, ou *à convenir* s'il est vide | Rendez-vous |
 | `{{opgeleverd_op}}` | Le jour de la réception | Procès-verbal de réception |
+| `{{start}}` | Le jour de début du chantier, en toutes lettres (*mardi 8 décembre 2026*) | Chantier planifié, chantier déplacé |
+| `{{vorige_start}}` | Le jour de début que le client avait reçu | Chantier déplacé |
+| `{{werfadres}}` | L'adresse du chantier, ou *votre chantier* sans adresse | Chantier planifié, chantier déplacé |
 
 ### Le lien vers le devis en ligne
 

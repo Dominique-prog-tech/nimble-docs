@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met vier groepen. Werk met Werksoorten, Capaciteit en Doorlooptijd, Verkoop met Facturatieschema en Boekhoudadres, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen en Inkoopopvolging. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vier groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd en Werfstart aan de klant, Verkoop met Facturatieschema en Boekhoudadres, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen en Inkoopopvolging. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 
@@ -48,6 +48,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Werksoorten** | Werk | Deelt het werk in per vakgebied, zoals montage of sanitair. Een dienst telt uren voor een werksoort, bij elke medewerker staat waarin hij gespecialiseerd is, en op het project volgt u de uren per werksoort | [Werksoorten](work-types.md) |
 | **Capaciteit** | Werk | Een weergave op de planning die per week zet wat er gepland staat tegenover de uren die uw mensen beschikbaar zijn, met de werkvoorraad in weken. Met **Werksoorten** aan komt de verdeling per werksoort erbij | [Planning](../work/planning.md) |
 | **Doorlooptijd** | Werk | Toont op elk project hoeveel werkdagen de werf gepland was en hoeveel ze werkelijk duurde, van de eerste werkbon tot de oplevering, en hoeveel langer of korter dat was dan gepland | [De doorlooptijd](../work/projects.md#de-doorlooptijd) |
+| **Werfstart aan de klant** | Werk | Krijgt een werf haar eerste geplande dag of verschuift die, dan krijgt de verantwoordelijke van het project een taak, en kiest hij op de projectfiche of de klant een mail krijgt met de nieuwe startdatum | [De werfstart aan de klant](../work/projects.md#de-werfstart-aan-de-klant) |
 | **Facturatieschema** | Verkoop | Nimble zet de facturen van een aanvaarde offerte op het juiste moment als klad klaar: een voorschot bij de aanvaarding en bij de start van de werken, en het saldo bij de oplevering | [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
 | **Boekhoudadres** | Verkoop | Elke nacht krijgt het adres van uw boekhouding elke uitgereikte factuur en creditnota, als pdf en als e-factuur. Ook wat via Peppol naar de klant vertrok | [Boekhoudadres](../settings/company-profile.md#boekhoudadres) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
@@ -70,6 +71,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   verdwijnen, en de ochtendronde maakt geen taken meer. Taken die er al staan, blijven staan.
 - **Doorlooptijd**: de regel verdwijnt van de projectfiche en van het projectdossier. Er wordt niets bewaard: de functie
   rekent met de datums die er al staan.
+- **Werfstart aan de klant**: de band op de projectfiche en de twee sjablonen in Mailsjablonen verdwijnen, en de kwartierronde
+  maakt geen taken meer. Wat de klant kent, blijft bewaard. Zet u de functie weer aan, dan geldt de start die er dan staat als
+  gekend.
 
 ## Zie ook
 

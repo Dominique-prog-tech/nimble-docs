@@ -83,6 +83,7 @@ Onderaan het scherm staat **Wat de automatische rondes deden**. Per ronde ziet u
 | **Onderhoud klaarzetten** | De onderhoudsbezoeken van de contracten |
 | **Klanten verwittigen over hun onderhoud** | De mails over een onderhoudsbezoek |
 | **Klanten verwittigen over hun afspraak** | De mails van [Klant verwittigen](../crm/agenda.md#de-klant-verwittigen) |
+| **Werfstart aan de klant** | Een taak voor de verantwoordelijke wanneer een werf een start krijgt die de klant niet kent: zie [De werfstart aan de klant](../work/projects.md#de-werfstart-aan-de-klant). Draait ook elk kwartier. Enkel met de functie **Werfstart aan de klant** aan |
 | **Facturen van onderhoudscontracten** | De facturen van de onderhoudscontracten |
 
 Met **Nu draaien** naast een ronde draait u enkel die ronde. Onder **Geschiedenis** staan de vorige keren, met erbij of het

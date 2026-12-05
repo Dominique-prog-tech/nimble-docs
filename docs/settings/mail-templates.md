@@ -44,6 +44,8 @@ Bovenaan kiest u het **Sjabloon**:
 | **Afspraak gewijzigd (aan de klant)** | Wanneer de dag, het uur of de plaats van zo'n afspraak verandert |
 | **Afspraak geannuleerd (aan de klant)** | Wanneer u zo'n afspraak annuleert of verwijdert, als de klant ze bevestigd kreeg |
 | **Herinnering aan een afspraak (aan de klant)** | De dag vóór zo'n afspraak, op het uur van [Opvolging](../administration/lead-follow-up.md#afspraken-met-klanten) |
+| **Werf gepland (aan de klant)** | Bij **Klant verwittigen…** op een project waarvan de klant nog geen startdatum kreeg. Enkel met de functie **Werfstart aan de klant** aan: zie [De werfstart aan de klant](../work/projects.md#de-werfstart-aan-de-klant) |
+| **Werf verschoven (aan de klant)** | Idem, wanneer de start verschoof ten opzichte van wat de klant kent |
 | **Opleverdocument (aan de klant)** | Bij **Doorsturen per mail** in het afdrukvoorbeeld van het opleverdocument: zie [Opleverdocument](../work/projects.md#opleverdocument) |
 
 Elke stap van de aanmaningen heeft een eigen sjabloon: een eerste aanmaning schrijft u anders dan een
@@ -120,6 +122,9 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | `{{wanneer}}` | De dag en het uur van de afspraak, voluit | Afspraken |
 | `{{plaats}}` | De plaats van de afspraak, of *nog af te spreken* als ze leeg is | Afspraken |
 | `{{opgeleverd_op}}` | De dag van de oplevering | Opleverdocument |
+| `{{start}}` | De startdag van de werf, voluit (*dinsdag 8 december 2026*) | Werf gepland, werf verschoven |
+| `{{vorige_start}}` | De startdag die de klant eerder kreeg | Werf verschoven |
+| `{{werfadres}}` | Het adres van de werf, of *uw werf* zonder adres | Werf gepland, werf verschoven |
 
 ### De link naar de online offerte
 

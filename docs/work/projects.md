@@ -169,6 +169,37 @@ Klikt u **Bewaren** terwijl **Nummer** of **Naam** leeg is, dan zegt de fiche bo
 Onder de gegevens staan tot vier blokken die Nimble zelf invult. U kunt ze niet wijzigen. Ze verschijnen
 op een bewaard project, en de laatste drie enkel wanneer er iets te tonen is.
 
+#### De werfstart aan de klant
+
+Met de functie **Werfstart aan de klant** aan staat bovenaan het tabblad een band zodra de werf een start krijgt die de
+klant nog niet kent, bijvoorbeeld *De werf start op dinsdag 8 december 2026. De klant kent dinsdag 15 december 2026.* Kreeg de klant nog
+geen start, dan staat er *De werf is gepland vanaf …*.
+
+![De band bovenaan het tabblad Algemeen van P2026-003: de werf start op een andere dag dan de klant kent, met de knoppen Klant verwittigen en Niet nodig.](../images/project-werfstart.png)
+
+- **Klant verwittigen…** opent een mail aan de klant, in zijn taal, met de startdag en het werfadres: het sjabloon *Werf
+  gepland* of *Werf verschoven* uit [Mailsjablonen](../settings/mail-templates.md). U past aan wat u wilt en verstuurt.
+  Pas na het versturen onthoudt Nimble de start; de mail komt bij **Mails** in het journaal van het project.
+- **Niet nodig** noteert dat de klant het al weet, bijvoorbeeld van een telefoontje. Er vertrekt geen mail.
+
+De knoppen ziet wie het project mag bewerken. De start is de eerste dag op het [planbord](planning.md), of zonder ingepland
+blok de **Startdatum** op de fiche. Binnen het kwartier na een nieuwe of verschoven start krijgt de **Verantwoordelijke** van
+het project ook een taak *Werfstart P2026-003: klant verwittigen?*. Beide knoppen vinken die taak af. Verschuift de start
+opnieuw voor er beslist is, dan komt er een nieuwe taak in de plaats.
+
+Er komt geen band en geen taak:
+
+- zodra de werf begonnen is: de start is voorbij, of er staat al een werkbon op het project;
+- voor een project met een [onderhoudscontract](maintenance.md): dat verwittigt de klant per bezoek;
+- voor een afgerond project.
+
+Bij het aanzetten van de functie geldt de start die er dan staat als gekend: enkel wat daarna gepland of verschoven wordt,
+geeft een band. In het **Logboek** ziet u wanneer de gekende start veranderde, en door wie.
+
+!!! tip "Een afspraak met de klant op de werf"
+    Plant u een werfbezoek of de laatste controle samen met de klant, maak dan een afspraak met **Klant verwittigen per
+    mail**: de klant krijgt een bevestiging en een herinnering. Zie [De klant verwittigen](../crm/agenda.md#de-klant-verwittigen).
+
 #### Het blok Financieel
 
 ![Het blok Financieel van P2026-001: Afgesproken € 5.442,04, opgebouwd uit offertes € 4.933,24 en meerwerk € 508,80 incl. btw, Gefactureerd € 0,00 oftewel 0% van het afgesproken bedrag, Nog te factureren € 5.442,04 en Openstaand € 0,00.](../images/project-financieel.png)

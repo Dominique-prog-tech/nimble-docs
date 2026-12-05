@@ -84,6 +84,7 @@ exécutée et le **Résultat**, par exemple combien de tâches elle a créées. 
 | **Préparer l'entretien** | Les visites d'entretien des contrats |
 | **Prévenir les clients de leur entretien** | Les e-mails concernant une visite d'entretien |
 | **Prévenir les clients de leur rendez-vous** | Les e-mails de [Prévenir le client](../crm/agenda.md#prevenir-le-client) |
+| **Début de chantier au client** | Une tâche pour le responsable quand un chantier reçoit un début que le client ne connaît pas : voir [Le début de chantier au client](../work/projects.md#le-debut-de-chantier-au-client). Tourne aussi chaque quart d'heure. Uniquement avec la fonction **Début de chantier au client** activée |
 | **Factures des contrats d'entretien** | Les factures des contrats d'entretien |
 
 Avec **Exécuter maintenant** à côté d'une tournée, vous n'exécutez que cette tournée. Sous **Historique** figurent les fois
