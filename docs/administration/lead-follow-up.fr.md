@@ -71,6 +71,7 @@ exécutée et le **Résultat**, par exemple combien de tâches elle a créées. 
 
 | Tournée | Ce qu'elle fait |
 |---|---|
+| **Récupérer la banque** | Récupère les opérations de votre banque, comme **Récupérer à la banque** sur [Opérations bancaires](../finance/bank.md). Elle ne comptabilise rien. Uniquement avec la fonction **Envoi automatique des rappels** activée |
 | **Prix d'articles planifiés** | Applique un [prix planifié](../inventory/articles.md#planifier-des-prix) à l'article le jour prévu |
 | **Suivi des leads** | Une tâche pour un lead qui reste en plan |
 | **Suivi des chantiers** | Des tâches pour la préparation d'un ordre de travail, et pour le post-calcul d'un projet réceptionné |
@@ -81,6 +82,7 @@ exécutée et le **Résultat**, par exemple combien de tâches elle a créées. 
 | **Heures dépassées par type de travail** | Une tâche pour un projet dont un type de travail dépasse ses [heures budgétées](../work/projects.md#heures-par-type-de-travail). Uniquement avec la fonction **Types de travail** activée |
 | **Échéancier de facturation des devis** | Les factures de l'[échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation). Uniquement avec la fonction **Échéancier de facturation** activée |
 | **Factures vers la comptabilité** | Chaque facture et note de crédit émise vers l'[adresse comptable](../settings/company-profile.md#adresse-comptable). Uniquement avec la fonction **Adresse comptable** activée |
+| **Envoi automatique des rappels** | Le matin, ce qui part automatiquement ce jour-là et ce qui est retenu, et pourquoi. Ils partent tous les quarts d'heure après l'heure : une ligne s'ajoute dès qu'un rappel est parti ou a échoué. Voir [Envoi automatique](../sales/reminders.md#envoi-automatique). Uniquement avec la fonction **Envoi automatique des rappels** activée |
 | **Préparer l'entretien** | Les visites d'entretien des contrats |
 | **Prévenir les clients de leur entretien** | Les e-mails concernant une visite d'entretien |
 | **Prévenir les clients de leur rendez-vous** | Les e-mails de [Prévenir le client](../crm/agenda.md#prevenir-le-client) |
@@ -88,7 +90,7 @@ exécutée et le **Résultat**, par exemple combien de tâches elle a créées. 
 | **Factures des contrats d'entretien** | Les factures des contrats d'entretien |
 
 Avec **Exécuter maintenant** à côté d'une tournée, vous n'exécutez que cette tournée. Sous **Historique** figurent les fois
-précédentes, avec l'indication **matin** ou **manuelle**.
+précédentes, avec l'indication **matin**, **en journée** (les rappels automatiques) ou **manuelle**.
 
 ## Devis envoyés
 

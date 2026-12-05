@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met vier groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant en Uren goedkeuren, Verkoop met Facturatieschema en Boekhoudadres, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vier groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant en Uren goedkeuren, Verkoop met Facturatieschema, Boekhoudadres en Aanmaningen automatisch versturen, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 
@@ -52,6 +52,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Uren goedkeuren** | Werk | Een verantwoordelijke keurt op de urenstaat de uren van een medewerker over een periode goed. Goedgekeurde uren liggen vast tot iemand de goedkeuring intrekt, en enkel goedgekeurde uren gaan naar een factuur in regie | [Uren goedkeuren](../work/timesheet.md#uren-goedkeuren) |
 | **Facturatieschema** | Verkoop | Nimble zet de facturen van een aanvaarde offerte op het juiste moment als klad klaar: een voorschot bij de aanvaarding en bij de start van de werken, en het saldo bij de oplevering | [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
 | **Boekhoudadres** | Verkoop | Elke nacht krijgt het adres van uw boekhouding elke uitgereikte factuur en creditnota, als pdf en als e-factuur. Ook wat via Peppol naar de klant vertrok | [Boekhoudadres](../settings/company-profile.md#boekhoudadres) |
+| **Aanmaningen automatisch versturen** | Verkoop | Op werkdagen vertrekken de aanmaningen die u kiest vanzelf, met de factuur als pdf. Enkel als de bank die dag opgehaald is en er geen betaling op afpunten wacht. De ingebrekestelling verstuurt u altijd zelf | [Automatisch versturen](../sales/reminders.md#automatisch-versturen) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
 | **Prijsaanvragen** | Inkoop | Vraagt dezelfde posten van een offerte of een project aan meerdere leveranciers of onderaannemers, elk in een eigen mail. U legt per partij haar antwoord vast, vergelijkt de prijzen en neemt de gekozen prijs over in de offerte of in een bestelling | [Prijsaanvragen](../purchasing/price-requests.md) |
 | **Inkoopopvolging** | Inkoop | Toont welke leveringen hun verwachte datum voorbij zijn, met een kaart op het dashboard. De ochtendronde maakt een taak bij een levering die te laat is, en een taak om materiaal te bestellen wanneer een werf die binnenkort start nog niet alles besteld heeft | [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
@@ -65,6 +66,10 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Boekhoudadres**: er vertrekt niets meer naar de boekhouding. Het adres blijft bewaard. Een factuur die al naar de
   boekhouding vertrok, blijft vast: ze kan niet meer terug naar klad. Zet u de functie weer aan, dan gaat Nimble verder
   waar het stond; wat al vertrok, vertrekt geen tweede keer.
+- **Aanmaningen automatisch versturen**: er vertrekt niets meer vanzelf en de bank wordt enkel nog met de knop opgehaald. De zin
+  bovenaan en de regels op de kaarten van Aanmaningen, de velden op de bedrijfsfiche en het vinkje op de relatiefiche verdwijnen, en
+  de teller telt weer alles wat verschuldigd is. De instellingen en het vinkje blijven bewaard. Zet u de functie aan terwijl
+  **Automatisch vanaf** leeg is, dan vult Nimble daar de dag van vandaag in, met de eerste en de tweede aanmaning aangevinkt.
 - **Voorraadreservatie**: de reservaties blijven bewaard, maar tellen niet meer mee. Zet u de functie weer aan, dan staan
   ze er terug, met wat er intussen verbruikt is.
 - **Prijsaanvragen**: de lijst verdwijnt uit de zijbalk, het tabblad uit het journaal van offerte en project, en de ochtendronde

@@ -118,10 +118,18 @@ numéro, et compléter un premier numéro non plus.
 | **Langue des documents** | Obligatoire. Détermine la langue des devis, factures et e-mails pour ce client, indépendamment de la langue dans laquelle vous travaillez. |
 | **Délai de paiement (jours)** | Le nombre de jours dont ce client dispose pour payer. Il détermine l'échéance proposée sur une nouvelle facture. Vide = le standard de votre entreprise, à régler sur la fiche d'entreprise. **0 signifie au comptant** — ce qui n'est pas la même chose que vide. |
 | **Escompte pour paiement comptant (%)** | Le pourcentage d'escompte habituel que ce client retient s'il paie rapidement. S'il retient un escompte et une garantie, Nimble répartit la différence lors du paiement (voir [Escompte et garantie sur un seul paiement](sales/invoices.md#escompte-et-garantie-sur-un-seul-paiement)). Vide = le standard de votre entreprise. **0 signifie pas d'escompte pour ce client**, même si la fiche d'entreprise en prévoit un. N'apparaît pas sur la facture. |
+| **Pas de rappels automatiques** | Uniquement pour un client, et uniquement avec la fonction **Envoi automatique des rappels** activée. Voir ci-dessous. |
 | **Client** / **Fournisseur** | Cochez ce qui s'applique — les deux sont possibles. |
 | **Actif** | Décocher ne masque pas automatiquement la relation dans toutes les listes ; utilisez-le comme marqueur de statut. |
 
-![Le bloc Classification avec catégorie, source, responsable, langue des documents, Délai de paiement (jours) et Escompte pour paiement comptant (%) tous deux vides avec l'indication standard de l'entreprise, et les cases Client, Fournisseur et Actif.](images/relatie-blok-classificatie-fr.png)
+![Le bloc Classification avec catégorie, source, responsable, langue des documents, Délai de paiement (jours) et Escompte pour paiement comptant (%) tous deux vides avec l'indication standard de l'entreprise, la case Pas de rappels automatiques avec son explication, et les cases Client, Fournisseur et Actif.](images/relatie-blok-classificatie-fr.png)
+
+#### Pas de rappels automatiques
+
+Si la fonction **Envoi automatique des rappels** est activée sur la page [Fonctions](administration/features.md), un client porte
+la case **Pas de rappels automatiques**. Cochée, ce client ne reçoit jamais de rappel automatique ; vous les envoyez vous-même sous
+[Rappels](sales/reminders.md#envoi-automatique). Pratique pour une administration, un syndic avec un cycle de paiement fixe ou un
+grand client régulier. Modifier la case demande, en plus du droit de modifier les relations, le droit de modifier les factures.
 
 ### Bloc Paiement
 

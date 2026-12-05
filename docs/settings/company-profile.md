@@ -22,7 +22,7 @@ De fiche heeft twee tabbladen: **Bedrijfsgegevens** met de kaarten hieronder, en
 |---|---|
 | **Identiteit** | Naam (verplicht), BTW / ondernemingsnr. met de knop **Ophalen**, FSMA-nummer |
 | **Contact** | Telefoon, Fax, E-mail, Website, **Website-leads naar**, **Online offerte-antwoorden naar**, **Mail bij het toewijzen van een taak** |
-| **Financiële instellingen** | Standaard betalingstermijn (dagen), Korting voor contante betaling (%), Eerste aanmaning na (dagen), Daarna elke (dagen), Marge groen vanaf (%), Marge oranje vanaf (%), Prijzen op een nieuwe offerte, Facturatieschema (met de functie Facturatieschema aan), Standaard-uurartikel (regie), Reistijd registreren, Uren op de werkbon, Artikel voor reistijd (regie), Uren goedkeuren vanaf (met de functie Uren goedkeuren aan) |
+| **Financiële instellingen** | Standaard betalingstermijn (dagen), Korting voor contante betaling (%), Eerste aanmaning na (dagen), Daarna elke (dagen), Marge groen vanaf (%), Marge oranje vanaf (%), Prijzen op een nieuwe offerte, Facturatieschema (met de functie Facturatieschema aan), Standaard-uurartikel (regie), Reistijd registreren, Uren op de werkbon, Artikel voor reistijd (regie), Uren goedkeuren vanaf (met de functie Uren goedkeuren aan), Automatisch vanaf, Uur van vertrek en Automatisch versturen (met de functie Aanmaningen automatisch versturen aan) |
 | **Projectnummering** | Voorvoegsel, Jaartal, Scheidingsteken, Volgnummer, Nummerjaar begint op. Zie [Projectnummering](#projectnummering) |
 | **Factuurnummering** | Volgend factuurnummer, Volgend creditnotanummer |
 | **Nummering van documenten** | Per reeks (Offertes, Bestellingen, Facturen, Creditnota's): Voorvoegsel, Jaartal, Scheidingsteken, Volgnummer. Zie [Nummering van documenten](#nummering-van-documenten) |
@@ -135,7 +135,7 @@ een datum die hij ziet: zet het pas aan als uw planning dat draagt.
 
 Deze kaart bevat de grenzen die u zelf kiest voor facturatie en voor de marge van projecten.
 
-![De kaart Financiële instellingen met Standaard betalingstermijn (dagen) op 30, Korting voor contante betaling (%) op 2, Eerste aanmaning na en Daarna elke leeg met de tip 14 (standaard), Marge groen vanaf 25, Marge oranje vanaf 15, Prijzen op een nieuwe offerte op Per regel, Facturatieschema met Bij aanvaarding en Bij de start leeg en Saldo bij oplevering niet aangevinkt, Standaard-uurartikel (regie) op Werkuur installateur, Reistijd registreren niet aangevinkt, Uren op de werkbon op Allebei, Artikel voor reistijd (regie) leeg, en Uren goedkeuren vanaf op 23/11/2026 met de uitleg dat uren op een dag vóór die datum als goedgekeurd gelden.](../images/bedrijfsfiche-blok-financieel.png)
+![De kaart Financiële instellingen met Standaard betalingstermijn (dagen) op 30, Korting voor contante betaling (%) op 2, Eerste aanmaning na en Daarna elke leeg met de tip 14 (standaard), Marge groen vanaf 25, Marge oranje vanaf 15, Prijzen op een nieuwe offerte op Per regel, Facturatieschema met Bij aanvaarding en Bij de start leeg en Saldo bij oplevering niet aangevinkt, Standaard-uurartikel (regie) op Werkuur installateur, Reistijd registreren niet aangevinkt, Uren op de werkbon op Allebei, Artikel voor reistijd (regie) leeg, Uren goedkeuren vanaf op 23/11/2026 met de uitleg dat uren op een dag vóór die datum als goedgekeurd gelden, Automatisch vanaf op 01/10/2026 en Uur van vertrek leeg met 9 (standaard), onder Automatisch versturen Eerste aanmaning en Tweede aanmaning aangevinkt en Laatste aanmaning niet, met de uitleg en de telling dat er de volgende werkdag geen enkele aanmaning automatisch vertrekt.](../images/bedrijfsfiche-blok-financieel.png)
 
 | Veld | Wat het doet |
 |---|---|
@@ -152,6 +152,7 @@ Deze kaart bevat de grenzen die u zelf kiest voor facturatie en voor de marge va
 | **Uren op de werkbon** | Hoe de werkbon de uren per persoon vraagt: een **Aantal uren**, een **Begin- en einduur** (Nimble rekent het aantal uit), of **Allebei**. Standaard een aantal uren. Een middagpauze zijn twee regels. Zie [Werkbonnen](../work/work-sheets.md#uren-per-medewerker) |
 | **Artikel voor reistijd (regie)** | Het artikel waartegen reistijd in regie gefactureerd wordt, als eigen regel. Leeg (*— reistijd niet aanrekenen —*): reistijd komt niet op een regiefactuur, en het voorstel zegt hoeveel uren dat zijn |
 | **Uren goedkeuren vanaf** | Uren op een dag vóór deze datum gelden als goedgekeurd. Enkel met de functie **Uren goedkeuren** aan. Zie [Uren goedkeuren](#uren-goedkeuren) hieronder |
+| **Automatisch vanaf**, **Uur van vertrek**, **Automatisch versturen** | Welke aanmaningen vanzelf vertrekken, vanaf welk uur, en voor facturen die vervallen vanaf welke dag. Enkel met de functie **Aanmaningen automatisch versturen** aan. Zie [Aanmaningen automatisch versturen](#aanmaningen-automatisch-versturen) hieronder |
 
 Laat u beide margevelden leeg, dan kleurt de projectfiche niet. Nimble zegt dan niets over uw grenzen.
 
@@ -171,6 +172,21 @@ voor.
 
 Wanneer u de functie aanzet, vult Nimble de dag van vandaag in als het veld leeg is. Zo blokkeert de functie de uren van vroeger niet.
 Wilt u ook oudere uren laten goedkeuren, zet dan een vroegere datum. Leeg betekent dat elke dag goedgekeurd moet worden.
+
+### Aanmaningen automatisch versturen
+
+Staat de functie **Aanmaningen automatisch versturen** aan op de pagina [Functies](../administration/features.md), dan staan in
+deze kaart drie velden en een telling:
+
+| Veld | Wat het doet |
+|---|---|
+| **Automatisch vanaf** | Enkel facturen die op of na deze dag vervallen, krijgen hun aanmaning automatisch. Bij het aanzetten vult Nimble de dag van vandaag in als het leeg is |
+| **Uur van vertrek** | Vanaf welk uur de aanmaningen op een werkdag vertrekken. Leeg is 9u |
+| **Automatisch versturen** | **Eerste aanmaning**, **Tweede aanmaning** en **Laatste aanmaning**: welke vanzelf vertrekken. Bij het eerste aanzetten staan de eerste en de tweede aangevinkt. De ingebrekestelling vertrekt nooit automatisch |
+
+Daaronder staat bijvoorbeeld *Met deze instellingen vertrekt er de volgende werkdag 1 aanmaning automatisch.* Dat getal volgt
+elke wijziging, nog vóór u bewaart: zet u **Automatisch vanaf** vroeger, dan ziet u meteen hoeveel oudere facturen er de volgende
+werkdag een aanmaning krijgen. Wanneer er precies een vertrekt, staat op [Aanmaningen](../sales/reminders.md#automatisch-versturen).
 
 ## Projectnummering
 

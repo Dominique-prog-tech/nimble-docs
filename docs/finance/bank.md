@@ -17,6 +17,10 @@ was, dus u haalt nooit twee keer hetzelfde binnen.
 Komt er niets, dan staat er *"Er kwam niets nieuws binnen."* Dat betekent dat de bank niets nieuws had —
 niet dat er iets misging.
 
+Staat de functie **Aanmaningen automatisch versturen** aan op de pagina [Functies](../administration/features.md), dan haalt
+Nimble de bank ook zelf op: elke ochtend, en vlak voor de automatische aanmaningen (zie
+[Automatisch versturen](../sales/reminders.md#automatisch-versturen)). Ophalen boekt niets; afpunten blijft uw werk.
+
 !!! warning "Uw bank moet eerst gekoppeld zijn"
     De koppeling gebeurt in het klantenportaal van ADM One, niet in Nimble. Zolang er geen rekening
     gekoppeld is, levert deze knop niets op.

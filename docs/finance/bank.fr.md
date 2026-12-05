@@ -18,6 +18,10 @@ arrêtée : vous ne récupérez donc jamais deux fois la même opération.
 Si rien ne vient, l'écran indique *« Rien de nouveau n'est arrivé. »* Cela signifie que la banque n'avait
 rien de neuf — pas qu'une erreur s'est produite.
 
+Si la fonction **Envoi automatique des rappels** est activée sur la page [Fonctions](../administration/features.md), Nimble
+récupère aussi la banque lui-même : chaque matin, et juste avant les rappels automatiques (voir
+[Envoi automatique](../sales/reminders.md#envoi-automatique)). Récupérer ne comptabilise rien ; le pointage reste votre travail.
+
 !!! warning "Votre banque doit d'abord être connectée"
     La connexion se fait dans le portail client d'ADM One, pas dans Nimble. Tant qu'aucun compte n'est
     connecté, ce bouton ne rapporte rien.

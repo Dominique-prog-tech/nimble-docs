@@ -117,10 +117,18 @@ haar. Een andere schrijfwijze van hetzelfde nummer telt niet als ander nummer, e
 | **Documenttaal** | Verplicht. Stuurt de taal van offertes, facturen en mails voor deze klant, los van de taal waarin u zelf werkt. |
 | **Betalingstermijn (dagen)** | Het aantal dagen dat deze klant krijgt om te betalen. Het bepaalt de vervaldag die een nieuwe factuur voorstelt. Leeg = de standaard van uw bedrijf, in te stellen op de bedrijfsfiche. **0 betekent contant** — dat is iets anders dan leeg. |
 | **Korting voor contante betaling (%)** | Het gebruikelijke percentage korting dat deze klant inhoudt als hij snel betaalt. Houdt hij korting én borg in, dan verdeelt Nimble het verschil bij de betaling (zie [Korting én borg op één betaling](sales/invoices.md#korting-en-borg-op-een-betaling)). Leeg = de standaard van uw bedrijf. **0 betekent geen korting voor deze klant**, ook als de bedrijfsfiche er een kent. Komt niet op de factuur. |
+| **Geen automatische aanmaningen** | Enkel bij een klant, en enkel met de functie **Aanmaningen automatisch versturen** aan. Zie hieronder. |
 | **Klant** / **Leverancier** | Vink aan wat van toepassing is — beide mag. |
 | **Actief** | Uitvinken verbergt de relatie niet automatisch uit alle lijsten; gebruik dit als statusmarkering. |
 
-![Het blok Classificatie met categorie, bron, verantwoordelijke, documenttaal, Betalingstermijn (dagen) en Korting voor contante betaling (%) allebei leeg met de tip bedrijfsstandaard, en de vinkjes Klant, Leverancier en Actief.](images/relatie-blok-classificatie.png)
+![Het blok Classificatie met categorie, bron, verantwoordelijke, documenttaal, Betalingstermijn (dagen) en Korting voor contante betaling (%) allebei leeg met de tip bedrijfsstandaard, het vinkje Geen automatische aanmaningen met zijn uitleg, en de vinkjes Klant, Leverancier en Actief.](images/relatie-blok-classificatie.png)
+
+#### Geen automatische aanmaningen
+
+Staat de functie **Aanmaningen automatisch versturen** aan op de pagina [Functies](administration/features.md), dan staat bij een
+klant het vinkje **Geen automatische aanmaningen**. Aangevinkt krijgt deze klant nooit een automatische aanmaning; u verstuurt ze
+zelf op [Aanmaningen](sales/reminders.md#automatisch-versturen). Handig voor een overheid, een syndicus met een vaste betaalcyclus
+of een grote vaste klant. Het vinkje omzetten vraagt naast het recht om relaties te bewerken ook het recht om facturen te bewerken.
 
 ### Blok Betalen
 

@@ -11,7 +11,7 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions avec quatre groupes. Travail avec Types de travail, Capacité, Délai d'exécution, Début de chantier au client et Approbation des heures, Vente avec Échéancier de facturation et Adresse comptable, Stock avec Réservation de stock, et Achats avec Demandes de prix, Suivi des achats, Fichier de paiement (SEPA) et Réclamations. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions avec quatre groupes. Travail avec Types de travail, Capacité, Délai d'exécution, Début de chantier au client et Approbation des heures, Vente avec Échéancier de facturation, Adresse comptable et Envoi automatique des rappels, Stock avec Réservation de stock, et Achats avec Demandes de prix, Suivi des achats, Fichier de paiement (SEPA) et Réclamations. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 
@@ -55,6 +55,7 @@ droits dans [Rôles](roles.md).
 | **Approbation des heures** | Travail | Un responsable approuve sur le relevé des heures les heures d'un collaborateur sur une période. Les heures approuvées sont figées jusqu'au retrait de l'approbation, et seules les heures approuvées vont sur une facture en régie | [Approuver les heures](../work/timesheet.md#approuver-les-heures) |
 | **Échéancier de facturation** | Vente | Nimble prépare en brouillon les factures d'un devis accepté au bon moment : un acompte à l'acceptation et au début des travaux, puis le solde à la réception | [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
 | **Adresse comptable** | Vente | Chaque nuit, l'adresse de votre comptabilité reçoit chaque facture et note de crédit émise, en pdf et en facture électronique. Y compris ce qui est parti par Peppol | [Adresse comptable](../settings/company-profile.md#adresse-comptable) |
+| **Envoi automatique des rappels** | Vente | Les jours ouvrables, les rappels que vous choisissez partent d'eux-mêmes, avec la facture en pdf. Uniquement si la banque a été récupérée ce jour-là et qu'aucun paiement n'attend d'être pointé. La mise en demeure, vous l'envoyez toujours vous-même | [Envoi automatique](../sales/reminders.md#envoi-automatique) |
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
 | **Demandes de prix** | Achats | Demande les mêmes postes d'un devis ou d'un projet à plusieurs fournisseurs ou sous-traitants, chacun dans son propre e-mail. Vous enregistrez la réponse de chacun, comparez les prix et reprenez le prix choisi dans le devis ou dans une commande | [Demandes de prix](../purchasing/price-requests.md) |
 | **Suivi des achats** | Achats | Montre quelles livraisons ont dépassé leur date prévue, avec une carte sur le tableau de bord. La tournée du matin crée une tâche pour une livraison en retard, et une tâche pour commander le matériel quand un chantier qui démarre bientôt n'a pas encore tout commandé | [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
@@ -68,6 +69,10 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Adresse comptable** : plus rien ne part vers la comptabilité. L'adresse reste enregistrée. Une facture déjà partie
   vers la comptabilité reste figée : elle ne peut plus repasser en brouillon. Si vous réactivez la fonction, Nimble
   reprend là où il en était ; ce qui est déjà parti ne repart pas une seconde fois.
+- **Envoi automatique des rappels** : plus rien ne part de lui-même et la banque n'est plus récupérée qu'avec le bouton. La phrase
+  en haut et les lignes sur les cartes de Rappels, les champs de la fiche entreprise et la case de la fiche relation disparaissent,
+  et le compteur compte à nouveau tout ce qui est dû. Les paramètres et la case restent enregistrés. Si vous activez la fonction
+  alors que **Automatique à partir du** est vide, Nimble y met le jour même, avec le premier et le deuxième rappel cochés.
 - **Réservation de stock** : les réservations restent enregistrées, mais ne comptent plus. Si vous réactivez la fonction,
   elles réapparaissent, avec ce qui a été consommé entre-temps.
 - **Demandes de prix** : la liste disparaît de la barre latérale, l'onglet du journal du devis et du projet, et la tournée du

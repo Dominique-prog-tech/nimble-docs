@@ -70,6 +70,7 @@ Onderaan het scherm staat **Wat de automatische rondes deden**. Per ronde ziet u
 
 | Ronde | Wat ze doet |
 |---|---|
+| **Bank ophalen** | Haalt de verrichtingen van uw bank op, zoals **Ophalen bij de bank** op [Bankverrichtingen](../finance/bank.md). Ze boekt niets. Enkel met de functie **Aanmaningen automatisch versturen** aan |
 | **Geplande artikelprijzen** | Zet een [geplande prijs](../inventory/articles.md#prijzen-plannen) op zijn dag op het artikel |
 | **Opvolging van leads** | Een taak voor een lead die stil ligt |
 | **Werfopvolging** | Taken voor de voorbereiding van een werkorder, en voor de nacalculatie van een opgeleverd project |
@@ -80,6 +81,7 @@ Onderaan het scherm staat **Wat de automatische rondes deden**. Per ronde ziet u
 | **Uren overschreden per werksoort** | Een taak voor een project waarvan een werksoort over haar [begrote uren](../work/projects.md#uren-per-werksoort) gaat. Enkel met de functie **Werksoorten** aan |
 | **Facturatieschema van offertes** | De facturen van het [facturatieschema](../sales/quotes.md#een-facturatieschema). Enkel met de functie **Facturatieschema** aan |
 | **Facturen naar de boekhouding** | Elke uitgereikte factuur en creditnota naar het [boekhoudadres](../settings/company-profile.md#boekhoudadres). Enkel met de functie **Boekhoudadres** aan |
+| **Aanmaningen automatisch versturen** | 's Ochtends wat er die dag automatisch vertrekt en wat tegengehouden wordt, en waarom. Vertrekken doen ze elk kwartier na het uur: dan komt er een regel bij zodra er een aanmaning vertrok of mislukte. Zie [Automatisch versturen](../sales/reminders.md#automatisch-versturen). Enkel met de functie **Aanmaningen automatisch versturen** aan |
 | **Onderhoud klaarzetten** | De onderhoudsbezoeken van de contracten |
 | **Klanten verwittigen over hun onderhoud** | De mails over een onderhoudsbezoek |
 | **Klanten verwittigen over hun afspraak** | De mails van [Klant verwittigen](../crm/agenda.md#de-klant-verwittigen) |
@@ -87,7 +89,7 @@ Onderaan het scherm staat **Wat de automatische rondes deden**. Per ronde ziet u
 | **Facturen van onderhoudscontracten** | De facturen van de onderhoudscontracten |
 
 Met **Nu draaien** naast een ronde draait u enkel die ronde. Onder **Geschiedenis** staan de vorige keren, met erbij of het
-de **ochtend** was of **met de hand**.
+de **ochtend** was, **overdag** (de automatische aanmaningen) of **met de hand**.
 
 ## Verstuurde offertes
 
