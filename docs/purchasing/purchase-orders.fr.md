@@ -82,7 +82,7 @@ lignes avec les prix de la réponse sont alors déjà remplis, et la commande fi
 
 ## Ajouter des lignes
 
-![La fiche de la commande B2026-0003 au statut Partiellement livré, avec à côté en rouge son nombre de jours de retard et Réclamation ouverte : Données de la commande avec le fournisseur Ventura Air Systems SRL et la Date de livraison prévue, en dessous la carte Livraison et confirmation avec Adresse de livraison Le chantier du projet, l'adresse Sur le bon de commande, Confirmée par le fournisseur le avec Pas encore confirmée et Numéro de commande du fournisseur, en dessous la carte Lignes avec les articles commandés et la colonne Encore attendu, et les boutons Enregistrer, Réceptionner, Enregistrer une livraison partielle, Bon de commande, Envoyer au fournisseur, Envoyer la réclamation…, Clôturer la réclamation, Annuler et Supprimer.](../images/bestelling-fiche-fr.png)
+![La fiche de la commande B2026-0003 au statut Partiellement livré, avec à côté en rouge son nombre de jours de retard et Réclamation ouverte : Données de la commande avec le fournisseur Ventura Air Systems SRL et la Date de livraison prévue, en dessous la carte Livraison et confirmation avec Adresse de livraison Le chantier du projet, l'adresse Sur le bon de commande, Confirmée par le fournisseur le avec Pas encore confirmée et Numéro de commande du fournisseur, en dessous la carte Lignes avec les articles commandés et la colonne Encore attendu, et les boutons Enregistrer, Réceptionner, Enregistrer une livraison partielle, Bon de commande, Envoyer au fournisseur, Plus…, Annuler et Supprimer.](../images/bestelling-fiche-fr.png)
 
 Sous la carte **Lignes** figure une rangée pour ajouter une ligne. Choisissez un **Article**, indiquez la
 **Quantité** et cliquez sur **Ajouter une ligne**. La liste de choix affiche le matériel et les services — un
@@ -259,7 +259,8 @@ Cette partie ne s'applique que si la fonction **Réclamations** est activée sur
 
 Si vous notez un problème sur une ligne lors d'une réception, la commande reçoit **Réclamation ouverte** en rouge, à côté du
 statut et dans la colonne **Réclamation** de la liste. La fiche affiche la carte **Réclamation ouverte** avec les lignes non
-arrivées ou endommagées : la date, l'article, ce qui a été reçu en bon état, le problème et la remarque.
+arrivées ou endommagées : la date, l'article, ce qui a été reçu en bon état, le problème et la remarque. Tant que la
+réclamation est ouverte, **Envoyer la réclamation…** et **Clôturer la réclamation** se trouvent sous **Plus…** en bas de la fiche.
 
 ![La fiche de la commande B2026-0003 avec la carte rouge Réclamation ouverte : un tableau avec la date, l'article, Reçu en bon état et le Problème avec la remarque, pour les gaines de ventilation (Dégâts, 12 gaines écrasées lors du déchargement) et le groupe de ventilation (Mauvais article), et en dessous le champ Numéro de dossier chez le fournisseur.](../images/bestelling-reclamatie-fr.png)
 

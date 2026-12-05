@@ -122,6 +122,28 @@ haar. Een andere schrijfwijze van hetzelfde nummer telt niet als ander nummer, e
 
 ![Het blok Classificatie met categorie, bron, verantwoordelijke, documenttaal, Betalingstermijn (dagen) en Korting voor contante betaling (%) allebei leeg met de tip bedrijfsstandaard, en de vinkjes Klant, Leverancier en Actief.](images/relatie-blok-classificatie.png)
 
+### Blok Betalen
+
+Dit blok staat enkel bij een leverancier, en enkel als de functie **Betaalbestand (SEPA)** aan staat op de pagina
+[Functies](administration/features.md).
+
+| Veld | Uitleg |
+|---|---|
+| **IBAN** | De rekening waarop u deze leverancier betaalt, in een [betaalbestand](purchasing/payments.md). |
+| **BIC** | Enkel nodig voor een rekening buiten de Europese Economische Ruimte. |
+
+![Het blok Betalen van Sanitair Depot België BV met de IBAN BE24 3630 4123 4538, een lege BIC en de uitleg dat een Peppol-factuur de rekening invult als ze leeg is, en dat een factuur die een andere rekening vraagt, ze nooit verandert.](images/relatie-blok-betalen.png)
+
+- Komt er een factuur via Peppol binnen met een rekening, en is de IBAN nog leeg, dan vult Nimble ze in.
+- Vraagt een factuur een andere rekening, dan verandert de IBAN niet vanzelf. De factuur en de pagina Betalen tonen dan een
+  waarschuwing. Kijk een nieuw nummer na bij de leverancier voor u het hier aanpast: een ander rekeningnummer op een factuur is de
+  bekendste vorm van factuurfraude.
+- Een ongeldige IBAN of BIC houdt het bewaren tegen. De melding zegt wat er niet klopt.
+- Elke wijziging van de rekening staat in het [actielogboek](administration/audit-log.md), met de oude en de nieuwe rekening.
+
+Het blok **Rekeningnummers van deze leverancier** hieronder is iets anders: daar staan de rekeningen die Nimble leerde bij het
+afpunten, om een betaling te herkennen. Naar de rekening in het blok **Betalen** gaat het geld.
+
 ### Blok Rekeningnummers van deze klant
 
 Dit blok verschijnt alleen bij een klant van wie Nimble al een rekeningnummer kent. Nimble leert die nummers bij het

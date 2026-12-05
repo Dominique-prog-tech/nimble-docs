@@ -8,7 +8,7 @@ Cliquez dans la barre latérale sur **Achats → Factures d'achat**.
 
 ## La liste
 
-![La liste Factures d'achat avec les colonnes Numéro de facture, Fournisseur, Date, Échéance, Montant, Type, Origine et Statut, et en fin de ligne un bouton : Approuver pour les deux factures en attente d'approbation, Marquer comme payée pour la facture approuvée au paiement ; la facture payée n'en a pas.](../images/aankoopfacturen-lijst-fr.png)
+![La liste Factures d'achat avec, à côté du titre, les listes Factures et notes de crédit et Tous les statuts et le bouton Payer, et les colonnes Numéro de facture, Fournisseur, Date, Échéance, Montant, Type, Origine et Statut. En fin de ligne un bouton : Approuver pour les deux factures en attente d'approbation, Marquer comme payée pour les quatre factures approuvées au paiement ; les deux factures payées n'en ont pas.](../images/aankoopfacturen-lijst-fr.png)
 
 | Colonne | Ce qu'elle indique |
 |---|---|
@@ -90,6 +90,19 @@ onglet **Paiements**. La fiche montre ces paiements dans le bloc **Paiements pro
 montant. Si la différence a été comptabilisée comme escompte pour paiement comptant, cet escompte y figure sur une ligne à part,
 avec **Escompte pour paiement comptant**. Un tel paiement ne s'annule pas avec **Annuler le paiement**, et tant qu'il y figure, vous ne retirez pas non plus
 l'approbation : Nimble renvoie alors à l'écran [Opérations bancaires](../finance/bank.md), où vous annulez le lettrage.
+
+### Payer avec un fichier de paiement
+
+Cette partie ne vaut que si la fonction **Fichier de paiement (SEPA)** est activée sur la page [Fonctions](../administration/features.md).
+
+- À côté du titre de la liste figure le bouton **Payer**. Il ouvre la page [Payer](payments.md), où vous créez à partir des factures
+  approuvées un seul fichier SEPA pour votre banque.
+- Une facture qui se trouve dans un fichier de paiement affiche dans la liste, sous son statut, **Dans un fichier de paiement**, et sur
+  la fiche **Dans le fichier de paiement** avec le numéro du fichier. Cela reste ainsi jusqu'à ce qu'elle soit payée ou que le fichier
+  soit retiré.
+- Si une facture Peppol demande un autre compte que la fiche relation du fournisseur, la fiche affiche en haut **Autre compte que sur
+  la relation**. En le survolant, vous voyez les deux numéros. Le paiement va au compte de la fiche relation ; vérifiez d'abord un
+  nouveau numéro auprès du fournisseur (voir [Une facture qui demande un autre compte](payments.md#une-facture-qui-demande-un-autre-compte)).
 
 Avec la seconde liste déroulante à côté du titre, **Tous les statuts**, vous n'affichez que les factures d'achat
 **En attente d'approbation**, **Non payées**, **Payées**, **Approuvées au paiement** ou **Échues**. Ce que vous devez encore
@@ -248,11 +261,13 @@ Si vous ouvrez une facture archivée via un ancien lien, la fiche indique qu'ell
 
 ## Ce que vous ne faites pas ici
 
-Effectuer le virement. Vous indiquez ici qu'une facture est payée ; le paiement lui-même se fait dans votre banque.
+Effectuer le virement. Vous indiquez ici qu'une facture est payée ; le paiement lui-même se fait dans votre banque. Avec la fonction
+**Fichier de paiement (SEPA)**, vous créez pour cela sur [Payer](payments.md) un fichier que vous chargez dans votre banque.
 
 ## Voir aussi
 
 - [Documents reçus](peppol-inbox.md)
+- [Payer](payments.md)
 - [Pièces jointes](../bijlagen.md)
 - [Corbeille](../administration/recycle-bin.md)
 - [Filtrer les listes](../lijsten-filteren.md)

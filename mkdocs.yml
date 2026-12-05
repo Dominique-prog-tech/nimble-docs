@@ -249,6 +249,7 @@ plugins:
             Statistieken: Statistiques
             Te bestellen: À commander
             Prijsaanvragen: Demandes de prix
+            Betalen: Payer
             Urenstaat: Relevé des heures
             Btw-codes: Codes TVA
             Offertestatus: Statuts de devis
@@ -320,6 +321,7 @@ nav:
     - Prijsaanvragen: purchasing/price-requests.md
     - Binnengekomen documenten: purchasing/peppol-inbox.md
     - Aankoopfacturen: purchasing/purchase-invoices.md
+    - Betalen: purchasing/payments.md
   - Werk:
     - Projecten: work/projects.md
     - Serviceverzoeken: work/service-requests.md

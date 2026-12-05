@@ -123,6 +123,28 @@ numéro, et compléter un premier numéro non plus.
 
 ![Le bloc Classification avec catégorie, source, responsable, langue des documents, Délai de paiement (jours) et Escompte pour paiement comptant (%) tous deux vides avec l'indication standard de l'entreprise, et les cases Client, Fournisseur et Actif.](images/relatie-blok-classificatie-fr.png)
 
+### Bloc Paiement
+
+Ce bloc ne figure que pour un fournisseur, et seulement si la fonction **Fichier de paiement (SEPA)** est activée sur la page
+[Fonctions](administration/features.md).
+
+| Champ | Explication |
+|---|---|
+| **IBAN** | Le compte sur lequel vous payez ce fournisseur, dans un [fichier de paiement](purchasing/payments.md). |
+| **BIC** | Nécessaire uniquement pour un compte hors de l'Espace économique européen. |
+
+![Le bloc Paiement de Sanitaire Dépôt Belgique SRL avec l'IBAN BE24 3630 4123 4538, un BIC vide et l'explication qu'une facture Peppol complète le compte s'il est vide, et qu'une facture qui demande un autre compte ne le modifie jamais.](images/relatie-blok-betalen-fr.png)
+
+- Si une facture arrive par Peppol avec un compte et que l'IBAN est encore vide, Nimble le complète.
+- Si une facture demande un autre compte, l'IBAN ne change pas de lui-même. La facture et la page Payer affichent alors un
+  avertissement. Vérifiez un nouveau numéro auprès du fournisseur avant de l'adapter ici : un autre numéro de compte sur une facture
+  est la forme la plus connue de fraude à la facture.
+- Un IBAN ou un BIC non valide empêche l'enregistrement. Le message indique ce qui ne va pas.
+- Chaque modification du compte figure dans le [journal d'audit](administration/audit-log.md), avec l'ancien et le nouveau compte.
+
+Le bloc **Numéros de compte de ce fournisseur** ci-dessous est autre chose : il contient les comptes que Nimble a appris lors du
+lettrage, pour reconnaître un paiement. C'est vers le compte du bloc **Paiement** que part l'argent.
+
 ### Bloc Numéros de compte de ce client
 
 Ce bloc n'apparaît que pour un client dont Nimble connaît déjà un numéro de compte. Nimble apprend ces numéros lors du

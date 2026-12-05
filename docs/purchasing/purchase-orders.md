@@ -80,7 +80,7 @@ en de regels met de geantwoorde prijzen al ingevuld, en staat de bestelling daar
 
 ## Regels toevoegen
 
-![De fiche van bestelling B2026-0003 met status Deels geleverd en ernaast in het rood hoeveel dagen ze te laat is en Reclamatie open: Bestelgegevens met leverancier Ventura Air Systems BV en Verwachte leverdatum, daaronder de kaart Levering en bevestiging met Leveradres De werf van het project, het adres Op de bestelbon, Bevestigd door de leverancier op met Nog niet bevestigd en Ordernummer van de leverancier, daaronder de kaart Regels met de bestelde artikelen en de kolom Nog te komen, en de knoppen Bewaren, Receptioneren, Deellevering boeken, Bestelbon, Mailen naar de leverancier, Reclamatie mailen…, Reclamatie afsluiten, Annuleren en Verwijderen.](../images/bestelling-fiche.png)
+![De fiche van bestelling B2026-0003 met status Deels geleverd en ernaast in het rood hoeveel dagen ze te laat is en Reclamatie open: Bestelgegevens met leverancier Ventura Air Systems BV en Verwachte leverdatum, daaronder de kaart Levering en bevestiging met Leveradres De werf van het project, het adres Op de bestelbon, Bevestigd door de leverancier op met Nog niet bevestigd en Ordernummer van de leverancier, daaronder de kaart Regels met de bestelde artikelen en de kolom Nog te komen, en de knoppen Bewaren, Receptioneren, Deellevering boeken, Bestelbon, Mailen naar de leverancier, Meer…, Annuleren en Verwijderen.](../images/bestelling-fiche.png)
 
 Onder de kaart **Regels** staat een rij om een regel toe te voegen. Kies een **Artikel**, vul het **Aantal**
 in en klik **Regel toevoegen**. De keuzelijst toont materiaal en diensten — een dienst bestelt u bijvoorbeeld bij
@@ -255,7 +255,8 @@ Dit deel geldt enkel als de functie **Reclamaties** aan staat op de pagina [Func
 
 Noteert u bij een ontvangst een probleem op een regel, dan krijgt de bestelling **Reclamatie open** in het rood, naast de status
 en in de kolom **Reclamatie** van de lijst. Op de fiche staat de kaart **Reclamatie open** met de regels die niet of niet goed
-aankwamen: de datum, het artikel, hoeveel er goed ontvangen is, het probleem en de opmerking.
+aankwamen: de datum, het artikel, hoeveel er goed ontvangen is, het probleem en de opmerking. Zolang de reclamatie open staat,
+staan **Reclamatie mailen…** en **Reclamatie afsluiten** onder **Meer…** onderaan de fiche.
 
 ![De fiche van bestelling B2026-0003 met de rode kaart Reclamatie open: een tabel met de datum, het artikel, Goed ontvangen en het Probleem met de opmerking, voor de ventilatiekanalen (Schade, 12 kanalen geplet bij het lossen) en de ventilatie-unit (Verkeerd artikel), en daaronder het veld Dossiernummer bij de leverancier.](../images/bestelling-reclamatie.png)
 

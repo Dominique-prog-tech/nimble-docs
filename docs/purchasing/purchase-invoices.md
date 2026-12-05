@@ -8,7 +8,7 @@ Klik in de zijbalk op **Inkoop → Aankoopfacturen**.
 
 ## De lijst
 
-![De lijst Aankoopfacturen met de kolommen Factuurnummer, Leverancier, Datum, Vervaldatum, Bedrag, Soort, Herkomst en Status, en achteraan een knop: Goedkeuren bij de twee facturen die op goedkeuring wachten, Markeren als betaald bij de factuur die goedgekeurd is om te betalen; de betaalde factuur heeft er geen.](../images/aankoopfacturen-lijst.png)
+![De lijst Aankoopfacturen met naast de titel de keuzelijsten Facturen en creditnota's en Alle statussen en de knop Betalen, en de kolommen Factuurnummer, Leverancier, Datum, Vervaldatum, Bedrag, Soort, Herkomst en Status. Achteraan een knop: Goedkeuren bij de twee facturen die op goedkeuring wachten, Markeren als betaald bij de vier die goedgekeurd zijn om te betalen; de twee betaalde facturen hebben er geen.](../images/aankoopfacturen-lijst.png)
 
 | Kolom | Wat het zegt |
 |---|---|
@@ -92,6 +92,18 @@ het verschil afgeboekt als korting voor contante betaling, dan staat die korting
 betaling**. Zo'n
 betaling draait u niet terug met **Betaling ongedaan maken**, en zolang ze erop staat, trekt u ook de goedkeuring niet in:
 Nimble verwijst dan naar het scherm [Bankverrichtingen](../finance/bank.md), waar u de afpunting ongedaan maakt.
+
+### Betalen met een betaalbestand
+
+Dit deel geldt enkel als de functie **Betaalbestand (SEPA)** aan staat op de pagina [Functies](../administration/features.md).
+
+- Naast de titel van de lijst staat de knop **Betalen**. Die opent de pagina [Betalen](payments.md), waar u van de goedgekeurde
+  facturen één SEPA-bestand voor uw bank maakt.
+- Een factuur die in een betaalbestand zit, toont in de lijst onder haar status **In betaalbestand**, en op de fiche **In
+  betaalbestand** met het nummer van het bestand. Dat blijft zo tot ze betaald is of het bestand ingetrokken wordt.
+- Vraagt een factuur uit Peppol een andere rekening dan de relatiefiche van de leverancier, dan staat bovenaan de fiche **Andere
+  rekening dan op de relatie**. Wijst u het aan, dan ziet u beide nummers. Betaald wordt op de rekening van de relatiefiche; kijk een
+  nieuw nummer eerst na bij de leverancier (zie [Een factuur die een andere rekening vraagt](payments.md#een-factuur-die-een-andere-rekening-vraagt)).
 
 Met de tweede keuzelijst naast de titel, **Alle statussen**, toont u enkel de aankoopfacturen die **Wacht op
 goedkeuring**, **Niet betaald**, **Betaald**, **Goedgekeurd om te betalen** of **Vervallen** zijn. Wat u nog moet
@@ -246,11 +258,13 @@ Opent u een gearchiveerde factuur via een oude link, dan zegt de fiche dat ze in
 
 ## Wat u hier niet doet
 
-Het geld overmaken. U duidt hier aan dat een factuur betaald is; de betaling zelf doet u in uw bank.
+Het geld overmaken. U duidt hier aan dat een factuur betaald is; de betaling zelf doet u in uw bank. Met de functie
+**Betaalbestand (SEPA)** maakt u daarvoor op [Betalen](payments.md) een bestand dat u in uw bank oplaadt.
 
 ## Zie ook
 
 - [Binnengekomen documenten](peppol-inbox.md)
+- [Betalen](payments.md)
 - [Bijlagen](../bijlagen.md)
 - [Prullenbak](../administration/recycle-bin.md)
 - [Lijsten filteren](../lijsten-filteren.md)
