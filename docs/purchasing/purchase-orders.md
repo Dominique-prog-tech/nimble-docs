@@ -67,7 +67,7 @@ en de regels met de geantwoorde prijzen al ingevuld, en staat de bestelling daar
 
 ## Regels toevoegen
 
-![De fiche van bestelling B2026-0003 met status Besteld: Bestelgegevens met leverancier Ventura Air Systems BV en Verwachte leverdatum, daaronder de kaart Levering en bevestiging met Leveradres De werf van het project, het adres Op de bestelbon, Bevestigd door de leverancier op met Nog niet bevestigd en Ordernummer van de leverancier, daaronder de kaart Regels met de bestelde artikelen en de kolom Nog te komen, en de knoppen Bewaren, Receptioneren, Deellevering boeken, Bestelbon, Mailen naar de leverancier, Annuleren en Verwijderen.](../images/bestelling-fiche.png)
+![De fiche van bestelling B2026-0003 met status Besteld en ernaast in het rood hoeveel dagen ze te laat is: Bestelgegevens met leverancier Ventura Air Systems BV en Verwachte leverdatum, daaronder de kaart Levering en bevestiging met Leveradres De werf van het project, het adres Op de bestelbon, Bevestigd door de leverancier op met Nog niet bevestigd en Ordernummer van de leverancier, daaronder de kaart Regels met de bestelde artikelen en de kolom Nog te komen, en de knoppen Bewaren, Receptioneren, Deellevering boeken, Bestelbon, Mailen naar de leverancier, Annuleren en Verwijderen.](../images/bestelling-fiche.png)
 
 Onder de kaart **Regels** staat een rij om een regel toe te voegen. Kies een **Artikel**, vul het **Aantal**
 in en klik **Regel toevoegen**. De keuzelijst toont materiaal en diensten — een dienst bestelt u bijvoorbeeld bij
