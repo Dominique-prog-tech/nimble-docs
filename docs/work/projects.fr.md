@@ -288,7 +288,7 @@ pas un produit. Seules les dépenses figurent TVA comprise, comme sur le ticket.
 
 | Tuile | Ce qu'elle montre |
 |---|---|
-| **Coût salarial** | Les heures des bons de travail multipliées par le **Coût horaire** de chaque collaborateur, avec en dessous le nombre d'heures. S'il y a du déplacement, la part figure aussi en dessous : *dont 6 h de déplacement* |
+| **Coût salarial** | Les heures des bons de travail multipliées par le **Coût horaire** de chaque collaborateur, avec en dessous le nombre d'heures. S'il y a du déplacement, la part figure aussi en dessous : *dont 6 h de déplacement*. Avec la fonction [Approbation des heures](timesheet.md#approuver-les-heures) activée, il est aussi indiqué combien d'heures ne sont pas encore approuvées, par exemple *8 h de ce projet pas encore approuvées* ; elles comptent bien dans le coût salarial |
 | **Coût matériel** | Le matériel consommé, au prix d'achat actuel de l'article |
 | **Achats** | Ce qui, dans les factures d'achat, est [attribué](../purchasing/purchase-invoices.md#attribuer-une-facture-a-un-projet) à ce projet. Uniquement s'il y a une attribution |
 | **Dépenses** | Ce que des collaborateurs ont avancé pour ce projet : parking, carburant, un repas (voir [Dépenses](expenses.md)). **TVA comprise**, telles qu'elles sont remboursées. Uniquement s'il y a des dépenses |
@@ -834,6 +834,11 @@ exemple *24/09/2026 — WO-2026-0001 — Heure de travail installateur*, le nomb
   bloque pas la facture.
 - Si le projet a un [contrat d'entretien](maintenance.md#le-contrat) avec un prix fixe, les heures des visites d'entretien sont
   comprises dans ce prix : la fenêtre ne les montre pas. Une réparation sur le même projet y figure bien.
+- Si la fonction [Approbation des heures](timesheet.md#approuver-les-heures) est activée, seules les heures approuvées vont dans la
+  proposition. Les autres figurent en haut dans un cadre jaune : *8 h attendent une approbation et ne figurent pas ci-dessous. Approuvez-les
+  sur le relevé des heures.*, avec par bon de travail le jour, l'ordre de travail, le collaborateur et les heures, et le lien **Vers le
+  relevé des heures**. Les heures d'avant **Approbation des heures à partir du** sur la
+  [fiche entreprise](../settings/company-profile.md#approbation-des-heures) y vont sans approbation.
 - Cochez les lignes à facturer et cliquez sur **Créer un brouillon de facture**. Vous arrivez sur un brouillon
   que vous pouvez encore vérifier ; la TVA suit le taux du devis accepté du projet.
 

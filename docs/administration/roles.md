@@ -55,6 +55,10 @@ Elk gebied van Nimble heeft **twee** rechten, en het verschil telt:
 
 Zo stelt u de rollen samen die u voor ogen hebt: een verkoper die offertes maakt maar de planning enkel bekijkt, een ploegbaas die werkbonnen invult maar niet aan de facturatie komt, een boekhouder die overal meeleest.
 
+Eén recht in de groep **Werk** hoort bij een handeling en niet bij een gebied: **Uren goedkeuren**. Het geeft de knoppen om uren goed te
+keuren en een goedkeuring in te trekken, op de [urenstaat](../work/timesheet.md#uren-goedkeuren) en op de werkbon. Het komt bovenop
+**Werkorders en werkbonnen bekijken**, en telt enkel met de functie **Uren goedkeuren** aan op de pagina [Functies](features.md).
+
 !!! tip "Ziet iemand geen knoppen meer?"
     Dan draagt zijn rol wel het kijkrecht maar niet het bewerkrecht voor dat gebied. Vink het aan bij **Rechten** en laat de persoon zich opnieuw aanmelden.
 

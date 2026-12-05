@@ -115,7 +115,7 @@ Klikt u **Bewaren** terwijl een verplicht veld leeg is, dan zegt de fiche bovena
 
 ### Uren per medewerker
 
-![Het blok Uren per medewerker met drie regels, elk met een werksoort: Kris Van Damme van 08:00 tot 12:00 en van 12:30 tot 16:30, telkens 4 uur, en Yves Maertens van 07:30 tot 13:30, 6 uur, met het Totaal 14; daaronder de velden Medewerker, Van, Tot, Uren en Notitie met de knop Toevoegen.](../images/werkbon-blok-uren.png)
+![Het blok Uren per medewerker met drie regels, elk met een werksoort: Kris Van Damme van 08:00 tot 12:00 en van 12:30 tot 16:30, telkens 4 uur, en Yves Maertens van 07:30 tot 13:30, 6 uur, met het Totaal 14. Elke regel draagt het label Goedgekeurd en de link Goedkeuring intrekken, en heeft geen kruisje. Daaronder de velden Medewerker, Van, Tot, Uren en Notitie met de knop Toevoegen.](../images/werkbon-blok-uren.png)
 
 Onder de lijst voegt u een regel toe: kies een **Medewerker**, vul de **Uren** in (hoogstens 24), of
 **Van** en **Tot** als de werkbon ze vraagt (zie hieronder), en eventueel een **Notitie**, en klik **Toevoegen**. U kiest uit de actieve medewerkers. Met het kruisje
@@ -156,6 +156,21 @@ kolom **Werksoort**. Ze bepaalt bij welke werksoort de uren als gepresteerd tell
 - Ook op een getekende werkbon kunt u de werksoort nog kiezen: ze staat niet op het blad dat de klant tekende.
 
 Staat de functie uit, dan staat de kolom er niet; een werksoort die al op een regel stond, blijft bewaard.
+
+#### Goedgekeurde uren
+
+Staat de functie **Uren goedkeuren** aan op de pagina [Functies](../administration/features.md), dan keurt een verantwoordelijke de uren
+goed op de [urenstaat](timesheet.md#uren-goedkeuren). Op de werkbon draagt een goedgekeurde regel dan het label *Goedgekeurd*. Wijst u
+het label aan, dan ziet u wie de uren goedkeurde en wanneer.
+
+- Zo'n regel heeft geen kruisje: u kunt ze niet verwijderen.
+- Een nieuwe regel voor dezelfde medewerker en soort weigert de werkbon met *Deze uren zijn goedgekeurd door … op …. Trek de
+  goedkeuring eerst in.*
+- De datum of de werkorder van de werkbon wijzigen, of de werkbon verwijderen, kan ook pas na het intrekken.
+- De werksoort kunt u wel nog aanpassen: ze raakt de uren niet.
+
+Met het recht **Uren goedkeuren** staat naast het label **Goedkeuring intrekken**. Daarna staan de uren weer op *Te keuren* en kunt u
+ze aanpassen. Dezelfde regels gelden in de mobiele app.
 
 ### Onkosten
 

@@ -280,7 +280,7 @@ opbrengst. Enkel de onkosten staan inclusief btw, zoals op het ticket.
 
 | Tegel | Wat ze toont |
 |---|---|
-| **Loonkost** | De uren op de werkbonnen maal de **Uurkost** van elke medewerker, met eronder het aantal uren. Zit er reistijd bij, dan staat eronder ook hoeveel: *waarvan 6 u reistijd* |
+| **Loonkost** | De uren op de werkbonnen maal de **Uurkost** van elke medewerker, met eronder het aantal uren. Zit er reistijd bij, dan staat eronder ook hoeveel: *waarvan 6 u reistijd*. Met de functie [Uren goedkeuren](timesheet.md#uren-goedkeuren) aan staat er ook hoeveel uren nog niet goedgekeurd zijn, bijvoorbeeld *8 u op dit project nog niet goedgekeurd*; ze tellen wel mee in de loonkost |
 | **Materiaalkost** | Het verbruikte materiaal, aan de huidige aankoopprijs van het artikel |
 | **Aankopen** | Wat er van aankoopfacturen aan dit project [toegewezen](../purchasing/purchase-invoices.md#een-factuur-aan-een-project-toewijzen) is. Enkel als er iets toegewezen is |
 | **Onkosten** | Wat medewerkers voor dit project voorschoten: parking, brandstof, een maaltijd (zie [Onkosten](expenses.md)). **Inclusief btw**, zoals ze terugbetaald worden. Enkel als er onkosten zijn |
@@ -804,6 +804,10 @@ Werkuur installateur*, het aantal uren, de prijs en het totaal.
   uren dat zijn. Dat houdt de factuur niet tegen.
 - Heeft het project een [onderhoudscontract](maintenance.md#het-contract) met een vaste prijs, dan zitten de uren van de
   onderhoudsbezoeken in die prijs: het venster toont ze niet. Een herstelling op hetzelfde project staat er wel.
+- Staat de functie [Uren goedkeuren](timesheet.md#uren-goedkeuren) aan, dan gaan enkel goedgekeurde uren naar het voorstel. De andere
+  staan bovenaan in een geel kader: *8 u wacht op goedkeuring en staat hieronder niet. Keur ze goed op de urenstaat.*, met per werkbon
+  de dag, de werkorder, de medewerker en de uren, en de link **Naar de urenstaat**. Uren van vóór **Uren goedkeuren vanaf** op de
+  [bedrijfsfiche](../settings/company-profile.md#uren-goedkeuren) gaan mee zonder goedkeuring.
 - Vink de regels aan die u wilt factureren en klik op **Klad-factuur maken**. U komt op een klad-factuur die u
   nog kunt nakijken; de btw staat op het tarief van de aanvaarde offerte van het project.
 

@@ -9,7 +9,7 @@ avec un total par collaborateur. Pratique pour la paie ou pour vérifier qui a t
 Dans la barre latérale, cliquez sur **Travail → Relevé des heures**. Vous avez besoin du droit de consulter les ordres et bons de
 travail.
 
-![Le relevé des heures avec en haut Du, Au, un choix Collaborateur vide et le choix Type de travail ; en dessous le bloc Total par collaborateur avec par collaborateur les heures Travail et le nombre de Jours, dont Damien Colin, Kevin Dubois et Samuel Renard ; et la liste avec Date, Collaborateur, Ordre de travail, Projet, Type, Heures, Signé, Note et Type de travail.](../images/urenstaat-fr.png)
+![Le relevé des heures avec en haut Du, Au, un choix Collaborateur vide, le choix Type de travail et la case Seulement à approuver, avec en dessous la phrase indiquant que les heures avant une date sont considérées comme approuvées ; en dessous le bloc Total par collaborateur avec par collaborateur les heures Travail, les Jours et Approuvé, avec le bouton Approuver ou Tout est approuvé ; et la liste Relevé des heures avec Date, Collaborateur, Ordre de travail, Projet, Type, Type de travail, Heures et Statut, où chaque ligne visible est Approuvé et les lignes à partir du 23/11 portent le bouton Retirer.](../images/urenstaat-fr.png)
 
 ## La période et le collaborateur
 
@@ -50,14 +50,75 @@ voyez ainsi, par exemple, qui a presté combien d'heures de sanitaire ce mois-ci
 
 Si la fonction est désactivée, la colonne et le choix n'apparaissent pas.
 
+## Approuver les heures
+
+Si la fonction **Approbation des heures** est activée sur la page [Fonctions](../administration/features.md), un responsable approuve
+ici les heures avant qu'elles partent vers la paie ou sur une [facture en régie](projects.md#facturer-en-regie).
+
+![Le relevé des heures avec la case Seulement à approuver cochée : dans le bloc Total par collaborateur, deux collaborateurs ont encore des heures à approuver, chacun avec le bouton Approuver, et les autres Tout est approuvé ; la liste ne montre que les deux lignes du 30/11 avec le Statut À approuver et chacune un bouton Approuver.](../images/urenstaat-goedkeuren-fr.png)
+
+- Dans **Total par collaborateur** figure la colonne **Approuvé**, par exemple *22 sur 26 h*. Avec **Approuver**, vous approuvez en
+  une fois toutes les heures à approuver de ce collaborateur sur la période choisie. Si elles sont toutes approuvées, il est indiqué
+  *Tout est approuvé*.
+- Dans la liste, chaque ligne porte son **Statut** : *Approuvé* ou *À approuver*. Avec **Approuver** sur une ligne, vous approuvez
+  uniquement les heures de ce collaborateur sur ce bon de travail. Avec **Retirer**, vous retirez une approbation.
+- Cochez **Seulement à approuver** pour ne voir que les lignes qui doivent encore être approuvées.
+
+Vous approuvez par bon de travail, par collaborateur et par type : le travail et le déplacement sont deux approbations distinctes.
+Deux lignes du même collaborateur sur le même bon de travail s'approuvent ensemble et se retirent ensemble.
+
+Si le [chronomètre](work-sheets.md#le-chronometre-de-lequipe) d'un ordre de travail tourne encore ce jour-là, vous ne pouvez approuver
+les heures de ce jour qu'une fois le chronomètre arrêté.
+
+### Ce que signifie approuvé
+
+Les heures approuvées sont figées. Sur le [bon de travail](work-sheets.md#heures-approuvees), ces lignes portent *Approuvé*. Modifier
+le nombre d'heures, l'heure de début et de fin ou le collaborateur, supprimer la ligne ou supprimer le bon de travail n'est possible
+qu'après le retrait de l'approbation. L'application mobile le refuse aussi. Vous pouvez encore modifier une note ou un type de
+travail : ils ne touchent pas aux heures.
+
+Si l'approbation a été retirée, ou si les heures ont tout de même changé, par exemple pendant que la fonction était désactivée, elles
+repassent à *À approuver*.
+
+Il n'y a pas de *Refusé*. Si une heure n'est pas correcte, corrigez-la sur le bon de travail et approuvez-la ensuite.
+
+### Les heures d'avant le début
+
+En haut figure par exemple *Les heures avant le 23/11/2026 sont considérées comme approuvées.* Cette date est **Approbation des
+heures à partir du** sur la [fiche entreprise](../settings/company-profile.md#approbation-des-heures). Nimble y met le jour où vous
+activez la fonction, pour que les heures d'avant ne doivent pas toutes encore être approuvées. Ces heures sont *Approuvé*, mais elles
+ne sont pas figées et n'ont pas de **Retirer**.
+
+### Signaux
+
+Sous un collaborateur dans le total peut figurer une ligne supplémentaire avec ce qu'il vaut mieux vérifier avant d'approuver :
+
+- une semaine avec plus d'heures que les **Heures par semaine** de sa [fiche du personnel](staff.md) ;
+- des heures un jour où il est [absent](absences.md) ;
+- un chronomètre d'un jour précédent qui tourne encore.
+
+Un signal ne bloque rien : vous décidez vous-même.
+
+### Qui peut approuver
+
+Approuver et retirer demandent le droit **Approuver les heures**, en plus du droit de consulter les ordres et bons de travail. Le rôle
+système l'a automatiquement ; un autre rôle le reçoit sous [Rôles](../administration/roles.md). Sans ce droit, vous voyez le statut,
+mais pas les boutons.
+
+Si la fonction est désactivée, les colonnes **Approuvé** et **Statut**, les boutons, la case et les signaux disparaissent, et tout
+fonctionne comme avant. Les approbations restent enregistrées et comptent à nouveau dès que vous activez la fonction.
+
 ## Erreurs fréquentes
 
 !!! warning
     - **Chercher des heures qui ne sont pas sur un bon de travail.** Le relevé ne lit que les bons de travail. Les heures pas encore
       saisies n'apparaissent pas ici.
     - **Vouloir corriger une heure dans le relevé.** Ce n'est pas possible : ouvrez le bon de travail et corrigez-la là.
+    - **Vouloir modifier une heure approuvée.** Retirez d'abord l'approbation, ici ou sur le bon de travail. L'heure repasse ensuite
+      à *À approuver*.
 
 ## Voir aussi
 
 - [Bons de travail](work-sheets.md)
 - [Collaborateurs](staff.md)
+- [Facturer en régie](projects.md#facturer-en-regie)

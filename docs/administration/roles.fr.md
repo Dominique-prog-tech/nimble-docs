@@ -55,6 +55,11 @@ Chaque domaine de Nimble possède **deux** droits, et la différence compte :
 
 Vous composez ainsi les rôles que vous avez en tête : un commercial qui rédige des devis mais consulte seulement le planning, un chef d'équipe qui remplit des bons de travail sans toucher à la facturation, un comptable qui lit partout.
 
+Un droit du groupe **Travail** porte sur une action et non sur un domaine : **Approuver les heures**. Il donne les boutons pour
+approuver des heures et retirer une approbation, sur le [relevé des heures](../work/timesheet.md#approuver-les-heures) et sur le bon de
+travail. Il s'ajoute à **Voir les ordres et bons de travail**, et ne compte qu'avec la fonction **Approbation des heures**
+activée sur la page [Fonctions](features.md).
+
 !!! tip "Quelqu'un ne voit plus de boutons ?"
     C'est que son rôle porte le droit de consultation mais pas celui de modification pour ce domaine. Cochez-le sous **Droits** et demandez à la personne de se reconnecter.
 
