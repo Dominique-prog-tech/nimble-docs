@@ -183,7 +183,7 @@ décembre 2026.* Si le client n'a encore reçu aucune date, le bandeau indique *
 ![Le bandeau en haut de l'onglet Général de P2026-003 : le chantier commence un autre jour que celui que le client connaît, avec les boutons Prévenir le client et Pas nécessaire.](../images/project-werfstart-fr.png)
 
 - **Prévenir le client…** ouvre un e-mail au client, dans sa langue, avec le jour de début et l'adresse du chantier : le
-  modèle *Chantier planifié* ou *Chantier déplacé* des [Modèles d'e-mail](../settings/mail-templates.md). Vous adaptez ce que
+  modèle *Chantier planifié* ou *Chantier déplacé* des [Modèles de mail](../settings/mail-templates.md). Vous adaptez ce que
   vous voulez et envoyez. Nimble ne retient le début qu'après l'envoi ; l'e-mail figure sous **E-mails** dans le journal du
   projet.
 - **Pas nécessaire** note que le client le sait déjà, par exemple après un coup de fil. Aucun e-mail ne part.
@@ -541,7 +541,7 @@ expliqué dans [Entretien](maintenance.md#longlet-entretien-du-projet).
 Vous trouvez ici le matériel de ce projet, en deux listes qui occupent chacune la moitié de l'onglet et défilent
 chacune séparément.
 
-![L'onglet Matériel de P2026-001 : en haut la Liste de matériel avec titres, lignes et leur statut, en bas les Articles du projet avec leur fournisseur.](../images/project-materiaal-fr.png)
+![L'onglet Matériel de P2026-001 : en haut la Liste de matériel avec titres, lignes et leur statut, en bas les Articles du projet avec leur fournisseur, et pour SAN-1011 3 sur 5 commandés.](../images/project-materiaal-fr.png)
 
 #### Liste de matériel
 
@@ -572,6 +572,10 @@ Chaque ligne a un **statut** : l'endroit où se trouve le matériel à ce moment
 En bas figurent les articles de votre catalogue nécessaires pour ce projet. Cliquez sur **Ajouter un article**,
 recherchez l'article par code ou description et choisissez-le. Indiquez ensuite la quantité, le
 **Fournisseur**, et s'il est **Commandé** et s'il s'agit d'un **Article en stock**.
+
+Si une partie d'un article du projet figure sur une [commande](../purchasing/purchase-orders.md) pour ce projet, on lit par exemple
+*3 sur 5 commandés* ; le reste figure sur [À commander](../purchasing/to-order.md). Si tout est commandé, l'article reçoit la
+coche **Commandé** à l'enregistrement de la commande.
 
 Cette liste contient du matériel, et les services que vous commandez — un conteneur, un sous-traitant. Un
 [article de devis](../inventory/articles.md#le-type-dun-article) n'y figure pas : la fenêtre de recherche ne le

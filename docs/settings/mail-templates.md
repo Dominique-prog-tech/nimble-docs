@@ -46,6 +46,7 @@ Bovenaan kiest u het **Sjabloon**:
 | **Herinnering aan een afspraak (aan de klant)** | De dag vóór zo'n afspraak, op het uur van [Opvolging](../administration/lead-follow-up.md#afspraken-met-klanten) |
 | **Werf gepland (aan de klant)** | Bij **Klant verwittigen…** op een project waarvan de klant nog geen startdatum kreeg. Enkel met de functie **Werfstart aan de klant** aan: zie [De werfstart aan de klant](../work/projects.md#de-werfstart-aan-de-klant) |
 | **Werf verschoven (aan de klant)** | Idem, wanneer de start verschoof ten opzichte van wat de klant kent |
+| **Reclamatie (aan de leverancier)** | Bij **Reclamatie mailen…** op een bestelling met een open reclamatie. Enkel met de functie **Reclamaties** aan: zie [Reclamaties](../purchasing/purchase-orders.md#reclamaties) |
 | **Opleverdocument (aan de klant)** | Bij **Doorsturen per mail** in het afdrukvoorbeeld van het opleverdocument: zie [Opleverdocument](../work/projects.md#opleverdocument) |
 
 Elke stap van de aanmaningen heeft een eigen sjabloon: een eerste aanmaning schrijft u anders dan een
@@ -84,7 +85,7 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | Variabele | Wat er in de mail komt | Sjablonen |
 |---|---|---|
 | `{{klant}}` | Naam van de klant | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, onderhoud, serviceverzoeken, afspraken, opleverdocument |
-| `{{nummer}}` | Nummer van de offerte, factuur, creditnota of bestelling. Bij een prijsaanvraag op een offerte: het nummer van uw offerte, uw referentie. Met de functie **Prijsaanvragen** aan: het nummer van de prijsaanvraag | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, bestelbon, prijsaanvraag |
+| `{{nummer}}` | Nummer van de offerte, factuur, creditnota of bestelling. Bij een prijsaanvraag op een offerte: het nummer van uw offerte, uw referentie. Met de functie **Prijsaanvragen** aan: het nummer van de prijsaanvraag | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, bestelbon, prijsaanvraag, reclamatie |
 | `{{datum}}` | Datum van het document | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, bestelbon, prijsaanvraag |
 | `{{geldig_tot}}` | Geldig tot | Offerte, offerte ondertekenen |
 | `{{bedrag}}` | Bedrag. Bij een creditnota zonder minteken | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen |
@@ -93,7 +94,7 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | `{{werkorder}}` | Werkorder | Getekende werkbon |
 | `{{project}}` | Project | Getekende werkbon, bestelbon, prijsaanvraag, onderhoud, opleverdocument |
 | `{{getekend_door}}` | Wie tekende | Getekende werkbon |
-| `{{afzender}}` | Naam van wie verstuurt | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, bestelbon, prijsaanvraag, opleverdocument |
+| `{{afzender}}` | Naam van wie verstuurt | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, bestelbon, prijsaanvraag, opleverdocument, reclamatie |
 | `{{bedrijf}}` | Uw bedrijfsnaam | Alle |
 | `{{online_link}}` | Een link naar de online offerte | Offerte |
 | `{{ontvanger}}` | Wie de taak krijgt | Taak toegewezen |
@@ -106,7 +107,7 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | `{{taak_link}}` | Een link naar de takenlijst in Nimble | Taak toegewezen |
 | `{{ondertekenaar}}` | Naam van wie de offerte tekent | Offerte ondertekenen |
 | `{{teken_link}}` | De persoonlijke link om de offerte te ondertekenen | Offerte ondertekenen |
-| `{{leverancier}}` | Naam van de leverancier | Bestelbon, prijsaanvraag |
+| `{{leverancier}}` | Naam van de leverancier | Bestelbon, prijsaanvraag, reclamatie |
 | `{{leverdatum}}` | De gewenste leverdatum van de bestelling, of *in overleg* | Bestelbon |
 | `{{mededeling}}` | De gestructureerde mededeling voor de betaling, of het factuurnummer als er geen is | Factuur |
 | `{{bij_factuur}}` | De factuur die de creditnota rechtzet: haar nummer, of het nummer en de datum van een factuur buiten Nimble | Creditnota |
@@ -125,6 +126,8 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | `{{start}}` | De startdag van de werf, voluit (*dinsdag 8 december 2026*) | Werf gepland, werf verschoven |
 | `{{vorige_start}}` | De startdag die de klant eerder kreeg | Werf verschoven |
 | `{{werfadres}}` | Het adres van de werf, of *uw werf* zonder adres | Werf gepland, werf verschoven |
+| `{{referentie}}` | Het ordernummer van de leverancier, uit zijn bevestiging (leeg als het niet op de bestelling staat) | Reclamatie |
+| `{{regels}}` | De tabel met de regels die niet of niet goed aankwamen: artikel, besteld, goed ontvangen, geleverd op, probleem en opmerking | Reclamatie |
 
 ### De link naar de online offerte
 

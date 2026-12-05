@@ -11,7 +11,7 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions avec quatre groupes. Travail avec Types de travail, Capacité, Délai d'exécution et Début de chantier au client, Vente avec Échéancier de facturation et Adresse comptable, Stock avec Réservation de stock, et Achats avec Demandes de prix et Suivi des achats. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions avec quatre groupes. Travail avec Types de travail, Capacité, Délai d'exécution et Début de chantier au client, Vente avec Échéancier de facturation et Adresse comptable, Stock avec Réservation de stock, et Achats avec Demandes de prix, Suivi des achats et Réclamations. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 
@@ -57,6 +57,7 @@ droits dans [Rôles](roles.md).
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
 | **Demandes de prix** | Achats | Demande les mêmes postes d'un devis ou d'un projet à plusieurs fournisseurs ou sous-traitants, chacun dans son propre e-mail. Vous enregistrez la réponse de chacun, comparez les prix et reprenez le prix choisi dans le devis ou dans une commande | [Demandes de prix](../purchasing/price-requests.md) |
 | **Suivi des achats** | Achats | Montre quelles livraisons ont dépassé leur date prévue, avec une carte sur le tableau de bord. La tournée du matin crée une tâche pour une livraison en retard, et une tâche pour commander le matériel quand un chantier qui démarre bientôt n'a pas encore tout commandé | [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
+| **Réclamations** | Achats | Notez à chaque réception, par ligne, si quelque chose s'est mal passé : un manque, des dégâts ou un mauvais article. La commande reçoit alors Réclamation ouverte, vous envoyez un e-mail au fournisseur depuis la commande et clôturez la réclamation quand c'est réglé | [Réclamations](../purchasing/purchase-orders.md#reclamations) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 
@@ -74,9 +75,12 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   Suivi disparaissent, et la tournée du matin ne crée plus de tâches. Les tâches existantes restent en place.
 - **Délai d'exécution** : la ligne disparaît de la fiche de projet et du dossier de projet. Rien n'est enregistré : la
   fonction calcule avec les dates qui existent déjà.
-- **Début de chantier au client** : le bandeau de la fiche de projet et les deux modèles des Modèles d'e-mail disparaissent, et la
+- **Début de chantier au client** : le bandeau de la fiche de projet et les deux modèles des Modèles de mail disparaissent, et la
   tournée du quart d'heure ne crée plus de tâches. Ce que le client connaît reste enregistré. Si vous réactivez la fonction, le
   début qui figure alors est considéré comme connu.
+- **Réclamations** : les colonnes **Problème** et **Remarque** de la fenêtre de réception, le rouge, la carte et les boutons de la
+  commande, la colonne de la liste et le modèle des Modèles de mail disparaissent. Les problèmes et les réclamations clôturées
+  restent enregistrés et réapparaissent quand vous réactivez la fonction.
 
 ## Voir aussi
 

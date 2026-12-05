@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met vier groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd en Werfstart aan de klant, Verkoop met Facturatieschema en Boekhoudadres, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen en Inkoopopvolging. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vier groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd en Werfstart aan de klant, Verkoop met Facturatieschema en Boekhoudadres, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging en Reclamaties. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 
@@ -54,6 +54,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
 | **Prijsaanvragen** | Inkoop | Vraagt dezelfde posten van een offerte of een project aan meerdere leveranciers of onderaannemers, elk in een eigen mail. U legt per partij haar antwoord vast, vergelijkt de prijzen en neemt de gekozen prijs over in de offerte of in een bestelling | [Prijsaanvragen](../purchasing/price-requests.md) |
 | **Inkoopopvolging** | Inkoop | Toont welke leveringen hun verwachte datum voorbij zijn, met een kaart op het dashboard. De ochtendronde maakt een taak bij een levering die te laat is, en een taak om materiaal te bestellen wanneer een werf die binnenkort start nog niet alles besteld heeft | [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
+| **Reclamaties** | Inkoop | Noteer bij elke ontvangst per regel of er iets misliep: een tekort, schade of een verkeerd artikel. De bestelling krijgt dan Reclamatie open, u mailt de leverancier vanuit de bestelling en sluit de reclamatie af wanneer het rechtgezet is | [Reclamaties](../purchasing/purchase-orders.md#reclamaties) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 
@@ -74,6 +75,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Werfstart aan de klant**: de band op de projectfiche en de twee sjablonen in Mailsjablonen verdwijnen, en de kwartierronde
   maakt geen taken meer. Wat de klant kent, blijft bewaard. Zet u de functie weer aan, dan geldt de start die er dan staat als
   gekend.
+- **Reclamaties**: de kolommen **Probleem** en **Opmerking** in het ontvangstvenster, het rood, de kaart en de knoppen op de
+  bestelling, de kolom in de lijst en het sjabloon in Mailsjablonen verdwijnen. De problemen en afgesloten reclamaties blijven
+  bewaard en staan er terug wanneer u de functie weer aanzet.
 
 ## Zie ook
 

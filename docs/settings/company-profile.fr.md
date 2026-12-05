@@ -25,6 +25,7 @@ La fiche a deux onglets : **Données de l'entreprise** avec les cartes ci-dessou
 | **Paramètres financiers** | Délai de paiement par défaut (jours), Escompte pour paiement comptant (%), Premier rappel après (jours), Ensuite tous les (jours), Marge verte à partir de (%), Marge orange à partir de (%), Prix sur un nouveau devis, Échéancier de facturation (avec la fonction Échéancier de facturation activée), Article horaire standard (régie), Enregistrer le temps de déplacement, Heures sur le bon de travail, Article pour le déplacement (régie) |
 | **Numérotation des projets** | Préfixe, Année, Séparateur, Numéro d'ordre, L'année de numérotation commence le. Voir [Numérotation des projets](#numerotation-des-projets) |
 | **Numérotation des factures** | Prochain numéro de facture, Prochain numéro de note de crédit |
+| **Numérotation des documents** | Par série (Devis, Commandes, Factures, Notes de crédit) : Préfixe, Année, Séparateur, Numéro d'ordre. Voir [Numérotation des documents](#numerotation-des-documents) |
 | **Planning** | Le samedi est un jour ouvrable, Le dimanche est un jour ouvrable |
 | **Adresse** | Rue, N°, Boîte, Code postal, Commune, Pays |
 | **Banque** | IBAN, BIC, Compte, et un second compte : IBAN (2), BIC (2), Compte (2). Avec la fonction Adresse comptable activée, aussi **Adresse comptable** et **À partir de la date de facture** |
@@ -209,6 +210,37 @@ série continue ainsi sans trou. Faites de même pour les notes de crédit.
 
 Vous pouvez seulement augmenter un numéro. Un numéro plus bas peut déjà figurer sur une facture ; le champ revient
 alors au numéro actuel. Cliquez sur **Enregistrer** pour enregistrer le nouveau numéro.
+
+L'exemple sous les champs suit la forme que vous choisissez sous [Numérotation des documents](#numerotation-des-documents).
+
+## Numérotation des documents
+
+Vous choisissez ici la forme des numéros de vos devis, commandes, factures et notes de crédit. Chaque série offre les mêmes
+choix que la [Numérotation des projets](#numerotation-des-projets) :
+
+![La carte Numérotation des documents avec quatre séries l'une sous l'autre, Devis, Commandes, Factures et Notes de crédit, chacune avec Préfixe, Année, Séparateur et Numéro d'ordre et en dessous le prochain numéro, par exemple OFF-2026-0001 pour les devis et B20260001 pour les commandes.](../images/bedrijfsfiche-blok-nummering-fr.png)
+
+| Champ | Ce qu'il fait |
+|---|---|
+| **Préfixe** | Les lettres devant le numéro, par exemple OFF, B ou F. Vide donne pour les devis, factures et notes de crédit un numéro uniquement en chiffres (**20260001**). Pour les commandes, vide signifie : Nimble ne propose pas de numéro, et vous tapez vous-même le numéro de commande |
+| **Année** | L'année dans le numéro, en 4 chiffres (2026) ou 2 chiffres (26). L'année figure toujours dans le numéro : le numéro d'ordre recommence à 1 chaque année |
+| **Séparateur** | Un tiret entre le préfixe, l'année et le numéro d'ordre, ou rien |
+| **Numéro d'ordre** | Le nombre de chiffres du numéro d'ordre : 3, 4 ou 5 |
+
+Sous chaque série figure le prochain numéro, par exemple **OFF-2026-0001** ou **B20260001**. Sans choix, Nimble utilise la
+forme fixe : **OFF-2026-0001**, **F-2026-0001** et **CN-2026-0001**. Les commandes n'ont alors pas de série.
+
+Cliquez sur **Enregistrer** pour fixer la forme. Les documents qui ont déjà un numéro le gardent.
+
+!!! info "Une nouvelle forme pour les factures et les notes de crédit s'applique au 1er janvier"
+    Si un numéro de facture ou de note de crédit a déjà été attribué cette année, une nouvelle forme pour cette série ne
+    s'applique qu'à partir du 1er janvier. Une série doit garder une seule forme : deux formes la même année, votre comptable
+    les lit comme deux séries. Sous la série figure alors à partir de quand la nouvelle forme s'applique, et quel numéro suit
+    d'ici là. Les devis et les commandes reçoivent la nouvelle forme tout de suite.
+
+Avec une forme pour les commandes, laissez vide le numéro d'une nouvelle [commande](../purchasing/purchase-orders.md#creer-une-commande) :
+elle reçoit le numéro suivant à l'enregistrement. Si vous tapez quand même un numéro, la série le saute quand elle le rencontre
+plus tard.
 
 ## Planning
 

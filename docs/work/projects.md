@@ -523,7 +523,7 @@ de **onderhoudsbezoeken** die terugkomen. Nimble zet elk bezoek op tijd klaar al
 Hier staat het materiaal voor dit project, in twee lijsten die elk de helft van het tabblad krijgen en elk
 apart scrollen.
 
-![Het tabblad Materiaal van P2026-001: bovenaan de Materiaallijst met titels, regels en hun status, onderaan de Projectartikelen met hun leverancier.](../images/project-materiaal.png)
+![Het tabblad Materiaal van P2026-001: bovenaan de Materiaallijst met titels, regels en hun status, onderaan de Projectartikelen met hun leverancier, en bij SAN-1011 3 van 5 besteld.](../images/project-materiaal.png)
 
 #### Materiaallijst
 
@@ -553,6 +553,10 @@ Elke regel heeft een **status**: waar het materiaal op dit moment is.
 Onderaan staan de artikelen uit uw catalogus die voor dit project nodig zijn. Klik **Artikel toevoegen**, zoek
 het artikel op code of omschrijving en kies het. Daarna vult u het aantal in, de **Leverancier**, en of het
 **Besteld** is en een **Voorraadartikel**.
+
+Staat een deel van een projectartikel op een [bestelling](../purchasing/purchase-orders.md) voor dit project, dan staat er
+bijvoorbeeld *3 van 5 besteld*; de rest staat op [Te bestellen](../purchasing/to-order.md). Is alles besteld, dan krijgt het
+artikel bij het bewaren van de bestelling het vinkje **Besteld**.
 
 Op deze lijst staat materiaal, en diensten die u bestelt — een container, een onderaannemer. Een
 [offerteartikel](../inventory/articles.md#de-soort-van-een-artikel) staat er niet op: het zoekvenster biedt

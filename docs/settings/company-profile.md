@@ -25,6 +25,7 @@ De fiche heeft twee tabbladen: **Bedrijfsgegevens** met de kaarten hieronder, en
 | **Financiële instellingen** | Standaard betalingstermijn (dagen), Korting voor contante betaling (%), Eerste aanmaning na (dagen), Daarna elke (dagen), Marge groen vanaf (%), Marge oranje vanaf (%), Prijzen op een nieuwe offerte, Facturatieschema (met de functie Facturatieschema aan), Standaard-uurartikel (regie), Reistijd registreren, Uren op de werkbon, Artikel voor reistijd (regie) |
 | **Projectnummering** | Voorvoegsel, Jaartal, Scheidingsteken, Volgnummer, Nummerjaar begint op. Zie [Projectnummering](#projectnummering) |
 | **Factuurnummering** | Volgend factuurnummer, Volgend creditnotanummer |
+| **Nummering van documenten** | Per reeks (Offertes, Bestellingen, Facturen, Creditnota's): Voorvoegsel, Jaartal, Scheidingsteken, Volgnummer. Zie [Nummering van documenten](#nummering-van-documenten) |
 | **Planning** | Zaterdag is een werkdag, Zondag is een werkdag |
 | **Adres** | Straat, Nr., Bus, Postcode, Gemeente, Land |
 | **Bank** | IBAN, BIC, Rekening, en een tweede rekening: IBAN (2), BIC (2), Rekening (2). Met de functie Boekhoudadres aan ook **Boekhoudadres** en **Vanaf factuurdatum** |
@@ -204,6 +205,37 @@ Doe hetzelfde voor de creditnota's.
 
 U kunt een nummer enkel verhogen. Een lager nummer kan al op een factuur staan; het veld springt dan terug naar
 het huidige nummer. Klik op **Bewaren** om het nieuwe nummer vast te leggen.
+
+Het voorbeeld onder de velden volgt de vorm die u kiest bij [Nummering van documenten](#nummering-van-documenten).
+
+## Nummering van documenten
+
+Hier kiest u hoe de nummers van uw offertes, bestellingen, facturen en creditnota's eruitzien. Per reeks staan dezelfde
+keuzes als bij de [Projectnummering](#projectnummering):
+
+![De kaart Nummering van documenten met vier reeksen onder elkaar, Offertes, Bestellingen, Facturen en Creditnota's, elk met Voorvoegsel, Jaartal, Scheidingsteken en Volgnummer en eronder het volgende nummer, bijvoorbeeld OFF-2026-0001 bij de offertes en B20260001 bij de bestellingen.](../images/bedrijfsfiche-blok-nummering.png)
+
+| Veld | Wat het doet |
+|---|---|
+| **Voorvoegsel** | De letters vóór het nummer, bijvoorbeeld OFF, B of F. Leeg geeft bij offertes, facturen en creditnota's een nummer met enkel cijfers (**20260001**). Bij bestellingen betekent leeg: Nimble stelt geen nummer voor, en u typt het bestelnummer zelf |
+| **Jaartal** | Het jaar in het nummer, met 4 cijfers (2026) of 2 cijfers (26). Het jaar staat altijd in het nummer: het volgnummer begint elk jaar opnieuw bij 1 |
+| **Scheidingsteken** | Een streepje tussen voorvoegsel, jaar en volgnummer, of niets |
+| **Volgnummer** | Het aantal cijfers van het volgnummer: 3, 4 of 5 |
+
+Onder elke reeks staat het volgende nummer, bijvoorbeeld **OFF-2026-0001** of **B20260001**. Zonder keuze gebruikt Nimble
+de vaste vorm: **OFF-2026-0001**, **F-2026-0001** en **CN-2026-0001**. Bestellingen hebben dan geen reeks.
+
+Klik **Bewaren** om de vorm vast te leggen. Documenten die al een nummer hebben, behouden het.
+
+!!! info "Een nieuwe vorm voor facturen en creditnota's gaat op 1 januari in"
+    Werd er dit jaar al een factuur- of creditnotanummer uitgedeeld, dan geldt een nieuwe vorm voor die reeks pas vanaf
+    1 januari. Eén reeks hoort één vorm te hebben: twee vormen in hetzelfde jaar leest uw boekhouder als twee reeksen. Onder
+    de reeks staat dan van wanneer de nieuwe vorm geldt, en welk nummer er tot dan volgt. Offertes en bestellingen krijgen
+    de nieuwe vorm meteen.
+
+Met een vorm voor de bestellingen laat u het nummer van een nieuwe [bestelling](../purchasing/purchase-orders.md#een-bestelling-aanmaken)
+leeg: ze krijgt het volgende nummer bij het bewaren. Typt u toch een nummer, dan slaat de reeks het over als ze het later
+tegenkomt.
 
 ## Planning
 

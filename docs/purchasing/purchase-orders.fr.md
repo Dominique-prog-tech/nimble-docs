@@ -10,7 +10,7 @@ Cliquez dans la barre latérale sur **Achats** puis sur **Commandes**.
 
 ## La liste
 
-![La liste des commandes, avec les colonnes Numéro, Fournisseur, Date de commande, Total HTVA, Statut, Confirmée et Prévue. Pour une commande en retard, la date prévue figure en rouge avec le nombre de jours de retard.](../images/bestellingen-lijst-fr.png)
+![La liste des commandes, avec les colonnes Numéro, Fournisseur, Date de commande, Total HTVA, Statut, Confirmée, Prévue et Réclamation. Pour une commande en retard, la date prévue figure en rouge avec le nombre de jours de retard ; pour B2026-0003, la colonne Réclamation indique Ouverte en rouge.](../images/bestellingen-lijst-fr.png)
 
 | Colonne | Ce qu'elle indique |
 |---|---|
@@ -21,6 +21,7 @@ Cliquez dans la barre latérale sur **Achats** puis sur **Commandes**.
 | **Statut** | Où en est la commande — voir [Le statut](#le-statut) |
 | **Confirmée** | Quand le fournisseur a confirmé la commande. Vide tant qu'il n'y a pas de confirmation |
 | **Prévue** | Uniquement avec la fonction **Suivi des achats** activée : la date de livraison prévue, en rouge avec le nombre de jours de retard dès qu'elle est dépassée. Voir [Livraisons en retard](#livraisons-en-retard) |
+| **Réclamation** | Uniquement avec la fonction **Réclamations** activée : **Ouverte** en rouge tant qu'un problème de livraison n'est pas clôturé, **Clôturée** ensuite. Vide sans problème. Voir [Réclamations](#reclamations) |
 
 Double-cliquez une ligne pour ouvrir la commande. Vous pouvez rechercher, trier, filtrer et exporter comme
 dans les autres listes.
@@ -38,7 +39,7 @@ Cliquez sur **Nouvelle commande**. Complétez la carte **Données de la commande
 
 | Champ | Remarque |
 |---|---|
-| **Numéro** | Obligatoire — vous le choisissez vous-même |
+| **Numéro** | Si votre entreprise a choisi une forme pour les numéros de commande (voir [Numérotation des documents](../settings/company-profile.md#numerotation-des-documents)), laissez-le vide : il indique *Attribué à l'enregistrement*, et la commande reçoit le numéro suivant à l'enregistrement, par exemple **B20260001**. Sinon, vous le tapez vous-même, et il est alors obligatoire |
 | **Fournisseur** | Obligatoire — choisissez parmi vos relations marquées comme fournisseur |
 | **Projet** | Vide signifie **Magasin**. Choisissez un projet si les marchandises vont directement au chantier : les nouvelles lignes reçoivent ce projet. Voir [Directement vers le chantier](#directement-vers-le-chantier) |
 | **Date de commande** | Obligatoire — aujourd'hui par défaut |
@@ -62,12 +63,26 @@ partie a déjà été livrée.
 Cliquez sur **Enregistrer**. S'il manque un champ obligatoire, le message en haut le cite par son nom. Après
 l'enregistrement, vous restez sur la fiche.
 
+### Plus que ce que le projet demande encore
+
+Si une ligne pour un projet commande plus d'un article que ce que le projet demande encore, Nimble vous le demande à
+l'enregistrement : *Plus que ce que le projet demande encore*, avec ce que vous commandez et ce que le projet demande encore.
+Ce qui figure déjà sur d'autres commandes pour le même projet est pris en compte (aussi une commande en brouillon, pas une
+commande annulée).
+
+- **Enregistrer quand même** enregistre la commande telle quelle, par exemple pour un conditionnement par dix ou une réserve
+  pour la casse.
+- **Modifier** vous laisse réduire la quantité.
+
+Après l'enregistrement, un article du projet qui est maintenant entièrement commandé reçoit la coche **Commandé**. S'il n'est
+commandé qu'en partie, le reste reste sur [À commander](to-order.md).
+
 Une commande peut aussi venir d'une [demande de prix](price-requests.md#creer-une-commande) choisie. Le fournisseur et les
 lignes avec les prix de la réponse sont alors déjà remplis, et la commande figure ensuite sous **Commandes** sur la demande.
 
 ## Ajouter des lignes
 
-![La fiche de la commande B2026-0003 au statut Commandé, avec à côté en rouge son nombre de jours de retard : Données de la commande avec le fournisseur Ventura Air Systems SRL et la Date de livraison prévue, en dessous la carte Livraison et confirmation avec Adresse de livraison Le chantier du projet, l'adresse Sur le bon de commande, Confirmée par le fournisseur le avec Pas encore confirmée et Numéro de commande du fournisseur, en dessous la carte Lignes avec les articles commandés et la colonne Encore attendu, et les boutons Enregistrer, Réceptionner, Enregistrer une livraison partielle, Bon de commande, Envoyer au fournisseur, Annuler et Supprimer.](../images/bestelling-fiche-fr.png)
+![La fiche de la commande B2026-0003 au statut Partiellement livré, avec à côté en rouge son nombre de jours de retard et Réclamation ouverte : Données de la commande avec le fournisseur Ventura Air Systems SRL et la Date de livraison prévue, en dessous la carte Livraison et confirmation avec Adresse de livraison Le chantier du projet, l'adresse Sur le bon de commande, Confirmée par le fournisseur le avec Pas encore confirmée et Numéro de commande du fournisseur, en dessous la carte Lignes avec les articles commandés et la colonne Encore attendu, et les boutons Enregistrer, Réceptionner, Enregistrer une livraison partielle, Bon de commande, Envoyer au fournisseur, Envoyer la réclamation…, Clôturer la réclamation, Annuler et Supprimer.](../images/bestelling-fiche-fr.png)
 
 Sous la carte **Lignes** figure une rangée pour ajouter une ligne. Choisissez un **Article**, indiquez la
 **Quantité** et cliquez sur **Ajouter une ligne**. La liste de choix affiche le matériel et les services — un
@@ -187,7 +202,7 @@ La différence compte :
 - **Enregistrer une livraison partielle** ouvre la fenêtre **Réception d'une livraison**, où vous indiquez
   par ligne ce qui est arrivé. La commande reste ensuite ouverte pour le reste.
 
-![La fenêtre Réception d'une livraison avec les champs Reçu le et Note, et par ligne Article, Commandé, Reçu, Reçu maintenant et Prix.](../images/bestelling-ontvangst-fr.png)
+![La fenêtre Réception d'une livraison de B2026-0003 avec les champs Reçu le et Note, et par ligne Article, Commandé, Reçu, Reçu maintenant, Prix, Problème et Remarque. Pour les gaines de ventilation, Reçu maintenant indique 10 alors que 12 étaient ouvertes, et la fenêtre propose Manque.](../images/bestelling-ontvangst-fr.png)
 
 Dans la fenêtre, complétez :
 
@@ -198,7 +213,16 @@ Dans la fenêtre, complétez :
 | **Reçu maintenant** | Par ligne. Déjà rempli avec ce qui reste ouvert — adaptez-le s'il en est arrivé moins |
 | **Prix** | Si le fournisseur facture autrement que commandé, adaptez le prix ici. Si vous le laissez tel quel, le prix de la commande s'applique |
 
-Cliquez sur **Enregistrer**. Si aucune ligne ne porte de quantité, la fenêtre vous le signale. **Annuler**
+Avec la fonction **Réclamations** activée, deux colonnes s'ajoutent par ligne : **Problème** (*Aucun*, *Manque*, *Dégâts* ou
+*Mauvais article*) et **Remarque**. **Reçu maintenant** correspond alors à ce qui est arrivé en bon état : ce qui est cassé ou
+erroné ne compte pas. S'il est arrivé 12 gaines, dont 2 écrasées, indiquez 10, choisissez *Dégâts* et décrivez le problème. Si
+tout était erroné, indiquez 0 avec le problème. Ce qui n'est pas utilisable n'entre pas dans le stock et reste ouvert sur la
+commande, pour le remplacement. Voir [Réclamations](#reclamations).
+
+Si vous indiquez moins que ce qui est ouvert, la fenêtre propose *Manque*. Si le fournisseur avait annoncé une livraison
+partielle, remettez le problème sur *Aucun*.
+
+Cliquez sur **Enregistrer**. Si aucune ligne ne porte de quantité ni de problème, la fenêtre vous le signale. **Annuler**
 ferme la fenêtre sans rien comptabiliser.
 
 Après l'enregistrement, les marchandises sont dans le stock, sauf les lignes avec un projet (elles sont allées
@@ -209,7 +233,8 @@ autre ligne, mais n'entre pas dans le stock : un service n'en a pas.
 ### Les livraisons
 
 Dès qu'une réception a eu lieu, la carte **Livraisons** apparaît. Elle indique par ligne reçue la **Date**,
-l'**Article**, la **Quantité** et le **Prix**.
+l'**Article**, la **Quantité** et le **Prix**. Avec la fonction **Réclamations** activée, aussi le **Problème**, en rouge, avec
+la remarque.
 
 Si une ligne a été livrée à un autre prix que celui commandé, ce prix apparaît en orange. En dessous, un
 message vous invite à le vérifier avant d'approuver la facture d'achat.
@@ -227,6 +252,32 @@ livraison sur **Annuler la réception** et confirmez. Vous annulez toujours une 
 
 Le journal des actions note qui a annulé quelle livraison. Si la fiche contient des modifications non
 enregistrées, enregistrez-les d'abord.
+
+## Réclamations
+
+Cette partie ne s'applique que si la fonction **Réclamations** est activée sur la page [Fonctions](../administration/features.md).
+
+Si vous notez un problème sur une ligne lors d'une réception, la commande reçoit **Réclamation ouverte** en rouge, à côté du
+statut et dans la colonne **Réclamation** de la liste. La fiche affiche la carte **Réclamation ouverte** avec les lignes non
+arrivées ou endommagées : la date, l'article, ce qui a été reçu en bon état, le problème et la remarque.
+
+![La fiche de la commande B2026-0003 avec la carte rouge Réclamation ouverte : un tableau avec la date, l'article, Reçu en bon état et le Problème avec la remarque, pour les gaines de ventilation (Dégâts, 12 gaines écrasées lors du déchargement) et le groupe de ventilation (Mauvais article), et en dessous le champ Numéro de dossier chez le fournisseur.](../images/bestelling-reclamatie-fr.png)
+
+- **Envoyer la réclamation…** ouvre une fenêtre avec l'adresse e-mail du fournisseur, l'objet et le texte du modèle
+  **Réclamation (au fournisseur)** (voir [Modèles de mail](../settings/mail-templates.md)), avec un tableau des lignes.
+  L'e-mail suit la **langue des documents** du fournisseur, et les articles y figurent avec son code s'il est indiqué sur la
+  fiche article. Adaptez ce qu'il faut et cliquez sur **Envoyer**. Les photos des dégâts se placent dans les **Pièces jointes**
+  de la commande.
+- **Numéro de dossier chez le fournisseur** : son numéro de retour ou de dossier pour cette réclamation. Cliquez sur
+  **Enregistrer**.
+- **Clôturer la réclamation** demande une courte **Issue**, par exemple *remplacement livré* ou *note de crédit reçue*. Ensuite
+  s'affiche *Clôturée le* avec la date et l'issue, et le rouge disparaît.
+
+Si le remplacement arrive lui-même avec un problème, la réclamation est de nouveau ouverte, avec uniquement les nouvelles
+lignes. Vous réceptionnez le remplacement comme toute livraison : ce qui est utilisable entre dans le stock.
+
+Si vous désactivez la fonction, les colonnes, la carte, le rouge et les boutons disparaissent. Rien n'est effacé : si vous la
+réactivez, tout réapparaît.
 
 ## Livraisons en retard
 

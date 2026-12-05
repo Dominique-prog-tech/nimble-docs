@@ -10,7 +10,7 @@ Klik in de zijbalk op **Inkoop** en daarna op **Bestellingen**.
 
 ## De lijst
 
-![De lijst met bestellingen, met de kolommen Nummer, Leverancier, Besteldatum, Totaal excl. btw, Status, Bevestigd en Verwacht. Bij een bestelling die te laat is, staat de verwachte datum in het rood met het aantal dagen te laat.](../images/bestellingen-lijst.png)
+![De lijst met bestellingen, met de kolommen Nummer, Leverancier, Besteldatum, Totaal excl. btw, Status, Bevestigd, Verwacht en Reclamatie. Bij een bestelling die te laat is, staat de verwachte datum in het rood met het aantal dagen te laat; bij B2026-0003 staat in de kolom Reclamatie Open in het rood.](../images/bestellingen-lijst.png)
 
 | Kolom | Wat het zegt |
 |---|---|
@@ -21,6 +21,7 @@ Klik in de zijbalk op **Inkoop** en daarna op **Bestellingen**.
 | **Status** | Hoever de bestelling staat — zie [De status](#de-status) |
 | **Bevestigd** | Wanneer de leverancier de bestelling bevestigde. Leeg zolang er geen bevestiging is |
 | **Verwacht** | Enkel met de functie **Inkoopopvolging** aan: de verwachte leverdatum, in het rood met het aantal dagen te laat zodra ze voorbij is. Zie [Leveringen te laat](#leveringen-te-laat) |
+| **Reclamatie** | Enkel met de functie **Reclamaties** aan: **Open** in het rood zolang er een probleem met een levering niet afgesloten is, **Afgesloten** daarna. Leeg zonder probleem. Zie [Reclamaties](#reclamaties) |
 
 Dubbelklik een rij om de bestelling te openen. U kunt zoeken, sorteren, filteren en exporteren zoals in de
 andere lijsten.
@@ -38,7 +39,7 @@ Klik **Nieuwe bestelling**. Vul in de kaart **Bestelgegevens** in:
 
 | Veld | Opmerking |
 |---|---|
-| **Nummer** | Verplicht — u kiest het zelf |
+| **Nummer** | Koos uw bedrijf een vorm voor de bestelnummers (zie [Nummering van documenten](../settings/company-profile.md#nummering-van-documenten)), dan laat u het leeg: er staat *Volgt bij het bewaren*, en de bestelling krijgt bij het bewaren het volgende nummer, bijvoorbeeld **B20260001**. Anders typt u het zelf, en dan is het verplicht |
 | **Leverancier** | Verplicht — kies uit uw relaties die als leverancier gemarkeerd zijn |
 | **Project** | Leeg betekent **Magazijn**. Kies een project als de goederen rechtstreeks naar de werf gaan: nieuwe regels krijgen dat project. Zie [Rechtstreeks naar de werf](#rechtstreeks-naar-de-werf) |
 | **Besteldatum** | Verplicht — staat standaard op vandaag |
@@ -62,12 +63,24 @@ een deel geleverd is.
 Klik **Bewaren**. Ontbreekt er een verplicht veld, dan noemt de melding bovenaan het veld bij naam. U blijft
 na het bewaren op de fiche.
 
+### Meer dan het project nog vraagt
+
+Bestelt een regel voor een project meer van een artikel dan het project nog vraagt, dan vraagt Nimble het bij het bewaren:
+*Meer dan het project nog vraagt*, met hoeveel u bestelt en hoeveel het project nog vraagt. Wat op andere bestellingen voor
+hetzelfde project al staat, telt mee (ook een bestelling in klad, niet een geannuleerde).
+
+- **Toch bewaren** bewaart de bestelling zoals ze is, bijvoorbeeld voor een verpakking per tien of een reserve voor breuk.
+- **Aanpassen** laat u het aantal verlagen.
+
+Na het bewaren krijgt een artikel van het project dat nu volledig besteld is, het vinkje **Besteld**. Is het maar voor een deel
+besteld, dan blijft de rest op [Te bestellen](to-order.md) staan.
+
 Een bestelling kan ook uit een gekozen [prijsaanvraag](price-requests.md#een-bestelling-maken) komen. Dan staan de leverancier
 en de regels met de geantwoorde prijzen al ingevuld, en staat de bestelling daarna bij **Bestellingen** op de aanvraag.
 
 ## Regels toevoegen
 
-![De fiche van bestelling B2026-0003 met status Besteld en ernaast in het rood hoeveel dagen ze te laat is: Bestelgegevens met leverancier Ventura Air Systems BV en Verwachte leverdatum, daaronder de kaart Levering en bevestiging met Leveradres De werf van het project, het adres Op de bestelbon, Bevestigd door de leverancier op met Nog niet bevestigd en Ordernummer van de leverancier, daaronder de kaart Regels met de bestelde artikelen en de kolom Nog te komen, en de knoppen Bewaren, Receptioneren, Deellevering boeken, Bestelbon, Mailen naar de leverancier, Annuleren en Verwijderen.](../images/bestelling-fiche.png)
+![De fiche van bestelling B2026-0003 met status Deels geleverd en ernaast in het rood hoeveel dagen ze te laat is en Reclamatie open: Bestelgegevens met leverancier Ventura Air Systems BV en Verwachte leverdatum, daaronder de kaart Levering en bevestiging met Leveradres De werf van het project, het adres Op de bestelbon, Bevestigd door de leverancier op met Nog niet bevestigd en Ordernummer van de leverancier, daaronder de kaart Regels met de bestelde artikelen en de kolom Nog te komen, en de knoppen Bewaren, Receptioneren, Deellevering boeken, Bestelbon, Mailen naar de leverancier, Reclamatie mailen…, Reclamatie afsluiten, Annuleren en Verwijderen.](../images/bestelling-fiche.png)
 
 Onder de kaart **Regels** staat een rij om een regel toe te voegen. Kies een **Artikel**, vul het **Aantal**
 in en klik **Regel toevoegen**. De keuzelijst toont materiaal en diensten — een dienst bestelt u bijvoorbeeld bij
@@ -185,7 +198,7 @@ knoppen. Het verschil telt:
 - **Deellevering boeken** opent het venster **Levering ontvangen**, waarin u per regel invult wat er
   binnengekomen is. De bestelling blijft daarna openstaan voor de rest.
 
-![Het venster Levering ontvangen met de velden Ontvangen op en Notitie, en per regel Artikel, Besteld, Ontvangen, Nu ontvangen en Prijs.](../images/bestelling-ontvangst.png)
+![Het venster Levering ontvangen van B2026-0003 met de velden Ontvangen op en Notitie, en per regel Artikel, Besteld, Ontvangen, Nu ontvangen, Prijs, Probleem en Opmerking. Bij de ventilatiekanalen staat Nu ontvangen op 10 terwijl er 12 open stonden, en het venster stelt Tekort voor.](../images/bestelling-ontvangst.png)
 
 In het venster vult u in:
 
@@ -196,7 +209,16 @@ In het venster vult u in:
 | **Nu ontvangen** | Per regel. Staat al ingevuld met wat er nog openstaat — pas het aan als er minder kwam |
 | **Prijs** | Rekent de leverancier iets anders aan dan besteld, pas de prijs dan hier aan. Laat u ze staan, dan geldt de prijs van de bestelling |
 
-Klik **Boeken**. Staat er bij geen enkele regel een hoeveelheid, dan zegt het venster dat. **Annuleren**
+Met de functie **Reclamaties** aan staan er per regel nog twee kolommen: **Probleem** (*Geen*, *Tekort*, *Schade* of
+*Verkeerd artikel*) en **Opmerking**. **Nu ontvangen** is dan wat bruikbaar binnenkwam: wat stuk of verkeerd is, telt niet
+mee. Kwamen er 12 kanalen, waarvan 2 geplet, vul dan 10 in, kies *Schade* en schrijf wat er misliep. Was alles verkeerd,
+vul dan 0 in met het probleem. Wat niet bruikbaar is, gaat niet in de voorraad en blijft open op de bestelling, voor de
+vervanging. Zie [Reclamaties](#reclamaties).
+
+Vult u minder in dan er openstaat, dan stelt het venster *Tekort* voor. Kondigde de leverancier een deellevering aan, zet
+het probleem dan terug op *Geen*.
+
+Klik **Boeken**. Staat er bij geen enkele regel een hoeveelheid of een probleem, dan zegt het venster dat. **Annuleren**
 sluit het venster zonder iets te boeken.
 
 Na het boeken staan de goederen in de voorraad, behalve de regels met een project (die gingen rechtstreeks naar de
@@ -207,7 +229,8 @@ niet in de voorraad: een dienst heeft er geen.
 ### De leveringen
 
 Zodra er iets ontvangen is, verschijnt de kaart **Leveringen**. Daar staat per ontvangen regel de
-**Datum**, het **Artikel**, het **Aantal** en de **Prijs**.
+**Datum**, het **Artikel**, het **Aantal** en de **Prijs**. Met de functie **Reclamaties** aan ook het **Probleem**, in het
+rood, met de opmerking.
 
 Is een regel aan een andere prijs geleverd dan besteld, dan staat die prijs in het oranje. Daaronder
 verschijnt de melding om dat na te kijken vóór u de aankoopfactuur goedkeurt.
@@ -225,6 +248,31 @@ Tikte u een levering verkeerd in (een verkeerd aantal, de verkeerde bestelling),
 
 Het actielogboek noteert wie welke levering ongedaan maakte. Heeft u onbewaarde wijzigingen op de fiche,
 bewaar die dan eerst.
+
+## Reclamaties
+
+Dit deel geldt enkel als de functie **Reclamaties** aan staat op de pagina [Functies](../administration/features.md).
+
+Noteert u bij een ontvangst een probleem op een regel, dan krijgt de bestelling **Reclamatie open** in het rood, naast de status
+en in de kolom **Reclamatie** van de lijst. Op de fiche staat de kaart **Reclamatie open** met de regels die niet of niet goed
+aankwamen: de datum, het artikel, hoeveel er goed ontvangen is, het probleem en de opmerking.
+
+![De fiche van bestelling B2026-0003 met de rode kaart Reclamatie open: een tabel met de datum, het artikel, Goed ontvangen en het Probleem met de opmerking, voor de ventilatiekanalen (Schade, 12 kanalen geplet bij het lossen) en de ventilatie-unit (Verkeerd artikel), en daaronder het veld Dossiernummer bij de leverancier.](../images/bestelling-reclamatie.png)
+
+- **Reclamatie mailen…** opent een venster met het e-mailadres van de leverancier, het onderwerp en de tekst van het
+  mailsjabloon **Reclamatie (aan de leverancier)** (zie [Mailsjablonen](../settings/mail-templates.md)), met een tabel van
+  de regels. De mail volgt de **documenttaal** van de leverancier, en de artikels staan erin met zijn code als die op de
+  artikelfiche staat. Pas aan wat nodig is en klik **Versturen**. Foto's van de schade zet u bij de **Bijlagen** van de
+  bestelling.
+- **Dossiernummer bij de leverancier**: zijn retour- of dossiernummer voor deze reclamatie. Klik **Bewaren**.
+- **Reclamatie afsluiten** vraagt een korte **Uitkomst**, bijvoorbeeld *vervanging geleverd* of *creditnota ontvangen*. Daarna
+  staat er *Afgesloten op* met de datum en de uitkomst, en verdwijnt het rood.
+
+Komt de vervanging zelf weer met een probleem binnen, dan staat de reclamatie opnieuw open, met enkel de nieuwe regels.
+De vervanging ontvangt u zoals elke levering: wat bruikbaar is, gaat in de voorraad.
+
+Zet u de functie uit, dan verdwijnen de kolommen, de kaart, het rood en de knoppen. Er wordt niets gewist: zet u ze weer
+aan, dan staat alles er terug.
 
 ## Leveringen te laat
 

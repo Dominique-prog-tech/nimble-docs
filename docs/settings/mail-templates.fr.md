@@ -46,6 +46,7 @@ En haut, vous choisissez le **Modèle** :
 | **Rappel de rendez-vous (au client)** | La veille d'un tel rendez-vous, à l'heure réglée dans [Suivi](../administration/lead-follow-up.md#rendez-vous-avec-les-clients) |
 | **Chantier planifié (au client)** | Avec **Prévenir le client…** sur un projet dont le client n'a pas encore reçu de date de début. Uniquement avec la fonction **Début de chantier au client** activée : voir [Le début de chantier au client](../work/projects.md#le-debut-de-chantier-au-client) |
 | **Chantier déplacé (au client)** | Idem, quand le début a changé par rapport à ce que le client connaît |
+| **Réclamation (au fournisseur)** | Avec **Envoyer la réclamation…** sur une commande avec une réclamation ouverte. Uniquement avec la fonction **Réclamations** activée : voir [Réclamations](../purchasing/purchase-orders.md#reclamations) |
 | **Procès-verbal de réception (au client)** | Avec **Envoyer par courriel** dans l'aperçu avant impression du procès-verbal de réception : voir [Procès-verbal de réception](../work/projects.md#proces-verbal-de-reception) |
 
 Chaque étape des rappels a son propre modèle : un premier rappel ne s'écrit pas comme une mise en demeure.
@@ -82,7 +83,7 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | Variable | Ce qui figure dans le mail | Modèles |
 |---|---|---|
 | `{{klant}}` | Nom du client | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, entretien, demandes d'intervention, rendez-vous, procès-verbal de réception |
-| `{{nummer}}` | Numéro du devis, de la facture, de la note de crédit ou de la commande. Pour une demande de prix sur un devis : le numéro de votre devis, votre référence. Avec la fonction **Demandes de prix** activée : le numéro de la demande de prix | Devis, devis à signer, facture, note de crédit, rappels, bon de commande, demande de prix |
+| `{{nummer}}` | Numéro du devis, de la facture, de la note de crédit ou de la commande. Pour une demande de prix sur un devis : le numéro de votre devis, votre référence. Avec la fonction **Demandes de prix** activée : le numéro de la demande de prix | Devis, devis à signer, facture, note de crédit, rappels, bon de commande, demande de prix, réclamation |
 | `{{datum}}` | Date du document | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, bon de commande, demande de prix |
 | `{{geldig_tot}}` | Valable jusqu'au | Devis, devis à signer |
 | `{{bedrag}}` | Montant. Pour une note de crédit, sans signe moins | Devis, devis à signer, facture, note de crédit, rappels |
@@ -91,7 +92,7 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | `{{werkorder}}` | Ordre de travail | Bon de travail signé |
 | `{{project}}` | Projet | Bon de travail signé, bon de commande, demande de prix, entretien, procès-verbal de réception |
 | `{{getekend_door}}` | Signataire | Bon de travail signé |
-| `{{afzender}}` | Nom de la personne qui envoie | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, bon de commande, demande de prix, procès-verbal de réception |
+| `{{afzender}}` | Nom de la personne qui envoie | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, bon de commande, demande de prix, procès-verbal de réception, réclamation |
 | `{{bedrijf}}` | Nom de votre entreprise | Tous |
 | `{{online_link}}` | Un lien vers le devis en ligne | Devis |
 | `{{ontvanger}}` | Destinataire de la tâche | Tâche attribuée |
@@ -104,7 +105,7 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | `{{taak_link}}` | Un lien vers la liste des tâches dans Nimble | Tâche attribuée |
 | `{{ondertekenaar}}` | Nom de la personne qui signe le devis | Devis à signer |
 | `{{teken_link}}` | Le lien personnel pour signer le devis | Devis à signer |
-| `{{leverancier}}` | Nom du fournisseur | Bon de commande, demande de prix |
+| `{{leverancier}}` | Nom du fournisseur | Bon de commande, demande de prix, réclamation |
 | `{{leverdatum}}` | La date de livraison souhaitée de la commande, ou *à convenir* | Bon de commande |
 | `{{mededeling}}` | La communication structurée pour le paiement, ou le numéro de facture s'il n'y en a pas | Facture |
 | `{{bij_factuur}}` | La facture que la note de crédit corrige : son numéro, ou le numéro et la date d'une facture hors Nimble | Note de crédit |
@@ -123,6 +124,8 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | `{{start}}` | Le jour de début du chantier, en toutes lettres (*mardi 8 décembre 2026*) | Chantier planifié, chantier déplacé |
 | `{{vorige_start}}` | Le jour de début que le client avait reçu | Chantier déplacé |
 | `{{werfadres}}` | L'adresse du chantier, ou *votre chantier* sans adresse | Chantier planifié, chantier déplacé |
+| `{{referentie}}` | Le numéro de commande du fournisseur, de sa confirmation (vide s'il ne figure pas sur la commande) | Réclamation |
+| `{{regels}}` | Le tableau des lignes non arrivées ou endommagées : article, commandé, reçu en bon état, livré le, problème et remarque | Réclamation |
 
 ### Le lien vers le devis en ligne
 
