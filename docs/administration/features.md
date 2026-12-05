@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met drie groepen. Werk met Werksoorten en Capaciteit, Verkoop met Facturatieschema en Boekhoudadres, en Voorraad met Voorraadreservatie. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vier groepen. Werk met Werksoorten en Capaciteit, Verkoop met Facturatieschema en Boekhoudadres, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 

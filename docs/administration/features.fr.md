@@ -11,7 +11,7 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions avec trois groupes. Travail avec Types de travail et Capacité, Vente avec Échéancier de facturation et Adresse comptable, et Stock avec Réservation de stock. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions avec quatre groupes. Travail avec Types de travail et Capacité, Vente avec Échéancier de facturation et Adresse comptable, Stock avec Réservation de stock, et Achats avec Demandes de prix. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 
