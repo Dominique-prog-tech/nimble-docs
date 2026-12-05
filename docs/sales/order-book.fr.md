@@ -38,8 +38,8 @@ semaines).
 Le mois ou la semaine en cours est plus pâle : ces chiffres peuvent encore bouger.
 
 !!! info "Facturé ne compte que ce qui est déduit du carnet"
-    Si vous facturez sur un projet plus que ce qui était accepté — travaux supplémentaires, révision de prix —
-    cette part ne compte pas dans **Facturé**. Elle n'a jamais été dans le carnet. La ligne vaut donc toujours
+    Si vous facturez sur un projet plus que ce qui était accepté, par exemple une révision de prix ou des travaux
+    supplémentaires sans montant, cette part ne compte pas dans **Facturé**. Elle n'a jamais été dans le carnet. La ligne vaut donc toujours
     l'état précédent, plus ce qui a été accepté, moins ce qui a été facturé.
 
 ## Le tableau Par projet
@@ -49,7 +49,7 @@ Sous le graphique figure le tableau **Par projet** : chaque projet avec du trava
 | Colonne | Ce qu'elle signifie |
 |---|---|
 | **Numéro**, **Nom**, **Client** | Le projet |
-| **Accepté** | La somme des devis acceptés du projet |
+| **Accepté** | La somme des devis acceptés du projet, plus les travaux supplémentaires approuvés et facturés qui portent un montant |
 | **Facturé** | Les factures du projet, moins les notes de crédit |
 | **Reste à facturer** | Ce que ce projet représente dans le carnet de commandes |
 
@@ -61,6 +61,8 @@ Un projet qui se trouve dans la corbeille mais porte encore des devis acceptés 
 ## Comment le carnet est calculé
 
 - Seuls les devis **acceptés** comptent. Un devis envoyé reste une proposition.
+- Les **travaux supplémentaires approuvés et facturés** qui portent un montant comptent comme travail accepté, le jour
+  de leur approbation. Uniquement sur un projet avec un devis accepté, comme sur la [fiche de projet](../work/projects.md#le-bloc-financier).
 - Une facture en **brouillon** ou **annulée** ne déduit rien. Une **note de crédit** réintègre son montant.
 - Le carnet est calculé **par projet**, puis additionné. Un projet facturé au-delà de ce qui était accepté
   compte pour zéro. Il ne réduit pas le carnet de vos autres projets.

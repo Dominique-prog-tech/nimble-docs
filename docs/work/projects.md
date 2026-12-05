@@ -171,29 +171,44 @@ op een bewaard project, en de laatste drie enkel wanneer er iets te tonen is.
 
 #### Het blok Financieel
 
-![Het blok Financieel van P2026-001: Afgesproken € 4.933,24 uit aanvaarde offertes, Gefactureerd € 0,00 oftewel 0% van het afgesproken bedrag, Nog te factureren € 4.933,24 en Openstaand € 0,00.](../images/project-financieel.png)
+![Het blok Financieel van P2026-001: Afgesproken € 5.442,04, opgebouwd uit offertes € 4.933,24 en meerwerk € 508,80 incl. btw, Gefactureerd € 0,00 oftewel 0% van het afgesproken bedrag, Nog te factureren € 5.442,04 en Openstaand € 0,00.](../images/project-financieel.png)
 
 Alle bedragen in dit blok zijn **inclusief btw**, zodat u ze naast uw facturen en betalingen kunt leggen.
 
 | Bedrag | Wat het is |
 |---|---|
-| **Afgesproken** | Het totaal van de aanvaarde offertes voor dit project |
+| **Afgesproken** | Het totaal van de aanvaarde offertes voor dit project, plus het goedgekeurde en gefactureerde [meerwerk](extra-work.md) met een bedrag |
 | **Gefactureerd** | Wat er al gefactureerd is, met eronder het percentage van het afgesproken bedrag |
 | **Nog te factureren** | Het verschil tussen die twee |
 | **Openstaand** | Wat de klant nog moet betalen |
 
+Telt er meerwerk mee, dan staat onder **Afgesproken** hoe het bedrag is opgebouwd, bijvoorbeeld *offertes
+€ 4.933,24 + meerwerk € 508,80, incl. btw*. Het meerwerk telt aan het btw-tarief dat het vaakst op de aanvaarde
+offertes staat, zoals op de [vorderingsstaat](../sales/progress-reports.md). In twee gevallen telt het niet mee, en
+dan zegt een oranje regel waarom:
+
+- een goedgekeurd meerwerk **zonder bedrag**;
+- meerwerk op een project **zonder aanvaarde offerte**: er is dan geen afspraak om het aan toe te voegen, en geen
+  btw-tarief.
+
+Dezelfde regel geldt bij het uitreiken van een factuur (die waarschuwt wanneer het project boven het afgesproken
+bedrag uitkomt) en in het [orderboek](../sales/order-book.md).
+
 Is er meer gefactureerd dan afgesproken, dan staat **Nog te factureren** in het oranje, met *meer
-gefactureerd dan afgesproken* eronder. Bij meerwerk is dat gewoon, maar zo ziet u het meteen. Is er meer
+gefactureerd dan afgesproken* eronder. Bij een prijsherziening of meerwerk zonder bedrag is dat gewoon, maar zo ziet u
+het meteen. Is er meer
 ontvangen dan gefactureerd, dan staat onder **Openstaand** *meer ontvangen dan gefactureerd*.
 
 #### Het blok Uitvoering
 
-Dit blok verschijnt zodra er een werkorder of gewerkte uren op het project staan.
+Dit blok verschijnt zodra er een werkorder of gewerkte uren op het project staan, of met de functie
+**Doorlooptijd** aan zodra er iets gepland of gewerkt is.
 
-![Het blok Uitvoering met Gewerkte uren 56,5 u, Werkorders 1 en Goedgekeurd meerwerk 1 met € 480,00 geschat, en daaronder de regel van werkorder WO-2026-002 met datum, status Bezig en omschrijving.](../images/project-blok-uitvoering.png)
+![Het blok Uitvoering met de Doorlooptijd in werkdagen, van de eerste tot de laatste werkbon en nog niet opgeleverd, met de geplande periode eronder, Gewerkte uren 56,5 u, Werkorders 1 en Goedgekeurd meerwerk 1 met € 480,00 geschat, en daaronder de regel van werkorder WO-2026-002 met datum, status Bezig en omschrijving.](../images/project-blok-uitvoering.png)
 
 | Tegel | Wat ze toont |
 |---|---|
+| **Doorlooptijd** | Hoeveel werkdagen de werf duurde tegenover wat gepland was. Enkel met de functie [Doorlooptijd](../administration/features.md) aan: zie [De doorlooptijd](#de-doorlooptijd) |
 | **Gewerkte uren** | De som van de uren op alle werkbonnen van dit project |
 | **Werkorders** | Het aantal werkorders |
 | **Werkbonnen met meerwerk** | Hoeveel meerwerken er nog beslist moeten worden. Staat er alleen als die er zijn |
@@ -202,6 +217,27 @@ Dit blok verschijnt zodra er een werkorder of gewerkte uren op het project staan
 Draagt een goedgekeurd meerwerk geen bedrag, dan zegt de tegel dat het bedrag onvolledig is.
 
 Daaronder staat elke werkorder met zijn nummer, geplande datum, status en omschrijving.
+
+##### De doorlooptijd
+
+Met de functie **Doorlooptijd** aan toont het blok hoeveel **werkdagen** de werf duurde, en hoeveel er gepland
+waren. Werkdagen volgen de werkweek van uw [bedrijfsfiche](../settings/company-profile.md), zonder feestdagen.
+
+| | Van | Tot |
+|---|---|---|
+| **Gepland** | De startdatum op de fiche | De einddatum op de fiche |
+| **Werkelijk** | De eerste werkbon | De oplevering, of zonder oplevering de laatste werkbon |
+
+Zonder start- en einddatum neemt Nimble de eerste en de laatste dag op het planbord. Een werkbon na de
+oplevering, zoals een nabon of een service, telt niet mee: de werf was toen al klaar.
+
+Ernaast staat hoeveel werkdagen de werf **langer** of **korter dan gepland** duurde. Het gaat om de duur, niet om
+de datum: een werf die een week later start en twee dagen na de geplande einddatum klaar is, duurde korter.
+Zolang het project niet opgeleverd of afgerond is, staat er *nog niet opgeleverd*, en een verschil enkel wanneer
+de werf al langer duurt dan gepland.
+
+!!! tip "Vul de opleverdatum in"
+    Op het tabblad [Oplevering](#tabblad-oplevering). Zonder oplevering eindigt de doorlooptijd bij de laatste werkbon.
 
 #### Het blok Nacalculatie
 
@@ -742,7 +778,8 @@ dan staan die uren weer open.
 ## Het projectdossier
 
 Met de knop **Projectdossier** opent u een afdrukvoorbeeld van het project, dat u als PDF kunt bewaren. Het
-dossier bevat de gegevens en het werfadres, de financiële stand, de nacalculatie en de werkorders.
+dossier bevat de gegevens en het werfadres, de financiële stand, de nacalculatie en de werkorders. Met de functie
+**Doorlooptijd** aan staat ook de doorlooptijd erop.
 
 ## De werfmap
 

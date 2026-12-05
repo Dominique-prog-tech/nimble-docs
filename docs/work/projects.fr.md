@@ -176,30 +176,44 @@ Ils apparaissent sur un projet enregistré, et les trois derniers uniquement s'i
 
 #### Le bloc Financier
 
-![Le bloc Financier de P2026-001 : Convenu 4 933,24 € provenant des devis acceptés, Facturé 0,00 € soit 0 % du montant convenu, Reste à facturer 4 933,24 € et Solde ouvert 0,00 €.](../images/project-financieel-fr.png)
+![Le bloc Financier de P2026-001 : Convenu 5 442,04 €, composé des devis 4 933,24 € et des travaux supplémentaires 508,80 € TVA incl., Facturé 0,00 € soit 0 % du montant convenu, Reste à facturer 5 442,04 € et Solde ouvert 0,00 €.](../images/project-financieel-fr.png)
 
 Tous les montants de ce bloc sont **TVA incluse**, afin que vous puissiez les comparer à vos factures
 et à vos paiements.
 
 | Montant | Ce qu'il représente |
 |---|---|
-| **Convenu** | Le total des devis acceptés pour ce projet |
+| **Convenu** | Le total des devis acceptés pour ce projet, plus les [travaux supplémentaires](extra-work.md) approuvés et facturés qui portent un montant |
 | **Facturé** | Ce qui a déjà été facturé, avec en dessous le pourcentage du montant convenu |
 | **Reste à facturer** | La différence entre les deux |
 | **Solde ouvert** | Ce que le client doit encore payer |
 
+Quand des travaux supplémentaires sont comptés, **Convenu** indique en dessous comment le montant est composé,
+par exemple *devis 4 933,24 € + travaux supplémentaires 508,80 €, TVA incl.*. Les travaux supplémentaires comptent au
+taux de TVA le plus fréquent sur les devis acceptés, comme sur l'[état d'avancement](../sales/progress-reports.md). Dans
+deux cas ils ne comptent pas, et une ligne orange dit pourquoi :
+
+- un travail supplémentaire approuvé **sans montant** ;
+- des travaux supplémentaires sur un projet **sans devis accepté** : il n'y a alors pas d'accord auquel les ajouter,
+  ni de taux de TVA.
+
+La même règle vaut à l'émission d'une facture (qui avertit quand le projet dépasse le montant convenu) et dans le
+[carnet de commandes](../sales/order-book.md).
+
 Si l'on a facturé plus que le montant convenu, **Reste à facturer** s'affiche en orange, avec *facturé
-au-delà du montant convenu* en dessous. C'est courant avec des travaux supplémentaires, mais vous le voyez
-ainsi tout de suite. Si l'on a reçu plus que facturé, **Solde ouvert** indique *reçu plus que facturé*.
+au-delà du montant convenu* en dessous. C'est courant avec une révision de prix ou des travaux supplémentaires sans
+montant, mais vous le voyez ainsi tout de suite. Si l'on a reçu plus que facturé, **Solde ouvert** indique *reçu plus que facturé*.
 
 #### Le bloc Exécution
 
-Ce bloc apparaît dès qu'un ordre de travail ou des heures prestées figurent sur le projet.
+Ce bloc apparaît dès qu'un ordre de travail ou des heures prestées figurent sur le projet, ou, avec la fonction
+**Délai d'exécution** activée, dès que quelque chose est planifié ou presté.
 
-![Le bloc Exécution avec Heures prestées 56,5 h, Ordres de travail 1 et Travaux supplémentaires approuvés 1 avec 480,00 € estimé, et en dessous la ligne de l'ordre de travail WO-2026-002 avec sa date, le statut En cours et sa description.](../images/project-blok-uitvoering-fr.png)
+![Le bloc Exécution avec le Délai d'exécution en jours ouvrables, du premier au dernier bon de travail et pas encore réceptionné, avec la période prévue en dessous, Heures prestées 56,5 h, Ordres de travail 1 et Travaux supplémentaires approuvés 1 avec 480,00 € estimé, et en dessous la ligne de l'ordre de travail WO-2026-002 avec sa date, le statut En cours et sa description.](../images/project-blok-uitvoering-fr.png)
 
 | Tuile | Ce qu'elle montre |
 |---|---|
+| **Délai d'exécution** | Combien de jours ouvrables le chantier a duré par rapport au prévu. Uniquement avec la fonction [Délai d'exécution](../administration/features.md) activée : voir [Le délai d'exécution](#le-delai-dexecution) |
 | **Heures prestées** | La somme des heures sur tous les bons de travail de ce projet |
 | **Ordres de travail** | Le nombre d'ordres de travail |
 | **Bons avec travaux supplémentaires** | Combien de travaux supplémentaires doivent encore être décidés. N'apparaît que s'il y en a |
@@ -209,6 +223,28 @@ Si un travail supplémentaire approuvé ne porte pas de montant, la tuile indiqu
 incomplet.
 
 En dessous figure chaque ordre de travail avec son numéro, sa date planifiée, son statut et sa description.
+
+##### Le délai d'exécution
+
+Avec la fonction **Délai d'exécution** activée, le bloc montre combien de **jours ouvrables** le chantier a duré,
+et combien étaient prévus. Les jours ouvrables suivent la semaine de travail de votre
+[fiche d'entreprise](../settings/company-profile.md), sans les jours fériés.
+
+| | Du | Au |
+|---|---|---|
+| **Prévu** | La date de début sur la fiche | La date de fin sur la fiche |
+| **Réel** | Le premier bon de travail | La réception, ou sans réception le dernier bon de travail |
+
+Sans date de début ni de fin, Nimble prend le premier et le dernier jour au planning. Un bon de travail après la
+réception, comme un bon de finition ou un service, ne compte pas : le chantier était déjà terminé.
+
+À côté figure de combien de jours ouvrables le chantier a duré **de plus** ou **de moins que prévu**. Il s'agit de
+la durée, pas de la date : un chantier qui démarre une semaine plus tard et se termine deux jours après la date de
+fin prévue a duré moins longtemps. Tant que le projet n'est pas réceptionné ni terminé, la mention *pas encore
+réceptionné* s'affiche, et une différence uniquement quand le chantier dure déjà plus longtemps que prévu.
+
+!!! tip "Indiquez la date de réception"
+    Dans l'onglet [Réception](#onglet-reception). Sans réception, le délai d'exécution s'arrête au dernier bon de travail.
 
 #### Le bloc Post-calcul
 
@@ -772,7 +808,7 @@ brouillon, ces heures redeviennent ouvertes.
 
 Le bouton **Dossier de projet** ouvre un aperçu avant impression du projet, que vous pouvez enregistrer en
 PDF. Le dossier contient les données et l'adresse du chantier, la situation financière, le post-calcul et
-les ordres de travail.
+les ordres de travail. Avec la fonction **Délai d'exécution** activée, le délai d'exécution y figure aussi.
 
 ## Le dossier de chantier
 

@@ -37,8 +37,8 @@ Kies boven de grafiek **Per maand** (de laatste twaalf maanden) of **Per week** 
 De lopende maand of week staat bleker: die cijfers kunnen nog bewegen.
 
 !!! info "Gefactureerd telt enkel wat het orderboek afboekt"
-    Factureert u op een project méér dan er aanvaard was — meerwerk, een prijsherziening — dan telt dat
-    deel niet bij **Gefactureerd**. Het zat nooit in het orderboek. Daardoor is de lijn altijd de vorige stand,
+    Factureert u op een project méér dan er aanvaard was, bijvoorbeeld een prijsherziening of meerwerk zonder
+    bedrag, dan telt dat deel niet bij **Gefactureerd**. Het zat nooit in het orderboek. Daardoor is de lijn altijd de vorige stand,
     plus wat er aanvaard werd, min wat er gefactureerd werd.
 
 ## De tabel Per project
@@ -48,7 +48,7 @@ Onder de grafiek staat de tabel **Per project**: elk project met werk in het ord
 | Kolom | Wat het betekent |
 |---|---|
 | **Nummer**, **Naam**, **Klant** | Het project |
-| **Aanvaard** | De som van de aanvaarde offertes van het project |
+| **Aanvaard** | De som van de aanvaarde offertes van het project, plus het goedgekeurde en gefactureerde meerwerk met een bedrag |
 | **Gefactureerd** | De facturen van het project, min de creditnota's |
 | **Nog te factureren** | Wat er van dit project in het orderboek staat |
 
@@ -60,6 +60,8 @@ Een project dat in de prullenbak staat maar nog aanvaarde offertes draagt, telt 
 ## Hoe het orderboek gerekend wordt
 
 - Enkel **aanvaarde** offertes tellen. Een verstuurde offerte is nog een voorstel.
+- **Goedgekeurd en gefactureerd meerwerk** met een bedrag telt als aanvaard werk, op de dag dat het goedgekeurd
+  werd. Enkel op een project met een aanvaarde offerte, zoals op de [projectfiche](../work/projects.md#het-blok-financieel).
 - Een factuur in **klad** of een **geannuleerde** factuur boekt niets af. Een **creditnota** boekt terug.
 - Het orderboek wordt **per project** berekend en pas daarna opgeteld. Een project waarop u méér gefactureerd
   heeft dan er aanvaard was, telt voor nul. Het maakt het orderboek van uw andere projecten niet kleiner.

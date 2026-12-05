@@ -31,6 +31,18 @@ Chaque état a sa propre tuile en haut avec le nombre, même lorsqu'il est à z�
 Si un travail approuvé ne porte pas de montant, une ligne sous les tuiles indique que le montant est donc
 sous-évalué.
 
+## Les travaux supplémentaires dans le montant convenu
+
+Les travaux supplémentaires approuvés et facturés qui portent un montant comptent dans le montant **Convenu** du
+projet : sur la [fiche de projet](projects.md#le-bloc-financier), à l'émission d'une facture et dans le
+[carnet de commandes](../sales/order-book.md). Un projet avec des travaux supplémentaires facturés ne dépasse donc
+pas l'accord. Cela vaut uniquement pour un projet avec un devis accepté.
+
+!!! warning "Vous faites un devis séparé pour un travail supplémentaire ?"
+    Laissez alors le montant vide sur le bon de travail. Si le même travail figure dans un devis accepté et avec un
+    montant sur le bon de travail, il compte deux fois. Sur la fiche de projet, les devis et les travaux
+    supplémentaires figurent séparément sous le montant convenu, pour que vous le voyiez.
+
 ## L'avertissement en haut
 
 Si un travail signalé n'est pas encore décidé, une bande indique depuis combien de jours le plus ancien

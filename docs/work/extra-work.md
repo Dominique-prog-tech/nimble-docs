@@ -30,6 +30,18 @@ Elke stand heeft een eigen tegel bovenaan met het aantal, ook wanneer dat nul is
 Draagt een goedgekeurd meerwerk geen bedrag, dan staat onder de tegels dat het bedrag daardoor te laag
 staat.
 
+## Meerwerk in het afgesproken bedrag
+
+Goedgekeurd en gefactureerd meerwerk met een bedrag telt mee in het bedrag **Afgesproken** van het project: op
+de [projectfiche](projects.md#het-blok-financieel), bij het uitreiken van een factuur en in het
+[orderboek](../sales/order-book.md). Zo staat een project met gefactureerd meerwerk niet boven de afspraak. Dat
+geldt enkel op een project met een aanvaarde offerte.
+
+!!! warning "Maakt u voor een meerwerk een aparte offerte?"
+    Laat dan het bedrag op de werkbon leeg. Staat hetzelfde meerwerk in een aanvaarde offerte én met een bedrag
+    op de werkbon, dan telt het twee keer. Op de projectfiche staan de offertes en het meerwerk apart onder het
+    afgesproken bedrag, zodat u het ziet.
+
 ## De waarschuwing bovenaan
 
 Ligt er een gemeld meerwerk dat nog niet beslist is, dan verschijnt er een balk die zegt hoeveel dagen het

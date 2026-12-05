@@ -11,7 +11,7 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions avec quatre groupes. Travail avec Types de travail et Capacité, Vente avec Échéancier de facturation et Adresse comptable, Stock avec Réservation de stock, et Achats avec Demandes de prix et Suivi des achats. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions avec quatre groupes. Travail avec Types de travail, Capacité et Délai d'exécution, Vente avec Échéancier de facturation et Adresse comptable, Stock avec Réservation de stock, et Achats avec Demandes de prix et Suivi des achats. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 
@@ -50,6 +50,7 @@ droits dans [Rôles](roles.md).
 |---|---|---|---|
 | **Types de travail** | Travail | Classe le travail par métier, par exemple le montage ou le sanitaire. Un service compte ses heures dans un type de travail, chaque collaborateur indique ses spécialités, et vous suivez sur le projet les heures par type de travail | [Types de travail](work-types.md) |
 | **Capacité** | Travail | Une vue du planning qui met, semaine par semaine, le travail planifié en regard des heures disponibles de vos équipes, avec la charge de travail en semaines. Avec **Types de travail** activé, la répartition par type de travail s'y ajoute | [Planning](../work/planning.md) |
+| **Délai d'exécution** | Travail | Montre sur chaque projet combien de jours ouvrables le chantier était prévu et combien il a réellement duré, du premier bon de travail à la réception, et de combien il a duré plus ou moins que prévu | [Le délai d'exécution](../work/projects.md#le-delai-dexecution) |
 | **Échéancier de facturation** | Vente | Nimble prépare en brouillon les factures d'un devis accepté au bon moment : un acompte à l'acceptation et au début des travaux, puis le solde à la réception | [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
 | **Adresse comptable** | Vente | Chaque nuit, l'adresse de votre comptabilité reçoit chaque facture et note de crédit émise, en pdf et en facture électronique. Y compris ce qui est parti par Peppol | [Adresse comptable](../settings/company-profile.md#adresse-comptable) |
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
@@ -70,6 +71,8 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   numéro propre. Les demandes restent enregistrées, et un prix de revient déjà repris dans un devis reste en place.
 - **Suivi des achats** : la colonne **Prévue**, la mention sur la commande, la carte du tableau de bord et le bloc **Achats** dans
   Suivi disparaissent, et la tournée du matin ne crée plus de tâches. Les tâches existantes restent en place.
+- **Délai d'exécution** : la ligne disparaît de la fiche de projet et du dossier de projet. Rien n'est enregistré : la
+  fonction calcule avec les dates qui existent déjà.
 
 ## Voir aussi
 
