@@ -57,6 +57,7 @@ op het volgende hele uur tussen 8 en 18 u; na 18 u op de volgende werkdag om 8 u
 | **Plaats** | Waar de afspraak doorgaat |
 | **Omschrijving** | De details |
 | **Klant verwittigen per mail** | De klant krijgt een bevestiging, en een mail wanneer de afspraak verandert of geannuleerd wordt. Zie [De klant verwittigen](#de-klant-verwittigen) |
+| **Privé** | Enkel als de functie **Afspraken van anderen afschermen** aan staat. Wie niet deelneemt, ziet enkel dat de deelnemers bezet zijn. Zie [Afspraken van anderen afschermen](#afspraken-van-anderen-afschermen) |
 
 Klik **Bewaren**. Met **Sluiten** gaat het venster dicht zonder te bewaren.
 
@@ -192,12 +193,31 @@ Wie zijn agenda koppelde, toont in de agenda van Nimble ook zijn persoonlijke af
 - Kon de agenda van een collega niet gelezen worden, dan staat er boven de agenda een melding. Plan dan niet alsof die collega
   vrij is.
 
+## Afspraken van anderen afschermen
+
+Wil uw bedrijf dat niet iedereen de afspraken van een collega in detail ziet, zet dan de functie **Afspraken van anderen
+afschermen** aan op [Functies](../administration/features.md). Dan ziet u van een afspraak van een collega enkel **Bezet**, met haar
+uur en wie bezet is, maar zonder titel, klant of plaats, tenzij u het recht **Details van andermans afspraken zien** hebt.
+
+- **Uw eigen afspraken** ziet u altijd volledig: als verantwoordelijke en als deelnemer.
+- **Een afgeschermde afspraak opent niet**, en verschuiven of verlengen kan niet: het blokje springt terug.
+- **Op het tabblad Afspraken** van een lead, relatie of project staat zo'n afspraak als een regel **Bezet** met haar tijd. Een
+  geannuleerde afgeschermde afspraak staat er niet.
+- **Privé**: vinkt u in het venster **Privé** aan, dan ziet enkel wie aan de afspraak deelneemt de details. Ook wie het recht heeft,
+  ziet dan enkel **Bezet**.
+- Een afspraak zonder verantwoordelijke, zoals een online geboekte die nog toe te wijzen is, blijft voor iedereen zichtbaar.
+
+Bij het eerste aanzetten krijgt elke rol die de agenda mag bekijken het recht erbij: er verandert niets tot u het bij
+[Rollen](../administration/roles.md) intrekt. Zet u de functie uit, dan ziet iedereen weer alles; het vinkje **Privé** verdwijnt uit
+het venster, maar wat privé stond, blijft zo bewaard.
+
 ## Wie wat mag
 
 | Recht | Wat het toelaat |
 |---|---|
 | **Agenda bekijken** | Het scherm en het tabblad Afspraken openen, en de afspraken bekijken |
 | **Afspraken plannen en bewerken** | Afspraken plannen, verschuiven, annuleren en verwijderen |
+| **Details van andermans afspraken zien** | Enkel met de functie **Afspraken van anderen afschermen**: de titel, klant en plaats van de afspraken van een collega zien. Zonder dit recht staat zo'n afspraak als **Bezet** |
 
 Uw eigen agenda koppelen kan met **Agenda bekijken**.
 

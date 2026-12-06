@@ -616,8 +616,14 @@ Datum van de beslissing en Wie bij de klant, en de knoppen Aanvaarden en Annuler
 |---|---|
 | **Datum van de beslissing** | De dag waarop de klant besliste. Staat op vandaag; belde de klant maandag en noteert u het woensdag, zet dan maandag |
 | **Wie bij de klant** | Wie ja of nee zei. Niet verplicht |
-| **Reden** | Enkel bij weigeren: een reden uit de keuzelijst [Verliesredenen](../administration/loss-reasons.md), als u ze weet. Niet verplicht. De redenen komen terug in de [statistieken](statistics.md#conversie) |
-| **Toelichting** | Enkel bij weigeren: een vrije uitleg. Niet verplicht |
+| **Reden** | Enkel bij weigeren: een reden uit de keuzelijst [Verliesredenen](../administration/loss-reasons.md), als u ze weet. De redenen komen terug in de [statistieken](statistics.md#conversie) |
+| **Toelichting** | Enkel bij weigeren: een vrije uitleg |
+
+Reden en toelichting zijn niet verplicht, tenzij de functie **Reden verplicht bij een geweigerde offerte** aan staat (zie
+[Functies](../administration/features.md)). Dan krijgt **Reden** een sterretje en kiest u er een uit de lijst; heeft uw bedrijf
+geen verliesredenen, dan krijgt **Toelichting** het sterretje en vult u die in. Klikt u **Weigeren** zonder reden, dan staat
+onder het veld in het rood wat ontbreekt en bewaart Nimble niets. Weigert de klant zelf online, dan blijft de reden vrij: hij
+kiest ze niet uit uw lijst.
 
 Daarna staat onder de melding bovenaan de offerte bijvoorbeeld *Aanvaard op 22/09/2026 door Jan Peeters —
 genoteerd door een medewerker.* Beslist de klant online, dan staat er *online, door de klant*; tekende hij via

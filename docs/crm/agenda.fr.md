@@ -61,6 +61,7 @@ vous avez cliqué.
 | **Lieu** | Où le rendez-vous a lieu |
 | **Description** | Les détails |
 | **Prévenir le client par e-mail** | Le client reçoit une confirmation, et un e-mail lorsque le rendez-vous change ou est annulé. Voir [Prévenir le client](#prevenir-le-client) |
+| **Privé** | Uniquement si la fonction **Masquer les rendez-vous des autres** est activée. Les personnes qui ne participent pas voient seulement que les participants sont occupés. Voir [Masquer les rendez-vous des autres](#masquer-les-rendez-vous-des-autres) |
 
 Cliquez sur **Enregistrer**. Avec **Fermer**, la fenêtre se ferme sans enregistrer.
 
@@ -199,12 +200,32 @@ gris hachuré **Occupé**. Ainsi, un collègue qui planifie un rendez-vous pour 
 - Si l'agenda d'un collègue n'a pas pu être lu, un message figure au-dessus de l'agenda. Ne planifiez alors pas comme si ce
   collègue était libre.
 
+## Masquer les rendez-vous des autres
+
+Si votre entreprise ne souhaite pas que chacun voie en détail les rendez-vous d'un collègue, activez la fonction **Masquer les
+rendez-vous des autres** dans [Fonctions](../administration/features.md). Vous ne voyez alors d'un rendez-vous d'un collègue que
+**Occupé**, avec son heure et la personne occupée, mais sans titre, client ni lieu, sauf si vous avez le droit **Voir le détail des
+rendez-vous des autres**.
+
+- **Vos propres rendez-vous** restent toujours visibles en entier : comme responsable et comme participant.
+- **Un rendez-vous masqué ne s'ouvre pas**, et il ne se déplace ni ne s'allonge : le bloc revient à sa place.
+- **Dans l'onglet Rendez-vous** d'un lead, d'une relation ou d'un projet, un tel rendez-vous apparaît comme une ligne **Occupé** avec
+  son heure. Un rendez-vous masqué annulé n'y figure pas.
+- **Privé** : si vous cochez **Privé** dans la fenêtre, seuls les participants voient le détail. Même avec le droit, les autres ne
+  voient que **Occupé**.
+- Un rendez-vous sans responsable, comme un rendez-vous réservé en ligne encore à attribuer, reste visible pour tous.
+
+À la première activation, chaque rôle qui peut voir l'agenda reçoit le droit : rien ne change tant que vous ne le retirez pas dans
+[Rôles](../administration/roles.md). Si vous désactivez la fonction, chacun voit à nouveau tout ; la case **Privé** disparaît de la
+fenêtre, mais ce qui était privé reste enregistré ainsi.
+
 ## Qui peut faire quoi
 
 | Droit | Ce qu'il permet |
 |---|---|
 | **Voir l'agenda** | Ouvrir l'écran et l'onglet Rendez-vous, et consulter les rendez-vous |
 | **Planifier et modifier les rendez-vous** | Planifier, déplacer, annuler et supprimer des rendez-vous |
+| **Voir le détail des rendez-vous des autres** | Uniquement avec la fonction **Masquer les rendez-vous des autres** : voir le titre, le client et le lieu des rendez-vous d'un collègue. Sans ce droit, un tel rendez-vous apparaît comme **Occupé** |
 
 Lier votre propre agenda est possible avec **Voir l'agenda**.
 

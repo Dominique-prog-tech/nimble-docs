@@ -628,8 +628,14 @@ champs Date de la décision et Qui chez le client, et les boutons Accepter et An
 |---|---|
 | **Date de la décision** | Le jour où le client a décidé. Aujourd'hui par défaut ; si le client a appelé lundi et que vous le notez mercredi, indiquez lundi |
 | **Qui chez le client** | La personne qui a dit oui ou non. Facultatif |
-| **Motif** | Uniquement pour un refus : un motif de la liste [Motifs de perte](../administration/loss-reasons.md), si vous le connaissez. Facultatif. Les motifs reviennent dans les [statistiques](statistics.md#conversion) |
-| **Précision** | Uniquement pour un refus : une explication libre. Facultatif |
+| **Motif** | Uniquement pour un refus : un motif de la liste [Motifs de perte](../administration/loss-reasons.md), si vous le connaissez. Les motifs reviennent dans les [statistiques](statistics.md#conversion) |
+| **Précision** | Uniquement pour un refus : une explication libre |
+
+Le motif et la précision sont facultatifs, sauf si la fonction **Motif obligatoire pour un devis refusé** est activée (voir
+[Fonctions](../administration/features.md)). **Motif** reçoit alors un astérisque et vous en choisissez un dans la liste ; si votre
+entreprise n'a pas de motifs de perte, c'est **Précision** qui reçoit l'astérisque et que vous complétez. Si vous cliquez sur
+**Refuser** sans motif, ce qui manque s'affiche en rouge sous le champ et Nimble n'enregistre rien. Si le client refuse lui-même en
+ligne, le motif reste libre : il ne le choisit pas dans votre liste.
 
 Ensuite, sous le message en haut du devis, figure par exemple *Accepté le 22/09/2026 par Jan Piret — noté
 par un collaborateur.* Si le client décide en ligne, vous lisez *en ligne, par le client* ; s'il a signé via
