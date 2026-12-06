@@ -20,7 +20,7 @@ En haut, chaque événement a un interrupteur. Chaque clic est enregistré immé
 
 | Événement | Par défaut | Quand |
 |---|---|---|
-| **Un lead est perdu** | Activé | Le lead passe dans une phase de type Perdu, ou à la corbeille |
+| **Un lead est perdu** | Activé | Le lead passe dans une phase de type Perdu, ou à la corbeille alors qu'il était encore ouvert ou en pause. Ranger un lead perdu ou gagné ne compte pas : cette perte a déjà été signalée, ou il n'y en avait pas |
 | **Un devis est refusé** | Activé | Quelqu'un met le devis sur Refusé, ou le client le refuse lui-même en ligne |
 | **Un projet dépasse le délai de sa phase** | Activé | Le même jour que le responsable du projet reçoit sa tâche |
 | **Un lead est à l'arrêt** | Désactivé | Le responsable reçoit déjà une tâche de suivi ; coché, le responsable hiérarchique en reçoit une aussi |

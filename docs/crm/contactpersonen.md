@@ -91,6 +91,17 @@ Hier koppelt u de persoon aan de relaties waar hij werkt.
 - **Annuleren** — gaat terug naar de lijst zonder te bewaren.
 - **Verwijderen** — alleen bij een bestaande persoon, en alleen als u relaties mag wijzigen. De fiche wordt **gearchiveerd** naar de **Prullenbak**; de koppelingen met relaties blijven bestaan, zodat herstellen de persoon mét zijn relaties terugbrengt.
 
+### Bestaat deze persoon al?
+
+Bij het bewaren van een **nieuwe** contactpersoon kijkt Nimble na of er al een persoon is met hetzelfde **e-mailadres** (ook een
+adres bij een relatie), hetzelfde **gsm-nummer** (ook als dat bij een ander als telefoonnummer staat), of met dezelfde **voor- en
+achternaam** bij een relatie waaraan u de nieuwe persoon koppelt. Een nummer in een andere schrijfwijze telt als hetzelfde: *0471 12 34 56*
+en *+32 471 12 34 56*. Is er een treffer, dan opent het venster **Deze contactpersoon bestaat mogelijk al**, met elke gevonden persoon,
+zijn relaties en de reden erbij. De naam opent zijn fiche in een nieuw tabblad.
+
+- **Annuleren**: er wordt niets bewaard. Bestaat de persoon al, koppel hem dan aan de relatie in plaats van een nieuwe te maken.
+- **Toch bewaren**: het is een andere persoon, bijvoorbeeld een naamgenoot. Nimble vraagt het daarna niet opnieuw.
+
 ## Veelgemaakte fouten
 
 !!! warning

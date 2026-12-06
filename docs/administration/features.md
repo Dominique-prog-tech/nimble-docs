@@ -55,6 +55,8 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Facturatieschema** | Verkoop | Nimble zet de facturen van een aanvaarde offerte op het juiste moment als klad klaar: een voorschot bij de aanvaarding en bij de start van de werken, en het saldo bij de oplevering | [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
 | **Boekhoudadres** | Verkoop | Elke nacht krijgt het adres van uw boekhouding elke uitgereikte factuur en creditnota, als pdf en als e-factuur. Ook wat via Peppol naar de klant vertrok | [Boekhoudadres](../settings/company-profile.md#boekhoudadres) |
 | **Aanmaningen automatisch versturen** | Verkoop | Op werkdagen vertrekken de aanmaningen die u kiest vanzelf, met de factuur als pdf. Enkel als de bank die dag opgehaald is en er geen betaling op afpunten wacht. De ingebrekestelling verstuurt u altijd zelf | [Automatisch versturen](../sales/reminders.md#automatisch-versturen) |
+| **Reden verplicht bij een geweigerde offerte** | Verkoop | Wie een offerte op geweigerd zet, zegt waarom: een reden uit de lijst Verliesredenen, of zonder lijst een toelichting. Weigert de klant zelf online, dan blijft de reden vrij | [Het antwoord van de klant vastleggen](../sales/quotes.md#het-antwoord-van-de-klant-vastleggen) |
+| **Afspraken van anderen afschermen** | Verkoop | Zonder het recht **Details van andermans afspraken zien** staat een afspraak van een collega als **Bezet**: met haar uur, maar zonder titel, klant of plaats. Een afspraak die u **Privé** zet, ziet enkel wie eraan deelneemt | [Afspraken van anderen afschermen](../crm/agenda.md#afspraken-van-anderen-afschermen) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
 | **Prijsaanvragen** | Inkoop | Vraagt dezelfde posten van een offerte of een project aan meerdere leveranciers of onderaannemers, elk in een eigen mail. U legt per partij haar antwoord vast, vergelijkt de prijzen en neemt de gekozen prijs over in de offerte of in een bestelling | [Prijsaanvragen](../purchasing/price-requests.md) |
 | **Inkoopopvolging** | Inkoop | Toont welke leveringen hun verwachte datum voorbij zijn, met een kaart op het dashboard. De ochtendronde maakt een taak bij een levering die te laat is, en een taak om materiaal te bestellen wanneer een werf die binnenkort start nog niet alles besteld heeft | [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
@@ -62,6 +64,8 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Reclamaties** | Inkoop | Noteer bij elke ontvangst per regel of er iets misliep: een tekort, schade of een verkeerd artikel. De bestelling krijgt dan Reclamatie open, u mailt de leverancier vanuit de bestelling en sluit de reclamatie af wanneer het rechtgezet is | [Reclamaties](../purchasing/purchase-orders.md#reclamaties) |
 | **Gegevens inlezen** | Algemeen | Lees uw relaties, contactpersonen, artikelen en projecten in uit Excel of CSV, bijvoorbeeld bij de overstap van een ander pakket. U ziet eerst wat er zal gebeuren, alles wordt in één keer bewaard, en een beurt is terug te draaien | [Gegevens inlezen](data-import.md) |
 | **Rechten per handeling** | Algemeen | Versturen en goedkeuren vragen een eigen recht, naast het recht om te bewerken. Zo maakt een medewerker een offerte of factuur op, en verstuurt of keurt een collega ze. Bij het eerste aanzetten krijgt elke rol die het op dat moment kan, het recht erbij | [Versturen en goedkeuren](roles.md#versturen-en-goedkeuren) |
+| **Soort van een bijlage** | Algemeen | Geef bijlagen en foto's een soort, zoals bestaande toestand, detail of risico: u kiest ze bij het opladen, past ze aan en filtert erop. De lijst beheert u zelf | [Soorten bijlagen](attachment-types.md) |
+| **De leidinggevende verwittigen** | Algemeen | Gaat een lead verloren, weigert een klant een offerte of loopt een project over de termijn van zijn fase, dan krijgt de leidinggevende van de verantwoordelijke een taak **Ter info** | [Leidinggevenden](supervisors.md) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 
@@ -111,6 +115,16 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Rechten per handeling**: de rechten **Documenten versturen** en **Goedkeuren en definitief maken** tellen niet meer. Wie een gebied mag
   bewerken, mag er weer versturen en goedkeuren, ook in de mobiele app. De vinkjes bij de rollen blijven bewaard. Zet u de functie weer aan,
   dan gelden ze opnieuw: enkel het eerste aanzetten geeft de rollen het recht erbij.
+- **Reden verplicht bij een geweigerde offerte**: het sterretje en de melding verdwijnen uit het venster **Offerte weigeren**; een reden
+  is weer niet verplicht. Wat al ingevuld is, blijft bewaard.
+- **Afspraken van anderen afschermen**: iedereen die de agenda mag bekijken, ziet weer elke afspraak in detail, en het vinkje **Privé**
+  verdwijnt uit het venster. Wat privé stond, blijft zo bewaard, en het recht blijft bij de rollen staan. Zet u de functie weer aan,
+  dan geldt het opnieuw.
+- **Soort van een bijlage**: de keuze bij het opladen, het aanpassen en de filter op de bijlagentabs en de tegel **Soorten bijlagen**
+  verdwijnen. De soort blijft op elke bijlage bewaard en staat er terug wanneer u de functie weer aanzet. Bij het eerste aanzetten
+  krijgt een lege lijst zes soorten om mee te beginnen.
+- **De leidinggevende verwittigen**: de tegel **Leidinggevenden** verdwijnt en er komt geen taak **Ter info** meer. Wie wiens
+  leidinggevende is en de vinkjes blijven bewaard, net als de taken die er al staan.
 
 ## Zie ook
 

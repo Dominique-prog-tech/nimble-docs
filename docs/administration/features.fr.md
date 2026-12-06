@@ -58,6 +58,8 @@ droits dans [Rôles](roles.md).
 | **Échéancier de facturation** | Vente | Nimble prépare en brouillon les factures d'un devis accepté au bon moment : un acompte à l'acceptation et au début des travaux, puis le solde à la réception | [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
 | **Adresse comptable** | Vente | Chaque nuit, l'adresse de votre comptabilité reçoit chaque facture et note de crédit émise, en pdf et en facture électronique. Y compris ce qui est parti par Peppol | [Adresse comptable](../settings/company-profile.md#adresse-comptable) |
 | **Envoi automatique des rappels** | Vente | Les jours ouvrables, les rappels que vous choisissez partent d'eux-mêmes, avec la facture en pdf. Uniquement si la banque a été récupérée ce jour-là et qu'aucun paiement n'attend d'être pointé. La mise en demeure, vous l'envoyez toujours vous-même | [Envoi automatique](../sales/reminders.md#envoi-automatique) |
+| **Motif obligatoire pour un devis refusé** | Vente | Quiconque met un devis sur refusé indique pourquoi : un motif de la liste des motifs de perte, ou sans liste une précision. Si le client refuse lui-même en ligne, le motif reste libre | [Enregistrer la réponse du client](../sales/quotes.md#enregistrer-la-reponse-du-client) |
+| **Masquer les rendez-vous des autres** | Vente | Sans le droit **Voir le détail des rendez-vous des autres**, le rendez-vous d'un collègue apparaît comme **Occupé** : avec son heure, mais sans titre, client ni lieu. Un rendez-vous que vous marquez **Privé** n'est visible que par ses participants | [Masquer les rendez-vous des autres](../crm/agenda.md#masquer-les-rendez-vous-des-autres) |
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
 | **Demandes de prix** | Achats | Demande les mêmes postes d'un devis ou d'un projet à plusieurs fournisseurs ou sous-traitants, chacun dans son propre e-mail. Vous enregistrez la réponse de chacun, comparez les prix et reprenez le prix choisi dans le devis ou dans une commande | [Demandes de prix](../purchasing/price-requests.md) |
 | **Suivi des achats** | Achats | Montre quelles livraisons ont dépassé leur date prévue, avec une carte sur le tableau de bord. La tournée du matin crée une tâche pour une livraison en retard, et une tâche pour commander le matériel quand un chantier qui démarre bientôt n'a pas encore tout commandé | [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
@@ -65,6 +67,8 @@ droits dans [Rôles](roles.md).
 | **Réclamations** | Achats | Notez à chaque réception, par ligne, si quelque chose s'est mal passé : un manque, des dégâts ou un mauvais article. La commande reçoit alors Réclamation ouverte, vous envoyez un e-mail au fournisseur depuis la commande et clôturez la réclamation quand c'est réglé | [Réclamations](../purchasing/purchase-orders.md#reclamations) |
 | **Importer des données** | Général | Importez vos relations, personnes de contact, articles et projets depuis Excel ou CSV, par exemple lors du passage depuis un autre logiciel. Vous voyez d'abord ce qui va se passer, tout est enregistré en une fois, et un import peut être annulé | [Importer des données](data-import.md) |
 | **Droits par action** | Général | L'envoi et l'approbation demandent un droit propre, en plus du droit de modifier. Un collaborateur prépare ainsi un devis ou une facture, et un collègue l'envoie ou l'approuve. À la première activation, chaque rôle qui le peut à ce moment reçoit le droit | [Envoyer et approuver](roles.md#envoyer-et-approuver) |
+| **Type de pièce jointe** | Général | Donnez un type aux pièces jointes et aux photos, comme situation existante, détail ou risque : vous le choisissez au chargement, le modifiez et filtrez dessus. Vous gérez la liste vous-même | [Types de pièces jointes](attachment-types.md) |
+| **Prévenir le responsable hiérarchique** | Général | Lorsqu'un lead est perdu, qu'un client refuse un devis ou qu'un projet dépasse le délai de sa phase, le responsable hiérarchique du responsable reçoit une tâche **Pour info** | [Responsables hiérarchiques](supervisors.md) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 
@@ -115,6 +119,16 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Droits par action** : les droits **Envoyer des documents** et **Approuver et finaliser** ne comptent plus. Qui peut modifier un domaine
   peut à nouveau y envoyer et approuver, aussi dans l'application mobile. Les coches des rôles restent enregistrées. Si vous réactivez la
   fonction, elles s'appliquent à nouveau : seule la première activation ajoute le droit aux rôles.
+- **Motif obligatoire pour un devis refusé** : l'astérisque et le message disparaissent de la fenêtre **Refuser le devis** ; un motif
+  n'est à nouveau plus obligatoire. Ce qui a déjà été complété reste enregistré.
+- **Masquer les rendez-vous des autres** : toute personne qui peut voir l'agenda voit à nouveau chaque rendez-vous en détail, et la case
+  **Privé** disparaît de la fenêtre. Ce qui était privé reste enregistré ainsi, et le droit reste attribué aux rôles. Si vous réactivez
+  la fonction, elle s'applique à nouveau.
+- **Type de pièce jointe** : le choix au chargement, la modification et le filtre des onglets de pièces jointes et la tuile **Types de
+  pièces jointes** disparaissent. Le type reste enregistré sur chaque pièce jointe et réapparaît lorsque vous réactivez la fonction. À la
+  première activation, une liste vide reçoit six types pour commencer.
+- **Prévenir le responsable hiérarchique** : la tuile **Responsables hiérarchiques** disparaît et aucune tâche **Pour info** n'est plus
+  créée. Qui est le responsable de qui et les coches restent enregistrés, tout comme les tâches déjà créées.
 
 ## Voir aussi
 

@@ -20,7 +20,7 @@ Bovenaan staat per gebeurtenis een schakelaar. Elke klik bewaart meteen.
 
 | Gebeurtenis | Standaard | Wanneer |
 |---|---|---|
-| **Een lead gaat verloren** | Aan | De lead gaat naar een fase van soort Verloren, of naar de prullenbak |
+| **Een lead gaat verloren** | Aan | De lead gaat naar een fase van soort Verloren, of naar de prullenbak terwijl hij nog open of gepauzeerd was. Een verloren of gewonnen lead opruimen telt niet: dat verlies is al gemeld, of er was er geen |
 | **Een offerte wordt geweigerd** | Aan | Iemand zet de offerte op Geweigerd, of de klant weigert ze zelf online |
 | **Een project loopt over de termijn van zijn fase** | Aan | Dezelfde dag dat de verantwoordelijke van het project zijn taak krijgt |
 | **Een lead valt stil** | Uit | De verantwoordelijke krijgt daar al een opvolgtaak voor; aangevinkt krijgt ook de leidinggevende er een |

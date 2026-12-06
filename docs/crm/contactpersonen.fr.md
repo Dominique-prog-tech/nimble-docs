@@ -92,6 +92,18 @@ Vous liez ici la personne aux relations chez qui elle travaille.
 - **Annuler** — revient à la liste sans conserver.
 - **Supprimer** — uniquement pour une personne existante, et uniquement si vous pouvez modifier les relations. La fiche est **archivée** dans la **Corbeille** ; les liens avec les relations subsistent, si bien que la restauration ramène la personne avec ses relations.
 
+### Cette personne existe-t-elle déjà ?
+
+Lorsque vous enregistrez une **nouvelle** personne de contact, Nimble vérifie s'il existe déjà une personne avec la même **adresse
+e-mail** (aussi une adresse auprès d'une relation), le même **numéro de GSM** (aussi s'il figure comme numéro de téléphone chez une
+autre personne), ou les mêmes **prénom et nom** auprès d'une relation à laquelle vous liez la nouvelle personne. Un numéro écrit
+autrement compte comme le même : *0471 12 34 56* et *+32 471 12 34 56*. En cas de correspondance, la fenêtre **Cette personne de
+contact existe peut-être déjà** s'ouvre, avec chaque personne trouvée, ses relations et la raison. Le nom ouvre sa fiche dans un
+nouvel onglet.
+
+- **Annuler** : rien n'est enregistré. Si la personne existe déjà, liez-la à la relation au lieu d'en créer une nouvelle.
+- **Enregistrer quand même** : c'est une autre personne, par exemple un homonyme. Nimble ne pose plus la question ensuite.
+
 ## Erreurs fréquentes
 
 !!! warning
