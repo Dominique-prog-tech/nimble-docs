@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met vijf groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, Materieel en Uren goedkeuren, Verkoop met Facturatieschema, Boekhoudadres en Aanmaningen automatisch versturen, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties, en Algemeen met Gegevens inlezen. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vijf groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, De projectfase volgt, Materieel en Uren goedkeuren, Verkoop met Facturatieschema, Boekhoudadres en Aanmaningen automatisch versturen, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties, en Algemeen met Gegevens inlezen. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 
@@ -49,6 +49,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Capaciteit** | Werk | Een weergave op de planning die per week zet wat er gepland staat tegenover de uren die uw mensen beschikbaar zijn, met de werkvoorraad in weken. Met **Werksoorten** aan komt de verdeling per werksoort erbij | [Planning](../work/planning.md) |
 | **Doorlooptijd** | Werk | Toont op elk project hoeveel werkdagen de werf gepland was en hoeveel ze werkelijk duurde, van de eerste werkbon tot de oplevering, en hoeveel langer of korter dat was dan gepland | [De doorlooptijd](../work/projects.md#de-doorlooptijd) |
 | **Werfstart aan de klant** | Werk | Krijgt een werf haar eerste geplande dag of verschuift die, dan krijgt de verantwoordelijke van het project een taak, en kiest hij op de projectfiche of de klant een mail krijgt met de nieuwe startdatum | [De werfstart aan de klant](../work/projects.md#de-werfstart-aan-de-klant) |
+| **De projectfase volgt** | Werk | Zet een project vanzelf in een volgende productiestatus wanneer er iets gebeurt: een aanvaarde offerte, de eerste bestelling, de start van de werf, de oplevering of de eindfactuur. Per gebeurtenis kiest u de status op Opvolging. Enkel vooruit, en elke wissel krijgt een notitie met de reden | [De projectfase volgt](lead-follow-up.md#de-projectfase-volgt) |
 | **Materieel** | Werk | Houdt bij waar uw stellingen, machines, gereedschap en voertuigen zijn: uitgegeven aan wie, op welk project, en wanneer ze terugkwamen. Per stuk een geschiedenis en de keuringen, en op het project en de medewerker wat er nu is | [Materieel](../work/equipment.md) |
 | **Uren goedkeuren** | Werk | Een verantwoordelijke keurt op de urenstaat de uren van een medewerker over een periode goed. Goedgekeurde uren liggen vast tot iemand de goedkeuring intrekt, en enkel goedgekeurde uren gaan naar een factuur in regie | [Uren goedkeuren](../work/timesheet.md#uren-goedkeuren) |
 | **Facturatieschema** | Verkoop | Nimble zet de facturen van een aanvaarde offerte op het juiste moment als klad klaar: een voorschot bij de aanvaarding en bij de start van de werken, en het saldo bij de oplevering | [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
@@ -84,6 +85,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Werfstart aan de klant**: de band op de projectfiche en de twee sjablonen in Mailsjablonen verdwijnen, en de kwartierronde
   maakt geen taken meer. Wat de klant kent, blijft bewaard. Zet u de functie weer aan, dan geldt de start die er dan staat als
   gekend.
+- **De projectfase volgt**: het blok **De projectfase volgt** verdwijnt van Opvolging, en geen enkel project verschuift nog vanzelf.
+  De keuzes blijven bewaard. Zet u de functie weer aan, dan geldt wat elk project dan al bereikte als gezien: enkel wat daarna
+  gebeurt, verzet een project.
 - **Materieel**: **Materieel** verdwijnt uit de zijbalk, de tegel **Soorten materieel** van Platformbeheer, het tabblad **Materieel**
   uit het journaal van project en medewerker, en het blok **Materieel** van Opvolging. De ochtendronde maakt geen taken meer. Het
   register, de bewegingen en de keuringen blijven bewaard. Zet u de functie weer aan, dan staat elk stuk er terug waar zijn laatste

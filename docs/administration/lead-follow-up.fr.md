@@ -9,7 +9,7 @@ arrivent les demandes d'intervention.
 1. Cliquez sur **Administration** en bas de la barre latérale.
 2. Dans le groupe **Leads**, cliquez sur la tuile **Suivi**.
 
-![L'écran de réglages Suivi avec la case Suivi automatique activé, le champ Silencieux après (jours), le bloc Devis envoyés avec Suivre les devis sans réponse et Suivre après (jours), le bloc Demandes de prix avec la case Suivre les demandes de prix sans réponse, le bloc Achats avec les cases Suivre les livraisons en retard et Suivre les commandes de matériel et le champ Responsable des commandes, le bloc Parc de matériel avec les cases Suivre les contrôles et l'entretien, Suivre le matériel loué, Suivre le matériel sur les projets terminés et Suivre le matériel défectueux et le champ Responsable du matériel, le bloc La phase du lead suit avec Après un rendez-vous vers et Après un devis envoyé vers, tous deux sur pas automatiquement, le bloc Contrats d'entretien avec Préparer (jours avant) et la case Avertir le client de sa visite d'entretien, le bloc Matériel avec Signal (semaines avant le début), le bloc Rendez-vous avec les clients avec Rappel la veille (heure), le bloc Demandes d'intervention avec Type de projet pour un nouveau projet et la case Avertir le client de sa demande d'intervention, la case Les clients peuvent signaler une panne dans le portail, la case Toute personne disposant de l'autocollant peut signaler une panne et le champ Responsable des demandes du portail et de l'autocollant, et en bas les boutons Enregistrer et Lancer le suivi maintenant.](../images/leadopvolging-scherm-fr.png)
+![L'écran de réglages Suivi avec la case Suivi automatique activé, le champ Silencieux après (jours), le bloc Devis envoyés avec Suivre les devis sans réponse et Suivre après (jours), le bloc Demandes de prix avec la case Suivre les demandes de prix sans réponse, le bloc Achats avec les cases Suivre les livraisons en retard et Suivre les commandes de matériel et le champ Responsable des commandes, le bloc Parc de matériel avec les cases Suivre les contrôles et l'entretien, Suivre le matériel loué, Suivre le matériel sur les projets terminés et Suivre le matériel défectueux et le champ Responsable du matériel, le bloc La phase du lead suit avec Après un rendez-vous vers et Après un devis envoyé vers, tous deux sur pas automatiquement, le bloc La phase du projet suit avec Préparation après l'acceptation d'un devis, En attente de matériel après la première commande, En cours au début du chantier et Réceptionné après la réception, les autres événements sur pas automatiquement, et la case Projet sur Terminé après la facture finale cochée, le bloc Contrats d'entretien avec Préparer (jours avant) et la case Avertir le client de sa visite d'entretien, le bloc Matériel avec Signal (semaines avant le début), le bloc Rendez-vous avec les clients avec Rappel la veille (heure), le bloc Demandes d'intervention avec Type de projet pour un nouveau projet et la case Avertir le client de sa demande d'intervention, la case Les clients peuvent signaler une panne dans le portail, la case Toute personne disposant de l'autocollant peut signaler une panne et le champ Responsable des demandes du portail et de l'autocollant, et en bas les boutons Enregistrer et Lancer le suivi maintenant.](../images/leadopvolging-scherm-fr.png)
 
 ## Les trois règles
 
@@ -205,6 +205,47 @@ Choisissez **pas automatiquement** pour changer la phase vous-même. Un lead ne 
 est gagné, perdu ou en pause, il ne bouge pas. Le changement figure dans l'historique du lead. Voir aussi
 [La phase suit le rendez-vous et le devis](../crm/leads.md#la-phase-suit-le-rendez-vous-et-le-devis).
 
+## La phase du projet suit
+
+Ce bloc n'apparaît que si la fonction **La phase du projet suit** est activée (voir [Fonctions](features.md)). Un projet passe
+alors de lui-même à un **statut de production** suivant lorsqu'il se passe quelque chose. Pour chaque événement, vous choisissez le
+statut, ou **pas automatiquement** :
+
+| Événement | Quand |
+|---|---|
+| **Après l'acceptation d'un devis vers** | Un devis du projet est accepté |
+| **Après la première commande au fournisseur vers** | La première commande avec une ligne pour le projet |
+| **Quand toutes les commandes sont réceptionnées vers** | Tout ce qui a été commandé pour le projet est réceptionné |
+| **Après la planification vers** | Le projet figure sur le [planning](../work/planning.md) |
+| **Au début du chantier vers** | Le premier jour planifié est atteint, ou il existe déjà un bon de travail |
+| **Quand le début est confirmé au client vers** | Uniquement avec la fonction **Début de chantier au client** : **Prévenir le client** ou **Pas nécessaire** sur le projet. Voir [Le début de chantier au client](../work/projects.md#le-debut-de-chantier-au-client) |
+| **Après la réception vers** | La date **Réceptionné le** est atteinte |
+| **Après la facture finale vers** | La facture émise après laquelle le montant facturé atteint le montant convenu : les devis acceptés plus les travaux supplémentaires, comme sur la fiche du projet |
+
+Seul un projet **actif** avance, et uniquement **vers l'avant** : plus loin dans l'ordre de **Administration** › **Projets** ›
+**Statuts de production**. Si le projet est déjà plus loin, il ne bouge pas. Si deux choses arrivent en même temps, le projet passe
+au statut placé le plus loin dans la liste.
+
+Chaque événement compte **une seule fois** par projet. Si vous remettez vous-même un projet en arrière, le même événement ne le
+déplace plus. Un projet **en attente** n'avance que lorsqu'il redevient actif.
+
+À chaque changement, une note figure sur le projet, sous **Journal** › **Notes**, avec la raison, par exemple *Passé à
+« Réceptionné » après la réception du 06/12/2026*. Le changement lui-même figure dans l'**Historique**. Si un changement échoue,
+parce que le statut choisi a été supprimé ou que quelqu'un vient de déplacer le projet, une note le dit aussi. Un statut supprimé
+reste dans la liste avec *(supprimé)* derrière, jusqu'à ce que vous en choisissiez un autre.
+
+**Projet sur Terminé après la facture finale** (désactivé par défaut) met aussi, après la facture finale, le **Statut** du projet
+sur **Terminé**, dès qu'aucun ordre de travail n'est encore ouvert et que rien n'est plus planifié à partir d'aujourd'hui.
+Jusque-là, une note figure sur le projet et Nimble réessaie chaque matin.
+
+À l'activation de la fonction, ce que chaque projet a déjà atteint compte comme vu : rien ne bouge. Seul ce qui se passe ensuite
+déplace un projet.
+
+!!! tip "Choisissez les statuts dans l'ordre du travail"
+    Comme un projet ne fait qu'avancer, cela fonctionne le mieux quand l'ordre des **Statuts de production** suit l'ordre du travail.
+    Si vous choisissez après la réception un statut placé plus haut dans la liste que celui du début du chantier, rien ne se passe
+    après la réception.
+
 ## Rendez-vous avec les clients
 
 **Rappel la veille (heure)** est l'heure à laquelle un client reçoit un rappel par e-mail la veille de son rendez-vous, pour un
@@ -236,3 +277,4 @@ commandé* ou *Matériel : pas tout reçu* s'il manque encore du matériel. Par 
 - [Leads](../crm/leads.md)
 - [Tâches](../crm/tasks.md)
 - [Devis](../sales/quotes.md)
+- [Projets](../work/projects.md)

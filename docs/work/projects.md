@@ -159,6 +159,11 @@ De velden staan in twee kaarten: **Algemeen** en **Werf**.
 **Productiestatus**, **Projecttype** en **Verkoopfase** staan er alleen wanneer uw bedrijf waarden in
 die keuzelijst heeft.
 
+Staat de functie **De projectfase volgt** aan, dan gaat de **Productiestatus** ook vanzelf vooruit na de gebeurtenissen die uw
+bedrijf koos op [Opvolging](../administration/lead-follow-up.md#de-projectfase-volgt), bijvoorbeeld naar *Wacht op materiaal* na de
+eerste bestelling of naar *Opgeleverd* na de oplevering. Onder **Journaal** › **Notities** staat dan een notitie met de reden, en de
+wissel staat in het **Logboek**. Zet u de status zelf terug, dan verzet dezelfde gebeurtenis het project niet opnieuw.
+
 Het werfadres is optioneel. Kiest u een **klant** terwijl het werfadres nog leeg is, dan neemt de fiche het adres
 van de klant over, het land inbegrepen. Een werfadres dat al ingevuld is, blijft staan.
 

@@ -162,6 +162,12 @@ Les champs figurent dans deux cartes : **Général** et **Chantier**.
 **Statut de production**, **Type de projet** et **Phase commerciale** n'apparaissent que si votre entreprise
 a des valeurs dans cette liste de choix.
 
+Si la fonction **La phase du projet suit** est activée, le **Statut de production** avance aussi de lui-même après les événements
+choisis par votre entreprise sous [Suivi](../administration/lead-follow-up.md#la-phase-du-projet-suit), par exemple vers *En attente
+de matériel* après la première commande ou vers *Réceptionné* après la réception. Une note avec la raison figure alors sous
+**Journal** › **Notes**, et le changement figure dans l'**Historique**. Si vous remettez vous-même le statut en arrière, le même
+événement ne déplace plus le projet.
+
 L'adresse du chantier est facultative. Si vous choisissez un **client** alors que l'adresse du chantier est encore
 vide, la fiche reprend l'adresse du client, pays compris. Une adresse de chantier déjà remplie reste inchangée.
 

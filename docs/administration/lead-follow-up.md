@@ -9,7 +9,7 @@ gebeurt, en hoe serviceverzoeken binnenkomen.
 1. Klik onderaan in de zijbalk op **Platformbeheer**.
 2. Klik in de groep **Leads** op de tegel **Opvolging**.
 
-![Het instellingenscherm Opvolging met het vinkje Automatische opvolging aan, het veld Stil na (dagen), het blok Verstuurde offertes met Offertes zonder antwoord opvolgen en Opvolgen na (dagen), het blok Prijsaanvragen met het vinkje Prijsaanvragen zonder antwoord opvolgen, het blok Inkoop met de vinkjes Leveringen te laat opvolgen en Materiaal bestellen opvolgen en het veld Verantwoordelijke voor bestellingen, het blok Materieel met de vinkjes Keuringen en onderhoud opvolgen, Gehuurd materieel opvolgen, Materieel op afgewerkte projecten opvolgen en Defect materieel opvolgen en het veld Verantwoordelijke materieel, het blok De leadfase volgt met Na een afspraak naar en Na een verstuurde offerte naar, allebei op niet automatisch, het blok Onderhoudscontracten met Klaarzetten (dagen vooraf) en het vinkje De klant verwittigen over zijn onderhoudsbezoek, het blok Materiaal met Signaal (weken vóór de start), het blok Afspraken met klanten met Herinnering de dag vooraf (uur), het blok Serviceverzoeken met Projecttype voor een nieuw project, het vinkje De klant verwittigen over zijn serviceverzoek en het vinkje Klanten kunnen een storing melden in het portaal, het vinkje Iedereen met de sticker kan een storing melden en het veld Verantwoordelijke voor verzoeken uit het portaal en via de sticker, en onderaan de knoppen Bewaren en Opvolging nu draaien.](../images/leadopvolging-scherm.png)
+![Het instellingenscherm Opvolging met het vinkje Automatische opvolging aan, het veld Stil na (dagen), het blok Verstuurde offertes met Offertes zonder antwoord opvolgen en Opvolgen na (dagen), het blok Prijsaanvragen met het vinkje Prijsaanvragen zonder antwoord opvolgen, het blok Inkoop met de vinkjes Leveringen te laat opvolgen en Materiaal bestellen opvolgen en het veld Verantwoordelijke voor bestellingen, het blok Materieel met de vinkjes Keuringen en onderhoud opvolgen, Gehuurd materieel opvolgen, Materieel op afgewerkte projecten opvolgen en Defect materieel opvolgen en het veld Verantwoordelijke materieel, het blok De leadfase volgt met Na een afspraak naar en Na een verstuurde offerte naar, allebei op niet automatisch, het blok De projectfase volgt met Voorbereiding na de aanvaarding van een offerte, Wacht op materiaal na de eerste bestelling, In uitvoering bij de start van de werf en Opgeleverd na de oplevering, de andere gebeurtenissen op niet automatisch, en het vinkje Project op Afgewerkt na de eindfactuur aan, het blok Onderhoudscontracten met Klaarzetten (dagen vooraf) en het vinkje De klant verwittigen over zijn onderhoudsbezoek, het blok Materiaal met Signaal (weken vóór de start), het blok Afspraken met klanten met Herinnering de dag vooraf (uur), het blok Serviceverzoeken met Projecttype voor een nieuw project, het vinkje De klant verwittigen over zijn serviceverzoek en het vinkje Klanten kunnen een storing melden in het portaal, het vinkje Iedereen met de sticker kan een storing melden en het veld Verantwoordelijke voor verzoeken uit het portaal en via de sticker, en onderaan de knoppen Bewaren en Opvolging nu draaien.](../images/leadopvolging-scherm.png)
 
 ## De drie regels
 
@@ -201,6 +201,46 @@ Kies **niet automatisch** om de fase met de hand te laten. Een lead gaat enkel v
 gewonnen, verloren of gepauzeerd, dan blijft hij staan. De wijziging staat in het logboek van de lead. Zie ook
 [De fase volgt de afspraak en de offerte](../crm/leads.md#de-fase-volgt-de-afspraak-en-de-offerte).
 
+## De projectfase volgt
+
+Dit blok staat er enkel wanneer de functie **De projectfase volgt** aan staat (zie [Functies](features.md)). Een project gaat dan
+vanzelf naar een volgende **productiestatus** wanneer er iets gebeurt. Per gebeurtenis kiest u de status, of **niet automatisch**:
+
+| Gebeurtenis | Wanneer |
+|---|---|
+| **Na de aanvaarding van een offerte naar** | Een offerte van het project is aanvaard |
+| **Na de eerste bestelling bij een leverancier naar** | De eerste bestelling met een regel voor het project |
+| **Als alle bestellingen ontvangen zijn naar** | Alles wat voor het project besteld is, is ontvangen |
+| **Na de inplanning op het planbord naar** | Het project staat op het [planbord](../work/planning.md) |
+| **Bij de start van de werf naar** | De eerste geplande dag is bereikt, of er is al een werkbon |
+| **Als de start aan de klant bevestigd is naar** | Enkel met de functie **Werfstart aan de klant**: **Klant verwittigen** of **Niet nodig** op het project. Zie [De werfstart aan de klant](../work/projects.md#de-werfstart-aan-de-klant) |
+| **Na de oplevering naar** | De datum bij **Opgeleverd op** is bereikt |
+| **Na de eindfactuur naar** | De uitgereikte factuur waarna het gefactureerde het afgesproken bedrag bereikt: de aanvaarde offertes plus het meerwerk, zoals op de projectfiche |
+
+Enkel een **actief** project schuift, en enkel **vooruit**: verder in de volgorde van **Platformbeheer** › **Projecten** ›
+**Productiestatus**. Staat het project al verder, dan blijft het staan. Gebeuren er twee dingen tegelijk, dan gaat het project naar
+de status die het verst in de lijst staat.
+
+Elke gebeurtenis telt **één keer** per project. Zet u een project zelf terug, dan verzet dezelfde gebeurtenis het niet opnieuw.
+Een project **in wacht** schuift pas wanneer het weer actief is.
+
+Bij elke wissel staat er een notitie op het project, onder **Journaal** › **Notities**, met de reden, bijvoorbeeld *Naar Opgeleverd
+na de oplevering op 06/12/2026*. De wissel zelf staat in het **Logboek**. Lukt een wissel niet, omdat de gekozen status
+verwijderd is of iemand het project net verzette, dan zegt een notitie dat ook. Een verwijderde status blijft in de keuzelijst
+staan met *(verwijderd)* erachter, tot u een andere kiest.
+
+**Project op Afgewerkt na de eindfactuur** (standaard uit) zet na de eindfactuur ook de **Status** van het project op
+**Afgewerkt**, zodra er geen werkorder meer open staat en er vanaf vandaag niets meer gepland is. Tot dan staat er één notitie op
+het project, en probeert Nimble het elke ochtend opnieuw.
+
+Bij het aanzetten van de functie geldt wat elk project al bereikte als gezien: er verschuift niets. Enkel wat daarna gebeurt,
+verzet een project.
+
+!!! tip "Kies de statussen in de volgorde van het werk"
+    Omdat een project enkel vooruit gaat, werkt dit het best wanneer de volgorde bij **Productiestatus** de volgorde van het werk
+    volgt. Kiest u na de oplevering een status die hoger in de lijst staat dan die na de start, dan gebeurt er na de oplevering
+    niets.
+
 ## Afspraken met klanten
 
 **Herinnering de dag vooraf (uur)** is het uur waarop een klant de dag vóór zijn afspraak een herinnering per mail krijgt,
@@ -233,3 +273,4 @@ besteld* of *Materiaal: niet alles binnen* als er nog materiaal ontbreekt. Stand
 - [Leads](../crm/leads.md)
 - [Taken](../crm/tasks.md)
 - [Offertes](../sales/quotes.md)
+- [Projecten](../work/projects.md)
