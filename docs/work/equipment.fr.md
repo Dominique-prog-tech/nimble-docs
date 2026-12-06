@@ -78,7 +78,7 @@ L'onglet **Historique** montre deux cartes :
   moment, qui l'a fait et la remarque. Si elle est revenue défectueuse, c'est indiqué.
 - **Résultats des contrôles** : chaque résultat avec le jour, le résultat, qui a contrôlé et l'attestation.
 
-![L'onglet Historique de la carotteuse diamant M0007 : le mouvement Repris avec l'état Défectueux et la remarque Le moteur cale en charge, en dessous Sorti chez un collaborateur et Enregistré dans le registre.](../images/materieel-geschiedenis-fr.png)
+![L'onglet Historique de la carotteuse diamant M0007 : le mouvement Repris avec l'état Défectueux, la remarque Le moteur cale en charge et le lien Annuler le mouvement, en dessous Sorti chez un collaborateur et Enregistré dans le registre. Le bloc Résultats des contrôles est encore vide.](../images/materieel-geschiedenis-fr.png)
 
 **Annuler le mouvement** se trouve au dernier mouvement. Vous indiquez une raison ; le mouvement reste barré dans l'historique, avec qui
 l'a annulé et pourquoi. La pièce se retrouve ensuite où elle était auparavant, dans l'état d'auparavant.

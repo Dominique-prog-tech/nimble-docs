@@ -75,7 +75,7 @@ Het tabblad **Geschiedenis** toont twee kaarten:
   moment, wie het deed en de opmerking. Werd het defect teruggebracht, dan staat dat erbij.
 - **Keuringsuitslagen**: elke uitslag met de dag, de uitkomst, wie keurde en het attest.
 
-![Het tabblad Geschiedenis van de diamantboormachine M0007: de beweging Teruggenomen met de toestand Defect en de opmerking Motor slaat af onder belasting, daaronder Uitgegeven aan een medewerker en Opgenomen in het register.](../images/materieel-geschiedenis.png)
+![Het tabblad Geschiedenis van de diamantboormachine M0007: de beweging Teruggenomen met de toestand Defect, de opmerking Motor slaat af onder belasting en de link Ongedaan maken, daaronder Uitgegeven aan een medewerker en Opgenomen in het register. Het blok Keuringsuitslagen is nog leeg.](../images/materieel-geschiedenis.png)
 
 **Ongedaan maken** staat bij de laatste beweging. U geeft een reden; de beweging blijft doorstreept in de geschiedenis staan, met
 wie ze ongedaan maakte en waarom. Het stuk staat daarna weer waar het voordien stond, in de toestand van voordien.
