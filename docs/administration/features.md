@@ -57,6 +57,8 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Aanmaningen automatisch versturen** | Verkoop | Op werkdagen vertrekken de aanmaningen die u kiest vanzelf, met de factuur als pdf. Enkel als de bank die dag opgehaald is en er geen betaling op afpunten wacht. De ingebrekestelling verstuurt u altijd zelf | [Automatisch versturen](../sales/reminders.md#automatisch-versturen) |
 | **Reden verplicht bij een geweigerde offerte** | Verkoop | Wie een offerte op geweigerd zet, zegt waarom: een reden uit de lijst Verliesredenen, of zonder lijst een toelichting. Weigert de klant zelf online, dan blijft de reden vrij | [Het antwoord van de klant vastleggen](../sales/quotes.md#het-antwoord-van-de-klant-vastleggen) |
 | **Afspraken van anderen afschermen** | Verkoop | Zonder het recht **Details van andermans afspraken zien** staat een afspraak van een collega als **Bezet**: met haar uur, maar zonder titel, klant of plaats. Een afspraak die u **Privé** zet, ziet enkel wie eraan deelneemt | [Afspraken van anderen afschermen](../crm/agenda.md#afspraken-van-anderen-afschermen) |
+| **Weeknummers in de agenda** | Verkoop | De datumbalk van de agenda toont ook de week, bv. *30 november 2026 - 4 december 2026 · week 49*; in de maandweergave de weken van de maand. De weken beginnen op maandag, zoals in België gebruikelijk | [Weeknummers](../crm/agenda.md#weeknummers) |
+| **De agenda onthoudt uw keuze** | Verkoop | Wie u aanvinkt bij **Agenda van**, de groep, **Samen** of **Per persoon** en de weergave blijven bewaard voor elke gebruiker apart, ook op een ander toestel. De agenda opent altijd op vandaag | [De agenda onthoudt uw keuze](../crm/agenda.md#de-agenda-onthoudt-uw-keuze) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
 | **Prijsaanvragen** | Inkoop | Vraagt dezelfde posten van een offerte of een project aan meerdere leveranciers of onderaannemers, elk in een eigen mail. U legt per partij haar antwoord vast, vergelijkt de prijzen en neemt de gekozen prijs over in de offerte of in een bestelling | [Prijsaanvragen](../purchasing/price-requests.md) |
 | **Inkoopopvolging** | Inkoop | Toont welke leveringen hun verwachte datum voorbij zijn, met een kaart op het dashboard. De ochtendronde maakt een taak bij een levering die te laat is, en een taak om materiaal te bestellen wanneer een werf die binnenkort start nog niet alles besteld heeft | [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
@@ -120,6 +122,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Afspraken van anderen afschermen**: iedereen die de agenda mag bekijken, ziet weer elke afspraak in detail, en het vinkje **Privé**
   verdwijnt uit het venster. Wat privé stond, blijft zo bewaard, en het recht blijft bij de rollen staan. Zet u de functie weer aan,
   dan geldt het opnieuw.
+- **Weeknummers in de agenda**: de datumbalk van de agenda toont weer enkel de datums.
+- **De agenda onthoudt uw keuze**: de agenda opent weer op uw eigen agenda, **Samen** en per **Werkweek**. Wat u het laatst koos, blijft
+  bewaard: zet u de functie weer aan, dan opent de agenda daar opnieuw.
 - **Soort van een bijlage**: de keuze bij het opladen, het aanpassen en de filter op de bijlagentabs en de tegel **Soorten bijlagen**
   verdwijnen. De soort blijft op elke bijlage bewaard en staat er terug wanneer u de functie weer aanzet. Bij het eerste aanzetten
   krijgt een lege lijst zes soorten om mee te beginnen.

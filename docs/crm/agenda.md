@@ -41,6 +41,28 @@ de mensen en hun afspraken blijven staan.
 **Groep bewaren** ziet u wanneer u afspraken mag bewerken. Een collega die uit dienst gaat, valt uit de selectie maar blijft
 in de groep.
 
+### Weeknummers
+
+Staat de functie **Weeknummers in de agenda** aan op [Functies](../administration/features.md), dan toont de datumbalk boven de
+agenda ook de week: *30 november 2026 - 4 december 2026 · week 49*. In de weergave **Maand** staan de weken van de maand, bijvoorbeeld
+*december 2026 · weken 49–53*.
+
+De weken tellen zoals in België gebruikelijk: een week begint op maandag, en week 1 is de week met de eerste donderdag van het jaar.
+Daardoor hoort 1 januari 2027 nog bij week 53 van 2026.
+
+### De agenda onthoudt uw keuze
+
+Staat de functie **De agenda onthoudt uw keuze** aan, dan opent de agenda zoals u ze het laatst verliet: dezelfde mensen bij **Agenda
+van**, dezelfde **Groep**, **Samen** of **Per persoon**, en dezelfde weergave. Dat geldt per gebruiker, ook op een ander toestel. Er is
+geen knop: elke wijziging wordt meteen onthouden.
+
+- De agenda opent altijd op **vandaag**, of op de dag uit een link in Outlook.
+- Werkt een collega die u aanvinkte niet meer op kantoor, dan valt hij weg. Blijft er niemand over, dan opent uw eigen agenda.
+- Een groep staat er terug als haar mensen nog dezelfde zijn als wat u aanvinkte. Vinkte u er iemand bij, dan staan de mensen
+  aangevinkt zonder de naam van de groep.
+
+Zonder deze functie opent de agenda telkens op uw eigen agenda, **Samen** en per **Werkweek**.
+
 ## Een afspraak plannen
 
 Klik op **Nieuwe afspraak**, of dubbelklik op een lege plek in de agenda. Met de knop staat de afspraak klaar voor u, vandaag

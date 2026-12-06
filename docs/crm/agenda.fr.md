@@ -44,6 +44,28 @@ disparaît ; les personnes et leurs rendez-vous restent.
 Vous voyez **Enregistrer le groupe** si vous pouvez modifier les rendez-vous. Un collègue qui quitte l'entreprise disparaît de la
 sélection, mais reste dans le groupe.
 
+### Numéros de semaine
+
+Si la fonction **Numéros de semaine dans l'agenda** est activée dans [Fonctions](../administration/features.md), la barre de dates
+au-dessus de l'agenda affiche aussi la semaine : *30 novembre 2026 - 4 décembre 2026 · semaine 49*. Dans l'affichage **Mois** figurent
+les semaines du mois, par exemple *décembre 2026 · semaines 49–53*.
+
+Les semaines se comptent comme d'usage en Belgique : une semaine commence le lundi, et la semaine 1 est celle qui contient le premier
+jeudi de l'année. Ainsi, le 1er janvier 2027 appartient encore à la semaine 53 de 2026.
+
+### L'agenda retient votre choix
+
+Si la fonction **L'agenda retient votre choix** est activée, l'agenda s'ouvre tel que vous l'avez quitté : les mêmes personnes dans
+**Agenda de**, le même **Groupe**, **Ensemble** ou **Par personne**, et le même affichage. Cela vaut par utilisateur, même sur un
+autre appareil. Il n'y a pas de bouton : chaque modification est retenue aussitôt.
+
+- L'agenda s'ouvre toujours sur **aujourd'hui**, ou sur le jour d'un lien dans Outlook.
+- Si un collègue que vous aviez coché ne travaille plus au bureau, il disparaît. S'il ne reste personne, votre propre agenda s'ouvre.
+- Un groupe réapparaît si ses membres sont encore ceux que vous aviez cochés. Si vous avez coché quelqu'un en plus, les personnes
+  restent cochées sans le nom du groupe.
+
+Sans cette fonction, l'agenda s'ouvre chaque fois sur votre propre agenda, **Ensemble** et par **Semaine de travail**.
+
 ## Planifier un rendez-vous
 
 Cliquez sur **Nouveau rendez-vous**, ou double-cliquez sur un emplacement libre de l'agenda. Avec le bouton, le rendez-vous est
