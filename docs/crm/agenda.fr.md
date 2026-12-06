@@ -82,6 +82,7 @@ vous avez cliqué.
 | **Autres participants** | Les collègues qui y participent aussi. Le rendez-vous figure aussi dans leur agenda |
 | **À propos de** | La relation, le lead ou le projet concerné. Tapez pour chercher |
 | **Lieu** | Où le rendez-vous a lieu |
+| **Statut** | Uniquement si la fonction **Statut du rendez-vous** est activée : planifié, confirmé, effectué ou non honoré. Voir [Statut du rendez-vous](#statut-du-rendez-vous) |
 | **Description** | Les détails |
 | **Prévenir le client par e-mail** | Le client reçoit une confirmation, et un e-mail lorsque le rendez-vous change ou est annulé. Voir [Prévenir le client](#prevenir-le-client) |
 | **Privé** | Uniquement si la fonction **Masquer les rendez-vous des autres** est activée. Les personnes qui ne participent pas voient seulement que les participants sont occupés. Voir [Masquer les rendez-vous des autres](#masquer-les-rendez-vous-des-autres) |
@@ -118,6 +119,26 @@ Peeters*, et sur la fiche, il figure comme étiquette à côté du titre. Vous v
 Vous gérez les types disponibles dans [Types de rendez-vous](../administration/appointment-types.fr.md). Un rendez-vous qui apparaît
 pour vous comme **Occupé** n'affiche pas de type.
 
+### Statut du rendez-vous
+
+Si la fonction **Statut du rendez-vous** est activée dans [Fonctions](../administration/features.fr.md), vous choisissez à côté du
+lieu le **Statut** du rendez-vous. Un nouveau rendez-vous commence toujours à **Planifié**.
+
+| Statut | Quand | Dans l'agenda |
+|---|---|---|
+| **Planifié** | Le rendez-vous est fixé | Comme d'habitude |
+| **Confirmé** | Le client a confirmé le rendez-vous | Une coche devant le titre, par exemple *✓ Salle de bain Peeters* |
+| **Effectué** | Le rendez-vous a eu lieu | Comme d'habitude |
+| **Non honoré** | Le client ne s'est pas présenté | En gris, avec un pointillé et en italique |
+
+Sur la fiche, le statut figure comme étiquette à côté du titre, sauf pour Planifié. En haut de l'onglet **Rendez-vous**, vous lisez
+combien de fois le client ne s'est pas présenté, par exemple *Non honoré : 2 fois*.
+
+- **Confirmé** reflète ce que le client vous a fait savoir. Choisir un statut n'envoie aucun e-mail au client.
+- Si un rendez-vous n'a pas lieu, vous l'**annulez** comme d'habitude. Un rendez-vous annulé n'affiche pas de statut et n'est pas
+  compté dans Non honoré.
+- Un rendez-vous qui apparaît pour vous comme **Occupé** n'affiche pas de statut et n'est pas compté.
+
 ## Ouvrir ou déplacer un rendez-vous
 
 **Double-cliquez** sur un rendez-vous pour l'ouvrir. Vous voyez les mêmes champs que lors de la planification.
@@ -145,7 +166,8 @@ Dans la fenêtre d'un rendez-vous existant figurent deux boutons, en bas à droi
 
 Sur la fiche d'un **lead**, d'une **relation** et d'un **projet** figure sous **Journal** l'onglet **Rendez-vous** : les rendez-vous qui y sont
 liés, les plus récents d'abord, avec la date, l'heure et qui y participe. Un rendez-vous annulé est barré. Avec la fonction **Type de
-rendez-vous**, le type figure comme étiquette à côté du titre.
+rendez-vous**, le type figure comme étiquette à côté du titre. Avec la fonction **Statut du rendez-vous**, le
+statut y figure aussi, et en haut, combien de fois le client ne s'est pas présenté.
 
 - **Nouveau rendez-vous** ouvre la fenêtre avec **À propos de** déjà rempli.
 - Cliquez sur un rendez-vous pour l'ouvrir.

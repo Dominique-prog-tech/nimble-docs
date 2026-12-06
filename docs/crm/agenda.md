@@ -78,6 +78,7 @@ op het volgende hele uur tussen 8 en 18 u; na 18 u op de volgende werkdag om 8 u
 | **Andere deelnemers** | Collega's die er ook bij zijn. De afspraak staat ook in hun agenda |
 | **Waarover** | De relatie, de lead of het project waarover de afspraak gaat. Typ om te zoeken |
 | **Plaats** | Waar de afspraak doorgaat |
+| **Status** | Enkel als de functie **Status van een afspraak** aan staat: gepland, bevestigd, gebeurd of niet gekomen. Zie [De status van een afspraak](#de-status-van-een-afspraak) |
 | **Omschrijving** | De details |
 | **Klant verwittigen per mail** | De klant krijgt een bevestiging, en een mail wanneer de afspraak verandert of geannuleerd wordt. Zie [De klant verwittigen](#de-klant-verwittigen) |
 | **Privé** | Enkel als de functie **Afspraken van anderen afschermen** aan staat. Wie niet deelneemt, ziet enkel dat de deelnemers bezet zijn. Zie [Afspraken van anderen afschermen](#afspraken-van-anderen-afschermen) |
@@ -114,6 +115,26 @@ fiche staat ze als label naast de titel. Zo ziet u in één oogopslag wat voor a
 Welke soorten er zijn, beheert u bij [Soorten afspraken](../administration/appointment-types.md). Een afspraak die voor u **Bezet**
 staat, toont geen soort.
 
+### De status van een afspraak
+
+Staat de functie **Status van een afspraak** aan op [Functies](../administration/features.md), dan kiest u naast de plaats de
+**Status** van de afspraak. Een nieuwe afspraak begint altijd op **Gepland**.
+
+| Status | Wanneer | In de agenda |
+|---|---|---|
+| **Gepland** | De afspraak staat vast | Zoals altijd |
+| **Bevestigd** | De klant heeft de afspraak bevestigd | Een vinkje vóór de titel, bijvoorbeeld *✓ Badkamer Peeters* |
+| **Gebeurd** | De afspraak is doorgegaan | Zoals altijd |
+| **Niet gekomen** | De klant kwam niet opdagen | Grijs, met een stippellijn en schuine letters |
+
+Op de fiche staat de status als label naast de titel, behalve bij Gepland. Bovenaan het tabblad **Afspraken** leest u hoeveel keer de
+klant niet kwam opdagen, bijvoorbeeld *Niet gekomen: 2 keer*.
+
+- **Bevestigd** zegt wat de klant u liet weten. Een status kiezen stuurt de klant geen mail.
+- Gaat een afspraak niet door, dan **annuleert** u ze zoals altijd. Een geannuleerde afspraak toont geen status en telt niet mee
+  bij Niet gekomen.
+- Een afspraak die voor u **Bezet** staat, toont geen status en telt niet mee.
+
 ## Een afspraak openen of verschuiven
 
 **Dubbelklik** op een afspraak om ze te openen. U ziet dezelfde velden als bij het plannen.
@@ -141,7 +162,8 @@ In het venster van een bestaande afspraak staan rechtsonder twee knoppen.
 
 Op de fiche van een **lead**, een **relatie** en een **project** staat onder **Journaal** het tabblad **Afspraken**: de afspraken die eraan
 hangen, de nieuwste eerst, met de datum, het uur en wie erbij is. Een geannuleerde afspraak staat doorstreept. Met de functie **Soort van
-een afspraak** staat de soort als label naast de titel.
+een afspraak** staat de soort als label naast de titel. Met de functie **Status van een afspraak** staat ook de
+status erbij, en bovenaan hoeveel keer de klant niet kwam opdagen.
 
 - **Nieuwe afspraak** opent het venster met **Waarover** al ingevuld.
 - Klik op een afspraak om ze te openen.
