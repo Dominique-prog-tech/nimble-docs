@@ -40,8 +40,10 @@ Deux colonnes n'apparaissent que si une fonction est activée sur la page [Fonct
   pour des projets en cours. Sous zéro, le nombre s'affiche en rouge : le stock ne couvre pas les réservations. Voir
   [Réservé et libre](#reserve-et-libre).
 
-Sous le bouton **Importer** figurent **Importer une liste de prix**, **Importer des compositions** et **Vérifier les
-types**. Vous n'y voyez que ce que vous pouvez faire.
+Sous le bouton **Importer** figurent **Importer une liste d'articles**, **Importer une liste de prix**, **Importer des
+compositions** et **Vérifier les types**. Vous n'y voyez que ce que vous pouvez faire. **Importer une liste d'articles** importe vos
+propres articles, avec leur stock, et n'apparaît que si la fonction [Importer des données](../administration/data-import.md) est
+activée.
 
 ## Créer ou modifier un article
 

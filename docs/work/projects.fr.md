@@ -37,6 +37,8 @@ valeurs dans cette liste de choix.
 Ces listes se gèrent sous **Administration**.
 
 - **Nouveau projet** ouvre une fiche vide.
+- **Importer des projets** importe une liste de projets depuis Excel ou CSV. Vous voyez le bouton si la fonction
+  [Importer des données](../administration/data-import.md) est activée et que vous pouvez modifier les projets.
 - Avec **Liste**, **Tableau** et **Chronologie** à côté du titre, vous passez de cette liste au [tableau](#le-tableau) ou à la [chronologie](#la-chronologie).
 - **Rechercher** filtre sur tout ce qui figure dans la liste.
 - Les trois boutons à côté de Rechercher sont le filtre, le sélecteur de colonnes et **Exporter**.

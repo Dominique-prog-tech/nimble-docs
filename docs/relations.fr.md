@@ -24,6 +24,8 @@ Cliquez sur **CRM → Relations** dans la barre latérale.
 - **Rechercher et filtrer** — utilisez la recherche de la grille pour trouver rapidement une relation.
 - **Exporter** — exportez la liste vers Excel ou CSV.
 - **Nouveau** — cliquez sur **Nouvelle relation**.
+- **Importer des relations** importe une liste de relations depuis Excel ou CSV. Vous voyez le bouton si la fonction
+  [Importer des données](administration/data-import.md) est activée et que vous pouvez modifier les relations.
 - **Modifier** — **double-cliquez** une ligne pour ouvrir la fiche.
 - **Journal** — cliquez à droite sur le rail **Journal** pour le côté de la relation sélectionnée. Il comporte sept onglets :
     - **Contacts** — qui contacter chez ce client. Les adresses e-mail et les numéros sont cliquables, ce qui vous permet d'appeler ou d'écrire sans ouvrir la fiche. Cliquez une carte pour ouvrir la fiche de contact. Si vous pouvez modifier les relations, **Nouvelle personne de contact** en crée une directement liée à ce client.

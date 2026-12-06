@@ -29,6 +29,8 @@ Klik in de zijbalk op **CRM → Contactpersonen**.
 De zoekbalk zoekt over alle kolommen, ook over **Relaties**: typ een naam om te zien wie daar werkt. Een persoon die aan geen enkele relatie hangt, toont de melding *aan geen relatie gekoppeld*; ook die vindt u hier terug.
 
 - **Nieuw** — klik op **Nieuwe contactpersoon**. Die knop ziet u enkel als u relaties mag wijzigen.
+- **Contactpersonen inlezen** leest een lijst contactpersonen in uit Excel of CSV. U ziet de knop als de functie
+  [Gegevens inlezen](../administration/data-import.md) aan staat en u relaties mag wijzigen.
 - **Bewerken** — **dubbelklik** een rij.
 - **Naar de klant springen** — klik een naam in de kolom **Relaties** aan; de klantenfiche opent meteen.
 - **Exporteren** — de lijst naar Excel of CSV.

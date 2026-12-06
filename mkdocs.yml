@@ -196,6 +196,7 @@ plugins:
             Platformbeheer: Administration
             Bedrijfsfiche: Fiche d'entreprise
             Functies: Fonctions
+            Gegevens inlezen: Importer des données
             Documentsjablonen: Modèles de documents
             Mailsjablonen: Modèles de mail
             Mailafzenders: Expéditeurs de mail
@@ -365,6 +366,7 @@ nav:
     - Platformbeheer: administration/platform-management.md
     - Bedrijfsfiche: settings/company-profile.md
     - Functies: administration/features.md
+    - Gegevens inlezen: administration/data-import.md
     - Documentsjablonen: settings/document-templates.md
     - Mailsjablonen: settings/mail-templates.md
     - Mailafzenders: settings/mail-senders.md

@@ -29,6 +29,8 @@ Cliquez sur **CRM → Personnes de contact** dans la barre latérale.
 La recherche porte sur toutes les colonnes, y compris **Relations** : tapez un nom pour voir qui y travaille. Une personne liée à aucune relation affiche le message *liée à aucune relation* ; vous la retrouvez donc également ici.
 
 - **Nouveau** — cliquez sur **Nouvelle personne de contact**. Ce bouton n'apparaît que si vous pouvez modifier les relations.
+- **Importer des personnes de contact** importe une liste de personnes de contact depuis Excel ou CSV. Vous voyez le bouton si
+  la fonction [Importer des données](../administration/data-import.md) est activée et que vous pouvez modifier les relations.
 - **Modifier** — **double-cliquez** une ligne.
 - **Aller au client** — cliquez un nom dans la colonne **Relations** ; la fiche client s'ouvre directement.
 - **Exporter** — la liste vers Excel ou CSV.

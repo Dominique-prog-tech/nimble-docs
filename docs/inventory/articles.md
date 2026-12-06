@@ -39,8 +39,9 @@ Twee kolommen staan er enkel als een functie aan staat op de pagina [Functies](.
   projecten. Onder nul staat het getal in het rood: de voorraad dekt de reservaties niet. Zie
   [Gereserveerd en vrij](#gereserveerd-en-vrij).
 
-Onder de knop **Inlezen** staan **Prijslijst inlezen**, **Samenstellingen inlezen** en **Soorten nakijken**. U ziet er enkel
-wat u mag doen.
+Onder de knop **Inlezen** staan **Artikellijst inlezen**, **Prijslijst inlezen**, **Samenstellingen inlezen** en **Soorten
+nakijken**. U ziet er enkel wat u mag doen. **Artikellijst inlezen** leest uw eigen artikelen in, met hun voorraad, en staat er enkel
+als de functie [Gegevens inlezen](../administration/data-import.md) aan staat.
 
 ## Een artikel aanmaken of bewerken
 

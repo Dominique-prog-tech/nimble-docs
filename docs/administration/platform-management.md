@@ -15,7 +15,7 @@ Klik onderaan in de zijbalk op **Platformbeheer**.
 
 | Groep | Tegels |
 |---|---|
-| **Bedrijf** | [Bedrijfsfiche](../settings/company-profile.md), [Functies](features.md) |
+| **Bedrijf** | [Bedrijfsfiche](../settings/company-profile.md), [Functies](features.md), [Gegevens inlezen](data-import.md) |
 | **Artikelen** | [Artikelfamilies](article-families.md), [Eenheden](units.md) |
 | **Projecten** | [Productiestatus](production-statuses.md), [Verkoopfase](pipeline-statuses.md), [Projecttypes](project-types.md), [Soorten installatie](installation-types.md), [Soorten afwezigheid](absence-types.md), [Soorten onkosten](expense-types.md), [Werksoorten](work-types.md), [Werfvoorbereiding](site-preparation.md), [Standaardmappen](default-folders.md) |
 | **Relaties** | [Klantcategorieën](account-categories.md), [Contactfuncties](contact-functions.md), [Aansprekingen](contact-salutations.md) |

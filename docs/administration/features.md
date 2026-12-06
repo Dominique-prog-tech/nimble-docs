@@ -10,11 +10,11 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met vier groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, Materieel en Uren goedkeuren, Verkoop met Facturatieschema, Boekhoudadres en Aanmaningen automatisch versturen, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vijf groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, Materieel en Uren goedkeuren, Verkoop met Facturatieschema, Boekhoudadres en Aanmaningen automatisch versturen, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties, en Algemeen met Gegevens inlezen. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 
-De functies staan per groep: **Werk**, **Verkoop**, **Voorraad** en **Inkoop**. Elke functie heeft een schakelaar, haar naam en één
+De functies staan per groep: **Werk**, **Verkoop**, **Voorraad**, **Inkoop** en **Algemeen**. Elke functie heeft een schakelaar, haar naam en één
 zin uitleg. Lees die zin voor u een functie aanzet.
 
 - Klik op de **schakelaar** van een functie. Er is geen knop **Bewaren**: de klik bewaart meteen.
@@ -59,6 +59,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Inkoopopvolging** | Inkoop | Toont welke leveringen hun verwachte datum voorbij zijn, met een kaart op het dashboard. De ochtendronde maakt een taak bij een levering die te laat is, en een taak om materiaal te bestellen wanneer een werf die binnenkort start nog niet alles besteld heeft | [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
 | **Betaalbestand (SEPA)** | Inkoop | Kies de goedgekeurde aankoopfacturen die u betaalt en maak er één SEPA-bestand van, om op te laden in uw bank. Nimble onthoudt welke facturen in het bestand zitten tot ze betaald zijn; de leverancier krijgt zijn rekening op de relatiefiche | [Betalen](../purchasing/payments.md) |
 | **Reclamaties** | Inkoop | Noteer bij elke ontvangst per regel of er iets misliep: een tekort, schade of een verkeerd artikel. De bestelling krijgt dan Reclamatie open, u mailt de leverancier vanuit de bestelling en sluit de reclamatie af wanneer het rechtgezet is | [Reclamaties](../purchasing/purchase-orders.md#reclamaties) |
+| **Gegevens inlezen** | Algemeen | Lees uw relaties, contactpersonen, artikelen en projecten in uit Excel of CSV, bijvoorbeeld bij de overstap van een ander pakket. U ziet eerst wat er zal gebeuren, alles wordt in één keer bewaard, en een beurt is terug te draaien | [Gegevens inlezen](data-import.md) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 
@@ -99,6 +100,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Reclamaties**: de kolommen **Probleem** en **Opmerking** in het ontvangstvenster, het rood, de kaart en de knoppen op de
   bestelling, de kolom in de lijst en het sjabloon in Mailsjablonen verdwijnen. De problemen en afgesloten reclamaties blijven
   bewaard en staan er terug wanneer u de functie weer aanzet.
+- **Gegevens inlezen**: de tegel op Platformbeheer en de knoppen op de lijsten van relaties, contactpersonen, artikelen en projecten
+  verdwijnen. Wat ingelezen werd, blijft gewone gegevens, en de vorige keren blijven bewaard. Zet u de functie weer aan, dan staan ze
+  er terug en kunt u een beurt nog terugdraaien.
 
 ## Zie ook
 

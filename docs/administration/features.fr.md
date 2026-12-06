@@ -11,11 +11,11 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions avec quatre groupes. Travail avec Types de travail, Capacité, Délai d'exécution, Début de chantier au client, Matériel et Approbation des heures, Vente avec Échéancier de facturation, Adresse comptable et Envoi automatique des rappels, Stock avec Réservation de stock, et Achats avec Demandes de prix, Suivi des achats, Fichier de paiement (SEPA) et Réclamations. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions avec cinq groupes. Travail avec Types de travail, Capacité, Délai d'exécution, Début de chantier au client, Matériel et Approbation des heures, Vente avec Échéancier de facturation, Adresse comptable et Envoi automatique des rappels, Stock avec Réservation de stock, et Achats avec Demandes de prix, Suivi des achats, Fichier de paiement (SEPA) et Réclamations, et Général avec Importer des données. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 
-Les fonctions sont classées par groupe : **Travail**, **Vente**, **Stock** et **Achats**. Chaque fonction a un interrupteur, son nom
+Les fonctions sont classées par groupe : **Travail**, **Vente**, **Stock**, **Achats** et **Général**. Chaque fonction a un interrupteur, son nom
 et une phrase d'explication. Lisez cette phrase avant d'activer une fonction.
 
 - Cliquez sur l'**interrupteur** d'une fonction. Il n'y a pas de bouton **Enregistrer** : le clic enregistre
@@ -62,6 +62,7 @@ droits dans [Rôles](roles.md).
 | **Suivi des achats** | Achats | Montre quelles livraisons ont dépassé leur date prévue, avec une carte sur le tableau de bord. La tournée du matin crée une tâche pour une livraison en retard, et une tâche pour commander le matériel quand un chantier qui démarre bientôt n'a pas encore tout commandé | [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
 | **Fichier de paiement (SEPA)** | Achats | Choisissez les factures d'achat approuvées que vous payez et créez-en un seul fichier SEPA, à charger dans votre banque. Nimble retient quelles factures se trouvent dans le fichier jusqu'à leur paiement ; le fournisseur reçoit son compte sur la fiche relation | [Payer](../purchasing/payments.md) |
 | **Réclamations** | Achats | Notez à chaque réception, par ligne, si quelque chose s'est mal passé : un manque, des dégâts ou un mauvais article. La commande reçoit alors Réclamation ouverte, vous envoyez un e-mail au fournisseur depuis la commande et clôturez la réclamation quand c'est réglé | [Réclamations](../purchasing/purchase-orders.md#reclamations) |
+| **Importer des données** | Général | Importez vos relations, personnes de contact, articles et projets depuis Excel ou CSV, par exemple lors du passage depuis un autre logiciel. Vous voyez d'abord ce qui va se passer, tout est enregistré en une fois, et un import peut être annulé | [Importer des données](data-import.md) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 
@@ -103,6 +104,9 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Réclamations** : les colonnes **Problème** et **Remarque** de la fenêtre de réception, le rouge, la carte et les boutons de la
   commande, la colonne de la liste et le modèle des Modèles de mail disparaissent. Les problèmes et les réclamations clôturées
   restent enregistrés et réapparaissent quand vous réactivez la fonction.
+- **Importer des données** : la tuile de l'Administration et les boutons des listes de relations, de personnes de contact, d'articles
+  et de projets disparaissent. Ce qui a été importé reste des données ordinaires, et les imports précédents restent enregistrés. Si
+  vous réactivez la fonction, ils réapparaissent et vous pouvez encore annuler un import.
 
 ## Voir aussi
 
