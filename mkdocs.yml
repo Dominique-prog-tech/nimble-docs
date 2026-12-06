@@ -226,6 +226,7 @@ plugins:
             Soorten onkosten: Types de dépenses
             Werksoorten: Types de travail
             Soorten materieel: Types de matériel
+            Soorten bijlagen: Types de pièces jointes
             Materieel: Matériel
             Afwezigheden: Absences
             Onkosten: Dépenses
@@ -380,6 +381,7 @@ nav:
     - Soorten onkosten: administration/expense-types.md
     - Werksoorten: administration/work-types.md
     - Soorten materieel: administration/equipment-types.md
+    - Soorten bijlagen: administration/attachment-types.md
     - Werfvoorbereiding: administration/site-preparation.md
     - Standaardmappen: administration/default-folders.md
     - Verkoopfases: administration/pipeline-statuses.md
