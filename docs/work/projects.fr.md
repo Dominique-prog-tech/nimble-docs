@@ -103,6 +103,8 @@ et **Réception**, et **États d'avancement** pour un projet avec un devis accep
 [Travailler avec une fiche](../fiches.md#onglets).
 Si la fonction **Demandes de prix** est activée, **Demandes de prix** y figure aussi après **Rendez-vous** : les
 [demandes de prix](../purchasing/price-requests.md) de ce projet avec leur statut. Cliquez sur une demande pour l'ouvrir.
+Si la fonction **Matériel** est activée, **Matériel** y figure aussi : ce qui se trouve maintenant sur le projet et ce qui est arrivé et
+reparti. Voir [Le matériel d'un projet ou d'un collaborateur](equipment.md#le-materiel-dun-projet-ou-dun-collaborateur).
 
 En bas se trouve la barre de boutons : **Enregistrer**, **Dossier de projet**, **Dossier de chantier**, **Facturer en régie**, **Annuler** et,
 à part à droite, **Supprimer**. La barre reste en place pendant que vous faites défiler la fiche.

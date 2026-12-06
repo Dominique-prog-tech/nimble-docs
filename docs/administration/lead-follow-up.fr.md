@@ -135,6 +135,26 @@ Ce bloc n'apparaît que si la fonction **Suivi des achats** est activée dans [F
 
 Les tâches existantes restent en place si vous décochez une case. Cliquez sur **Enregistrer** après une modification.
 
+## Parc de matériel
+
+Ce bloc n'apparaît que si la fonction **Matériel** est activée dans [Fonctions](features.md). Chaque matin, Nimble vérifie le
+[matériel](../work/equipment.md#le-suivi). Chaque signal est activé par défaut, et chaque tâche se coche d'elle-même quand la raison
+disparaît.
+
+- **Suivre les contrôles et l'entretien** : un contrôle ou un entretien qui arrive à échéance dans les 30 jours donne une tâche au
+  responsable du matériel. Si un contrôle a déjà expiré, la tâche reçoit la priorité **Haute**. La tâche se coche quand le résultat est
+  saisi.
+- **Suivre le matériel loué** : la veille du retour d'une pièce louée, le responsable du matériel reçoit une tâche. Elle se coche quand
+  la pièce n'est plus louée ou reçoit une date plus tardive.
+- **Suivre le matériel sur les projets terminés** : s'il reste du matériel sur un projet réceptionné ou terminé, le responsable du
+  projet reçoit une tâche pour le récupérer. Elle se coche quand tout est revenu.
+- **Suivre le matériel défectueux** : une pièce reprise en état défectueux donne une tâche au responsable du matériel. Elle se coche
+  quand la pièce est de nouveau en ordre ou part en réparation.
+- **Responsable du matériel** : reçoit les tâches des contrôles, du matériel loué et défectueux. Vide = une tâche qui figure sous
+  **Personne** dans la liste des tâches.
+
+Les tâches existantes restent en place si vous décochez une case. Cliquez sur **Enregistrer** après une modification.
+
 ## Contrats d'entretien
 
 Le même tour prépare les visites de vos [contrats d'entretien](../work/maintenance.md).

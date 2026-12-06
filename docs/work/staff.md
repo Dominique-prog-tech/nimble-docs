@@ -37,6 +37,8 @@ U opent een fiche door te dubbelklikken op een rij.
 ![De fiche van Yves Maertens: links naam, code, type en functie, rechts telefoon, e-mail, uurkost met de uitleg eronder, uurartikel (regie) en Actief; daaronder de kaart Personeelsgegevens met in dienst van en tot, uren per week en statuut links, en het noodcontact met zijn telefoon rechts.](../images/medewerker-fiche.png)
 
 Links staat het tabblad **Algemeen**, rechts **Journaal**, met de tabbladen **Taken**, **Notities**, **Bijlagen** en **Logboek**.
+Staat de functie **Materieel** aan, dan staat er ook **Materieel**: wat de medewerker nu heeft en wat er kwam en ging. Zie
+[Materieel op een project of bij een medewerker](equipment.md#materieel-op-een-project-of-bij-een-medewerker).
 
 | Veld | Opmerking |
 |---|---|

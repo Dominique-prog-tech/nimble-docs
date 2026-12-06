@@ -101,6 +101,8 @@ en **Oplevering**, en **Vorderingsstaten** bij een project met een aanvaarde off
 [Werken met een fiche](../fiches.md#tabbladen).
 Staat de functie **Prijsaanvragen** aan, dan staat na **Afspraken** ook **Prijsaanvragen**: de
 [prijsaanvragen](../purchasing/price-requests.md) van dit project met hun stand. Klik een aanvraag om ze te openen.
+Staat de functie **Materieel** aan, dan staat er ook **Materieel**: wat er nu op het project staat en wat er kwam en ging. Zie
+[Materieel op een project of bij een medewerker](equipment.md#materieel-op-een-project-of-bij-een-medewerker).
 
 Onderaan staat de knoppenbalk: **Bewaren**, **Projectdossier**, **Werfmap**, **Factureren in regie**, **Annuleren** en, apart rechts,
 **Verwijderen**. De balk blijft staan terwijl u door de fiche scrolt.

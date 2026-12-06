@@ -134,6 +134,25 @@ Dit blok staat er enkel als de functie **Inkoopopvolging** aan staat op [Functie
 
 Taken die er al staan, blijven staan als u een vinkje uitzet. Klik op **Bewaren** na een wijziging.
 
+## Materieel
+
+Dit blok staat er enkel als de functie **Materieel** aan staat op [Functies](features.md). Elke ochtend kijkt Nimble het
+[materieel](../work/equipment.md#de-opvolging) na. Elk signaal staat standaard aan, en elke taak vinkt vanzelf af wanneer de reden
+weg is.
+
+- **Keuringen en onderhoud opvolgen**: een keuring of onderhoud die binnen 30 dagen vervalt, geeft één taak voor de verantwoordelijke
+  materieel. Is een keuring al verlopen, dan krijgt de taak de prioriteit **Hoog**. De taak vinkt af wanneer de uitslag ingevoerd is.
+- **Gehuurd materieel opvolgen**: de dag vóór een gehuurd stuk terug moet, krijgt de verantwoordelijke materieel één taak. Ze vinkt af
+  wanneer het stuk niet meer gehuurd is of een latere datum krijgt.
+- **Materieel op afgewerkte projecten opvolgen**: staat er nog materieel op een project dat opgeleverd of afgewerkt is, dan krijgt de
+  verantwoordelijke van het project één taak om het op te halen. Ze vinkt af wanneer alles terug is.
+- **Defect materieel opvolgen**: een stuk dat defect teruggebracht wordt, geeft één taak voor de verantwoordelijke materieel. Ze vinkt
+  af wanneer het stuk weer in orde is of naar herstelling gaat.
+- **Verantwoordelijke materieel**: krijgt de taken van keuringen, gehuurd en defect materieel. Leeg = een taak die in de takenlijst
+  bij **Niemand** staat.
+
+Taken die er al staan, blijven staan als u een vinkje uitzet. Klik op **Bewaren** na een wijziging.
+
 ## Onderhoudscontracten
 
 Dezelfde ronde zet de bezoeken van uw [onderhoudscontracten](../work/maintenance.md) klaar.

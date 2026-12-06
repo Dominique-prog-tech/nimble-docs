@@ -11,7 +11,7 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions avec quatre groupes. Travail avec Types de travail, Capacité, Délai d'exécution, Début de chantier au client et Approbation des heures, Vente avec Échéancier de facturation, Adresse comptable et Envoi automatique des rappels, Stock avec Réservation de stock, et Achats avec Demandes de prix, Suivi des achats, Fichier de paiement (SEPA) et Réclamations. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions avec quatre groupes. Travail avec Types de travail, Capacité, Délai d'exécution, Début de chantier au client, Matériel et Approbation des heures, Vente avec Échéancier de facturation, Adresse comptable et Envoi automatique des rappels, Stock avec Réservation de stock, et Achats avec Demandes de prix, Suivi des achats, Fichier de paiement (SEPA) et Réclamations. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 
@@ -52,6 +52,7 @@ droits dans [Rôles](roles.md).
 | **Capacité** | Travail | Une vue du planning qui met, semaine par semaine, le travail planifié en regard des heures disponibles de vos équipes, avec la charge de travail en semaines. Avec **Types de travail** activé, la répartition par type de travail s'y ajoute | [Planning](../work/planning.md) |
 | **Délai d'exécution** | Travail | Montre sur chaque projet combien de jours ouvrables le chantier était prévu et combien il a réellement duré, du premier bon de travail à la réception, et de combien il a duré plus ou moins que prévu | [Le délai d'exécution](../work/projects.md#le-delai-dexecution) |
 | **Début de chantier au client** | Travail | Quand un chantier reçoit son premier jour planifié ou qu'il est déplacé, le responsable du projet reçoit une tâche et choisit sur la fiche de projet si le client reçoit un e-mail avec la nouvelle date de début | [Le début de chantier au client](../work/projects.md#le-debut-de-chantier-au-client) |
+| **Matériel** | Travail | Suit où se trouvent vos échafaudages, machines, outils et véhicules : remis à qui, sur quel projet, et quand ils sont revenus. Pour chaque pièce un historique et les contrôles, et sur le projet et le collaborateur ce qui s'y trouve | [Matériel](../work/equipment.md) |
 | **Approbation des heures** | Travail | Un responsable approuve sur le relevé des heures les heures d'un collaborateur sur une période. Les heures approuvées sont figées jusqu'au retrait de l'approbation, et seules les heures approuvées vont sur une facture en régie | [Approuver les heures](../work/timesheet.md#approuver-les-heures) |
 | **Échéancier de facturation** | Vente | Nimble prépare en brouillon les factures d'un devis accepté au bon moment : un acompte à l'acceptation et au début des travaux, puis le solde à la réception | [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
 | **Adresse comptable** | Vente | Chaque nuit, l'adresse de votre comptabilité reçoit chaque facture et note de crédit émise, en pdf et en facture électronique. Y compris ce qui est parti par Peppol | [Adresse comptable](../settings/company-profile.md#adresse-comptable) |
@@ -85,6 +86,10 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Début de chantier au client** : le bandeau de la fiche de projet et les deux modèles des Modèles de mail disparaissent, et la
   tournée du quart d'heure ne crée plus de tâches. Ce que le client connaît reste enregistré. Si vous réactivez la fonction, le
   début qui figure alors est considéré comme connu.
+- **Matériel** : **Matériel** disparaît de la barre latérale, ainsi que la tuile **Types de matériel** de l'Administration, l'onglet
+  **Matériel** du journal du projet et du collaborateur, et le bloc **Parc de matériel** du Suivi. La tournée du matin ne crée plus de
+  tâches. Le registre, les mouvements et les contrôles restent enregistrés. Si vous réactivez la fonction, chaque pièce revient là où
+  son dernier mouvement l'a mise.
 - **Approbation des heures** : les colonnes **Approuvé** et **Statut**, les boutons et les signaux du relevé des heures, le verrou du
   bon de travail, le champ de la fiche entreprise et le cadre jaune de la fenêtre de régie disparaissent. Toutes les heures vont à
   nouveau sur une facture en régie et sont à nouveau modifiables sur le bon de travail. Les approbations restent enregistrées. Si vous

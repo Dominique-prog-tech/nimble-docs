@@ -40,6 +40,8 @@ Vous ouvrez une fiche en double-cliquant sur une ligne.
 
 À gauche se trouve l'onglet **Général**, à droite **Journal**, avec les onglets **Tâches**, **Notes**, **Pièces jointes** et
 **Historique**.
+Si la fonction **Matériel** est activée, **Matériel** y figure aussi : ce que le collaborateur a maintenant et ce qui est arrivé et
+reparti. Voir [Le matériel d'un projet ou d'un collaborateur](equipment.md#le-materiel-dun-projet-ou-dun-collaborateur).
 
 | Champ | Remarque |
 |---|---|
