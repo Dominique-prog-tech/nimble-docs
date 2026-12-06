@@ -75,6 +75,7 @@ vous avez cliqué.
 | Champ | |
 |---|---|
 | **Titre** | Ce qu'est le rendez-vous. Obligatoire |
+| **Type** | Uniquement si la fonction **Type de rendez-vous** est activée : prise de contact, visite sur place, prise de mesures … Pas obligatoire. Voir [Type de rendez-vous](#type-de-rendez-vous) |
 | **Début** et **Fin** | Date et heure. Obligatoires. La fin est après le début |
 | **Journée entière** | Pour un rendez-vous sans heure, d'une ou plusieurs journées entières. Début et fin ne montrent alors que la date ; la fin est le dernier jour |
 | **Responsable** | Dans l'agenda de qui figure le rendez-vous. Obligatoire |
@@ -108,6 +109,15 @@ lead sous **À propos de**. Il est rédigé dans la langue de cette relation. So
 *Confirmation envoyée le …*. La case est décochée par défaut. Vous adaptez le texte des e-mails dans
 [Modèles de mail](../settings/mail-templates.fr.md).
 
+### Type de rendez-vous
+
+Si la fonction **Type de rendez-vous** est activée dans [Fonctions](../administration/features.fr.md), vous choisissez à côté du
+titre le **Type** du rendez-vous. Dans l'agenda, le type précède alors le titre, par exemple *Visite sur place · Salle de bain
+Peeters*, et sur la fiche, il figure comme étiquette à côté du titre. Vous voyez ainsi d'un coup d'œil de quel rendez-vous il s'agit.
+
+Vous gérez les types disponibles dans [Types de rendez-vous](../administration/appointment-types.fr.md). Un rendez-vous qui apparaît
+pour vous comme **Occupé** n'affiche pas de type.
+
 ## Ouvrir ou déplacer un rendez-vous
 
 **Double-cliquez** sur un rendez-vous pour l'ouvrir. Vous voyez les mêmes champs que lors de la planification.
@@ -134,7 +144,8 @@ Dans la fenêtre d'un rendez-vous existant figurent deux boutons, en bas à droi
 ## Les rendez-vous sur une fiche
 
 Sur la fiche d'un **lead**, d'une **relation** et d'un **projet** figure sous **Journal** l'onglet **Rendez-vous** : les rendez-vous qui y sont
-liés, les plus récents d'abord, avec la date, l'heure et qui y participe. Un rendez-vous annulé est barré.
+liés, les plus récents d'abord, avec la date, l'heure et qui y participe. Un rendez-vous annulé est barré. Avec la fonction **Type de
+rendez-vous**, le type figure comme étiquette à côté du titre.
 
 - **Nouveau rendez-vous** ouvre la fenêtre avec **À propos de** déjà rempli.
 - Cliquez sur un rendez-vous pour l'ouvrir.

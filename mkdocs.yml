@@ -205,6 +205,7 @@ plugins:
             Stamgegevens: Données de base
             Leadbronnen: Sources de leads
             Verliesredenen: Motifs de perte
+            Soorten afspraken: Types de rendez-vous
             Types aanvraag: Types de demande
             Leadstatus: Statut de lead
             Leadfases: Phases de lead
@@ -391,6 +392,7 @@ nav:
     - Aansprekingen: administration/contact-salutations.md
     - Leadbronnen: administration/lead-sources.md
     - Verliesredenen: administration/loss-reasons.md
+    - Soorten afspraken: administration/appointment-types.md
     - Types aanvraag: administration/lead-request-types.md
     - Leadfases: administration/lead-status.md
     - Opvolging: administration/lead-follow-up.md

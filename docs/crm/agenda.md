@@ -71,6 +71,7 @@ op het volgende hele uur tussen 8 en 18 u; na 18 u op de volgende werkdag om 8 u
 | Veld | |
 |---|---|
 | **Titel** | Wat de afspraak is. Verplicht |
+| **Soort** | Enkel als de functie **Soort van een afspraak** aan staat: kennismaking, plaatsbezoek, opmeting … Niet verplicht. Zie [De soort van een afspraak](#de-soort-van-een-afspraak) |
 | **Begin** en **Einde** | Datum en uur. Verplicht. Het einde ligt na het begin |
 | **Hele dag** | Voor een afspraak zonder uur, van een of meer hele dagen. Begin en einde tonen dan enkel de datum; het einde is de laatste dag |
 | **Verantwoordelijke** | In wiens agenda de afspraak staat. Verplicht |
@@ -104,6 +105,15 @@ lead bij **Waarover**. Ze staat in de taal van die relatie. Onder het vinkje lee
 *Bevestiging verstuurd op …*. Het vinkje staat standaard uit. De tekst van de mails past u aan bij
 [Mailsjablonen](../settings/mail-templates.md).
 
+### De soort van een afspraak
+
+Staat de functie **Soort van een afspraak** aan op [Functies](../administration/features.md), dan kiest u naast de titel de
+**Soort** van de afspraak. In de agenda staat de soort dan vóór de titel, bijvoorbeeld *Plaatsbezoek · Badkamer Peeters*, en op de
+fiche staat ze als label naast de titel. Zo ziet u in één oogopslag wat voor afspraak er gepland staat.
+
+Welke soorten er zijn, beheert u bij [Soorten afspraken](../administration/appointment-types.md). Een afspraak die voor u **Bezet**
+staat, toont geen soort.
+
 ## Een afspraak openen of verschuiven
 
 **Dubbelklik** op een afspraak om ze te openen. U ziet dezelfde velden als bij het plannen.
@@ -130,7 +140,8 @@ In het venster van een bestaande afspraak staan rechtsonder twee knoppen.
 ## Afspraken op een fiche
 
 Op de fiche van een **lead**, een **relatie** en een **project** staat onder **Journaal** het tabblad **Afspraken**: de afspraken die eraan
-hangen, de nieuwste eerst, met de datum, het uur en wie erbij is. Een geannuleerde afspraak staat doorstreept.
+hangen, de nieuwste eerst, met de datum, het uur en wie erbij is. Een geannuleerde afspraak staat doorstreept. Met de functie **Soort van
+een afspraak** staat de soort als label naast de titel.
 
 - **Nieuwe afspraak** opent het venster met **Waarover** al ingevuld.
 - Klik op een afspraak om ze te openen.
