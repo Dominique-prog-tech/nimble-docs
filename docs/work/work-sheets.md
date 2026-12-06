@@ -303,6 +303,11 @@ Een getekende werkbon heeft geen knop **Verwijderen**: trek eerst de handtekenin
 Is de werkbon al eens verwijderd en hersteld, dan weigert Nimble een tweede keer: het verbruik kan niet
 nog eens teruggeboekt worden. U krijgt dan een melding, en zet de voorraad zelf recht met een correctie.
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Werkorders](work-orders.md) — de opdracht waar een werkbon onder valt

@@ -202,6 +202,11 @@ borg nog iets open, dan vermeldt de aanmaning enkel dat deel. Staat er enkel nog
 factuur niet in de lijst. Na de vrijgavedatum telt de borg weer gewoon mee. Zie
 [Een ingehouden borg](invoices.md#een-ingehouden-borg).
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Facturen](invoices.md) — betalingen registreren en creditnota's verrekenen

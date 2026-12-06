@@ -150,6 +150,11 @@ materiaal: het verliet het magazijn al.
     - **Hetzelfde materiaal ook op de werkbon zetten.** Wat via een leverbon vertrok, is al uit de voorraad. Zet u het ook
       op een werkbon, dan gaat het een tweede keer uit de voorraad.
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Artikelen](articles.md): de verkoopstaffel en de voorraad van een artikel

@@ -264,6 +264,11 @@ Si vous ouvrez une facture archivée via un ancien lien, la fiche indique qu'ell
 Effectuer le virement. Vous indiquez ici qu'une facture est payée ; le paiement lui-même se fait dans votre banque. Avec la fonction
 **Fichier de paiement (SEPA)**, vous créez pour cela sur [Payer](payments.md) un fichier que vous chargez dans votre banque.
 
+!!! info "Droits par action"
+    Avec la fonction **Droits par action** activée, l'envoi demande le droit **Envoyer des documents** et l'approbation le droit
+    **Approuver et finaliser**, en plus du droit de modification. Sans ce droit, vous ne voyez pas le bouton. Voir
+    [Envoyer et approuver](../administration/roles.md#envoyer-et-approuver).
+
 ## Voir aussi
 
 - [Documents reçus](peppol-inbox.md)

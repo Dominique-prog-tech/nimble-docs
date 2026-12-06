@@ -202,6 +202,11 @@ d'ouvert à côté de la garantie, le rappel ne mentionne que cette partie. S'il
 ne figure pas dans la liste. Après la date de libération, la garantie compte à nouveau normalement. Voir
 [Une garantie retenue](invoices.md#une-garantie-retenue).
 
+!!! info "Droits par action"
+    Avec la fonction **Droits par action** activée, l'envoi demande le droit **Envoyer des documents** et l'approbation le droit
+    **Approuver et finaliser**, en plus du droit de modification. Sans ce droit, vous ne voyez pas le bouton. Voir
+    [Envoyer et approuver](../administration/roles.md#envoyer-et-approuver).
+
 ## Voir aussi
 
 - [Factures](invoices.md) — enregistrer des paiements et compenser des notes de crédit

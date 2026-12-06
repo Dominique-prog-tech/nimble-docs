@@ -63,6 +63,26 @@ activée sur la page [Fonctions](features.md).
 !!! tip "Quelqu'un ne voit plus de boutons ?"
     C'est que son rôle porte le droit de consultation mais pas celui de modification pour ce domaine. Cochez-le sous **Droits** et demandez à la personne de se reconnecter.
 
+## Envoyer et approuver
+
+Avec la fonction **Droits par action** activée sur la page [Fonctions](features.md), deux actions demandent un droit propre, dans le
+groupe **Général**. Un collaborateur prépare ainsi un devis ou une facture, et un collègue qui a le droit l'envoie ou l'approuve.
+
+| Droit | Ce qu'il demande |
+|---|---|
+| **Envoyer des documents** | Envoyer par e-mail un devis, un bon de commande, un bon de livraison, une facture, un état d'avancement ou une demande de prix, envoyer un devis pour signature, envoyer une facture via Peppol, envoyer ou enregistrer un rappel, marquer un document comme envoyé, soumettre un état d'avancement, mettre une commande sur **Commandé**, et envoyer au client le début de chantier ou le procès-verbal de réception |
+| **Approuver et finaliser** | Accepter, refuser ou rouvrir un devis, finaliser une facture ou une note de crédit, la remettre en brouillon ou l'annuler, approuver un état d'avancement ou retirer l'approbation, approuver ou refuser des travaux supplémentaires sur le bon de travail, approuver une facture d'achat pour paiement, et créer ou retirer un fichier de paiement |
+
+Les deux s'ajoutent **au droit de modification** du domaine : qui ne peut pas modifier les factures n'envoie pas de facture, même avec
+**Envoyer des documents**. Qui n'a pas le droit ne voit pas les boutons de cette action. Il en va de même dans l'application mobile :
+approuver une facture d'achat et décider de travaux supplémentaires y demandent aussi **Approuver et finaliser**.
+
+**Approuver les heures** garde son propre droit, et supprimer ne demande pas de droit à part : cela reste lié au droit de modification.
+
+Lorsque vous activez la fonction **pour la première fois**, chaque rôle qui peut envoyer ou approuver à ce moment reçoit le droit. Rien ne
+change donc pour vos utilisateurs : vous décochez ensuite dans les rôles ce qui n'est pas permis. Si vous désactivez puis réactivez la
+fonction plus tard, vos choix restent. Fonction désactivée, les deux droits ne comptent pas, et le droit de modification du domaine suffit.
+
 ## Attribuer des utilisateurs
 
 À droite, sous **Utilisateurs avec ce rôle**, figurent tous les utilisateurs de votre environnement avec une

@@ -62,6 +62,26 @@ keuren en een goedkeuring in te trekken, op de [urenstaat](../work/timesheet.md#
 !!! tip "Ziet iemand geen knoppen meer?"
     Dan draagt zijn rol wel het kijkrecht maar niet het bewerkrecht voor dat gebied. Vink het aan bij **Rechten** en laat de persoon zich opnieuw aanmelden.
 
+## Versturen en goedkeuren
+
+Met de functie **Rechten per handeling** aan op de pagina [Functies](features.md) vragen twee handelingen een eigen recht, in de groep
+**Algemeen**. Zo maakt een medewerker een offerte of een factuur op, en verstuurt of keurt een collega met het recht ze.
+
+| Recht | Wat het vraagt |
+|---|---|
+| **Documenten versturen** | Een offerte, bestelbon, leverbon, factuur, vorderingsstaat of prijsaanvraag mailen, een offerte ter ondertekening versturen, een factuur via Peppol versturen, een aanmaning versturen of optekenen, een stuk als verstuurd markeren, een vorderingsstaat indienen, een bestelling op **Besteld** zetten, en de klant de werfstart of het opleverdocument mailen |
+| **Goedkeuren en definitief maken** | Een offerte aanvaarden, weigeren of heropenen, een factuur of creditnota definitief maken, terug naar klad zetten of annuleren, een vorderingsstaat goedkeuren of de goedkeuring intrekken, meerwerk op de werkbon goedkeuren of weigeren, een aankoopfactuur goedkeuren om te betalen, en een betaalbestand maken of intrekken |
+
+Beide komen **bovenop** het bewerkrecht van het gebied: wie de facturen niet mag bewerken, verstuurt geen factuur, ook niet met
+**Documenten versturen**. Wie het recht niet heeft, ziet de knoppen van die handeling niet. Hetzelfde geldt in de mobiele app: een
+aankoopfactuur goedkeuren en een meerwerk beslissen vragen daar ook **Goedkeuren en definitief maken**.
+
+**Uren goedkeuren** houdt zijn eigen recht, en verwijderen vraagt geen apart recht: dat blijft bij het bewerkrecht.
+
+Zet u de functie **voor het eerst** aan, dan krijgt elke rol die op dat moment kan versturen of goedkeuren, het recht erbij. Voor uw
+gebruikers verandert er dus niets: daarna vinkt u bij de rollen uit wat niet mag. Zet u de functie later uit en weer aan, dan blijven uw
+keuzes staan. Met de functie uit tellen de twee rechten niet, en volstaat het bewerkrecht van het gebied.
+
 ## Gebruikers toewijzen
 
 Rechts, onder **Gebruikers met deze rol**, staan alle gebruikers van uw omgeving met een vinkje ervoor. Achter

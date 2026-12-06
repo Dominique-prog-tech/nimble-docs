@@ -140,6 +140,11 @@ vers ce compte que partent les virements.
 - Transférer l'argent : c'est votre banque qui le fait, après votre approbation chez elle.
 - Rembourser un client ou mettre en place une domiciliation. Payer sert aux factures d'achat.
 
+!!! info "Droits par action"
+    Avec la fonction **Droits par action** activée, l'envoi demande le droit **Envoyer des documents** et l'approbation le droit
+    **Approuver et finaliser**, en plus du droit de modification. Sans ce droit, vous ne voyez pas le bouton. Voir
+    [Envoyer et approuver](../administration/roles.md#envoyer-et-approuver).
+
 ## Voir aussi
 
 - [Factures d'achat](purchase-invoices.md)

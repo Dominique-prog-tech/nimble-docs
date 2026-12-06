@@ -169,6 +169,11 @@ Sur un devis et un projet, l'onglet **Demandes de prix** sous **Journal** montre
     - **Reprendre dans un devis accepté.** Les prix de revient d'un devis accepté sont figés. Créez une commande chez le participant
       choisi.
 
+!!! info "Droits par action"
+    Avec la fonction **Droits par action** activée, l'envoi demande le droit **Envoyer des documents** et l'approbation le droit
+    **Approuver et finaliser**, en plus du droit de modification. Sans ce droit, vous ne voyez pas le bouton. Voir
+    [Envoyer et approuver](../administration/roles.md#envoyer-et-approuver).
+
 ## Voir aussi
 
 - [Devis](../sales/quotes.md)

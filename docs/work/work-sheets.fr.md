@@ -316,6 +316,11 @@ Un bon de travail signé n'a pas de bouton **Supprimer** : retirez d'abord la si
 Si le bon a déjà été supprimé puis restauré, Nimble refuse une seconde fois : la consommation ne peut pas
 être contre-passée deux fois. Vous recevez alors un message, et vous corrigez le stock vous-même.
 
+!!! info "Droits par action"
+    Avec la fonction **Droits par action** activée, l'envoi demande le droit **Envoyer des documents** et l'approbation le droit
+    **Approuver et finaliser**, en plus du droit de modification. Sans ce droit, vous ne voyez pas le bouton. Voir
+    [Envoyer et approuver](../administration/roles.md#envoyer-et-approuver).
+
 ## Voir aussi
 
 - [Ordres de travail](work-orders.md) — la mission dont relève un bon de travail

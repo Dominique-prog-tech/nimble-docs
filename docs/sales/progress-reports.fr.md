@@ -216,6 +216,11 @@ un état suivant. Une erreur ? Cliquez sur **Facturé avec…** puis sur **Effac
 
 Le bouton n'apparaît pas pour un ancien état déjà facturé dans l'ancienne application : il compte déjà.
 
+!!! info "Droits par action"
+    Avec la fonction **Droits par action** activée, l'envoi demande le droit **Envoyer des documents** et l'approbation le droit
+    **Approuver et finaliser**, en plus du droit de modification. Sans ce droit, vous ne voyez pas le bouton. Voir
+    [Envoyer et approuver](../administration/roles.md#envoyer-et-approuver).
+
 ## Voir aussi
 
 - [Projets](../work/projects.md) — l'onglet États d'avancement sur la fiche projet

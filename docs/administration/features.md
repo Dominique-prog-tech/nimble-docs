@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met vijf groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, De projectfase volgt, Materieel en Uren goedkeuren, Verkoop met Facturatieschema, Boekhoudadres en Aanmaningen automatisch versturen, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties, en Algemeen met Gegevens inlezen. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vijf groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, De projectfase volgt, Materieel en Uren goedkeuren, Verkoop met Facturatieschema, Boekhoudadres en Aanmaningen automatisch versturen, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties, en Algemeen met Gegevens inlezen en Rechten per handeling. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 
@@ -61,6 +61,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Betaalbestand (SEPA)** | Inkoop | Kies de goedgekeurde aankoopfacturen die u betaalt en maak er één SEPA-bestand van, om op te laden in uw bank. Nimble onthoudt welke facturen in het bestand zitten tot ze betaald zijn; de leverancier krijgt zijn rekening op de relatiefiche | [Betalen](../purchasing/payments.md) |
 | **Reclamaties** | Inkoop | Noteer bij elke ontvangst per regel of er iets misliep: een tekort, schade of een verkeerd artikel. De bestelling krijgt dan Reclamatie open, u mailt de leverancier vanuit de bestelling en sluit de reclamatie af wanneer het rechtgezet is | [Reclamaties](../purchasing/purchase-orders.md#reclamaties) |
 | **Gegevens inlezen** | Algemeen | Lees uw relaties, contactpersonen, artikelen en projecten in uit Excel of CSV, bijvoorbeeld bij de overstap van een ander pakket. U ziet eerst wat er zal gebeuren, alles wordt in één keer bewaard, en een beurt is terug te draaien | [Gegevens inlezen](data-import.md) |
+| **Rechten per handeling** | Algemeen | Versturen en goedkeuren vragen een eigen recht, naast het recht om te bewerken. Zo maakt een medewerker een offerte of factuur op, en verstuurt of keurt een collega ze. Bij het eerste aanzetten krijgt elke rol die het op dat moment kan, het recht erbij | [Versturen en goedkeuren](roles.md#versturen-en-goedkeuren) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 
@@ -107,6 +108,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Gegevens inlezen**: de tegel op Platformbeheer en de knoppen op de lijsten van relaties, contactpersonen, artikelen en projecten
   verdwijnen. Wat ingelezen werd, blijft gewone gegevens, en de vorige keren blijven bewaard. Zet u de functie weer aan, dan staan ze
   er terug en kunt u een beurt nog terugdraaien.
+- **Rechten per handeling**: de rechten **Documenten versturen** en **Goedkeuren en definitief maken** tellen niet meer. Wie een gebied mag
+  bewerken, mag er weer versturen en goedkeuren, ook in de mobiele app. De vinkjes bij de rollen blijven bewaard. Zet u de functie weer aan,
+  dan gelden ze opnieuw: enkel het eerste aanzetten geeft de rollen het recht erbij.
 
 ## Zie ook
 

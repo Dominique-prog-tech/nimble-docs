@@ -341,6 +341,11 @@ Na een ontvangst ziet u het resultaat onder **Voorraad → Artikelen**, op het t
 artikel. Elke ontvangst staat daar als *Ontvangst bestelling* gevolgd door het bestelnummer. Zie
 [Artikelen](../inventory/articles.md).
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Voorraadstand](../inventory/stock-level.md)

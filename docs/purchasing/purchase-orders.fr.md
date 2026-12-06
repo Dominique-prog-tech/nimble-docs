@@ -348,6 +348,11 @@ Après une réception, vous voyez le résultat sous **Stock → Articles**, dans
 Chaque réception y figure comme *Ontvangst bestelling* suivi du numéro de commande. Voir
 [Articles](../inventory/articles.md).
 
+!!! info "Droits par action"
+    Avec la fonction **Droits par action** activée, l'envoi demande le droit **Envoyer des documents** et l'approbation le droit
+    **Approuver et finaliser**, en plus du droit de modification. Sans ce droit, vous ne voyez pas le bouton. Voir
+    [Envoyer et approuver](../administration/roles.md#envoyer-et-approuver).
+
 ## Voir aussi
 
 - [État du stock](../inventory/stock-level.md)

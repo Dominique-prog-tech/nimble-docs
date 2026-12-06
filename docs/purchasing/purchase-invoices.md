@@ -261,6 +261,11 @@ Opent u een gearchiveerde factuur via een oude link, dan zegt de fiche dat ze in
 Het geld overmaken. U duidt hier aan dat een factuur betaald is; de betaling zelf doet u in uw bank. Met de functie
 **Betaalbestand (SEPA)** maakt u daarvoor op [Betalen](payments.md) een bestand dat u in uw bank oplaadt.
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Binnengekomen documenten](peppol-inbox.md)

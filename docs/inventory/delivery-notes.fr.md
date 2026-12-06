@@ -152,6 +152,11 @@ l'application mobile : il a déjà quitté le magasin.
     - **Mettre le même matériel sur le bon de travail.** Ce qui est parti avec un bon de livraison est déjà sorti du stock.
       Si vous le mettez aussi sur un bon de travail, il sort une deuxième fois du stock.
 
+!!! info "Droits par action"
+    Avec la fonction **Droits par action** activée, l'envoi demande le droit **Envoyer des documents** et l'approbation le droit
+    **Approuver et finaliser**, en plus du droit de modification. Sans ce droit, vous ne voyez pas le bouton. Voir
+    [Envoyer et approuver](../administration/roles.md#envoyer-et-approuver).
+
 ## Voir aussi
 
 - [Articles](articles.md) : les prix de vente dégressifs et le stock d'un article

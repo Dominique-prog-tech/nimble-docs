@@ -792,6 +792,11 @@ maar telt niet meer mee in het bedrag *Afgesproken* op het project, en ze kan ni
     - **Twee keer hetzelfde nummer** — past u het nummer met de hand aan, kies dan iets dat nog niet
       bestaat.
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Facturen](invoices.md) — wat er na een aanvaarde offerte komt

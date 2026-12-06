@@ -11,7 +11,7 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions avec cinq groupes. Travail avec Types de travail, Capacité, Délai d'exécution, Début de chantier au client, La phase du projet suit, Matériel et Approbation des heures, Vente avec Échéancier de facturation, Adresse comptable et Envoi automatique des rappels, Stock avec Réservation de stock, et Achats avec Demandes de prix, Suivi des achats, Fichier de paiement (SEPA) et Réclamations, et Général avec Importer des données. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions avec cinq groupes. Travail avec Types de travail, Capacité, Délai d'exécution, Début de chantier au client, La phase du projet suit, Matériel et Approbation des heures, Vente avec Échéancier de facturation, Adresse comptable et Envoi automatique des rappels, Stock avec Réservation de stock, et Achats avec Demandes de prix, Suivi des achats, Fichier de paiement (SEPA) et Réclamations, et Général avec Importer des données et Droits par action. Chaque fonction a un interrupteur, ici tous activés, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 
@@ -64,6 +64,7 @@ droits dans [Rôles](roles.md).
 | **Fichier de paiement (SEPA)** | Achats | Choisissez les factures d'achat approuvées que vous payez et créez-en un seul fichier SEPA, à charger dans votre banque. Nimble retient quelles factures se trouvent dans le fichier jusqu'à leur paiement ; le fournisseur reçoit son compte sur la fiche relation | [Payer](../purchasing/payments.md) |
 | **Réclamations** | Achats | Notez à chaque réception, par ligne, si quelque chose s'est mal passé : un manque, des dégâts ou un mauvais article. La commande reçoit alors Réclamation ouverte, vous envoyez un e-mail au fournisseur depuis la commande et clôturez la réclamation quand c'est réglé | [Réclamations](../purchasing/purchase-orders.md#reclamations) |
 | **Importer des données** | Général | Importez vos relations, personnes de contact, articles et projets depuis Excel ou CSV, par exemple lors du passage depuis un autre logiciel. Vous voyez d'abord ce qui va se passer, tout est enregistré en une fois, et un import peut être annulé | [Importer des données](data-import.md) |
+| **Droits par action** | Général | L'envoi et l'approbation demandent un droit propre, en plus du droit de modifier. Un collaborateur prépare ainsi un devis ou une facture, et un collègue l'envoie ou l'approuve. À la première activation, chaque rôle qui le peut à ce moment reçoit le droit | [Envoyer et approuver](roles.md#envoyer-et-approuver) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 
@@ -111,6 +112,9 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Importer des données** : la tuile de l'Administration et les boutons des listes de relations, de personnes de contact, d'articles
   et de projets disparaissent. Ce qui a été importé reste des données ordinaires, et les imports précédents restent enregistrés. Si
   vous réactivez la fonction, ils réapparaissent et vous pouvez encore annuler un import.
+- **Droits par action** : les droits **Envoyer des documents** et **Approuver et finaliser** ne comptent plus. Qui peut modifier un domaine
+  peut à nouveau y envoyer et approuver, aussi dans l'application mobile. Les coches des rôles restent enregistrées. Si vous réactivez la
+  fonction, elles s'appliquent à nouveau : seule la première activation ajoute le droit aux rôles.
 
 ## Voir aussi
 

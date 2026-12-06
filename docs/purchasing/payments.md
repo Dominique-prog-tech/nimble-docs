@@ -138,6 +138,11 @@ rekening gaan de overschrijvingen.
 - Het geld overmaken: dat doet uw bank, nadat u de overschrijvingen daar goedkeurt.
 - Een klant terugbetalen of een domiciliëring opzetten. Betalen is voor aankoopfacturen.
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Aankoopfacturen](purchase-invoices.md)

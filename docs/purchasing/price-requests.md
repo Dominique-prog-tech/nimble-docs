@@ -162,6 +162,11 @@ Op een offerte en een project toont het tabblad **Prijsaanvragen** onder **Journ
     - **Overnemen in een aanvaarde offerte.** De kostprijzen van een aanvaarde offerte liggen vast. Maak een bestelling bij de gekozen
       partij.
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Offertes](../sales/quotes.md)

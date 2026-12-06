@@ -673,6 +673,11 @@ klant en klik op **Verrekenen**. Nimble registreert dezelfde twee betalingen Ver
     Anders vraagt de aanmaning geld dat de klant niet meer verschuldigd is. Zie
     [Aanmaningen](reminders.md).
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Offertes](quotes.md) — waar een factuur meestal uit voortkomt

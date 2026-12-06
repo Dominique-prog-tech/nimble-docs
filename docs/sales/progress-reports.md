@@ -209,6 +209,11 @@ op een volgende staat. Vergist? Klik op **Gefactureerd met…** en daarna op **M
 
 De knop staat er niet bij een oude staat die in de oude toepassing al gefactureerd was: die telt al mee.
 
+!!! info "Rechten per handeling"
+    Met de functie **Rechten per handeling** aan vraagt versturen het recht **Documenten versturen** en goedkeuren het recht **Goedkeuren
+    en definitief maken**, bovenop het bewerkrecht. Zonder dat recht ziet u de knop niet. Zie
+    [Versturen en goedkeuren](../administration/roles.md#versturen-en-goedkeuren).
+
 ## Zie ook
 
 - [Projecten](../work/projects.md) — het tabblad Vorderingsstaten op de projectfiche
