@@ -82,7 +82,7 @@ lignes avec les prix de la réponse sont alors déjà remplis, et la commande fi
 
 ## Ajouter des lignes
 
-![La fiche de la commande B2026-0003 au statut Partiellement livré, avec à côté en rouge son nombre de jours de retard et Réclamation ouverte : Données de la commande avec le fournisseur Ventura Air Systems SRL et la Date de livraison prévue, en dessous la carte Livraison et confirmation avec Adresse de livraison Le chantier du projet, l'adresse Sur le bon de commande, Confirmée par le fournisseur le avec Pas encore confirmée et Numéro de commande du fournisseur, en dessous la carte Lignes avec les articles commandés et la colonne Encore attendu, et les boutons Enregistrer, Réceptionner, Enregistrer une livraison partielle, Bon de commande, Envoyer au fournisseur, Plus…, Annuler et Supprimer.](../images/bestelling-fiche-fr.png)
+![La fiche de la commande B2026-0003 au statut Partiellement livré, avec à côté en rouge son nombre de jours de retard et Réclamation ouverte : Données de la commande avec le fournisseur Ventura Air Systems SRL et la Date de livraison prévue, en dessous la carte Livraison et confirmation avec Adresse de livraison Le chantier du projet, l'adresse Sur le bon de commande, Confirmée par le fournisseur le avec Pas encore confirmée et Numéro de commande du fournisseur, en dessous la carte Lignes avec les articles commandés et la colonne Encore attendu, et les boutons Enregistrer, Réceptionner, Livraison partielle, Bon de commande, Envoyer au fournisseur, Plus…, Annuler et Supprimer.](../images/bestelling-fiche-fr.png)
 
 Sous la carte **Lignes** figure une rangée pour ajouter une ligne. Choisissez un **Article**, indiquez la
 **Quantité** et cliquez sur **Ajouter une ligne**. La liste de choix affiche le matériel et les services — un
@@ -199,7 +199,7 @@ La différence compte :
 
 - **Réceptionner** comptabilise en une fois tout ce qui reste ouvert. Utilisez-le quand la livraison est
   complète.
-- **Enregistrer une livraison partielle** ouvre la fenêtre **Réception d'une livraison**, où vous indiquez
+- **Livraison partielle** ouvre la fenêtre **Réception d'une livraison**, où vous indiquez
   par ligne ce qui est arrivé. La commande reste ensuite ouverte pour le reste.
 
 ![La fenêtre Réception d'une livraison de B2026-0003 avec les champs Reçu le et Note, et par ligne Article, Commandé, Reçu, Reçu maintenant, Prix, Problème et Remarque. Pour les gaines de ventilation, Reçu maintenant indique 10 alors que 12 étaient ouvertes, et la fenêtre propose Manque.](../images/bestelling-ontvangst-fr.png)
@@ -248,7 +248,7 @@ livraison sur **Annuler la réception** et confirmez. Vous annulez toujours une 
   réception et la contre-passation *Réception annulée*.
 - Une ligne avec un projet n'est jamais entrée en stock et n'est donc pas contre-passée.
 - Le statut suit : **Partiellement livré** s'il reste une autre livraison, sinon de nouveau **Commandé**.
-- Ensuite, vous réceptionnez à nouveau avec **Réceptionner** ou **Enregistrer une livraison partielle**.
+- Ensuite, vous réceptionnez à nouveau avec **Réceptionner** ou **Livraison partielle**.
 
 Le journal des actions note qui a annulé quelle livraison. Si la fiche contient des modifications non
 enregistrées, enregistrez-les d'abord.

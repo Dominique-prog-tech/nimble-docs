@@ -350,9 +350,9 @@ export const FILMS = [
           // Enkel aanwijzen: Receptioneren boekt meteen alles wat openstaat.
           await beweegNaar(p, p.getByRole('button', { name: /^(Receptioneren|Réceptionner)$/ }).first());
           await p.waitForTimeout(1500);
-          await beweegNaar(p, p.getByRole('button', { name: /^(Deellevering boeken|Enregistrer une livraison partielle)$/ }).first());
+          await beweegNaar(p, p.getByRole('button', { name: /^(Deellevering boeken|Livraison partielle)$/ }).first());
         },
-        merk: /Deellevering boeken|Enregistrer une livraison partielle/,
+        merk: /Deellevering boeken|Livraison partielle/,
         nl: 'Komt de levering binnen, dan receptioneert u ze. Komt er maar een deel, dan boekt u een deellevering. Wat binnenkomt, gaat meteen in de voorraad.',
         fr: 'Quand la livraison arrive, vous la réceptionnez. Si seule une partie arrive, vous enregistrez une livraison partielle. Ce qui arrive entre aussitôt en stock.' },
 
