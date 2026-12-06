@@ -20,6 +20,8 @@ Op elke tab **Bijlagen**, en in de documenten van een project:
 
 - Bij het **opladen** kiest u de soort van de bestanden die u toevoegt.
 - Bij een bijlage die er al staat, **past** u de soort aan, samen met de omschrijving.
+- In de lijst ziet u de soort van elke bijlage in de kolom **Type**. Bij de documenten van een project heet die kolom **Portaal · Type**:
+  het vinkje voor het portaal en de soort staan samen.
 - Bovenaan de lijst **filtert** u op een soort.
 
 Onder de soorten van uw bedrijf staat de groep **Door Nimble**: de merktekens die Nimble zelf zet, zoals een verstuurde kopie of een
@@ -35,13 +37,13 @@ Klik op **Nieuwe waarde**, of dubbelklik op een bestaande rij. Er opent een vens
 | Veld | Opmerking |
 |---|---|
 | **Volgorde** | Bepaalt de plaats in de keuzelijst; laagste getal bovenaan |
-| **Code** | Uw eigen korte sleutel, verplicht en uniek |
+| **Code** | Uw eigen korte sleutel, verplicht en uniek. Zodra de soort bestaat, ligt de code vast: de bijlagen verwijzen ernaar. De naam past u vrij aan |
 | **Naam (NL)** en **Naam (FR)** | De naam in de basistaal van uw bedrijf is verplicht. Blijft de andere taal leeg, dan verschijnt de naam in de basistaal |
 
 ## Een soort verwijderen
 
-**Verwijderen** archiveert de soort: ze verdwijnt uit de keuzelijst, maar een bijlage die ze al draagt, houdt ze. Terughalen kan via
-de [prullenbak](recycle-bin.md).
+**Verwijderen** archiveert de soort: een bijlage die ze al draagt, houdt ze, ook wanneer u later haar omschrijving aanpast. Bij het opladen
+en aanpassen staat de soort dan onderaan, in de groep **Gearchiveerd**. Terughalen kan via de [prullenbak](recycle-bin.md).
 
 ## De functie uitzetten
 

@@ -22,6 +22,8 @@ Sur chaque onglet **Pièces jointes**, et dans les documents d'un projet :
 
 - Au **chargement**, vous choisissez le type des fichiers que vous ajoutez.
 - Sur une pièce jointe existante, vous **modifiez** le type, en même temps que la description.
+- Dans la liste, vous voyez le type de chaque pièce jointe dans la colonne **Type**. Dans les documents d'un projet, cette colonne
+  s'appelle **Portail · Type** : la case du portail et le type y figurent ensemble.
 - En haut de la liste, vous **filtrez** sur un type.
 
 Sous les types de votre entreprise figure le groupe **Par Nimble** : les marques que Nimble pose lui-même, comme une copie envoyée ou
@@ -39,13 +41,14 @@ boutons **Enregistrer** et **Annuler** ; pour une valeur existante, **Supprimer*
 | Champ | Remarque |
 |---|---|
 | **Ordre** | Détermine la place dans la liste ; le plus petit chiffre en haut |
-| **Code** | Votre propre clé courte, obligatoire et unique |
+| **Code** | Votre propre clé courte, obligatoire et unique. Dès que le type existe, le code est figé : les pièces jointes s'y réfèrent. Le nom, vous l'adaptez librement |
 | **Nom (NL)** et **Nom (FR)** | Le nom dans la langue de base de votre entreprise est obligatoire. Si l'autre langue reste vide, le nom apparaît dans la langue de base |
 
 ## Supprimer un type
 
-**Supprimer** archive le type : il disparaît de la liste, mais une pièce jointe qui le porte déjà le garde. Vous pouvez le récupérer
-via la [corbeille](recycle-bin.md).
+**Supprimer** archive le type : une pièce jointe qui le porte déjà le garde, même si vous modifiez ensuite sa description. Au
+chargement et à la modification, le type figure alors en bas, dans le groupe **Archivé**. Vous pouvez le récupérer via la
+[corbeille](recycle-bin.md).
 
 ## Désactiver la fonction
 
