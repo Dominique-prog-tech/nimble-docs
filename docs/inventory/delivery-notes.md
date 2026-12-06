@@ -136,8 +136,37 @@ Op het tabblad [Materiaal](../work/projects.md#tabblad-materiaal) van een projec
 **Leverbon maken**. U ziet ze wanneer het project projectartikelen heeft en u de voorraad mag bewerken. Ze opent een nieuwe
 leverbon met de klant, het project en de projectartikelen al ingevuld. Pas de aantallen aan op wat u nu levert, en bewaar.
 
+Staat de functie **Leverbon na de eerste werkdag** aan, dan vult **Leverbon maken** enkel nog de rest in: per artikel het
+aantal op het project min wat al naar het project ging, op een werkbon of met een geleverde leverbon. Een artikel waarvan
+niets meer overblijft, staat er niet op. Zo is een aanvulling een tweede leverbon met wat er nog ontbrak.
+
 Een artikel dat via een geleverde leverbon naar het project ging, stelt de werkbon in de mobiele app niet voor als
 materiaal: het verliet het magazijn al.
+
+## De leverbon na de eerste werkdag
+
+Dit deel geldt enkel als de functie **Leverbon na de eerste werkdag** aan staat op de pagina
+[Functies](../administration/features.md).
+
+De ochtend na de eerste werkdag van een project zet Nimble vanzelf een leverbon klaar. De eerste werkdag is de dag van de
+eerste werkbon van het project; de leverbon komt de ochtend nadien, wanneer die dag af is.
+
+- De leverbon staat op **Te leveren**. De voorraad zakt pas wanneer u op **Leveren** klikt.
+- Klant en project zijn die van het project, met het standaard leveradres van de klant. De leverdatum is de eerste werkdag.
+- Op de regels staan de projectartikelen met het vinkje **Voorraadartikel**, voor het aantal dat nog niet naar het project
+  ging: wat al op een werkbon staat, telt niet meer mee. Een dienst en materiaal dat u voor het project bestelde, staan er
+  niet op: dat ging niet door uw magazijn.
+- De verantwoordelijke van het project krijgt een taak *Leverbon LEV-… nakijken en leveren* op het project.
+
+Kijk de leverbon na, pas aan wat niet meeging, en klik op **Leveren**.
+
+Nimble doet dit één keer per project. Er komt geen leverbon vanzelf:
+
+- als het project al een leverbon heeft, ook een die u verwijderde;
+- als er niets meer te leveren is;
+- voor een project dat al een werkbon had toen de functie aanging.
+
+Een aanvulling maakt u daarna met **Leverbon maken** op het project.
 
 ## Veelgemaakte fouten
 

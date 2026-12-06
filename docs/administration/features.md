@@ -60,6 +60,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Weeknummers in de agenda** | Verkoop | De datumbalk van de agenda toont ook de week, bv. *30 november 2026 - 4 december 2026 · week 49*; in de maandweergave de weken van de maand. De weken beginnen op maandag, zoals in België gebruikelijk | [Weeknummers](../crm/agenda.md#weeknummers) |
 | **De agenda onthoudt uw keuze** | Verkoop | Wie u aanvinkt bij **Agenda van**, de groep, **Samen** of **Per persoon** en de weergave blijven bewaard voor elke gebruiker apart, ook op een ander toestel. De agenda opent altijd op vandaag | [De agenda onthoudt uw keuze](../crm/agenda.md#de-agenda-onthoudt-uw-keuze) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
+| **Leverbon na de eerste werkdag** | Voorraad | De ochtend na de eerste werkdag van een project staat er een leverbon klaar met de voorraadartikelen die nog niet naar de werf gingen, met een taak voor de verantwoordelijke. De voorraad zakt pas bij **Leveren**. **Leverbon maken** stelt dan enkel nog voor wat niet geleverd of verbruikt is | [De leverbon na de eerste werkdag](../inventory/delivery-notes.md#de-leverbon-na-de-eerste-werkdag) |
 | **Prijsaanvragen** | Inkoop | Vraagt dezelfde posten van een offerte of een project aan meerdere leveranciers of onderaannemers, elk in een eigen mail. U legt per partij haar antwoord vast, vergelijkt de prijzen en neemt de gekozen prijs over in de offerte of in een bestelling | [Prijsaanvragen](../purchasing/price-requests.md) |
 | **Inkoopopvolging** | Inkoop | Toont welke leveringen hun verwachte datum voorbij zijn, met een kaart op het dashboard. De ochtendronde maakt een taak bij een levering die te laat is, en een taak om materiaal te bestellen wanneer een werf die binnenkort start nog niet alles besteld heeft | [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
 | **Betaalbestand (SEPA)** | Inkoop | Kies de goedgekeurde aankoopfacturen die u betaalt en maak er één SEPA-bestand van, om op te laden in uw bank. Nimble onthoudt welke facturen in het bestand zitten tot ze betaald zijn; de leverancier krijgt zijn rekening op de relatiefiche | [Betalen](../purchasing/payments.md) |
@@ -82,6 +83,10 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   **Automatisch vanaf** leeg is, dan vult Nimble daar de dag van vandaag in, met de eerste en de tweede aanmaning aangevinkt.
 - **Voorraadreservatie**: de reservaties blijven bewaard, maar tellen niet meer mee. Zet u de functie weer aan, dan staan
   ze er terug, met wat er intussen verbruikt is.
+- **Leverbon na de eerste werkdag**: de ochtendronde zet geen leverbonnen meer klaar en verdwijnt van Opvolging, en **Leverbon
+  maken** vult weer het volle aantal van het project in. Leverbonnen en taken die al klaarstaan, blijven staan. Zet u de functie
+  weer aan, dan geldt elk project dat dan al een werkbon heeft als gezien: enkel een project dat daarna aan zijn eerste werkdag
+  begint, krijgt nog een leverbon.
 - **Prijsaanvragen**: de lijst verdwijnt uit de zijbalk, het tabblad uit het journaal van offerte en project, en de ochtendronde
   maakt geen opvolgtaken meer. Op een offerte mailt **Prijsaanvraag naar een leverancier…** dan weer zonder eigen nummer. De
   aanvragen blijven bewaard, en een kostprijs die al in een offerte overgenomen werd, blijft staan.

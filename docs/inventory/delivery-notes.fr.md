@@ -138,8 +138,40 @@ au-dessus des articles du projet. Vous le voyez si le projet a des articles du p
 ouvre un nouveau bon de livraison avec le client, le projet et les articles du projet déjà remplis. Adaptez les quantités à
 ce que vous livrez maintenant, et enregistrez.
 
+Si la fonction **Bon de livraison après le premier jour de travail** est activée, **Créer un bon de livraison** ne remplit
+plus que le reste : par article, la quantité du projet moins ce qui est déjà parti vers le projet, sur un bon de travail ou
+avec un bon de livraison livré. Un article dont il ne reste rien n'y figure pas. Un complément est ainsi un deuxième bon de
+livraison avec ce qui manquait encore.
+
 Un article parti vers le projet via un bon de livraison livré n'est pas proposé comme matériel par le bon de travail de
 l'application mobile : il a déjà quitté le magasin.
+
+## Le bon de livraison après le premier jour de travail
+
+Cette partie ne vaut que si la fonction **Bon de livraison après le premier jour de travail** est activée sur la page
+[Fonctions](../administration/features.md).
+
+Le matin après le premier jour de travail d'un projet, Nimble prépare de lui-même un bon de livraison. Le premier jour de
+travail est le jour du premier bon de travail du projet ; le bon de livraison arrive le matin suivant, quand ce jour est
+terminé.
+
+- Le bon de livraison est **À livrer**. Le stock ne diminue que lorsque vous cliquez sur **Livrer**.
+- Le client et le projet sont ceux du projet, avec l'adresse de livraison par défaut du client. La date de livraison est le
+  premier jour de travail.
+- Les lignes reprennent les articles du projet cochés **Article en stock**, pour la quantité qui n'est pas encore partie vers
+  le projet : ce qui figure déjà sur un bon de travail ne compte plus. Un service et le matériel commandé pour le projet n'y
+  figurent pas : ils ne sont pas passés par votre magasin.
+- Le responsable du projet reçoit une tâche *Bon de livraison LEV-… à vérifier et livrer* sur le projet.
+
+Vérifiez le bon de livraison, adaptez ce qui n'est pas parti, et cliquez sur **Livrer**.
+
+Nimble le fait une seule fois par projet. Aucun bon de livraison n'arrive de lui-même :
+
+- si le projet a déjà un bon de livraison, même un que vous avez supprimé ;
+- s'il ne reste rien à livrer ;
+- pour un projet qui avait déjà un bon de travail lorsque la fonction a été activée.
+
+Un complément se fait ensuite avec **Créer un bon de livraison** sur le projet.
 
 ## Erreurs fréquentes
 
