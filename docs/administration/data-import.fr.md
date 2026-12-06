@@ -33,9 +33,11 @@ Pour un type que vous ne pouvez pas importer, la page affiche *Vous n'avez pas l
 
 ## La page Importer des données
 
-En haut figurent quatre cartes, dans cet ordre : **1 Relations**, **2 Personnes de contact**, **3 Articles** et **4 Projets**.
-Respectez cet ordre : une personne de contact et un projet recherchent leur relation, et un article recherche son fournisseur. Si
-cette relation n'existe pas encore, la personne de contact ou le projet est refusé, et pour un article le fournisseur reste vide.
+En haut figurent quatre cartes, dans cet ordre : **Relations**, **Personnes de contact**, **Articles** et **Projets**. Respectez
+cet ordre : une personne de contact et un projet recherchent leur relation, et un article recherche son fournisseur. Si cette
+relation n'existe pas encore, la personne de contact ou le projet est refusé, et pour un article le fournisseur reste vide.
+
+![La page Importer des données avec quatre cartes côte à côte : Relations, Personnes de contact, Articles et Projets, chacune avec une courte explication et les boutons Importer et Modèle. En dessous, la carte Autres écrans d'import avec Importer une liste de prix, Importer des compositions, Importer des installations et Importer du matériel, et en bas la liste Imports précédents, encore vide.](../images/gegevens-inlezen-fr.png)
 
 Sur chaque carte :
 
@@ -43,8 +45,9 @@ Sur chaque carte :
 - **Modèle** donne un fichier Excel vide avec les colonnes que Nimble connaît. Si vous le remplissez, Nimble reconnaît chaque
   colonne d'emblée. Votre propre fichier convient aussi : vous associez alors vous-même les colonnes à l'étape 2.
 
-Sous les cartes figure **Autres écrans d'import**. Pour la liste de prix d'un fournisseur, les installations et le matériel, les
-écrans propres restent disponibles, et vous les retrouvez ici.
+Sous les cartes figure **Autres écrans d'import**. Pour la liste de prix d'un fournisseur, les compositions, les installations et le
+matériel, les écrans propres restent disponibles, et vous les retrouvez ici. Le matériel n'y figure que si la fonction **Matériel**
+est activée.
 
 En bas figure **Imports précédents** : chaque import avec la date et l'heure, le type, le fichier, qui l'a fait, et combien de
 lignes étaient **Nouveaux**, **Existaient** et **Refusés**. **État** indique si l'import est **Importé**, s'il a été **Annulé le**
@@ -73,6 +76,8 @@ un CSV en Belgique). Si des caractères étranges apparaissent à la place de é
 Pour chaque champ, vous choisissez quelle colonne de votre fichier le contient. Nimble propose une colonne d'après l'en-tête, en
 néerlandais, en français ou en anglais : *Postcode*, *Code postal* et *Zip* sont reconnus tous les trois. Corrigez si nécessaire.
 
+![Étape 2 Colonnes lors de l'import de relations : pour chaque champ, une liste avec la colonne du fichier. Nom, Type de relation, Numéro TVA, Rue, Numéro, Code postal, Localité, Pays, E-mail, Téléphone et Langue sont reconnus, et les autres champs sont sur aucune. Nom porte un astérisque : ce champ est obligatoire.](../images/gegevens-inlezen-kolommen-fr.png)
+
 - Un champ avec un astérisque est obligatoire.
 - Un champ sans colonne reste vide.
 - Si la même colonne est associée à deux champs, Nimble le signale.
@@ -99,6 +104,8 @@ différentes valeurs de votre fichier, avec leur nombre d'occurrences. Pour chaq
 Nimble propose la valeur du même nom ; s'il n'en trouve pas, il propose **Nouveau** pour une liste que votre entreprise gère
 elle-même, et sinon **laisser vide**.
 
+![Étape 3 Valeurs lors de l'import de relations. Pour Type de relation, Client (6) et Fournisseur (2) du fichier en regard de Client et Fournisseur dans Nimble, pour Pays Belgique (7) et Pays-Bas (1) avec Belgique si la cellule est vide, et pour Langue Français (7) et Néerlandais (1). En dessous, les champs sans colonne dans le fichier, Forme juridique, Source et Responsable, sur laisser vide.](../images/gegevens-inlezen-waarden-fr.png)
+
 - **Nouveau : …** crée la valeur dans votre liste de choix. Ce n'est possible que pour les listes que votre entreprise gère
   elle-même, comme les familles, les unités, les sources, les civilités, les fonctions et les types de projet. Nimble ne crée jamais
   un pays, une langue, un statut ou un utilisateur.
@@ -115,9 +122,12 @@ Nimble retient aussi ces choix pour la fois suivante.
 L'essai montre ce qui va se passer, ligne par ligne, sans rien enregistrer :
 
 - en haut, le décompte, par exemple *118 nouveaux · 2 existent déjà · 3 refusés · 1 avec un avertissement* ;
-- pour chaque ligne **Nouveau**, **Existe déjà** ou **Refusé**, avec la raison.
+- pour chaque ligne **Nouveau**, **Existe déjà** ou **Refusé**, avec la raison ;
+- avec **Ce qui se passe** au-dessus de la liste, vous n'affichez que les lignes nouvelles, existantes ou refusées.
 
-Cliquez sur **Importer dans** suivi du nom de votre entreprise. Nimble demande une confirmation avec l'entreprise et le nombre, puis
+![Étape 4 Essai avec en haut le décompte 6 nouveaux · 1 existe déjà · 1 refusé · 1 avec un avertissement, et le filtre Ce qui se passe. Pour chaque ligne la relation et ce qui se passe : Entreprise Collard SRL est Nouveau, Lambert Construction SRL Existe déjà comme K0001, Bureau d'études Masson est Nouveau avec l'explication que l'adresse e-mail n'est pas valide et que ce champ reste vide, et la ligne 7 est Refusé parce que le nom est vide.](../images/gegevens-inlezen-proefloop-fr.png)
+
+Cliquez en bas sur **Importer dans** suivi du nom de votre entreprise. Nimble demande une confirmation avec l'entreprise et le nombre, puis
 enregistre toutes les nouvelles lignes en une fois. Si cela échoue, rien n'est enregistré.
 
 Après l'import, vous voyez ce qui s'est passé : combien d'éléments sont nouveaux, ce qui était déjà présent, quelles valeurs sont

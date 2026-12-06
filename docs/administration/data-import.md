@@ -33,9 +33,11 @@ Bij een soort die u niet mag inlezen, staat op de pagina *U hebt niet het recht 
 
 ## De pagina Gegevens inlezen
 
-Bovenaan staan vier kaarten, in deze volgorde: **1 Relaties**, **2 Contactpersonen**, **3 Artikelen** en **4 Projecten**. Houd die
+Bovenaan staan vier kaarten, in deze volgorde: **Relaties**, **Contactpersonen**, **Artikelen** en **Projecten**. Houd die
 volgorde aan: een contactpersoon en een project zoeken hun relatie, en een artikel zoekt zijn leverancier. Staat die relatie er nog
 niet, dan wordt een contactpersoon of een project geweigerd, en blijft bij een artikel de leverancier leeg.
+
+![De pagina Gegevens inlezen met vier kaarten naast elkaar: Relaties, Contactpersonen, Artikelen en Projecten, elk met een korte uitleg en de knoppen Inlezen en Sjabloon. Daaronder de kaart Andere inleesschermen met Prijslijst inlezen, Samenstellingen inlezen, Installaties inlezen en Materieel inlezen, en onderaan de lijst Vorige keren, nog leeg.](../images/gegevens-inlezen.png)
 
 Op elke kaart:
 
@@ -43,8 +45,8 @@ Op elke kaart:
 - **Sjabloon** geeft een leeg Excel-bestand met de kolommen die Nimble kent. Vult u dat in, dan herkent Nimble elke kolom meteen. Uw
   eigen bestand mag ook: u koppelt de kolommen dan zelf in stap 2.
 
-Onder de kaarten staat **Andere inleesschermen**. Voor de prijslijst van een leverancier, installaties en materieel blijven de eigen
-schermen bestaan, en hier vindt u ze terug.
+Onder de kaarten staat **Andere inleesschermen**. Voor de prijslijst van een leverancier, samenstellingen, installaties en materieel
+blijven de eigen schermen bestaan, en hier vindt u ze terug. Materieel staat er enkel als de functie **Materieel** aan staat.
 
 Onderaan staat **Vorige keren**: elke beurt met de datum en het uur, de soort, het bestand, wie ze deed, en hoeveel regels **Nieuw**,
 **Bestond al** en **Geweigerd** waren. **Stand** zegt of de beurt **Ingelezen** is, **Teruggedraaid** werd, of **niet voltooid** is
@@ -71,6 +73,8 @@ vreemde tekens in plaats van é of ë, kies dan de andere tekenset.
 Per veld kiest u welke kolom van uw bestand het draagt. Nimble stelt een kolom voor op basis van de kopregel, in het Nederlands, het
 Frans of het Engels: *Postcode*, *Code postal* en *Zip* worden alle drie herkend. Pas aan waar nodig.
 
+![Stap 2 Kolommen bij het inlezen van relaties: per veld een keuzelijst met de kolom uit het bestand. Naam, Soort, Btw-nummer, Straat, Postcode, Gemeente, Land, E-mail, Telefoon en Taal zijn herkend, Huisnummer ook uit een kolom die Nr heet, en de andere velden staan op geen. Naam draagt een sterretje: dat veld is verplicht.](../images/gegevens-inlezen-kolommen.png)
+
 - Een veld met een sterretje is verplicht.
 - Een veld zonder kolom blijft leeg.
 - Staat dezelfde kolom bij twee velden, dan meldt Nimble dat.
@@ -96,6 +100,8 @@ Voor een veld met een keuzelijst, zoals land, taal, familie, eenheid of projectt
 bestand, met hoe vaak ze voorkomen. Per waarde kiest u de waarde in Nimble. Nimble stelt de waarde met dezelfde naam voor; vindt het
 er geen, dan stelt het **Nieuw** voor bij een lijst die uw bedrijf zelf beheert, en anders **leeg laten**.
 
+![Stap 3 Waarden bij het inlezen van relaties. Bij Soort staan Klant (6) en Leverancier (2) uit het bestand naast Klant en Leverancier in Nimble, bij Land België (7) en Nederland (1) met België als de cel leeg is, en bij Taal Nederlands (7) en Frans (1). Daaronder de velden zonder kolom in het bestand, Rechtsvorm, Bron en Verantwoordelijke, op leeg laten.](../images/gegevens-inlezen-waarden.png)
+
 - **Nieuw: …** maakt de waarde aan in uw keuzelijst. Dat kan enkel bij de lijsten die uw bedrijf zelf beheert, zoals families,
   eenheden, bronnen, aansprekingen, functies en projecttypes. Een land, een taal, een status of een gebruiker maakt Nimble nooit aan.
 - **leeg laten** laat het veld leeg voor die regels.
@@ -109,10 +115,13 @@ Ook deze keuzes onthoudt Nimble voor de volgende keer.
 
 De proefloop toont wat er zal gebeuren, regel per regel, zonder iets te bewaren:
 
-- bovenaan de telling, bijvoorbeeld *118 nieuw · 2 bestaat al · 3 geweigerd · 1 met een waarschuwing*;
-- per regel **Nieuw**, **Bestaat al** of **Geweigerd**, met de reden.
+- bovenaan de telling, bijvoorbeeld *118 nieuw · 2 bestaan al · 3 geweigerd · 1 met een waarschuwing*;
+- per regel **Nieuw**, **Bestaat al** of **Geweigerd**, met de reden;
+- met **Wat gebeurt er** boven de lijst toont u enkel de regels die nieuw zijn, al bestaan of geweigerd worden.
 
-Klik op **Inlezen in** met de naam van uw bedrijf. Nimble vraagt een bevestiging met het bedrijf en het aantal, en bewaart dan alle
+![Stap 4 Proefloop met bovenaan de telling 6 nieuw · 1 bestaat al · 1 geweigerd · 1 met een waarschuwing, en de filter Wat gebeurt er. Per regel de relatie en wat er gebeurt: Aannemingen Wouters BV is Nieuw, Vandersteen Bouwprojecten BV Bestaat al als K0001, Studiebureau Maes is Nieuw met de toelichting dat het e-mailadres ongeldig is en dat veld leeg blijft, en regel 7 is Geweigerd omdat de naam leeg is.](../images/gegevens-inlezen-proefloop.png)
+
+Klik onderaan op **Inlezen in** met de naam van uw bedrijf. Nimble vraagt een bevestiging met het bedrijf en het aantal, en bewaart dan alle
 nieuwe regels in één keer. Lukt dat niet, dan is er niets bewaard.
 
 Na het inlezen ziet u wat er gebeurde: hoeveel er nieuw is, wat al aanwezig was, welke waarden er nieuw in een keuzelijst kwamen,
