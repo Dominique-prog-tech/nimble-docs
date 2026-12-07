@@ -12,7 +12,7 @@ Microsoft 365 (Outlook).
 
 Klik in de zijbalk op **CRM → Agenda**.
 
-![Het agendascherm in de weergave Werkweek: bovenaan Agenda van Iedereen, de knoppen Groep bewaren, Samen en Per persoon en de collega's Elke Wouters, Pieter Janssens en Sofie Maes elk met hun kleur; in het rooster afspraken in die kleuren, de geannuleerde Offertebespreking architect grijs en doorstreept, en de hele dag Opleiding warmtepompen bovenaan vrijdag.](../images/agenda-scherm.png)
+![Het agendascherm in de weergave Werkweek: bovenaan Agenda van Iedereen, de knoppen Groep bewaren, Samen en Per persoon en de collega's Elke Wouters, Pieter Janssens en Sofie Maes elk met hun kleur; in het rooster afspraken in die kleuren, Kennismaking en opmeting met haar soort Kennismaking na de titel en een vinkje omdat ze bevestigd is, Plaatsbezoek badkamer grijs met een stippellijn omdat de klant niet kwam, de geannuleerde Offertebespreking architect grijs en doorstreept, een afspraak van een collega als Bezet, en de hele dag Opleiding warmtepompen bovenaan vrijdag.](../images/agenda-scherm.png)
 
 ## De agenda bekijken
 

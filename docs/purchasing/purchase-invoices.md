@@ -8,11 +8,11 @@ Klik in de zijbalk op **Inkoop → Aankoopfacturen**.
 
 ## De lijst
 
-![De lijst Aankoopfacturen met naast de titel de keuzelijsten Facturen en creditnota's en Alle statussen en de knop Betalen, en de kolommen Factuurnummer, Leverancier, Datum, Vervaldatum, Bedrag, Soort, Herkomst en Status. Achteraan een knop: Goedkeuren bij de twee facturen die op goedkeuring wachten, Markeren als betaald bij de vier die goedgekeurd zijn om te betalen; de twee betaalde facturen hebben er geen.](../images/aankoopfacturen-lijst.png)
+![De lijst Aankoopfacturen met naast de titel de keuzelijsten Facturen en creditnota's en Alle statussen en de knop Betalen, en de kolommen Factuurnr., Leverancier, Datum, Vervaldatum, Bedrag, Soort, Herkomst en Status. Achteraan een knop: Goedkeuren bij de twee facturen die op goedkeuring wachten, Markeren als betaald bij de vier die goedgekeurd zijn om te betalen; de twee betaalde facturen hebben er geen.](../images/aankoopfacturen-lijst.png)
 
 | Kolom | Wat het zegt |
 |---|---|
-| **Factuurnummer** | Het nummer dat de leverancier op zijn factuur zette |
+| **Factuurnr.** | Het nummer dat de leverancier op zijn factuur zette |
 | **Leverancier** | Van wie de factuur komt |
 | **Datum** | De factuurdatum |
 | **Vervaldatum** | Wanneer ze betaald moet zijn |

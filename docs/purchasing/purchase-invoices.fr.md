@@ -8,11 +8,11 @@ Cliquez dans la barre latérale sur **Achats → Factures d'achat**.
 
 ## La liste
 
-![La liste Factures d'achat avec, à côté du titre, les listes Factures et notes de crédit et Tous les statuts et le bouton Payer, et les colonnes Numéro de facture, Fournisseur, Date, Échéance, Montant, Type, Origine et Statut. En fin de ligne un bouton : Approuver pour les deux factures en attente d'approbation, Marquer comme payée pour les quatre factures approuvées au paiement ; les deux factures payées n'en ont pas.](../images/aankoopfacturen-lijst-fr.png)
+![La liste Factures d'achat avec, à côté du titre, les listes Factures et notes de crédit et Tous les statuts et le bouton Payer, et les colonnes N° de facture, Fournisseur, Date, Échéance, Montant, Type, Origine et Statut. En fin de ligne un bouton : Approuver pour les deux factures en attente d'approbation, Marquer comme payée pour les quatre factures approuvées au paiement ; les deux factures payées n'en ont pas.](../images/aankoopfacturen-lijst-fr.png)
 
 | Colonne | Ce qu'elle indique |
 |---|---|
-| **Numéro de facture** | Le numéro que le fournisseur a mis sur sa facture |
+| **N° de facture** | Le numéro que le fournisseur a mis sur sa facture |
 | **Fournisseur** | De qui vient la facture |
 | **Date** | La date de la facture |
 | **Échéance** | La date à laquelle elle doit être payée |

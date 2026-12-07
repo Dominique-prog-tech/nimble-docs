@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met vijf groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, De projectfase volgt, Materieel en Uren goedkeuren, Verkoop met Facturatieschema, Boekhoudadres en Aanmaningen automatisch versturen, Voorraad met Voorraadreservatie, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties, en Algemeen met Gegevens inlezen en Rechten per handeling. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vijf groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, De projectfase volgt, Materieel en Uren goedkeuren, Verkoop met Facturatieschema, Boekhoudadres, Reden verplicht bij een geweigerde offerte, Afspraken van anderen afschermen, Weeknummers in de agenda, De agenda onthoudt uw keuze, Soort van een afspraak, Status van een afspraak en Aanmaningen automatisch versturen, Algemeen met Soort van een bijlage, De leidinggevende verwittigen, Gegevens inlezen en Rechten per handeling, Voorraad met Voorraadreservatie en Leverbon na de eerste werkdag, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 

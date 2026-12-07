@@ -12,7 +12,7 @@ votre agenda Microsoft 365 (Outlook).
 
 Dans la barre latérale, cliquez sur **CRM → Agenda**.
 
-![L'écran Agenda en affichage Semaine de travail : en haut Agenda de Tout le monde, les boutons Enregistrer le groupe, Ensemble et Par personne et les collègues Élodie Warnier, Pierre Jadot et Sophie Marchal, chacun avec sa couleur ; dans la grille, des rendez-vous à ces couleurs, la Discussion du devis avec l'architecte annulée, grisée et barrée, et la journée entière Formation pompes à chaleur en haut du vendredi.](../images/agenda-scherm-fr.png)
+![L'écran Agenda en affichage Semaine de travail : en haut Agenda de Tout le monde, les boutons Enregistrer le groupe, Ensemble et Par personne et les collègues Élodie Warnier, Pierre Jadot et Sophie Marchal, chacun avec sa couleur ; dans la grille, des rendez-vous à ces couleurs, Premier contact et métré avec son type Prise de contact après le titre et une coche parce qu'il est confirmé, Visite sur place salle de bain grisée avec un pointillé parce que le client n'est pas venu, la Discussion du devis avec l'architecte annulée, grisée et barrée, un rendez-vous d'un collègue affiché comme Occupé, et la journée entière Formation pompes à chaleur en haut du vendredi.](../images/agenda-scherm-fr.png)
 
 ## Consulter l'agenda
 
