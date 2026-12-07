@@ -90,6 +90,13 @@ liggen er 24, en daarvan zijn er 4 vrij voor uw project. Vraagt u meer dan er vr
 bijvoorbeeld *2 van de 6 liggen opzij voor een ander project*. De app waarschuwt, maar weigert niet: u kunt het materiaal
 gewoon toevoegen.
 
+Staat de functie **Voorraadlocaties** aan, dan toont de app bij elk artikel wat er ligt op de plaats waaruit de werkbon
+afboekt, meestal uw bestelwagen, met het totaal erbij: bijvoorbeeld *62 m in Bestelwagen sanitair · 86 in totaal*. Ligt
+er ook iets opzij voor een ander project, dan staat *(vrij …)* erachter. Vraagt u meer dan er op die plaats ligt, dan
+staat onder de hoeveelheid bijvoorbeeld *Te weinig in Bestelwagen sanitair (62 m)*, ook als er elders genoeg ligt. Ook
+dan kunt u het materiaal gewoon toevoegen. Wat er in uw bestelwagen ligt, ziet u onder
+[Mijn bestelwagen](voorraad.md#mijn-bestelwagen).
+
 Het materiaal wordt meteen van de voorraad afgeboekt en staat daarna op de werkbon. Een regel wijzigen of
 weghalen kan in de app niet: een vergissing corrigeert kantoor.
 

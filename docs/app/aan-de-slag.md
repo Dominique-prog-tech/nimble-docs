@@ -41,6 +41,7 @@ Linksboven opent ☰ het menu:
 | **Vandaag** | De planning van uw ploeg, dag per dag: zie [Vandaag](vandaag.md) |
 | **Taken** | De taken die aan u toegewezen zijn. Een bolletje op ☰ toont hoeveel er over tijd zijn |
 | **Mijn uren** | Uw uren per week, zoals ze op de werkbonnen staan |
+| **Mijn bestelwagen** | Wat er in uw bestelwagen ligt, als u er de vaste medewerker van bent: zie [Mijn bestelwagen](voorraad.md#mijn-bestelwagen) |
 | **Projecten** | Enkel voor wie geen medewerker is: de projecten uit zijn bereik |
 | **Profiel** | De **Weergave** — licht, donker of zoals uw toestel — en afmelden |
 

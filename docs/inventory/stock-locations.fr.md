@@ -110,6 +110,16 @@ compte lui-même. Si plusieurs véhicules conviennent, Nimble prend le premier p
 Vous pouvez aussi choisir vous-même un emplacement. Après la création, l'emplacement est fixe : le matériel a déjà
 été sorti de cet emplacement.
 
+Pour chaque article, la colonne **En stock actuellement** montre ce qui se trouve à l'emplacement d'où le bon prélève. Le
+nom de cet emplacement figure sous l'en-tête, et sous le nombre figure ce qui se trouve au total, tous emplacements
+confondus. Quand vous choisissez un article, le champ indique par exemple *Actuellement dans Camionnette sanitaire : 62 ·
+86 au total*.
+
+Si vous demandez plus que ce qui se trouve à cet emplacement, la mention **insuffisant** apparaît, même s'il y en a
+assez ailleurs. Nimble avertit, mais ne refuse pas : vous pouvez enregistrer le bon normalement. Apportez ce qui manque
+à cet emplacement par un [transfert](#transferer-du-materiel). Le technicien voit la même chose dans l'app : voir
+[Le bon de travail](../app/werkbon.md#materiel-consomme).
+
 ## Sur le bon de livraison et la commande
 
 - Sur un **bon de livraison**, vous choisissez sous **Part de** l'emplacement d'où part le matériel. Vide, c'est

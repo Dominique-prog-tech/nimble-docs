@@ -108,6 +108,14 @@ hij zelf mee. Passen er meer voertuigen, dan neemt Nimble het eerste op naam.
 U kunt ook zelf een locatie kiezen. Na het aanmaken ligt de locatie vast: het materiaal is dan al uit die locatie
 afgeboekt.
 
+Bij elk artikel toont de kolom **Nu in voorraad** wat er ligt op de plaats waaruit de werkbon afboekt. De naam van die
+plaats staat onder de kop, en onder het getal staat wat er in totaal ligt, alle plaatsen samen. Kiest u een artikel, dan
+staat onder het veld bijvoorbeeld *Nu in Bestelwagen sanitair: 62 · 86 in totaal*.
+
+Vraagt u meer dan er op die plaats ligt, dan staat er **te weinig** bij, ook als er elders genoeg ligt. Nimble
+waarschuwt, maar weigert niet: u kunt de werkbon gewoon bewaren. Breng wat ontbreekt naar die plaats met een
+[overboeking](#materiaal-overboeken). De monteur ziet hetzelfde in de app: zie [De werkbon](../app/werkbon.md#verbruikt-materiaal).
+
 ## Op de leverbon en de bestelling
 
 - Op een **leverbon** kiest u bij **Vertrekt uit** van welke locatie het materiaal vertrekt. Leeg is het

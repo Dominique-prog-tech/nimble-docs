@@ -12,6 +12,7 @@ trouvent les articles et l'état du stock.
 | **Articles** et **État du stock** | *Voir les articles et le stock* |
 | Le prix d'achat d'un article | aussi *Voir les marges et prix de revient* |
 | Ce qui est commandé pour un article | aussi *Voir les commandes* |
+| **Ma camionnette** | Aucun droit requis : le collaborateur attitré d'une camionnette |
 
 ## Articles
 
@@ -58,6 +59,22 @@ elle-même se fait au bureau, dans l'onglet [Matériel](../work/projects.md#ongl
   *24 en stock · libre -9 · minimum — · en route 0*. Un article sans minimum y figure dès que ses réservations ne sont
   pas couvertes.
 
+## Ma camionnette
+
+Cette partie ne s'applique que si la fonction **Emplacements de stock** est activée sur la page
+[Fonctions](../administration/features.md), et que le bureau vous a défini comme **collaborateur attitré** d'une
+camionnette (voir [Emplacements de stock](../inventory/stock-locations.md#creer-ou-modifier-un-emplacement)). **Ma
+camionnette** figure alors dans le menu, même si vous ne pouvez pas voir le reste du stock.
+
+L'écran montre ce qui se trouve dans votre camionnette selon Nimble : pour chaque article, le nom, le code et la
+quantité. Ce que vous enregistrez sur un bon de travail est déduit d'ici. Tirez l'écran vers le bas pour le recharger.
+Sans connexion, vous voyez l'état de la dernière fois, avec en haut l'heure de sa mise à jour.
+
+- Une quantité négative s'affiche en rouge : on a déduit plus que ce qu'il y avait. Le bureau la corrige par un
+  [inventaire](../inventory/stock-locations.md#compter-un-emplacement).
+- Le bureau enregistre le matériel chargé ou rapporté, par un
+  [transfert](../inventory/stock-locations.md#transferer-du-materiel).
+
 ## Erreurs fréquentes
 
 !!! warning "L'état du stock est vide"
@@ -66,6 +83,10 @@ elle-même se fait au bureau, dans l'onglet [Matériel](../work/projects.md#ongl
 
 !!! warning "Le prix d'achat manque"
     Il ne s'affiche que pour qui a *Voir les marges et prix de revient*, comme dans le back-office.
+
+!!! warning "Ma camionnette ne figure pas dans le menu"
+    Vous n'êtes le collaborateur attitré d'aucune camionnette active, ou la fonction Emplacements de stock est désactivée.
+    Le bureau définit le collaborateur attitré dans [Emplacements de stock](../inventory/stock-locations.md).
 
 ## Voir aussi
 

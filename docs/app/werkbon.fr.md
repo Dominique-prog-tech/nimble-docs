@@ -98,6 +98,13 @@ partie d'un article est mise de côté pour un autre projet, l'app affiche pour 
 quantité, par exemple *2 des 6 sont réservés pour un autre projet*. L'app avertit, mais ne refuse pas : vous pouvez
 ajouter le matériel normalement.
 
+Si la fonction **Emplacements de stock** est activée, l'app affiche pour chaque article ce qui se trouve à l'emplacement
+d'où le bon prélève, le plus souvent votre camionnette, avec le total : par exemple *62 m dans Camionnette sanitaire · 86
+au total*. Si une partie est aussi mise de côté pour un autre projet, *(libre …)* suit. Si vous demandez plus que ce qui
+se trouve à cet emplacement, un message figure sous la quantité, par exemple *Pas assez dans Camionnette sanitaire
+(62 m)*, même s'il y en a assez ailleurs. Là aussi, vous pouvez ajouter le matériel normalement. Ce qui se trouve dans
+votre camionnette figure sous [Ma camionnette](voorraad.md#ma-camionnette).
+
 Le matériel est aussitôt déduit du stock et figure ensuite sur le bon de travail. Modifier ou retirer une ligne
 n'est pas possible dans l'app : une erreur se corrige au bureau.
 

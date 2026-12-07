@@ -43,6 +43,7 @@ En haut à gauche, ☰ ouvre le menu :
 | **Aujourd'hui** | Le planning de votre équipe, jour par jour : voir [Aujourd'hui](vandaag.md) |
 | **Tâches** | Les tâches qui vous sont attribuées. Une pastille sur ☰ indique combien sont en retard |
 | **Mes heures** | Vos heures par semaine, telles qu'elles figurent sur les bons de travail |
+| **Ma camionnette** | Ce qui se trouve dans votre camionnette, si vous en êtes le collaborateur attitré : voir [Ma camionnette](voorraad.md#ma-camionnette) |
 | **Projets** | Uniquement pour qui n'est pas collaborateur : les projets de sa portée |
 | **Profil** | L'**Affichage** — clair, sombre ou comme votre appareil — et la déconnexion |
 

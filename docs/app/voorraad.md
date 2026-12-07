@@ -12,6 +12,7 @@ menu staan de artikelen en de voorraadstand.
 | **Artikelen** en **Voorraadstand** | *Artikelen en voorraad bekijken* |
 | De aankoopprijs van een artikel | ook *Marges en kostprijzen bekijken* |
 | Wat er van een artikel besteld is | ook *Bestellingen bekijken* |
+| **Mijn bestelwagen** | Geen recht nodig: wie de vaste medewerker van een bestelwagen is |
 
 ## Artikelen
 
@@ -58,6 +59,22 @@ kantoor, op het tabblad [Materiaal](../work/projects.md#tabblad-materiaal) van e
   *24 in voorraad · vrij -9 · minimum — · onderweg 0*. Een artikel zonder minimum staat erin zodra zijn reservaties niet
   gedekt zijn.
 
+## Mijn bestelwagen
+
+Dit deel geldt enkel als de functie **Voorraadlocaties** aan staat op de pagina [Functies](../administration/features.md),
+en kantoor u bij een bestelwagen als **vaste medewerker** heeft ingesteld (zie
+[Voorraadlocaties](../inventory/stock-locations.md#een-locatie-aanmaken-of-bewerken)). Dan staat **Mijn bestelwagen** in
+het menu, ook als u de rest van de voorraad niet mag zien.
+
+Het scherm toont wat er volgens Nimble in uw bestelwagen ligt: per artikel de naam, de code en het aantal. Wat u op een
+werkbon boekt, gaat hier af. Trek het scherm naar beneden om het opnieuw te laden. Zonder bereik ziet u de stand van de
+laatste keer, met bovenaan het uur waarop hij bijgewerkt werd.
+
+- Een aantal onder nul staat in het rood: er werd meer afgeboekt dan er lag. Kantoor zet dat recht met een
+  [telling](../inventory/stock-locations.md#een-locatie-tellen).
+- Materiaal bijladen of terugbrengen boekt kantoor, met een
+  [overboeking](../inventory/stock-locations.md#materiaal-overboeken).
+
 ## Veelgemaakte fouten
 
 !!! warning "De voorraadstand is leeg"
@@ -66,6 +83,10 @@ kantoor, op het tabblad [Materiaal](../work/projects.md#tabblad-materiaal) van e
 
 !!! warning "De aankoopprijs ontbreekt"
     Die staat er enkel voor wie *Marges en kostprijzen bekijken* heeft, zoals in de backoffice.
+
+!!! warning "Mijn bestelwagen staat niet in het menu"
+    U bent van geen actieve bestelwagen de vaste medewerker, of de functie Voorraadlocaties staat uit. Kantoor stelt de
+    vaste medewerker in bij [Voorraadlocaties](../inventory/stock-locations.md).
 
 ## Zie ook
 
