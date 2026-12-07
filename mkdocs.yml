@@ -218,6 +218,7 @@ plugins:
             Klantcategorieën: Catégories de clients
             Meerwerken: Travaux supplémentaires
             Voorraadstand: État du stock
+            Voorraadlocaties: Emplacements de stock
             Leveringsbonnen: Bons de livraison
             Bestellingen: Commandes
             Productiestatus: Statut de production
@@ -366,6 +367,7 @@ nav:
   - Voorraad:
     - Artikelen: inventory/articles.md
     - Voorraadstand: inventory/stock-level.md
+    - Voorraadlocaties: inventory/stock-locations.md
     - Leveringsbonnen: inventory/delivery-notes.md
   - Platformbeheer:
     - Platformbeheer: administration/platform-management.md

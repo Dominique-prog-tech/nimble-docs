@@ -590,6 +590,12 @@ Cliquez sur un projet pour l'ouvrir sur l'onglet **Matériel**. La réservation 
 [Réserver du matériel](../work/projects.md#reserver-du-materiel). Si la fonction est désactivée, l'onglet n'affiche que le
 stock et les mouvements.
 
+### Par emplacement
+
+Si la fonction **Emplacements de stock** est activée sur la page [Fonctions](../administration/features.md), l'onglet
+**Stock** montre, sous le stock actuel, ce qui se trouve dans chaque entrepôt et chaque camionnette. Chaque mouvement indique son
+emplacement, et sous **Enregistrer un mouvement** vous choisissez aussi l'**Emplacement**. Voir [Emplacements de stock](stock-locations.md).
+
 ## Erreurs fréquentes
 
 !!! warning

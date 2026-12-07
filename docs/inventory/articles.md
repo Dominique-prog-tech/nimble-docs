@@ -574,6 +574,12 @@ Klik op een project om het te openen op het tabblad **Materiaal**. Reserveren ze
 [Materiaal reserveren](../work/projects.md#materiaal-reserveren). Staat de functie uit, dan toont het tabblad enkel de
 voorraad en de bewegingen.
 
+### Per locatie
+
+Staat de functie **Voorraadlocaties** aan op de pagina [Functies](../administration/features.md), dan staat op het tabblad
+**Voorraad**, onder de huidige voorraad, wat er op elk magazijn en elke bestelwagen ligt. Elke beweging toont haar locatie,
+en bij **Mutatie boeken** kiest u ook de **Locatie**. Zie [Voorraadlocaties](stock-locations.md).
+
 ## Veelgemaakte fouten
 
 !!! warning
