@@ -115,10 +115,12 @@ Après le contrôle, cliquez sur **Saisir un résultat** :
 | **Attestation** | Glissez le PDF ou une photo dans la zone, 20 Mo au maximum. L'attestation se trouve ensuite aussi sous **Pièces jointes** dans le journal |
 | **Remarque** | Texte libre |
 
-La prochaine échéance avance de l'intervalle, à partir de la date du résultat ; la fenêtre indique quel jour ce sera.
+Après une approbation, la prochaine échéance avance de l'intervalle, à partir de la date du résultat ; la fenêtre indique quel jour ce
+sera.
 
-- **Refusé** met la pièce à l'état **Refusé au contrôle** : elle ne peut plus sortir tant qu'un nouveau contrôle ne l'approuve pas. Le
-  contrôle suivant se saisit avec **Saisir un résultat** sur le même contrôle.
+- **Refusé** met la pièce à l'état **Refusé au contrôle** : elle ne peut plus sortir tant qu'un nouveau contrôle ne l'approuve pas.
+  L'échéance reste alors la même, pour que Nimble continue de demander un nouveau contrôle par une tâche pour le responsable du
+  matériel. Le contrôle suivant se saisit avec **Saisir un résultat** sur le même contrôle.
 - Une **approbation** d'une pièce refusée la remet **En ordre**.
 
 ## Sortir et reprendre

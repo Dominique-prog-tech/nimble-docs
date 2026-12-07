@@ -112,10 +112,12 @@ Na de keuring klikt u op **Uitslag invoeren**:
 | **Attest** | Sleep de pdf of een foto in het vak, hoogstens 20 MB. Het attest staat daarna ook onder **Bijlagen** in het journaal |
 | **Opmerking** | Vrije tekst |
 
-De volgende vervaldag schuift op met het interval, gerekend vanaf de datum van de uitslag; het venster zegt welke dag het wordt.
+Na een goedkeuring schuift de volgende vervaldag op met het interval, gerekend vanaf de datum van de uitslag; het venster zegt welke
+dag het wordt.
 
-- **Afgekeurd** zet het stuk op **Afgekeurd**: het kan niet meer mee tot een nieuwe keuring het goedkeurt. De herkeuring voert u in
-  met **Uitslag invoeren** op dezelfde keuring.
+- **Afgekeurd** zet het stuk op **Afgekeurd**: het kan niet meer mee tot een nieuwe keuring het goedkeurt. De vervaldag blijft dan
+  staan, zodat Nimble een herkeuring blijft vragen met een taak voor de verantwoordelijke materieel. De herkeuring voert u in met
+  **Uitslag invoeren** op dezelfde keuring.
 - Een **goedkeuring** van een afgekeurd stuk zet het weer op **In orde**.
 
 ## Uitgeven en terugnemen
