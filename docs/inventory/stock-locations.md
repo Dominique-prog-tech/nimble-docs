@@ -40,7 +40,7 @@ Klik op de **naam** van een locatie om te zien wat er ligt. Klik op de rest van 
    voertuig (zie [Op de werkbon](#op-de-werkbon)).
 5. Klik op **Bewaren**.
 
-U ziet **Nieuwe locatie** en **Overboeken** enkel als u artikelen en voorraad mag bewerken.
+U ziet **Nieuwe locatie**, **Overboeken** en **Tellen** enkel als u artikelen en voorraad mag bewerken.
 
 ## Wat er op een locatie ligt
 
@@ -52,7 +52,7 @@ Klik op de naam van een locatie. U ziet per artikel:
 | **Totaal** | De voorraad van het artikel over alle locaties samen |
 
 Een negatief getal betekent dat er meer van deze locatie is afgeboekt dan er volgens Nimble lag. Meestal is er
-materiaal verplaatst zonder overboeking. Zet het recht met een overboeking.
+materiaal verplaatst zonder overboeking. Zet het recht met een overboeking, of tel de locatie.
 
 ## Materiaal overboeken
 
@@ -72,6 +72,25 @@ vertreklocatie wordt dan negatief.
 !!! info "De totale voorraad verandert niet"
     Een overboeking haalt het materiaal weg op de ene locatie en zet het op de andere. Het totaal van het artikel
     blijft gelijk. Op het tabblad **Voorraad** van het artikel staan beide bewegingen, elk met hun locatie.
+
+## Een locatie tellen
+
+Tel geregeld wat er werkelijk in een magazijn of een bestelwagen ligt. Nimble zet de stand dan recht.
+
+1. Open de locatie en klik op **Tellen**.
+2. U ziet elk artikel dat er volgens Nimble ligt, met de kolom **Volgens Nimble**. Vul bij **Geteld** in wat u telt.
+   Een leeg vak betekent *niet geteld*: daar verandert niets.
+3. Ligt er iets dat niet in de lijst staat? Zoek het artikel onder de lijst en klik erop. Het komt onderaan bij.
+4. De kolom **Verschil** toont wat er rechtgezet wordt, en onderaan staat hoeveel verschillen er zijn.
+5. Schrijf eventueel een **Notitie**, bijvoorbeeld *wagen Jonas, vrijdag*.
+6. Klik op **Bewaren**.
+
+Nimble boekt enkel de verschillen, als **Correctie** op deze locatie, met de notitie *Telling* en de datum. Een artikel
+waar u hetzelfde telt als Nimble, krijgt geen boeking.
+
+!!! info "Nimble rekent het verschil uit bij het bewaren"
+    Boekt een collega intussen iets op deze locatie, dan rekent Nimble met de stand van het moment waarop u bewaart.
+    Wat u telde, wordt de nieuwe stand.
 
 ## Op de werkbon
 

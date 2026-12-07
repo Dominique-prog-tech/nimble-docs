@@ -43,7 +43,7 @@ l'emplacement.
    dans ce véhicule (voir [Sur le bon de travail](#sur-le-bon-de-travail)).
 5. Cliquez sur **Enregistrer**.
 
-Vous ne voyez **Nouvel emplacement** et **Transférer** que si vous pouvez modifier les articles et le stock.
+Vous ne voyez **Nouvel emplacement**, **Transférer** et **Compter** que si vous pouvez modifier les articles et le stock.
 
 ## Ce qui se trouve à un emplacement
 
@@ -55,7 +55,7 @@ Cliquez sur le nom d'un emplacement. Vous voyez par article :
 | **Total** | Le stock de l'article sur tous les emplacements ensemble |
 
 Un chiffre négatif signifie qu'on a sorti de cet emplacement plus que ce qui s'y trouvait selon Nimble. Le plus
-souvent, du matériel a été déplacé sans transfert. Corrigez-le par un transfert.
+souvent, du matériel a été déplacé sans transfert. Corrigez-le par un transfert, ou comptez l'emplacement.
 
 ## Transférer du matériel
 
@@ -75,6 +75,25 @@ transférer ; le stock de l'emplacement de départ devient alors négatif.
 !!! info "Le stock total ne change pas"
     Un transfert retire le matériel d'un emplacement et le place sur l'autre. Le total de l'article reste le même.
     L'onglet **Stock** de l'article montre les deux mouvements, chacun avec son emplacement.
+
+## Compter un emplacement
+
+Comptez régulièrement ce qui se trouve réellement dans un entrepôt ou une camionnette. Nimble corrige alors le stock.
+
+1. Ouvrez l'emplacement et cliquez sur **Compter**.
+2. Vous voyez chaque article qui s'y trouve selon Nimble, avec la colonne **Selon Nimble**. Indiquez sous **Compté** ce
+   que vous comptez. Une case vide signifie *non compté* : rien n'y change.
+3. Quelque chose ne figure pas dans la liste ? Cherchez l'article sous la liste et cliquez dessus. Il s'ajoute en bas.
+4. La colonne **Écart** montre ce qui sera corrigé, et le nombre d'écarts figure en bas.
+5. Ajoutez éventuellement une **Note**, par exemple *camionnette Jonas, vendredi*.
+6. Cliquez sur **Enregistrer**.
+
+Nimble ne comptabilise que les écarts, comme **Correction** sur cet emplacement, avec la note *Inventaire* et la date.
+Un article où vous comptez la même quantité que Nimble ne reçoit aucun mouvement.
+
+!!! info "Nimble calcule l'écart à l'enregistrement"
+    Si un collègue enregistre entre-temps un mouvement sur cet emplacement, Nimble calcule avec le stock du moment où
+    vous enregistrez. Ce que vous avez compté devient le nouveau stock.
 
 ## Sur le bon de travail
 
