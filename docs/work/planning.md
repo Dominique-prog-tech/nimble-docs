@@ -227,7 +227,7 @@ Staat de functie **Capaciteit** aan op de pagina [Functies](../administration/fe
 die uw mensen beschikbaar zijn. Staat ook de functie **Werksoorten** aan, dan staat er een rij per werksoort, een rij
 **Zonder werksoort** en een rij **Totaal**; anders enkel het totaal. Wie de planning mag bekijken, ziet ook deze weergave.
 
-![De weergave Capaciteit over vier weken: bovenaan Vooruit met 4 weken gekozen, het vinkje Ook evenveel weken terugkijken en de knop Exporteren; daaronder de melding Deze cijfers zijn onvolledig, met een ploeg zonder actieve leden en blokken zonder werksoort; dan per werksoort (Montage, Sanitair, Inregeling, Elektriciteit) en voor Zonder werksoort en Totaal de geplande tegenover de beschikbare uren per week, met een balkje en de uren van wie het ook kan, en rechts Nog in te plannen en de Werkvoorraad in weken.](../images/planning-capaciteit.png)
+![De weergave Capaciteit over vier weken: bovenaan Vooruit met 4 weken gekozen, het vinkje Ook evenveel weken terugkijken en de knop Exporteren; daaronder de melding Deze cijfers zijn onvolledig, met een ploeg zonder actieve leden en blokken zonder werksoort; dan per werksoort (Montage, Sanitair, Schrijnwerk, Inregeling, Elektriciteit) en voor Zonder werksoort en Totaal de geplande tegenover de beschikbare uren per week, met een balkje en de uren van wie het ook kan, en rechts Nog in te plannen en de Werkvoorraad in weken.](../images/planning-capaciteit.png)
 
 - **Vooruit:** kies **4 weken**, **8 weken** of **13 weken**, te beginnen bij deze week.
 - **Ook evenveel weken terugkijken** zet evenveel voorbije weken ervoor.

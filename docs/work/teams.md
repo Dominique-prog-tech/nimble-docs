@@ -9,7 +9,7 @@ Klik in de zijbalk op **Werk → Ploegen**.
 
 ## De lijst
 
-![De lijst Ploegen met drie kolommen: Naam, Leden en Actief. Voor elke naam staat de kleur van de ploeg. Ploeg dakwerken heeft nul leden, Ploeg sanitair vier en Ploeg verwarming twee.](../images/ploegen-lijst.png)
+![De lijst Ploegen met drie kolommen: Naam, Leden en Actief. Voor elke naam staat de kleur van de ploeg. Atelier heeft twee leden, Ploeg dakwerken nul, Ploeg sanitair vier en Ploeg verwarming twee.](../images/ploegen-lijst.png)
 
 De lijst is kort: **Naam** (met de kleur van de ploeg ervoor), het aantal **Leden** en **Actief**.
 

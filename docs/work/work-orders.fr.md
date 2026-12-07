@@ -15,7 +15,7 @@ relève toujours d'un projet.
 
 ## La liste
 
-![La liste Ordres de travail avec les colonnes Numéro, Projet, Description, Équipe, Statut et Planifié ; six ordres de travail sur cinq projets différents, avec en haut l'ordre de travail que le suivi a préparé pour l'entretien de P2026-006, et à droite le tiroir Journal replié.](../images/werkorders-lijst-fr.png)
+![La liste Ordres de travail avec les colonnes Numéro, Projet, Description, Équipe, Statut et Planifié ; en haut les trois ordres de travail de l'équipe Atelier pour les meubles de salle de bain de P2026-011, en dessous entre autres l'ordre de travail que le suivi a préparé pour l'entretien de P2026-006, et à droite le tiroir Journal replié.](../images/werkorders-lijst-fr.png)
 
 | Colonne | Ce que c'est |
 |---|---|

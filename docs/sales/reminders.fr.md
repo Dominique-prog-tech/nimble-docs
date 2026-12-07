@@ -75,7 +75,7 @@ de cette étape — chaque étape a son propre modèle :
 - **Objet** — issu du modèle, avec le numéro de facture ;
 - **Texte** — le mail tel qu'il partira, dans la langue du client.
 
-![La fenêtre Envoyer un rappel pour la facture F-2026-0001 : De avec le nom de l'entreprise et noreply@adm-concept.be, À l'adresse de Dewez Intérieur SRL, l'objet avec le numéro de facture, le texte du deuxième rappel avec le montant ouvert de 2 474,55 €, le bouton Modifier le texte, la phrase indiquant que la facture est jointe en pdf : factuur-F-2026-0001.pdf, et en bas Envoyer et enregistrer et Annuler.](../images/rappel-versturen-venster-fr.png)
+![La fenêtre Envoyer un rappel pour la facture F-2026-0001 : De avec le nom de l'entreprise et noreply@adm-concept.be, À l'adresse e-mail pour les factures de Dewez Intérieur SRL, l'objet avec le numéro de facture, le texte du deuxième rappel avec le montant ouvert de 2 474,55 €, le bouton Modifier le texte, la phrase indiquant que la facture est jointe en pdf : factuur-F-2026-0001.pdf, et en bas Envoyer et enregistrer et Annuler.](../images/rappel-versturen-venster-fr.png)
 
 Qui connaît son client rédige autrement son premier rappel. **Modifier le texte** place le mail dans un
 éditeur ; ce que vous y changez ne vaut que pour ce rappel. Pour le changer pour chaque rappel, adaptez le

@@ -236,7 +236,7 @@ planifié en regard des heures disponibles de vos équipes. Si la fonction **Typ
 affiche une ligne par type de travail, une ligne **Sans type de travail** et une ligne **Total** ; sinon, seulement le
 total. Qui peut consulter le planning voit aussi cette vue.
 
-![La vue Capacité sur quatre semaines : en haut En avant avec 4 semaines choisi, la case Voir aussi autant de semaines passées et le bouton Exporter ; en dessous le message Ces chiffres sont incomplets, avec une équipe sans membres actifs et des blocs sans type de travail ; puis par type de travail (Montage, Sanitaire, Mise en service, Électricité) et pour Sans type de travail et Total les heures planifiées en regard des heures disponibles par semaine, avec une petite barre et les heures de qui peut aussi, et à droite Reste à planifier et la Charge en semaines.](../images/planning-capaciteit-fr.png)
+![La vue Capacité sur quatre semaines : en haut En avant avec 4 semaines choisi, la case Voir aussi autant de semaines passées et le bouton Exporter ; en dessous le message Ces chiffres sont incomplets, avec une équipe sans membres actifs et des blocs sans type de travail ; puis par type de travail (Montage, Sanitaire, Menuiserie, Mise en service, Électricité) et pour Sans type de travail et Total les heures planifiées en regard des heures disponibles par semaine, avec une petite barre et les heures de qui peut aussi, et à droite Reste à planifier et la Charge en semaines.](../images/planning-capaciteit-fr.png)
 
 - **En avant :** choisissez **4 semaines**, **8 semaines** ou **13 semaines**, à partir de cette semaine.
 - **Voir aussi autant de semaines passées** ajoute devant autant de semaines écoulées.

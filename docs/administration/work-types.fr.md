@@ -18,7 +18,7 @@ montre par type de travail ce qui a été vendu, planifié et presté.
 
 Vous avez besoin du droit de modifier les collaborateurs.
 
-![La liste Types de travail avec quatre types, chacun avec son ordre, son code, son nom en néerlandais et en français et sa couleur sous forme de carré coloré avec le code de couleur : Montage, Sanitaire (Sanitair), Électricité (Elektriciteit) et Mise en service (Inregeling).](../images/werksoorten-lijst-fr.png)
+![La liste Types de travail avec cinq types, chacun avec son ordre, son code, son nom en néerlandais et en français et sa couleur sous forme de carré coloré avec le code de couleur : Montage, Sanitaire (Sanitair), Électricité (Elektriciteit), Mise en service (Inregeling) et Menuiserie (Schrijnwerk).](../images/werksoorten-lijst-fr.png)
 
 ## Où le type de travail est utilisé
 

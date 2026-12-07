@@ -295,7 +295,7 @@ betaalde factuur, niet op een klad. Hebt u iets gewijzigd zonder te bewaren, dan
 klant krijgt het blad zoals het bewaard staat.
 
 ![Het venster Factuur mailen voor factuur F-2026-0001: bovenaan de waarschuwing dat de klant een Belgisch btw-nummer heeft
-en dat de factuur via Peppol hoort te vertrekken, daaronder Van, het e-mailadres van de klant bij Aan, het onderwerp, de
+en dat de factuur via Peppol hoort te vertrekken, daaronder Van, het e-mailadres voor facturen van de klant bij Aan, het onderwerp, de
 tekst met het factuurnummer, het bedrag, de vervaldag en de mededeling, de bijlage factuur-F-2026-0001.pdf, en de knoppen Versturen en Annuleren.](../images/factuur-mail-venster.png)
 
 | Veld | Inhoud |

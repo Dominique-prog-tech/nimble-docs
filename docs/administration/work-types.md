@@ -17,7 +17,7 @@ een medewerker heeft zijn specialisaties, en de planning toont per werksoort wat
 
 U hebt het recht nodig om medewerkers te bewerken.
 
-![De lijst Werksoorten met vier werksoorten, elk met hun volgorde, code, naam in het Nederlands en het Frans en hun kleur als gekleurd blokje met de kleurcode: Montage, Sanitair (Sanitaire), Elektriciteit (Électricité) en Inregeling (Mise en service).](../images/werksoorten-lijst.png)
+![De lijst Werksoorten met vijf werksoorten, elk met hun volgorde, code, naam in het Nederlands en het Frans en hun kleur als gekleurd blokje met de kleurcode: Montage, Sanitair (Sanitaire), Elektriciteit (Électricité), Inregeling (Mise en service) en Schrijnwerk (Menuiserie).](../images/werksoorten-lijst.png)
 
 ## Waar de werksoort gebruikt wordt
 

@@ -9,7 +9,7 @@ Dans la barre latérale, cliquez sur **Travail → Équipes**.
 
 ## La liste
 
-![La liste Équipes avec trois colonnes : Nom, Membres et Actif. Devant chaque nom figure la couleur de l'équipe. Équipe toiture n'a aucun membre, Équipe sanitaire en a quatre et Équipe chauffage deux.](../images/ploegen-lijst-fr.png)
+![La liste Équipes avec trois colonnes : Nom, Membres et Actif. Devant chaque nom figure la couleur de l'équipe. Atelier a deux membres, Équipe toiture aucun, Équipe sanitaire quatre et Équipe chauffage deux.](../images/ploegen-lijst-fr.png)
 
 La liste est courte : **Nom** (précédé de la couleur de l'équipe), le nombre de **Membres** et **Actif**.
 
