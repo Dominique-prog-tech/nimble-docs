@@ -14,7 +14,7 @@ coûté et ce qu'il a rapporté.
 
 Dans la barre latérale, sous **Travail**, cliquez sur **Ordres de fabrication**.
 
-<!-- AFBEELDING: la liste Ordres de fabrication avec trois ordres de la démo, avec coût et marge, et le résumé de l'année en haut -->
+![La liste Ordres de fabrication avec trois ordres pour le même projet : un en fabrication, un demandé et un terminé, avec la case Aussi terminés et annulés cochée](../images/productieopdrachten-lijst-fr.png)
 
 ## La liste
 
@@ -38,8 +38,8 @@ permettent de choisir l'année.
 
 ### Le résumé de l'année
 
-Avec ce même droit, vous lisez en haut ce que l'atelier a clôturé cette année-là : combien d'ordres, combien d'heures,
-le coût, la valeur et la marge. Un ordre sans ligne de devis, sans coût ou annulé ne compte pas pour la valeur et la
+Avec ce même droit, l'icône d'information à côté du titre montre ce que l'atelier a clôturé cette année-là : combien
+d'ordres, combien d'heures, le coût, la valeur et la marge. Un ordre sans ligne de devis, sans coût ou annulé ne compte pas pour la valeur et la
 marge. La phrase indique alors pour combien d'ordres ces chiffres valent.
 
 ### Les statuts
@@ -96,7 +96,7 @@ Le fonctionnement du devis lui-même est décrit dans [Devis](../sales/quotes.md
 
 ## La fiche
 
-<!-- AFBEELDING: la fiche d'un ordre de fabrication En fabrication, avec les cartes Ordre, Prévu et consommé, Coût et marge et Ordre de travail -->
+![La fiche d'un ordre de fabrication terminé pour un meuble de salle de bain, avec les cartes Ordre, Prévu et consommé, Coût et marge et Ordre de travail](../images/productieopdracht-fiche-fr.png)
 
 En haut figurent le numéro, ce que l'atelier fabrique et le statut. Si la date **Prêt pour** est dépassée alors que
 l'ordre est encore ouvert, **En retard** s'y ajoute.

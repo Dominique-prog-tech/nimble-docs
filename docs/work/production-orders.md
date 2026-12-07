@@ -13,7 +13,7 @@ werkbonnen, en op de opdracht ziet u wat ze kostte en wat ze opbracht.
 
 Klik in de zijbalk onder **Werk** op **Productieopdrachten**.
 
-<!-- AFBEELDING: de lijst Productieopdrachten met drie opdrachten van de demo, met kost en marge, en de samenvatting van het jaar bovenaan -->
+![De lijst Productieopdrachten met drie opdrachten voor hetzelfde project: één in productie, één aangevraagd en één klaar, met het vinkje Ook klaar en geannuleerd aangezet](../images/productieopdrachten-lijst.png)
 
 ## De lijst
 
@@ -36,8 +36,8 @@ ziet u met het vinkje **Ook klaar en geannuleerd in** een jaar. Met de pijltjes 
 
 ### De samenvatting van het jaar
 
-Met datzelfde recht leest u bovenaan wat het atelier dat jaar afsloot: hoeveel opdrachten, hoeveel uren,
-de kost, de waarde en de marge. Een opdracht zonder offerteregel, zonder kost of die geannuleerd is, telt niet mee
+Met datzelfde recht toont het info-icoon naast de titel wat het atelier dat jaar afsloot: hoeveel opdrachten, hoeveel
+uren, de kost, de waarde en de marge. Een opdracht zonder offerteregel, zonder kost of die geannuleerd is, telt niet mee
 voor de waarde en de marge. De zin zegt dan voor hoeveel opdrachten die cijfers gelden.
 
 ### De statussen
@@ -92,7 +92,7 @@ Hoe de offerte zelf werkt, leest u bij [Offertes](../sales/quotes.md#bestellen-b
 
 ## De fiche
 
-<!-- AFBEELDING: de fiche van een productieopdracht In productie, met de kaarten Opdracht, Gepland en verbruikt, Kost en marge en Werkorder -->
+![De fiche van een klare productieopdracht voor een badmeubel, met de kaarten Opdracht, Gepland en verbruikt, Kost en marge en Werkorder](../images/productieopdracht-fiche.png)
 
 Bovenaan staan het nummer, wat het atelier maakt en de status. Is de datum **Klaar tegen** voorbij terwijl de opdracht
 nog open staat, dan staat er ook **Te laat**.
