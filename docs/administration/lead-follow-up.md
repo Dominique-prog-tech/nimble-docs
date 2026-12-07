@@ -154,6 +154,25 @@ weg is.
 
 Taken die er al staan, blijven staan als u een vinkje uitzet. Klik op **Bewaren** na een wijziging.
 
+## Te weinig capaciteit
+
+Dit blok staat er enkel als de functie **Waarschuwen bij te weinig capaciteit** aan staat op [Functies](features.md). Elke
+ochtend kijkt Nimble de komende weken na, met dezelfde cijfers als de weergave **Capaciteit** van de
+[planning](../work/planning.md). Een week is te krap wanneer er meer uren gepland staan dan er beschikbaar zijn: de rode cel
+van die weergave.
+
+- **Planner**: krijgt elke ochtend één taak **Te weinig capaciteit** per krappe week, met wat er gepland en beschikbaar is en
+  hoeveel uur te veel. Staat de functie **Werksoorten** aan, dan komt er één taak per week en werksoort; anders één per week
+  voor alle ploegen samen. Is de week weer in orde, dan vinkt Nimble de taak af. Vinkt de planner een taak zelf af terwijl de
+  week nog krap is, dan komt er voor die week geen nieuwe.
+- **Aantal weken vooruit**: hoeveel weken Nimble vooruit kijkt, deze week inbegrepen. Van 1 tot 12; standaard 4.
+
+De waarschuwing werkt ook als de functie **Capaciteit** uit staat, maar de taak verwijst naar die weergave: zet ze dus best
+allebei aan.
+
+Zolang er geen planner gekozen is, maakt Nimble geen taken; het blok zegt dat in het oranje. Klik op **Bewaren** na een
+wijziging.
+
 ## Onderhoudscontracten
 
 Dezelfde ronde zet de bezoeken van uw [onderhoudscontracten](../work/maintenance.md) klaar.

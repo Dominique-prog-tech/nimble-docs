@@ -199,12 +199,34 @@ leverancier in het venster (pdf, JPG, PNG of WebP).
 - Vul uw **marge** in procent in: Nimble rekent de verkoopprijs zo dat die marge op de verkoopprijs overblijft, dezelfde marge die u bij *Marges tonen* ziet. Nimble stelt **Marge groen vanaf (%)** van uw bedrijfsfiche voor. Vink af wat niet mee moet.
 - Met **Toevoegen aan de offerte** komen de regels in een blok met de naam van de leverancier en zijn offertenummer
   (die naam kunt u aanpassen). Ze krijgen het btw-tarief van de laatste regel, zoals bij **+ regel**.
-- **Niets wordt bewaard tot u de offerte bewaart.** Kijk de regels na: de AI kan zich vergissen. Wijkt de som van de
+- **Niets wordt bewaard tot u de offerte bewaart**, behalve de artikels die u laat aanmaken (zie hieronder). Kijk de regels na: de AI kan zich vergissen. Wijkt de som van de
   regels af van het totaal op de offerte van de leverancier, of kon de AI een prijs niet lezen, dan zegt het venster dat.
 - De inkoopprijs en de artikelcode van de leverancier komen **niet** op de offerte van de klant.
 - De offerte van de leverancier hangt daarna als bijlage aan deze offerte (*Leveranciersofferte, gelezen door de AI*).
 
-Dit kan enkel met een eigen **AI-sleutel** in het portaal van ADM One en toestemming voor documentanalyse, zoals bij het
+#### Artikels aanmaken uit de gelezen regels
+
+Wie artikelen mag bewerken en de financiële gegevens mag zien, krijgt in de lijst een kolom **Als artikel aanmaken**. Vink
+er de regels aan die een artikel moeten worden, bijvoorbeeld een raam of een toestel dat u vaker aanbiedt. Standaard staat
+geen enkel vinkje aan: wie niets aanvinkt, krijgt de regels zoals vroeger, zonder artikel.
+
+- Zodra er een regel aangevinkt is, verschijnt een blok met **Leverancier** en **Familie van de nieuwe artikels**. Nimble
+  zoekt de leverancier die de AI las onder uw leveranciers en vult hem in als er precies één past; anders kiest u hem zelf.
+  Hebt u bij die leverancier al eens een prijslijst ingelezen, dan stelt Nimble de familie van toen voor.
+- Een **nieuw artikel** krijgt het artikelnummer van de leverancier, de omschrijving, de eenheid en de gekozen familie. De
+  leverancier wordt zijn voorkeursleverancier, met de gelezen prijs als aankoopprijs.
+- **Bestaat het artikel al** bij deze leverancier (hetzelfde artikelnummer), dan krijgt de regel dat artikel en verandert zijn
+  prijs **niet**: een offerte is één prijs voor één klus. Een nieuwe prijs zet u met
+  [een prijslijst inlezen](../inventory/articles.md#een-prijslijst-inlezen).
+- Achter elk vinkje staat wat er zal gebeuren: *Wordt een nieuw artikel*, *Bestaat al bij deze leverancier*, of waarom het
+  niet kan. Een regel zonder artikelnummer kunt u niet aanvinken. Een eenheid die Nimble niet kent, een artikelnummer dat al
+  bij een ander artikel hoort of een ontbrekende familie geeft geen artikel; de regel komt dan als vrije regel in de offerte.
+- De artikels worden aangemaakt bij **Toevoegen aan de offerte**, dus vóór u de offerte bewaart. Ze blijven bestaan, ook als
+  u de offerte daarna niet bewaart.
+- Ontbreekt de leverancier of de familie, dan zegt het venster dat en voegt het nog niets toe. Lukt het aanmaken van een
+  artikel niet, dan meldt Nimble welk, en komt die regel als vrije regel in de offerte.
+
+ en toestemming voor documentanalyse, zoals bij het
 [laten lezen van een aankoopfactuur](../purchasing/purchase-invoices.md#laten-lezen-door-de-ai). De kosten betaalt u
 rechtstreeks aan uw AI-leverancier.
 

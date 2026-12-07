@@ -50,12 +50,14 @@ droits dans [Rôles](roles.md).
 |---|---|---|---|
 | **Types de travail** | Travail | Classe le travail par métier, par exemple le montage ou le sanitaire. Un service compte ses heures dans un type de travail, chaque collaborateur indique ses spécialités, et vous suivez sur le projet les heures par type de travail | [Types de travail](work-types.md) |
 | **Capacité** | Travail | Une vue du planning qui met, semaine par semaine, le travail planifié en regard des heures disponibles de vos équipes, avec la charge de travail en semaines. Avec **Types de travail** activé, la répartition par type de travail s'y ajoute | [Planning](../work/planning.md) |
+| **Avertir en cas de capacité insuffisante** | Travail | Si, dans l'une des semaines à venir, plus de travail est planifié que vos équipes ne peuvent en assurer, le planificateur reçoit chaque matin une tâche par semaine trop chargée. Quand la semaine est de nouveau en ordre, Nimble coche la tâche. Vous choisissez le planificateur sous Suivi | [Capacité insuffisante](lead-follow-up.md#capacite-insuffisante) |
 | **Délai d'exécution** | Travail | Montre sur chaque projet combien de jours ouvrables le chantier était prévu et combien il a réellement duré, du premier bon de travail à la réception, et de combien il a duré plus ou moins que prévu | [Le délai d'exécution](../work/projects.md#le-delai-dexecution) |
 | **Début de chantier au client** | Travail | Quand un chantier reçoit son premier jour planifié ou qu'il est déplacé, le responsable du projet reçoit une tâche et choisit sur la fiche de projet si le client reçoit un e-mail avec la nouvelle date de début | [Le début de chantier au client](../work/projects.md#le-debut-de-chantier-au-client) |
 | **La phase du projet suit** | Travail | Fait passer un projet automatiquement à un statut de production suivant lorsqu'il se passe quelque chose : un devis accepté, la première commande, le début du chantier, la réception ou la facture finale. Vous choisissez le statut par événement sous Suivi. Uniquement vers l'avant, et chaque changement reçoit une note avec la raison | [La phase du projet suit](lead-follow-up.md#la-phase-du-projet-suit) |
 | **Matériel** | Travail | Suit où se trouvent vos échafaudages, machines, outils et véhicules : remis à qui, sur quel projet, et quand ils sont revenus. Pour chaque pièce un historique et les contrôles, et sur le projet et le collaborateur ce qui s'y trouve | [Matériel](../work/equipment.md) |
 | **Ordres de fabrication** | Travail | Commandez à votre propre atelier ce qu'il fabrique sur mesure pour un chantier. Nimble en fait un ordre de travail pour l'équipe de l'atelier, les heures et le matériel vont sur des bons de travail ordinaires, et pour chaque ordre vous voyez ce qu'il a coûté et rapporté. Sur un devis accepté, vous commandez ligne par ligne | [Ordres de fabrication](../work/production-orders.md) |
 | **Approbation des heures** | Travail | Un responsable approuve sur le relevé des heures les heures d'un collaborateur sur une période. Les heures approuvées sont figées jusqu'au retrait de l'approbation, et seules les heures approuvées vont sur une facture en régie | [Approuver les heures](../work/timesheet.md#approuver-les-heures) |
+| **Post-calcul par groupe d'articles** | Travail | Sur la fiche du projet, vous voyez par groupe d'articles, comme le sanitaire ou le carrelage, combien de matériel était budgété et combien a réellement été consommé et acheté, avec l'écart en euros et en pour cent | [Post-calcul par groupe d'articles](../work/projects.md#post-calcul-par-groupe-darticles) |
 | **Échéancier de facturation** | Vente | Nimble prépare en brouillon les factures d'un devis accepté au bon moment : un acompte à l'acceptation et au début des travaux, puis le solde à la réception | [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
 | **Adresse comptable** | Vente | Chaque nuit, l'adresse de votre comptabilité reçoit chaque facture et note de crédit émise, en pdf et en facture électronique. Y compris ce qui est parti par Peppol | [Adresse comptable](../settings/company-profile.md#adresse-comptable) |
 | **Adresse e-mail de facturation par client** | Vente | Un client reçoit une deuxième adresse e-mail pour les factures, par exemple celle de sa comptabilité, sur sa fiche ou sur une adresse de facturation. Quand vous envoyez une facture, une note de crédit ou un rappel par e-mail, Nimble propose cette adresse. Un devis part à l'adresse e-mail habituelle | [L'adresse e-mail pour les factures](../relations.md#ladresse-e-mail-pour-les-factures) |
@@ -76,6 +78,7 @@ droits dans [Rôles](roles.md).
 | **Droits par action** | Général | L'envoi et l'approbation demandent un droit propre, en plus du droit de modifier. Un collaborateur prépare ainsi un devis ou une facture, et un collègue l'envoie ou l'approuve. À la première activation, chaque rôle qui le peut à ce moment reçoit le droit | [Envoyer et approuver](roles.md#envoyer-et-approuver) |
 | **Type de pièce jointe** | Général | Donnez un type aux pièces jointes et aux photos, comme situation existante, détail ou risque : vous le choisissez au chargement, le modifiez et filtrez dessus. Vous gérez la liste vous-même | [Types de pièces jointes](attachment-types.md) |
 | **Prévenir le responsable hiérarchique** | Général | Lorsqu'un lead est perdu, qu'un client refuse un devis ou qu'un projet dépasse le délai de sa phase, le responsable hiérarchique du responsable reçoit une tâche **Pour info** | [Responsables hiérarchiques](supervisors.md) |
+| **Tableau de bord personnalisable** | Général | Chaque utilisateur choisit quels blocs il voit sur son tableau de bord et dans quel ordre, partout où il se connecte. Quatre blocs s'ajoutent : chiffre d'affaires par client, conversion par source, motifs de perte et devis par vendeur, chacun avec sa propre période | [Organiser vous-même le tableau de bord](../getting-started/dashboard.md#organiser-vous-meme-le-tableau-de-bord) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 
@@ -124,6 +127,10 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   nouveau sur une facture en régie et sont à nouveau modifiables sur le bon de travail. Les approbations restent enregistrées. Si vous
   réactivez la fonction, elles valent à nouveau, sauf pour les heures qui ont changé entre-temps : elles sont *À approuver*. Si vous
   activez la fonction alors que **Approbation des heures à partir du** est vide sur la fiche entreprise, Nimble y met le jour même.
+- **Post-calcul par groupe d'articles** : le bloc disparaît de la fiche du projet. Rien n'est enregistré : la fonction calcule avec
+  ce qui figure déjà sur les devis, les bons de travail et les factures d'achat.
+- **Avertir en cas de capacité insuffisante** : la tournée du matin ne crée plus de tâches et le bloc **Capacité insuffisante**
+  disparaît de Suivi. Le planificateur et le nombre de semaines restent enregistrés, tout comme les tâches déjà créées.
 - **Fichier de paiement (SEPA)** : **Payer** disparaît de la barre latérale, le bouton **Payer** des factures d'achat, **Dans un
   fichier de paiement** et l'avertissement sur un autre compte des factures, et le bloc **Paiement** de la fiche relation. Si quelqu'un
   ouvre l'adresse de Payer, la page indique que la fonction est désactivée. Les fichiers et les comptes des fournisseurs restent
@@ -132,6 +139,9 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Réclamations** : les colonnes **Problème** et **Remarque** de la fenêtre de réception, le rouge, la carte et les boutons de la
   commande, la colonne de la liste et le modèle des Modèles de mail disparaissent. Les problèmes et les réclamations clôturées
   restent enregistrés et réapparaissent quand vous réactivez la fonction.
+- **Tableau de bord personnalisable** : le bouton **Modifier la disposition** et les quatre nouveaux blocs disparaissent, et tout le
+  monde voit de nouveau le tableau de bord comme avant. La disposition de chaque utilisateur reste enregistrée et revient quand vous
+  réactivez la fonction.
 - **Importer des données** : la tuile de l'Administration et les boutons des listes de relations, de personnes de contact, d'articles
   et de projets disparaissent. Ce qui a été importé reste des données ordinaires, et les imports précédents restent enregistrés. Si
   vous réactivez la fonction, ils réapparaissent et vous pouvez encore annuler un import.

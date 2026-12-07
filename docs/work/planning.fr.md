@@ -263,6 +263,12 @@ collaborateurs sans heures par semaine (ils ne sont pas comptés), des équipes 
 blocs sans type de travail, ou des jours fériés que Nimble n'a pas pu récupérer. Complétez les **Heures par semaine** sur la
 [fiche du collaborateur](staff.md) et les membres sur la [fiche d'équipe](teams.md) ; les chiffres deviennent alors complets.
 
+### Une tâche en cas de capacité insuffisante
+
+Avec la fonction **Avertir en cas de capacité insuffisante** activée, le planificateur reçoit chaque matin une tâche pour chaque
+semaine en rouge. Le planificateur et le nombre de semaines que Nimble regarde à l'avance se choisissent sous
+[Suivi](../administration/lead-follow-up.md#capacite-insuffisante).
+
 ## Voir aussi
 
 - [Projets](projects.md) — les chantiers que vous planifiez, avec leur préparation

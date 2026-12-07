@@ -203,12 +203,35 @@ la fenêtre (PDF, JPG, PNG ou WebP).
 - Indiquez votre **marge** en pour cent : Nimble calcule le prix de vente de sorte que cette marge reste sur le prix de vente, la même marge que vous voyez avec *Afficher les marges*. Nimble propose la **Marge verte à partir de (%)** de la fiche de votre entreprise. Décochez ce qui ne doit pas suivre.
 - Avec **Ajouter au devis**, les lignes arrivent dans un bloc portant le nom du fournisseur et le numéro de son offre (vous
   pouvez adapter ce nom). Elles reçoivent le taux de TVA de la dernière ligne, comme avec **+ ligne**.
-- **Rien n'est enregistré avant que vous enregistriez le devis.** Vérifiez les lignes : l'IA peut se tromper. Si la somme des
+- **Rien n'est enregistré avant que vous enregistriez le devis**, sauf les articles que vous faites créer (voir ci-dessous). Vérifiez les lignes : l'IA peut se tromper. Si la somme des
   lignes diffère du total de l'offre du fournisseur, ou si l'IA n'a pas pu lire un prix, la fenêtre le signale.
 - Le prix d'achat et le code article du fournisseur n'apparaissent **pas** sur le devis du client.
 - L'offre du fournisseur est ensuite jointe à ce devis (*Offre fournisseur, lue par l'IA*).
 
-Cela n'est possible qu'avec votre propre **clé IA** dans le portail ADM One et l'autorisation d'analyse de documents, comme pour
+#### Créer des articles à partir des lignes lues
+
+Qui peut modifier les articles et voir les données financières dispose dans la liste d'une colonne **Créer comme article**.
+Cochez-y les lignes qui doivent devenir un article, par exemple une fenêtre ou un appareil que vous proposez souvent. Par
+défaut, aucune case n'est cochée : qui ne coche rien reçoit les lignes comme avant, sans article.
+
+- Dès qu'une ligne est cochée, un bloc apparaît avec **Fournisseur** et **Famille des nouveaux articles**. Nimble cherche le
+  fournisseur lu par l'IA parmi vos fournisseurs et le remplit s'il y en a exactement un qui correspond ; sinon, vous le
+  choisissez vous-même. Si vous avez déjà importé une liste de prix de ce fournisseur, Nimble propose la famille choisie alors.
+- Un **nouvel article** reçoit le numéro d'article du fournisseur, la description, l'unité et la famille choisie. Le
+  fournisseur devient son fournisseur préféré, avec le prix lu comme prix d'achat.
+- **Si l'article existe déjà** chez ce fournisseur (même numéro d'article), la ligne reçoit cet article et son prix **ne
+  change pas** : un devis est un prix pour un travail. Un nouveau prix s'enregistre en
+  [important une liste de prix](../inventory/articles.md#importer-une-liste-de-prix).
+- Derrière chaque case figure ce qui va se passer : *Deviendra un nouvel article*, *Existe déjà chez ce fournisseur*, ou
+  pourquoi ce n'est pas possible. Une ligne sans numéro d'article ne peut pas être cochée. Une unité que Nimble ne connaît pas,
+  un numéro d'article qui appartient déjà à un autre article ou une famille manquante ne donne pas d'article ; la ligne
+  arrive alors dans le devis comme ligne libre.
+- Les articles sont créés avec **Ajouter au devis**, donc avant que vous enregistriez le devis. Ils restent, même si vous
+  n'enregistrez pas le devis ensuite.
+- Si le fournisseur ou la famille manque, la fenêtre l'indique et n'ajoute encore rien. Si la création d'un article échoue,
+  Nimble indique lequel, et cette ligne arrive dans le devis comme ligne libre.
+
+ et l'autorisation d'analyse de documents, comme pour
 [faire lire une facture d'achat](../purchasing/purchase-invoices.md#faire-lire-par-lia). Vous payez les coûts directement à votre
 fournisseur d'IA.
 

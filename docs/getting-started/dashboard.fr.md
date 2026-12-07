@@ -107,6 +107,41 @@ semaine.](../images/dashboard-grafieken-fr.png)
 Tout en bas figurent encore deux compteurs : **Projets actifs** et **Ordres de travail ouverts**. Cliquez
 dessus pour ouvrir la liste.
 
+## Organiser vous-même le tableau de bord
+
+Si la fonction **Tableau de bord personnalisable** est activée sur la page [Fonctions](../administration/features.md),
+chaque utilisateur choisit lui-même quels blocs il voit et dans quel ordre. Son choix vaut partout où il se connecte, même
+sur un autre appareil. Qui ne choisit rien voit le tableau de bord décrit ci-dessus.
+
+1. Cliquez en haut sur **Modifier la disposition**.
+2. Dans la fenêtre **Organiser le tableau de bord**, cochez ce que vous voulez voir et ordonnez les blocs avec les flèches
+   **Monter** et **Descendre**.
+3. Cliquez sur **Enregistrer**. **Par défaut** remet la disposition telle qu'elle était.
+
+Deux demi-blocs qui se suivent se placent côte à côte ; un demi-bloc sans voisin de même taille prend toute la largeur. La
+fenêtre ne montre que ce que vos droits vous permettent de voir.
+
+Quatre blocs s'ajoutent, masqués par défaut. Ils calculent comme [Statistiques](../sales/statistics.md) et montrent les huit
+premières lignes ; s'il y en a plus, le bloc indique combien.
+
+| Bloc | Ce qu'il montre | Qui le voit |
+|---|---|---|
+| **Chiffre d'affaires par client** | Par client le nombre de factures et le chiffre d'affaires hors TVA | Qui peut voir les factures |
+| **Par source de lead** | Par source les leads, combien ont été acceptés, la conversion et le montant accepté | Qui peut voir les leads |
+| **Motifs de perte** | Par motif le nombre de leads perdus et de devis refusés | Qui peut voir les leads |
+| **Devis par vendeur** | Par vendeur le nombre de devis, combien ont été acceptés et le montant accepté. Sans marge | Qui peut voir les devis |
+
+Chacun de ces quatre blocs a sa propre **période** : ce mois-ci, ce trimestre, cette année (par défaut) ou les 12 derniers
+mois. Nimble retient ce choix, donc *ce mois-ci* reste aussi ce mois-ci le mois prochain. Si vous choisissez vous-même une
+date de début et de fin, elle vaut tant que le tableau de bord reste ouvert.
+
+**Par source de lead** et **Motifs de perte** ont aussi un filtre **Responsable** : seuls comptent alors les leads de cette
+personne, et les devis de ces leads ou dont elle est le vendeur. Un devis sur son lead compte donc, même si un collègue l'a
+préparé.
+
+Avec **Tout voir**, vous ouvrez l'onglet de Statistiques avec la même période et le même responsable. Le lien n'apparaît que
+si vous pouvez ouvrir cet onglet.
+
 ## Ce qu'un chiffre ne dit pas
 
 Sous un chiffre clé ou un graphique peut figurer une ligne avec ⚠️. Cette ligne indique que le chiffre est

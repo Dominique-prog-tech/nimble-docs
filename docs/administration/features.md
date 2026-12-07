@@ -47,12 +47,14 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 |---|---|---|---|
 | **Werksoorten** | Werk | Deelt het werk in per vakgebied, zoals montage of sanitair. Een dienst telt uren voor een werksoort, bij elke medewerker staat waarin hij gespecialiseerd is, en op het project volgt u de uren per werksoort | [Werksoorten](work-types.md) |
 | **Capaciteit** | Werk | Een weergave op de planning die per week zet wat er gepland staat tegenover de uren die uw mensen beschikbaar zijn, met de werkvoorraad in weken. Met **Werksoorten** aan komt de verdeling per werksoort erbij | [Planning](../work/planning.md) |
+| **Waarschuwen bij te weinig capaciteit** | Werk | Staat er in een van de komende weken meer werk gepland dan uw ploegen aankunnen, dan krijgt de planner elke ochtend één taak per krappe week. Is de week weer in orde, dan vinkt Nimble de taak af. De planner kiest u op Opvolging | [Te weinig capaciteit](lead-follow-up.md#te-weinig-capaciteit) |
 | **Doorlooptijd** | Werk | Toont op elk project hoeveel werkdagen de werf gepland was en hoeveel ze werkelijk duurde, van de eerste werkbon tot de oplevering, en hoeveel langer of korter dat was dan gepland | [De doorlooptijd](../work/projects.md#de-doorlooptijd) |
 | **Werfstart aan de klant** | Werk | Krijgt een werf haar eerste geplande dag of verschuift die, dan krijgt de verantwoordelijke van het project een taak, en kiest hij op de projectfiche of de klant een mail krijgt met de nieuwe startdatum | [De werfstart aan de klant](../work/projects.md#de-werfstart-aan-de-klant) |
 | **De projectfase volgt** | Werk | Zet een project vanzelf in een volgende productiestatus wanneer er iets gebeurt: een aanvaarde offerte, de eerste bestelling, de start van de werf, de oplevering of de eindfactuur. Per gebeurtenis kiest u de status op Opvolging. Enkel vooruit, en elke wissel krijgt een notitie met de reden | [De projectfase volgt](lead-follow-up.md#de-projectfase-volgt) |
 | **Materieel** | Werk | Houdt bij waar uw stellingen, machines, gereedschap en voertuigen zijn: uitgegeven aan wie, op welk project, en wanneer ze terugkwamen. Per stuk een geschiedenis en de keuringen, en op het project en de medewerker wat er nu is | [Materieel](../work/equipment.md) |
 | **Productieopdrachten** | Werk | Bestel bij uw eigen atelier wat het voor een werf op maat maakt. Nimble maakt er een werkorder voor de ploeg van het atelier van, de uren en het materiaal komen op gewone werkbonnen, en per opdracht ziet u wat ze kostte en opbracht. Op een aanvaarde offerte bestelt u per regel | [Productieopdrachten](../work/production-orders.md) |
 | **Uren goedkeuren** | Werk | Een verantwoordelijke keurt op de urenstaat de uren van een medewerker over een periode goed. Goedgekeurde uren liggen vast tot iemand de goedkeuring intrekt, en enkel goedgekeurde uren gaan naar een factuur in regie | [Uren goedkeuren](../work/timesheet.md#uren-goedkeuren) |
+| **Nacalculatie per artikelgroep** | Werk | Op de projectfiche ziet u per artikelgroep, zoals sanitair of tegels, hoeveel materiaal er begroot was en hoeveel er werkelijk verbruikt en aangekocht is, met het verschil in euro en procent | [Nacalculatie per artikelgroep](../work/projects.md#nacalculatie-per-artikelgroep) |
 | **Facturatieschema** | Verkoop | Nimble zet de facturen van een aanvaarde offerte op het juiste moment als klad klaar: een voorschot bij de aanvaarding en bij de start van de werken, en het saldo bij de oplevering | [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
 | **Boekhoudadres** | Verkoop | Elke nacht krijgt het adres van uw boekhouding elke uitgereikte factuur en creditnota, als pdf en als e-factuur. Ook wat via Peppol naar de klant vertrok | [Boekhoudadres](../settings/company-profile.md#boekhoudadres) |
 | **E-mailadres voor facturen per klant** | Verkoop | Een klant krijgt een tweede e-mailadres voor facturen, bijvoorbeeld dat van zijn boekhouding, op zijn fiche of op een factuuradres. Mailt u een factuur, creditnota of aanmaning, dan stelt Nimble dat adres voor. Een offerte gaat naar het gewone e-mailadres | [Het e-mailadres voor facturen](../relations.md#het-e-mailadres-voor-facturen) |
@@ -73,6 +75,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Rechten per handeling** | Algemeen | Versturen en goedkeuren vragen een eigen recht, naast het recht om te bewerken. Zo maakt een medewerker een offerte of factuur op, en verstuurt of keurt een collega ze. Bij het eerste aanzetten krijgt elke rol die het op dat moment kan, het recht erbij | [Versturen en goedkeuren](roles.md#versturen-en-goedkeuren) |
 | **Soort van een bijlage** | Algemeen | Geef bijlagen en foto's een soort, zoals bestaande toestand, detail of risico: u kiest ze bij het opladen, past ze aan en filtert erop. De lijst beheert u zelf | [Soorten bijlagen](attachment-types.md) |
 | **De leidinggevende verwittigen** | Algemeen | Gaat een lead verloren, weigert een klant een offerte of loopt een project over de termijn van zijn fase, dan krijgt de leidinggevende van de verantwoordelijke een taak **Ter info** | [Leidinggevenden](supervisors.md) |
+| **Dashboard zelf indelen** | Algemeen | Elke gebruiker kiest welke blokken hij op zijn dashboard ziet en in welke volgorde, overal waar hij aanmeldt. Er komen vier blokken bij: omzet per klant, conversie per bron, verliesredenen en offertes per verkoper, elk met een eigen periode | [Het dashboard zelf indelen](../getting-started/dashboard.md#het-dashboard-zelf-indelen) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 
@@ -120,6 +123,10 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   zijn op de werkbon weer te wijzigen. De goedkeuringen blijven bewaard. Zet u de functie weer aan, dan gelden ze opnieuw, behalve voor
   uren die intussen veranderden: die staan op *Te keuren*. Zet u de functie aan terwijl **Uren goedkeuren vanaf** op de bedrijfsfiche
   leeg is, dan vult Nimble daar de dag van vandaag in.
+- **Nacalculatie per artikelgroep**: het blok verdwijnt van de projectfiche. Er wordt niets bewaard: de functie rekent met wat
+  er al op de offertes, werkbonnen en aankoopfacturen staat.
+- **Waarschuwen bij te weinig capaciteit**: de ochtendronde maakt geen taken meer en het blok **Te weinig capaciteit** verdwijnt van
+  Opvolging. De planner en het aantal weken blijven bewaard, net als de taken die er al staan.
 - **Betaalbestand (SEPA)**: **Betalen** verdwijnt uit de zijbalk, de knop **Betalen** uit de aankoopfacturen, **In betaalbestand** en de
   waarschuwing over een andere rekening van de facturen, en het blok **Betalen** van de relatiefiche. Opent iemand het adres van
   Betalen, dan staat er dat de functie uit staat. De bestanden en de rekeningen van de leveranciers blijven bewaard. Een factuur die
@@ -127,6 +134,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Reclamaties**: de kolommen **Probleem** en **Opmerking** in het ontvangstvenster, het rood, de kaart en de knoppen op de
   bestelling, de kolom in de lijst en het sjabloon in Mailsjablonen verdwijnen. De problemen en afgesloten reclamaties blijven
   bewaard en staan er terug wanneer u de functie weer aanzet.
+- **Dashboard zelf indelen**: de knop **Indeling aanpassen** en de vier nieuwe blokken verdwijnen, en iedereen ziet weer het
+  dashboard zoals vroeger. De indeling van elke gebruiker blijft bewaard en staat er terug wanneer u de functie weer aanzet.
 - **Gegevens inlezen**: de tegel op Platformbeheer en de knoppen op de lijsten van relaties, contactpersonen, artikelen en projecten
   verdwijnen. Wat ingelezen werd, blijft gewone gegevens, en de vorige keren blijven bewaard. Zet u de functie weer aan, dan staan ze
   er terug en kunt u een beurt nog terugdraaien.

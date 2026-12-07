@@ -346,7 +346,7 @@ S'il y a un devis accepté sur le projet, trois montants suivent :
 
 Ce bloc n'apparaît que si la fonction **Types de travail** est activée sur la page
 [Fonctions](../administration/features.md), et seulement pour qui peut voir les chiffres du projet, comme le bloc
-Post-calcul. Il figure juste au-dessus de ce bloc et met, par type de travail, le budget en regard du travail effectué. Les
+Post-calcul. Il figure au-dessus de ce bloc et met, par type de travail, le budget en regard du travail effectué. Les
 montants sont hors TVA.
 
 | Colonne | Ce qu'elle indique |
@@ -362,6 +362,28 @@ montants sont hors TVA.
 Sous le tableau, un message indique quand un chiffre est sous-estimé : des postes budgétés sans prix de revient sur le
 devis, des heures de collaborateurs sans coût horaire, ou des corrections, qui n'ont pas de prix de revient et ne comptent
 donc que dans les heures.
+
+#### Post-calcul par groupe d'articles
+
+Ce bloc n'apparaît que si la fonction **Post-calcul par groupe d'articles** est activée sur la page
+[Fonctions](../administration/features.md), et seulement pour qui peut voir les chiffres du projet, comme le bloc
+Post-calcul. Il figure entre le post-calcul par type de travail et le bloc Post-calcul, et met, par groupe d'articles (la
+famille de l'article, comme le sanitaire ou le carrelage), le matériel budgété en regard de ce qui a réellement été consommé
+et acheté. Si rien n'est budgété, consommé ni acheté, le bloc n'apparaît pas. Les montants sont hors TVA.
+
+| Colonne | Ce qu'elle indique |
+|---|---|
+| **Groupe d'articles** | La famille de l'article. Ce qui n'a pas d'article figure sur une ligne à part **Sans article** : une ligne libre du devis, ou une ligne de facture d'achat dont le code fournisseur ne correspond à aucun article |
+| **Budgété** | Le matériel des devis acceptés, au prix de revient du devis. Un composant d'une composition compte à son prix d'achat du jour. Un service ne compte pas ici : il figure dans les types de travail |
+| **Consommé** | Le matériel des bons de travail, au prix d'achat du jour |
+| **Acheté** | Les parts de factures d'achat sur ce projet |
+| **Écart** | Budgété moins consommé et acheté. En rouge si plus a été consommé et acheté que budgété |
+| **Écart %** | Cet écart par rapport au montant budgété |
+| **Signal** | **Dépassé** si plus a été consommé et acheté que budgété, sinon **Dans le budget**. Sans budget, pas de signal |
+
+Consommé et acheté sont les mêmes montants que dans le bloc Post-calcul, simplement répartis par groupe : en bas, la ligne
+**Total** les additionne. Sous le tableau, un message indique quand un chiffre est sous-estimé : des lignes budgétées sans
+prix de revient sur le devis, ou du matériel consommé d'un article sans prix d'achat.
 
 #### Le bloc Achats pour ce projet
 

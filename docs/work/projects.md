@@ -335,7 +335,7 @@ Staat er een aanvaarde offerte op het project, dan volgen nog drie bedragen:
 #### Nacalculatie per werksoort
 
 Dit blok staat er enkel als de functie **Werksoorten** aan staat op de pagina [Functies](../administration/features.md),
-en enkel voor wie de cijfers van het project mag zien, zoals het blok Nacalculatie. Het staat net boven dat blok en zet
+en enkel voor wie de cijfers van het project mag zien, zoals het blok Nacalculatie. Het staat boven dat blok en zet
 per werksoort de begroting naast wat er gewerkt is. De bedragen zijn exclusief btw.
 
 | Kolom | Wat ze toont |
@@ -350,6 +350,28 @@ per werksoort de begroting naast wat er gewerkt is. De bedragen zijn exclusief b
 
 Onder de tabel zegt een melding wanneer een cijfer te laag staat: begrote posten zonder kostprijs op de offerte, uren van
 medewerkers zonder uurkost, of correcties, die geen kostprijs hebben en dus enkel in de uren meetellen.
+
+#### Nacalculatie per artikelgroep
+
+Dit blok staat er enkel als de functie **Nacalculatie per artikelgroep** aan staat op de pagina
+[Functies](../administration/features.md), en enkel voor wie de cijfers van het project mag zien, zoals het blok Nacalculatie.
+Het staat tussen de nacalculatie per werksoort en het blok Nacalculatie, en zet per artikelgroep (de familie van het artikel,
+zoals sanitair of tegels) het begrote materiaal naast wat er werkelijk verbruikt en aangekocht is. Is er niets begroot,
+verbruikt of aangekocht, dan staat het blok er niet. De bedragen zijn exclusief btw.
+
+| Kolom | Wat ze toont |
+|---|---|
+| **Artikelgroep** | De familie van het artikel. Wat geen artikel heeft, staat op een aparte regel **Zonder artikel**: een vrije regel op de offerte, of een regel van een aankoopfactuur waarvan de leverancierscode bij geen artikel hoort |
+| **Begroot** | Het materiaal uit de aanvaarde offertes, tegen de kostprijs op de offerte. Een onderdeel van een samenstelling telt tegen zijn aankoopprijs van vandaag. Een dienst telt hier niet: die staat bij de werksoorten |
+| **Verbruikt** | Het materiaal op de werkbonnen, tegen de aankoopprijs van vandaag |
+| **Aangekocht** | De delen van aankoopfacturen op dit project |
+| **Verschil** | Begroot min verbruikt en aangekocht. In het rood als er meer verbruikt en aangekocht is dan begroot |
+| **Verschil %** | Dat verschil tegenover het begrote bedrag |
+| **Signaal** | **Overschreden** als er meer verbruikt en aangekocht is dan begroot, anders **Binnen budget**. Zonder begroting geen signaal |
+
+Verbruikt en aangekocht zijn dezelfde bedragen als in het blok Nacalculatie, alleen verdeeld per groep: onderaan telt de
+regel **Totaal** ze op. Onder de tabel zegt een melding wanneer een cijfer te laag staat: begrote regels zonder kostprijs op de
+offerte, of verbruikt materiaal van een artikel zonder aankoopprijs.
 
 #### Het blok Aankopen voor dit project
 

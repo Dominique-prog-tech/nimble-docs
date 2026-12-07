@@ -87,6 +87,10 @@ De periode telt op de dag dat een lead binnenkwam: een offerte die een maand lat
 lead telt één keer, ook met meerdere offertes. Enkel een offerte die uit de lead gemaakt is (de knop **Offerte maken** op de lead),
 telt als offerte van die lead. Een geweigerde offerte telt op haar offertedatum.
 
+Opent u dit tabblad met **Alles bekijken** vanop het [dashboard](../getting-started/dashboard.md#het-dashboard-zelf-indelen)
+met een verantwoordelijke gekozen, dan staat er bovenaan *Enkel de leads en offertes van* die persoon. **Iedereen tonen** haalt
+die filter weg.
+
 ## Exporteren
 
 Elke lijst heeft **Exporteren**, naar Excel of CSV.

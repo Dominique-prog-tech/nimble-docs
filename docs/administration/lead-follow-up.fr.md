@@ -156,6 +156,27 @@ disparaît.
 
 Les tâches existantes restent en place si vous décochez une case. Cliquez sur **Enregistrer** après une modification.
 
+## Capacité insuffisante
+
+Ce bloc n'apparaît que si la fonction **Avertir en cas de capacité insuffisante** est activée sous [Fonctions](features.md).
+Chaque matin, Nimble vérifie les semaines à venir, avec les mêmes chiffres que la vue **Capacité** du
+[planning](../work/planning.md). Une semaine est trop chargée quand plus d'heures sont planifiées que d'heures disponibles :
+la cellule rouge de cette vue.
+
+- **Planificateur** : reçoit chaque matin une tâche **Capacité insuffisante** par semaine trop chargée, avec ce qui est
+  planifié et disponible et le nombre d'heures de trop. Si la fonction **Types de travail** est activée, il y a une tâche par
+  semaine et par type de travail ; sinon une par semaine pour toutes les équipes ensemble. Quand la semaine est de nouveau en
+  ordre, Nimble coche la tâche. Si le planificateur coche lui-même une tâche alors que la semaine est encore trop chargée, il
+  n'en reçoit pas de nouvelle pour cette semaine.
+- **Nombre de semaines à l'avance** : combien de semaines Nimble regarde à l'avance, cette semaine comprise. De 1 à 12 ; 4 par
+  défaut.
+
+L'avertissement fonctionne aussi quand la fonction **Capacité** est désactivée, mais la tâche renvoie à cette vue : activez donc
+de préférence les deux.
+
+Tant qu'aucun planificateur n'est choisi, Nimble ne crée pas de tâches ; le bloc l'indique en orange. Cliquez sur
+**Enregistrer** après une modification.
+
 ## Contrats d'entretien
 
 Le même tour prépare les visites de vos [contrats d'entretien](../work/maintenance.md).

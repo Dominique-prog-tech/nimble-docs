@@ -102,6 +102,40 @@ project als staafdiagram met de percentages eronder, en de ingeplande mandagen p
 Helemaal onderaan staan nog twee tellers: **Actieve projecten** en **Open werkorders**. Klik erop om naar de
 lijst te gaan.
 
+## Het dashboard zelf indelen
+
+Staat de functie **Dashboard zelf indelen** aan op de pagina [Functies](../administration/features.md), dan kiest elke
+gebruiker zelf welke blokken hij ziet en in welke volgorde. Zijn keuze geldt overal waar hij aanmeldt, ook op een ander
+toestel. Wie niets kiest, ziet het dashboard zoals hierboven.
+
+1. Klik bovenaan op **Indeling aanpassen**.
+2. Vink in het venster **Dashboard indelen** aan wat u wil zien, en schik de blokken met de pijltjes **Hoger** en **Lager**.
+3. Klik op **Bewaren**. **Standaard** zet de indeling terug zoals ze was.
+
+Twee halve blokken na elkaar staan naast elkaar; een half blok zonder halve buur neemt de hele breedte. In het venster
+staat enkel wat u volgens uw rechten mag zien.
+
+Er komen vier blokken bij, standaard verborgen. Ze rekenen zoals [Statistieken](../sales/statistics.md) en tonen de eerste
+acht rijen; staan er meer, dan zegt het blok hoeveel nog.
+
+| Blok | Wat het toont | Wie het ziet |
+|---|---|---|
+| **Omzet per klant** | Per klant het aantal facturen en de omzet excl. btw | Wie de facturen mag zien |
+| **Per leadbron** | Per bron de leads, hoeveel er aanvaard zijn, de conversie en het aanvaard bedrag | Wie de leads mag zien |
+| **Verliesredenen** | Per reden het aantal verloren leads en geweigerde offertes | Wie de leads mag zien |
+| **Offertes per verkoper** | Per verkoper het aantal offertes, hoeveel er aanvaard zijn en het aanvaard bedrag. Zonder marge | Wie de offertes mag zien |
+
+Elk van die vier blokken heeft een eigen **periode**: deze maand, dit kwartaal, dit jaar (standaard) of de laatste 12
+maanden. Nimble onthoudt die keuze, dus *deze maand* blijft volgende maand ook deze maand. Kiest u zelf een begin- en
+einddatum, dan geldt die zolang het dashboard openstaat.
+
+**Per leadbron** en **Verliesredenen** hebben ook een filter **Verantwoordelijke**: dan tellen enkel de leads van die
+persoon, en de offertes van die leads of waarvan hij de verkoper is. Een offerte op zijn lead telt dus mee, ook als een
+collega ze opmaakte.
+
+Met **Alles bekijken** opent u het tabblad van Statistieken met dezelfde periode en verantwoordelijke. De link staat er
+enkel als u dat tabblad mag openen.
+
 ## Wat een cijfer níét zegt
 
 Onder een kerncijfer of een grafiek kan een regel met ⚠️ staan. Die regel zegt dat het cijfer **te laag**

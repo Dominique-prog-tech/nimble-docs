@@ -89,6 +89,10 @@ La période se base sur le jour d'arrivée d'un lead : un devis accepté un mois
 une fois, même avec plusieurs devis. Seul un devis créé à partir du lead (le bouton **Créer un devis** sur le lead) compte comme devis
 de ce lead. Un devis refusé compte à sa date de devis.
 
+Si vous ouvrez cet onglet avec **Tout voir** depuis le [tableau de bord](../getting-started/dashboard.md#organiser-vous-meme-le-tableau-de-bord)
+avec un responsable choisi, *Uniquement les leads et devis de* cette personne figure en haut. **Afficher tout le monde** retire ce
+filtre.
+
 ## Exporter
 
 Chaque liste a **Exporter**, vers Excel ou CSV.

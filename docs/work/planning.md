@@ -254,6 +254,11 @@ per week (zij tellen niet mee), ploegen met blokken maar zonder actieve leden, b
 Nimble niet kon ophalen. Vul de **Uren per week** aan op de [medewerkersfiche](staff.md) en de leden op de
 [ploegenfiche](teams.md); dan worden de cijfers volledig.
 
+### Een taak bij te weinig capaciteit
+
+Met de functie **Waarschuwen bij te weinig capaciteit** aan krijgt de planner elke ochtend een taak voor elke week in het rood.
+De planner en hoeveel weken vooruit Nimble kijkt, kiest u op [Opvolging](../administration/lead-follow-up.md#te-weinig-capaciteit).
+
 ## Zie ook
 
 - [Projecten](projects.md) — de werven die u inplant, met hun voorbereiding
