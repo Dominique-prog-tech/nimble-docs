@@ -1,7 +1,7 @@
 # Soorten afspraken
 
 Met **soorten afspraken** geeft u elke afspraak een soort: een kennismaking, een plaatsbezoek, een opmeting, een bezoek aan de toonzaal …
-De soort staat in de [agenda](../crm/agenda.md) vóór de titel, zodat u in één oogopslag ziet wat voor afspraak er gepland staat. U kiest
+De soort staat in de [agenda](../crm/agenda.md) na de titel, zodat u in één oogopslag ziet wat voor afspraak er gepland staat. U kiest
 zelf welke soorten u nodig hebt.
 
 !!! info "Een functie die u aanzet"
@@ -21,7 +21,7 @@ U hebt hetzelfde recht nodig als voor de leadbronnen.
 ## Waar de soort gebruikt wordt
 
 - In het venster van een **afspraak** staat het veld **Soort** naast de titel. Het is niet verplicht.
-- In de **agenda** staat de soort vóór de titel, bijvoorbeeld *Plaatsbezoek · Badkamer Peeters*.
+- In de **agenda** staat de soort na de titel, bijvoorbeeld *Badkamer Peeters · Plaatsbezoek*.
 - Op het tabblad **Afspraken** van een lead, een relatie of een project staat de soort als label naast de titel.
 
 Een afspraak die voor u **Bezet** staat, toont geen soort: ook die zegt iets over de afspraak van een collega.

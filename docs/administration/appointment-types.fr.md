@@ -1,7 +1,7 @@
 # Types de rendez-vous
 
 Les **types de rendez-vous** vous permettent de donner un type à chaque rendez-vous : une prise de contact, une visite sur place, une
-prise de mesures, une visite au showroom … Le type précède le titre dans l'[agenda](../crm/agenda.md), pour voir d'un coup d'œil de
+prise de mesures, une visite au showroom … Le type suit le titre dans l'[agenda](../crm/agenda.md), pour voir d'un coup d'œil de
 quel rendez-vous il s'agit. Vous choisissez vous-même les types dont vous avez besoin.
 
 !!! info "Une fonction que vous activez"
@@ -21,7 +21,7 @@ Vous avez besoin du même droit que pour les sources de leads.
 ## Où le type est utilisé
 
 - Dans la fenêtre d'un **rendez-vous**, le champ **Type** figure à côté du titre. Il n'est pas obligatoire.
-- Dans l'**agenda**, le type précède le titre, par exemple *Visite sur place · Salle de bain Peeters*.
+- Dans l'**agenda**, le type suit le titre, par exemple *Salle de bain Peeters · Visite sur place*.
 - Dans l'onglet **Rendez-vous** d'un lead, d'une relation ou d'un projet, le type figure comme étiquette à côté du titre.
 
 Un rendez-vous qui apparaît pour vous comme **Occupé** n'affiche pas de type : lui aussi en dit long sur le rendez-vous d'un collègue.

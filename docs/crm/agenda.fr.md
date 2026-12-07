@@ -113,8 +113,8 @@ lead sous **À propos de**. Il est rédigé dans la langue de cette relation. So
 ### Type de rendez-vous
 
 Si la fonction **Type de rendez-vous** est activée dans [Fonctions](../administration/features.fr.md), vous choisissez à côté du
-titre le **Type** du rendez-vous. Dans l'agenda, le type précède alors le titre, par exemple *Visite sur place · Salle de bain
-Peeters*, et sur la fiche, il figure comme étiquette à côté du titre. Vous voyez ainsi d'un coup d'œil de quel rendez-vous il s'agit.
+titre le **Type** du rendez-vous. Dans l'agenda, le type suit alors le titre, par exemple *Salle de bain Peeters · Visite
+sur place*, et sur la fiche, il figure comme étiquette à côté du titre. Vous voyez ainsi d'un coup d'œil de quel rendez-vous il s'agit.
 
 Vous gérez les types disponibles dans [Types de rendez-vous](../administration/appointment-types.fr.md). Un rendez-vous qui apparaît
 pour vous comme **Occupé** n'affiche pas de type.

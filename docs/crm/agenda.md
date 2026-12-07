@@ -109,7 +109,7 @@ lead bij **Waarover**. Ze staat in de taal van die relatie. Onder het vinkje lee
 ### De soort van een afspraak
 
 Staat de functie **Soort van een afspraak** aan op [Functies](../administration/features.md), dan kiest u naast de titel de
-**Soort** van de afspraak. In de agenda staat de soort dan vóór de titel, bijvoorbeeld *Plaatsbezoek · Badkamer Peeters*, en op de
+**Soort** van de afspraak. In de agenda staat de soort dan na de titel, bijvoorbeeld *Badkamer Peeters · Plaatsbezoek*, en op de
 fiche staat ze als label naast de titel. Zo ziet u in één oogopslag wat voor afspraak er gepland staat.
 
 Welke soorten er zijn, beheert u bij [Soorten afspraken](../administration/appointment-types.md). Een afspraak die voor u **Bezet**
