@@ -55,7 +55,7 @@ Si la fonction est désactivée, la colonne et le choix n'apparaissent pas.
 Si la fonction **Approbation des heures** est activée sur la page [Fonctions](../administration/features.md), un responsable approuve
 ici les heures avant qu'elles partent vers la paie ou sur une [facture en régie](projects.md#facturer-en-regie).
 
-![Le relevé des heures avec la case Seulement à approuver cochée : dans le bloc Total par collaborateur, plusieurs collaborateurs ont encore des heures à approuver, chacun avec le bouton Approuver, et les autres Tout est approuvé ; la liste ne montre que les lignes avec le Statut À approuver, aussi celles de l'équipe Atelier sur l'ordre de travail d'un ordre de fabrication, chacune avec un bouton Approuver.](../images/urenstaat-goedkeuren-fr.png)
+![Le relevé des heures avec la case Seulement à approuver cochée : dans le bloc Total par collaborateur, plusieurs collaborateurs ont encore des heures à approuver, chacun avec le bouton Approuver, et les autres Tout est approuvé ; la liste ne montre que les lignes avec le Statut À approuver, dont deux lignes Menuiserie sur l'ordre de travail WO-2026-0012, chacune avec un bouton Approuver.](../images/urenstaat-goedkeuren-fr.png)
 
 - Dans **Total par collaborateur** figure la colonne **Approuvé**, par exemple *22 sur 26 h*. Avec **Approuver**, vous approuvez en
   une fois toutes les heures à approuver de ce collaborateur sur la période choisie. Si elles sont toutes approuvées, il est indiqué
