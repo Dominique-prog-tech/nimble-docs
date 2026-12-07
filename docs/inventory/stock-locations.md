@@ -113,6 +113,11 @@ afgeboekt.
 - Op een **bestelling** kiest u bij **Ontvangen in** waar de ontvangen artikelen in de voorraad komen. Leeg is het
   hoofdmagazijn.
 
+## Bij een retour van de werf
+
+Staat ook de functie **Retour van de werf** aan, dan kiest u bij een [retour van de werf](../work/projects.md#retour-van-de-werf)
+onder **Terug in** waar het materiaal terechtkomt. Leeg is het hoofdmagazijn.
+
 ## Op de artikelfiche
 
 Op het tabblad **Voorraad** van een artikel staat onder de huidige voorraad wat er op elke locatie ligt. Elke

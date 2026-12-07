@@ -116,6 +116,11 @@ Vous pouvez aussi choisir vous-même un emplacement. Après la création, l'empl
 - Sur une **commande**, vous choisissez sous **Réceptionné dans** où les articles réceptionnés entrent en stock. Vide,
   c'est l'entrepôt principal.
 
+## Lors d'un retour de chantier
+
+Si la fonction **Retour de chantier** est aussi activée, vous choisissez lors d'un [retour de chantier](../work/projects.md#retour-de-chantier)
+sous **Retour dans** où le matériel arrive. Vide, c'est l'entrepôt principal.
+
 ## Sur la fiche article
 
 Sur l'onglet **Stock** d'un article, sous le stock actuel, figure ce qui se trouve à chaque emplacement. Chaque

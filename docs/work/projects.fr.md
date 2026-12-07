@@ -299,7 +299,7 @@ pas un produit. Seules les dépenses figurent TVA comprise, comme sur le ticket.
 | Tuile | Ce qu'elle montre |
 |---|---|
 | **Coût salarial** | Les heures des bons de travail multipliées par le **Coût horaire** de chaque collaborateur, avec en dessous le nombre d'heures. S'il y a du déplacement, la part figure aussi en dessous : *dont 6 h de déplacement*. Avec la fonction [Approbation des heures](timesheet.md#approuver-les-heures) activée, il est aussi indiqué combien d'heures ne sont pas encore approuvées, par exemple *8 h de ce projet pas encore approuvées* ; elles comptent bien dans le coût salarial |
-| **Coût matériel** | Le matériel consommé, au prix d'achat actuel de l'article |
+| **Coût matériel** | Le matériel consommé, au prix d'achat actuel de l'article. Ce qui est revenu par un [retour de chantier](#retour-de-chantier) est déduit |
 | **Achats** | Ce qui, dans les factures d'achat, est [attribué](../purchasing/purchase-invoices.md#attribuer-une-facture-a-un-projet) à ce projet. Uniquement s'il y a une attribution |
 | **Dépenses** | Ce que des collaborateurs ont avancé pour ce projet : parking, carburant, un repas (voir [Dépenses](expenses.md)). **TVA comprise**, telles qu'elles sont remboursées. Uniquement s'il y a des dépenses |
 | **Produit** | Ce qui a été facturé, hors TVA |
@@ -589,6 +589,9 @@ Si le projet a des [ordres de fabrication](production-orders.md), une ligne **Pr
 avec le nombre d'ordres et combien sont terminés, par exemple *2 ordres, terminés : 1*, et le numéro de chaque ordre.
 Cliquez sur un numéro pour ouvrir l'ordre. Les ordres annulés ne comptent pas.
 
+Avec la fonction **Retour de chantier** activée, une ligne **Retour de chantier :** indique aussi combien de retours sont
+enregistrés sur ce projet. Voir [Retour de chantier](#retour-de-chantier).
+
 ![L'onglet Matériel de P2026-001 : en haut la Liste de matériel avec titres, lignes et leur statut, en bas les Articles du projet avec leur fournisseur, et pour SAN-1011 3 sur 5 commandés.](../images/project-materiaal-fr.png)
 
 #### Liste de matériel
@@ -637,6 +640,35 @@ Avec **Créer un bon de livraison** au-dessus des articles du projet, vous crée
 [bon de livraison](../inventory/delivery-notes.md#un-bon-de-livraison-depuis-un-projet) avec le client, le projet et les
 articles du projet déjà remplis. Vous adaptez les quantités sur le bon de livraison. Vous voyez le bouton s'il y a des
 articles du projet et que vous pouvez modifier le stock.
+
+#### Retour de chantier
+
+Cette partie ne s'applique que si la fonction **Retour de chantier** est activée sur la page [Fonctions](../administration/features.md).
+
+Du matériel revient inutilisé du chantier ? Vous le remettez ici en stock. La consommation du projet diminue d'autant : le
+**Coût matériel** du [post-calcul](#le-bloc-post-calcul), le [post-calcul par groupe d'articles](#post-calcul-par-groupe-darticles)
+et le tableau de bord ne comptent que ce qui est vraiment resté sur le chantier.
+
+1. Cliquez en haut de l'onglet sur **Retour de chantier**. Une fenêtre s'ouvre avec les retours de ce projet.
+2. Sous **Nouveau retour**, cherchez l'article par code ou description et cliquez dessus. Vous voyez combien les bons de travail
+   de ce projet en ont consommé et combien est déjà revenu.
+3. Indiquez la **Quantité** et éventuellement la **Date** (aujourd'hui par défaut) et un **Motif**, par exemple *commandé en trop*.
+4. Si la fonction [Emplacements de stock](../inventory/stock-locations.md) est activée, choisissez sous **Retour dans** où le
+   matériel arrive. Vide, c'est l'entrepôt principal. Sans cette fonction, il va toujours à l'entrepôt.
+5. Cliquez sur **Remettre en stock**.
+
+Nimble ajoute la quantité comme **Correction** sur l'onglet **Stock** de l'article, avec la note *Retour de chantier*, le numéro
+du projet et le motif.
+
+S'il revient plus que ce que les bons de travail de ce projet ont consommé, vous recevez un avertissement. Vous pouvez quand
+même enregistrer : le matériel a pu arriver sur le chantier par un bon de livraison ou sans bon de travail.
+
+!!! info "Corriger une erreur"
+    Un retour ne se modifie pas. Cliquez sur la **croix** dans la liste et confirmez : Nimble sort à nouveau le matériel du
+    même endroit, et il compte de nouveau comme consommation du projet. Enregistrez ensuite le bon retour.
+
+Enregistrer et supprimer un retour est permis à qui peut modifier le projet. Si vous désactivez la fonction, la ligne et la
+fenêtre disparaissent ; les retours enregistrés restent en stock et continuent de réduire la consommation du projet.
 
 #### Reprendre du devis
 

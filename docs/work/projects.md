@@ -290,7 +290,7 @@ opbrengst. Enkel de onkosten staan inclusief btw, zoals op het ticket.
 | Tegel | Wat ze toont |
 |---|---|
 | **Loonkost** | De uren op de werkbonnen maal de **Uurkost** van elke medewerker, met eronder het aantal uren. Zit er reistijd bij, dan staat eronder ook hoeveel: *waarvan 6 u reistijd*. Met de functie [Uren goedkeuren](timesheet.md#uren-goedkeuren) aan staat er ook hoeveel uren nog niet goedgekeurd zijn, bijvoorbeeld *8 u op dit project nog niet goedgekeurd*; ze tellen wel mee in de loonkost |
-| **Materiaalkost** | Het verbruikte materiaal, aan de huidige aankoopprijs van het artikel |
+| **Materiaalkost** | Het verbruikte materiaal, aan de huidige aankoopprijs van het artikel. Wat er met een [retour van de werf](#retour-van-de-werf) terugkwam, gaat eraf |
 | **Aankopen** | Wat er van aankoopfacturen aan dit project [toegewezen](../purchasing/purchase-invoices.md#een-factuur-aan-een-project-toewijzen) is. Enkel als er iets toegewezen is |
 | **Onkosten** | Wat medewerkers voor dit project voorschoten: parking, brandstof, een maaltijd (zie [Onkosten](expenses.md)). **Inclusief btw**, zoals ze terugbetaald worden. Enkel als er onkosten zijn |
 | **Opbrengst** | Wat er gefactureerd is, zonder btw |
@@ -570,6 +570,9 @@ Heeft het project [productieopdrachten](production-orders.md), dan staat erboven
 opdrachten het zijn en hoeveel er klaar zijn, bijvoorbeeld *2 opdrachten, 1 klaar*, en het nummer van elke opdracht. Klik op
 een nummer om de opdracht te openen. Geannuleerde opdrachten tellen niet mee.
 
+Met de functie **Retour van de werf** aan staat er ook een regel **Retour van de werf:** met hoeveel retouren er op dit project
+geboekt zijn. Zie [Retour van de werf](#retour-van-de-werf).
+
 ![Het tabblad Materiaal van P2026-001: bovenaan de Materiaallijst met titels, regels en hun status, onderaan de Projectartikelen met hun leverancier, en bij SAN-1011 3 van 5 besteld.](../images/project-materiaal.png)
 
 #### Materiaallijst
@@ -616,6 +619,35 @@ zette, leeg voor een regel die u met de hand toevoegde.
 Met **Leverbon maken** boven de projectartikelen maakt u een [leverbon](../inventory/delivery-notes.md#een-leverbon-vanuit-een-project)
 met de klant, het project en de projectartikelen al ingevuld. De aantallen past u op de leverbon aan. U ziet de knop wanneer
 er projectartikelen zijn en u de voorraad mag bewerken.
+
+#### Retour van de werf
+
+Dit deel geldt enkel als de functie **Retour van de werf** aan staat op de pagina [Functies](../administration/features.md).
+
+Komt er materiaal ongebruikt van de werf terug, dan boekt u het hier opnieuw in de voorraad. Het verbruik van het project zakt
+mee: de **Materiaalkost** in de [nacalculatie](#het-blok-nacalculatie), de [nacalculatie per artikelgroep](#nacalculatie-per-artikelgroep)
+en het dashboard rekenen enkel wat echt op de werf bleef.
+
+1. Klik bovenaan het tabblad op **Retour van de werf**. Er opent een venster met de retouren van dit project.
+2. Zoek onder **Nieuwe retour** het artikel op code of omschrijving en klik erop. U ziet hoeveel de werkbonnen van dit project
+   ervan verbruikten en hoeveel er al terugkwam.
+3. Vul het **Aantal** in en eventueel de **Datum** (standaard vandaag) en een **Reden**, bijvoorbeeld *te veel besteld*.
+4. Staat de functie [Voorraadlocaties](../inventory/stock-locations.md) aan, kies dan bij **Terug in** waar het materiaal
+   terechtkomt. Leeg is het hoofdmagazijn. Zonder die functie gaat het altijd naar het magazijn.
+5. Klik op **Terugboeken**.
+
+Nimble boekt het aantal bij als **Correctie** op het tabblad **Voorraad** van het artikel, met de notitie *Retour van de werf*,
+het projectnummer en de reden.
+
+Komt er meer terug dan de werkbonnen van dit project verbruikten, dan krijgt u een waarschuwing. U kunt toch bewaren: het
+materiaal kan ook met een leverbon of zonder werkbon op de werf geraakt zijn.
+
+!!! info "Een fout herstellen"
+    Een retour kunt u niet bewerken. Klik in de lijst op het **kruisje** en bevestig: Nimble boekt het materiaal weer af van
+    dezelfde plaats, en het telt opnieuw als verbruik van het project. Boek daarna de juiste retour.
+
+Een retour boeken en verwijderen mag wie het project mag bewerken. Zet u de functie uit, dan verdwijnen de regel en het venster;
+de geboekte retouren blijven in de voorraad en blijven het verbruik van het project verlagen.
 
 #### Overnemen uit offerte
 
