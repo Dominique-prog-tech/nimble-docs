@@ -80,7 +80,8 @@ Tel geregeld wat er werkelijk in een magazijn of een bestelwagen ligt. Nimble ze
 1. Open de locatie en klik op **Tellen**.
 2. U ziet elk artikel dat er volgens Nimble ligt, met de kolom **Volgens Nimble**. Vul bij **Geteld** in wat u telt.
    Een leeg vak betekent *niet geteld*: daar verandert niets.
-3. Ligt er iets dat niet in de lijst staat? Zoek het artikel onder de lijst en klik erop. Het komt onderaan bij.
+3. Ligt er iets dat niet in de lijst staat? Klik op **Artikel toevoegen**, zoek het artikel in het venster en klik erop. Het
+   komt onderaan bij.
 4. De kolom **Verschil** toont wat er rechtgezet wordt, en onderaan staat hoeveel verschillen er zijn.
 5. Schrijf eventueel een **Notitie**, bijvoorbeeld *wagen Jonas, vrijdag*.
 6. Klik op **Bewaren**.
@@ -94,7 +95,8 @@ waar u hetzelfde telt als Nimble, krijgt geen boeking.
 
 ## Op de werkbon
 
-Op een nieuwe werkbon staat bij het materiaal het veld **Materiaal uit**. Laat u het leeg, dan kiest Nimble zelf:
+Op een nieuwe werkbon staat bij het materiaal het veld **Materiaal uit**. Laat u het op **Automatisch** staan, dan kiest Nimble
+zelf:
 
 - staat er op de werkbon een medewerker die de vaste medewerker van een actief voertuig is, dan komt het materiaal
   uit dat voertuig;

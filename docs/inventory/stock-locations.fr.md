@@ -83,7 +83,8 @@ Comptez régulièrement ce qui se trouve réellement dans un entrepôt ou une ca
 1. Ouvrez l'emplacement et cliquez sur **Compter**.
 2. Vous voyez chaque article qui s'y trouve selon Nimble, avec la colonne **Selon Nimble**. Indiquez sous **Compté** ce
    que vous comptez. Une case vide signifie *non compté* : rien n'y change.
-3. Quelque chose ne figure pas dans la liste ? Cherchez l'article sous la liste et cliquez dessus. Il s'ajoute en bas.
+3. Quelque chose ne figure pas dans la liste ? Cliquez sur **Ajouter un article**, cherchez l'article dans la fenêtre et
+   cliquez dessus. Il s'ajoute en bas.
 4. La colonne **Écart** montre ce qui sera corrigé, et le nombre d'écarts figure en bas.
 5. Ajoutez éventuellement une **Note**, par exemple *camionnette Jonas, vendredi*.
 6. Cliquez sur **Enregistrer**.
@@ -97,8 +98,8 @@ Un article où vous comptez la même quantité que Nimble ne reçoit aucun mouve
 
 ## Sur le bon de travail
 
-Sur un nouveau bon de travail, le champ **Matériel depuis** figure avec le matériel. Si vous le laissez vide, Nimble
-choisit lui-même :
+Sur un nouveau bon de travail, le champ **Matériel depuis** figure avec le matériel. Si vous le laissez sur
+**Automatique**, Nimble choisit lui-même :
 
 - si un collaborateur du bon est le collaborateur attitré d'un véhicule actif, le matériel vient de ce véhicule ;
 - sinon de l'entrepôt principal.
