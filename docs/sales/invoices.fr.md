@@ -10,7 +10,7 @@ Dans la barre latérale, cliquez sur **Ventes → Factures**.
 
 ## La liste
 
-![La liste Factures de vente avec les colonnes Numéro, Type, Client, Date, Communication, Date d'échéance, Solde ouvert et Statut ; on y voit un brouillon sans numéro, une note de crédit avec un montant négatif, une facture avec l'étiquette Garantie, une facture ouverte et une facture payée, et une facture échue avec le bouton Marquer comme payée.](../images/facturen-lijst-fr.png)
+![La liste Factures de vente avec les colonnes Numéro, Type, Client, Date, Communication, Échéance, Solde ouvert et Statut ; on y voit un brouillon sans numéro, une note de crédit avec un montant négatif, une facture avec l'étiquette Garantie, une facture ouverte et une facture payée, et une facture échue avec la coche pour la marquer comme payée.](../images/facturen-lijst-fr.png)
 
 | Colonne | Ce que vous voyez |
 |---|---|
@@ -19,7 +19,7 @@ Dans la barre latérale, cliquez sur **Ventes → Factures**.
 | **Client** | Pour qui est la facture |
 | **Date** | La date de facture |
 | **Communication** | La communication structurée avec laquelle le client paie |
-| **Date d'échéance** | Quand vous attendez le paiement |
+| **Échéance** | Quand vous attendez le paiement |
 | **Solde ouvert** | Ce qui reste à payer, après déduction des paiements enregistrés |
 | **Statut** | Brouillon, Émise ou Payée, avec une étiquette lorsque quelque chose demande votre attention |
 
@@ -52,7 +52,8 @@ Au-dessus de la liste figurent :
   crédit n'y figurent pas.
 - **Exporter**, les boutons de filtre et le champ de recherche.
 
-Pour une facture émise avec un solde ouvert, le bouton **Marquer comme payée** figure à droite : voir
+Pour une facture émise avec un solde ouvert, un bouton avec une coche figure à droite, **Marquer comme payée** (ce nom
+apparaît quand vous survolez le bouton) : voir
 [En un clic depuis la liste](#en-un-clic-depuis-la-liste).
 
 **Double-cliquez** une ligne pour ouvrir la facture. À droite de la liste se trouve la barre étroite
@@ -501,7 +502,7 @@ liste.
 !!! tip "Factures dont il reste exactement 5 % ouvert"
     Choisissez **Garantie possible (5 % ouvert)** dans la liste de choix. Vous voyez les factures émises sans
     garantie dont il reste exactement 5 % du total ouvert, TVAC ou HTVA. Pour chaque facture qui est une
-    garantie, cliquez sur **Garantie** : le solde ouvert devient la garantie, encore sans date. Vous la complétez
+    garantie, cliquez sur le bouton avec le bouclier (**Garantie**) : le solde ouvert devient la garantie, encore sans date. Vous la complétez
     plus tard sur la fiche. Nimble ne marque rien de lui-même.
 
 ### Escompte et garantie sur un seul paiement
@@ -537,8 +538,8 @@ Exemple : une facture de 15 119,84 €, payée avec 14 061,45 € (93 %). Avec 2
 
 ### En un clic depuis la liste
 
-Si vous savez qu'une facture est entièrement payée, vous n'avez pas besoin de l'ouvrir. Cliquez dans la liste sur
-**Marquer comme payée** à côté de la facture. Nimble enregistre un seul paiement pour tout le solde ouvert, à la date du jour,
+Si vous savez qu'une facture est entièrement payée, vous n'avez pas besoin de l'ouvrir. Cliquez dans la liste sur la coche
+(**Marquer comme payée**) à côté de la facture. Nimble enregistre un seul paiement pour tout le solde ouvert, à la date du jour,
 avec le mode de paiement **Virement** et la note *Marquée comme payée dans la liste des factures*. La facture passe
 sur **Payée** et le bouton disparaît.
 

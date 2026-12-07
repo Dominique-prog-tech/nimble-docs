@@ -10,7 +10,7 @@ Klik in de zijbalk op **Verkoop → Facturen**.
 
 ## De lijst
 
-![De lijst Verkoopfacturen met de kolommen Nummer, Soort, Klant, Datum, Mededeling, Vervaldatum, Openstaand en Status; er staan een klad zonder nummer, een creditnota met een negatief bedrag, een factuur met het label Borg, een openstaande en een betaalde factuur, en een vervallen factuur met de knop Markeren als betaald.](../images/facturen-lijst.png)
+![De lijst Verkoopfacturen met de kolommen Nummer, Soort, Klant, Datum, Mededeling, Vervaldatum, Openstaand en Status; er staan een klad zonder nummer, een creditnota met een negatief bedrag, een factuur met het label Borg, een openstaande en een betaalde factuur, en een vervallen factuur met het vinkje om ze als betaald te markeren.](../images/facturen-lijst.png)
 
 | Kolom | Wat u ziet |
 |---|---|
@@ -51,7 +51,8 @@ Boven de lijst staan:
   toont enkel de facturen waarop nog iets te betalen is, een ingehouden borg inbegrepen. Creditnota's staan er niet in.
 - **Exporteren**, de filterknoppen en het zoekveld.
 
-Bij een uitgereikte factuur met een openstaand bedrag staat rechts de knop **Markeren als betaald**: zie
+Bij een uitgereikte factuur met een openstaand bedrag staat rechts een knop met een vinkje, **Markeren als betaald** (die naam ziet u
+wanneer u de muis erop houdt): zie
 [Met één klik vanuit de lijst](#met-een-klik-vanuit-de-lijst).
 
 **Dubbelklik** een rij om de factuur te openen. Rechts van de lijst staat de smalle balk **Journaal**: klap
@@ -484,7 +485,7 @@ datum, of wist u de borg met **Borg wissen**. Het bedrag is hoogstens wat er ope
 !!! tip "Facturen waar nog precies 5 % openstaat"
     Kies in de keuzelijst **Mogelijk een borg (5 % open)**. U ziet de uitgereikte facturen zonder borg waarop
     nog precies 5 % van het totaal openstaat, incl. of excl. btw. Klik bij elke factuur die een borg is op
-    **Als borg**: het openstaande bedrag wordt de borg, nog zonder datum. Die zet u later op de fiche. Nimble
+    de knop met het schild (**Als borg**): het openstaande bedrag wordt de borg, nog zonder datum. Die zet u later op de fiche. Nimble
     markeert niets uit zichzelf.
 
 ### Korting én borg op één betaling
@@ -518,8 +519,8 @@ dat € 302,40 korting en € 755,99 borg.
 
 ### Met één klik vanuit de lijst
 
-Weet u dat een factuur volledig betaald is, dan hoeft u ze niet te openen. Klik in de lijst op **Markeren als betaald**
-naast de factuur. Nimble registreert één betaling voor het volledige openstaande bedrag, met de datum van
+Weet u dat een factuur volledig betaald is, dan hoeft u ze niet te openen. Klik in de lijst op het vinkje
+(**Markeren als betaald**) naast de factuur. Nimble registreert één betaling voor het volledige openstaande bedrag, met de datum van
 vandaag, de betaalwijze **Overschrijving** en de notitie *Als betaald gemarkeerd in de facturenlijst*. De
 factuur gaat naar **Betaald** en de knop verdwijnt.
 
