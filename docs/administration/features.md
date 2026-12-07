@@ -54,7 +54,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Materieel** | Werk | Houdt bij waar uw stellingen, machines, gereedschap en voertuigen zijn: uitgegeven aan wie, op welk project, en wanneer ze terugkwamen. Per stuk een geschiedenis en de keuringen, en op het project en de medewerker wat er nu is | [Materieel](../work/equipment.md) |
 | **Productieopdrachten** | Werk | Bestel bij uw eigen atelier wat het voor een werf op maat maakt. Nimble maakt er een werkorder voor de ploeg van het atelier van, de uren en het materiaal komen op gewone werkbonnen, en per opdracht ziet u wat ze kostte en opbracht. Op een aanvaarde offerte bestelt u per regel | [Productieopdrachten](../work/production-orders.md) |
 | **Uren goedkeuren** | Werk | Een verantwoordelijke keurt op de urenstaat de uren van een medewerker over een periode goed. Goedgekeurde uren liggen vast tot iemand de goedkeuring intrekt, en enkel goedgekeurde uren gaan naar een factuur in regie | [Uren goedkeuren](../work/timesheet.md#uren-goedkeuren) |
-| **Nacalculatie per artikelgroep** | Werk | Op de projectfiche ziet u per artikelgroep, zoals sanitair of tegels, hoeveel materiaal er begroot was en hoeveel er werkelijk verbruikt en aangekocht is, met het verschil in euro en procent | [Nacalculatie per artikelgroep](../work/projects.md#nacalculatie-per-artikelgroep) |
+| **Nacalculatie per artikelgroep** | Werk | Op de projectfiche ziet u per artikelgroep, zoals sanitair of tegels, hoeveel materiaal er begroot was en hoeveel er werkelijk verbruikt en aangekocht is, met het verschil in euro en procent. Gaat een artikelgroep over de begroting, dan krijgt de verantwoordelijke van het project één taak | [Nacalculatie per artikelgroep](../work/projects.md#nacalculatie-per-artikelgroep) |
 | **Facturatieschema** | Verkoop | Nimble zet de facturen van een aanvaarde offerte op het juiste moment als klad klaar: een voorschot bij de aanvaarding en bij de start van de werken, en het saldo bij de oplevering | [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
 | **Boekhoudadres** | Verkoop | Elke nacht krijgt het adres van uw boekhouding elke uitgereikte factuur en creditnota, als pdf en als e-factuur. Ook wat via Peppol naar de klant vertrok | [Boekhoudadres](../settings/company-profile.md#boekhoudadres) |
 | **E-mailadres voor facturen per klant** | Verkoop | Een klant krijgt een tweede e-mailadres voor facturen, bijvoorbeeld dat van zijn boekhouding, op zijn fiche of op een factuuradres. Mailt u een factuur, creditnota of aanmaning, dan stelt Nimble dat adres voor. Een offerte gaat naar het gewone e-mailadres | [Het e-mailadres voor facturen](../relations.md#het-e-mailadres-voor-facturen) |
@@ -123,8 +123,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   zijn op de werkbon weer te wijzigen. De goedkeuringen blijven bewaard. Zet u de functie weer aan, dan gelden ze opnieuw, behalve voor
   uren die intussen veranderden: die staan op *Te keuren*. Zet u de functie aan terwijl **Uren goedkeuren vanaf** op de bedrijfsfiche
   leeg is, dan vult Nimble daar de dag van vandaag in.
-- **Nacalculatie per artikelgroep**: het blok verdwijnt van de projectfiche. Er wordt niets bewaard: de functie rekent met wat
-  er al op de offertes, werkbonnen en aankoopfacturen staat.
+- **Nacalculatie per artikelgroep**: het blok verdwijnt van de projectfiche en de ochtendronde maakt geen taak *Materiaal
+  overschreden* meer. Taken die er al staan, blijven staan. De functie rekent met wat er al op de offertes, werkbonnen en
+  aankoopfacturen staat.
 - **Waarschuwen bij te weinig capaciteit**: de ochtendronde maakt geen taken meer en het blok **Te weinig capaciteit** verdwijnt van
   Opvolging. De planner en het aantal weken blijven bewaard, net als de taken die er al staan.
 - **Betaalbestand (SEPA)**: **Betalen** verdwijnt uit de zijbalk, de knop **Betalen** uit de aankoopfacturen, **In betaalbestand** en de

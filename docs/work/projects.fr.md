@@ -385,6 +385,14 @@ Consommé et acheté sont les mêmes montants que dans le bloc Post-calcul, simp
 **Total** les additionne. Sous le tableau, un message indique quand un chiffre est sous-estimé : des lignes budgétées sans
 prix de revient sur le devis, ou du matériel consommé d'un article sans prix d'achat.
 
+**La tâche Matériel dépassé.** Si un groupe d'articles passe à **Dépassé**, la tournée du matin crée une tâche pour le
+responsable du projet : *Matériel dépassé*, avec le groupe d'articles, le numéro et le nom du projet. La tâche indique combien
+a été consommé et acheté par rapport au montant budgété. Elle figure dans [Tâches](../crm/tasks.md) et dans le journal du
+projet. Cette tâche n'est créée qu'une fois par groupe d'articles et par projet, et uniquement pour un projet en cours. La
+ligne **Sans article** ne donne pas de tâche : elle reprend chaque ligne d'achat dont le code ne correspond à aucun article,
+même si elle relève en fait d'un groupe budgété. Ce que la tournée a fait figure dans
+[Suivi](../administration/lead-follow-up.md#le-journal-des-tournees), tournée **Matériel dépassé par groupe d'articles**.
+
 #### Le bloc Achats pour ce projet
 
 Si une partie d'une facture d'achat est attribuée au projet, le bloc **Achats pour ce projet** figure sous le post-calcul :

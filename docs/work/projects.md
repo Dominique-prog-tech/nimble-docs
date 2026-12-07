@@ -373,6 +373,14 @@ Verbruikt en aangekocht zijn dezelfde bedragen als in het blok Nacalculatie, all
 regel **Totaal** ze op. Onder de tabel zegt een melding wanneer een cijfer te laag staat: begrote regels zonder kostprijs op de
 offerte, of verbruikt materiaal van een artikel zonder aankoopprijs.
 
+**De taak Materiaal overschreden.** Komt een artikelgroep op **Overschreden**, dan maakt de ochtendronde een taak voor de
+verantwoordelijke van het project: *Materiaal overschreden*, met de artikelgroep, het nummer en de naam van het project. De
+taak zegt hoeveel er verbruikt en aangekocht is tegenover het begrote bedrag. Ze staat in [Taken](../crm/tasks.md) en in het
+journaal van het project. Per artikelgroep en project komt die taak één keer, en enkel voor een lopend project. De regel
+**Zonder artikel** geeft geen taak: daar staat elke aankoopregel waarvan de code bij geen artikel hoort, ook als hij eigenlijk
+bij een begrote groep past. Wat de ronde deed, staat bij [Opvolging](../administration/lead-follow-up.md#het-logboek-van-de-rondes),
+ronde **Materiaal overschreden per artikelgroep**.
+
 #### Het blok Aankopen voor dit project
 
 Is er een deel van een aankoopfactuur aan het project toegewezen, dan staat onder de nacalculatie het blok **Aankopen voor
