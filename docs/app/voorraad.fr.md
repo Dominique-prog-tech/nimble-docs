@@ -72,8 +72,40 @@ Sans connexion, vous voyez l'état de la dernière fois, avec en haut l'heure de
 
 - Une quantité négative s'affiche en rouge : on a déduit plus que ce qu'il y avait. Le bureau la corrige par un
   [inventaire](../inventory/stock-locations.md#compter-un-emplacement).
-- Le bureau enregistre le matériel chargé ou rapporté, par un
-  [transfert](../inventory/stock-locations.md#transferer-du-materiel).
+- Vous enregistrez vous-même le matériel chargé ou rapporté, avec **Charger** et **Décharger** (voir ci-dessous). Le
+  bureau peut aussi le faire, par un [transfert](../inventory/stock-locations.md#transferer-du-materiel).
+
+### Charger et décharger
+
+Sous l'état figurent deux boutons : **Charger** amène du matériel d'un dépôt vers votre camionnette, **Décharger** le
+ramène. Si votre camionnette est vide, seul **Charger** apparaît.
+
+1. Touchez **Charger** ou **Décharger**.
+2. Le dépôt figure en haut : par défaut l'entrepôt principal. Si votre entreprise n'a qu'un seul dépôt, il est
+   seulement indiqué, par exemple *Depuis Entrepôt*. S'il y en a plusieurs, vous le choisissez dans la liste.
+3. Cherchez un article par nom, code ou EAN, ou touchez l'**icône de scan** et scannez le code-barres. À côté de chaque
+   article figure ce qui s'y trouve selon Nimble, par exemple *94 dans Entrepôt · -8 dans votre camionnette*. Si le
+   code-barres correspond à un seul article, l'app demande tout de suite la quantité.
+4. Touchez l'article, indiquez la quantité et touchez **Ajouter**. L'article passe sous **À charger** ou
+   **À décharger**. Si vous choisissez encore le même article, l'app additionne les quantités. La croix retire une
+   ligne.
+5. Touchez **Charger dans la camionnette** ou **Décharger au dépôt**.
+
+Si tout va bien, il est indiqué **Chargé.** ou **Déchargé.**, et la quantité dans votre camionnette s'adapte.
+
+- Dès qu'un article figure dans le chargement, le dépôt est fixé : un chargement va toujours vers un seul dépôt.
+- Si vous prenez plus que ce qui s'y trouve selon Nimble, vous recevez un avertissement, par exemple *Selon Nimble, il
+  y a 62 m dans Camionnette sanitaire*. Vous pouvez quand même continuer : ce que vous avez en main compte. L'état
+  passe alors sous zéro, et le bureau le corrige par un inventaire.
+- Si Nimble refuse le chargement, par exemple parce qu'un article n'est entre-temps plus actif, la raison s'affiche
+  en rouge sous le chargement. Adaptez le chargement et réessayez.
+
+**Sans connexion**, vous pouvez aussi charger et décharger. Vous choisissez alors parmi ce qui se trouve dans votre
+camionnette selon Nimble ; la recherche dans tous les articles n'est possible qu'avec une connexion. Après le bouton,
+il est indiqué *Enregistré sur votre appareil. Nimble l'enregistre dès qu'il y a du réseau, à l'heure de maintenant.*
+Le chargement attend dans [Pas encore envoyé](zonder-bereik.md#pas-encore-envoye) et est enregistré au moment où vous
+avez touché le bouton, pas au moment où il part. Sans connexion, l'app ne sait pas ce qui se trouve au dépôt, et ne
+vous avertit donc pas au chargement.
 
 ## Erreurs fréquentes
 

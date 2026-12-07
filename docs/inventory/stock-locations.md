@@ -56,7 +56,9 @@ materiaal verplaatst zonder overboeking. Zet het recht met een overboeking, of t
 
 ## Materiaal overboeken
 
-Brengt een monteur materiaal van het magazijn naar zijn bestelwagen, of terug, dan boekt u het over.
+Brengt een monteur materiaal van het magazijn naar zijn bestelwagen, of terug, dan boekt u het over. Is hij de vaste
+medewerker van die bestelwagen, dan kan hij het ook zelf, met [Laden en Lossen](../app/voorraad.md#laden-en-lossen) in
+de app.
 
 1. Klik op **Overboeken**, op de lijst of op de pagina van een locatie. Op die pagina staat die locatie al bij
    **Van**.

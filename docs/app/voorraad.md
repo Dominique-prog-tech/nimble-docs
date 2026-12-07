@@ -72,8 +72,38 @@ laatste keer, met bovenaan het uur waarop hij bijgewerkt werd.
 
 - Een aantal onder nul staat in het rood: er werd meer afgeboekt dan er lag. Kantoor zet dat recht met een
   [telling](../inventory/stock-locations.md#een-locatie-tellen).
-- Materiaal bijladen of terugbrengen boekt kantoor, met een
-  [overboeking](../inventory/stock-locations.md#materiaal-overboeken).
+- Materiaal bijladen of terugbrengen boekt u zelf, met **Laden** en **Lossen** (zie hieronder). Kantoor kan het ook,
+  met een [overboeking](../inventory/stock-locations.md#materiaal-overboeken).
+
+### Laden en lossen
+
+Onder de stand staan twee knoppen: **Laden** brengt materiaal van een magazijn naar uw bestelwagen, **Lossen** brengt
+het terug. Is uw bestelwagen leeg, dan staat er enkel **Laden**.
+
+1. Tik op **Laden** of **Lossen**.
+2. Bovenaan staat het magazijn: standaard het hoofdmagazijn. Heeft uw bedrijf maar één magazijn, dan staat er enkel
+   bijvoorbeeld *Uit Magazijn*. Zijn er meer, dan kiest u het in de lijst.
+3. Zoek een artikel op naam, code of EAN, of tik op het **scanicoon** en scan de barcode. Naast elk artikel staat wat
+   er volgens Nimble ligt, bijvoorbeeld *94 in Magazijn · -8 in uw wagen*. Past de barcode op precies één artikel, dan
+   vraagt de app meteen het aantal.
+4. Tik op het artikel, vul het aantal in en tik op **Toevoegen**. Het artikel komt onder **Te laden** of **Te lossen**.
+   Kiest u hetzelfde artikel nog eens, dan telt de app de aantallen samen. Met het kruisje haalt u een regel weer weg.
+5. Tik op **Laden in de wagen** of **Lossen in het magazijn**.
+
+Lukt het, dan staat er **Geladen.** of **Gelost.**, en het aantal in uw bestelwagen past zich aan.
+
+- Zodra er een artikel in de lading staat, ligt het magazijn vast: een lading gaat altijd naar één magazijn.
+- Neemt u meer dan er volgens Nimble ligt, dan krijgt u een waarschuwing, bijvoorbeeld *Volgens Nimble ligt er 62 m in
+  Bestelwagen sanitair*. U kunt toch verder: wat u in de hand hebt, telt. De stand gaat dan onder nul, en kantoor zet
+  die recht met een telling.
+- Weigert Nimble de lading, bijvoorbeeld omdat een artikel intussen niet meer actief is, dan staat de reden in het rood
+  onder de lading. Pas de lading aan en probeer opnieuw.
+
+**Zonder bereik** kunt u ook laden en lossen. U kiest dan uit wat er volgens Nimble in uw bestelwagen ligt; zoeken in
+alle artikelen kan enkel met bereik. Na de knop staat er *Bewaard op uw toestel. Nimble boekt het zodra er bereik is,
+op het uur van nu.* De lading wacht in [Nog niet verstuurd](zonder-bereik.md#nog-niet-verstuurd) en wordt geboekt op
+het moment dat u op de knop tikte, niet op het moment dat ze vertrekt. Zonder bereik weet de app niet wat er in het
+magazijn ligt, en waarschuwt ze bij laden dus niet.
 
 ## Veelgemaakte fouten
 

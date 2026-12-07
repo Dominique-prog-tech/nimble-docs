@@ -59,7 +59,9 @@ souvent, du matériel a été déplacé sans transfert. Corrigez-le par un trans
 
 ## Transférer du matériel
 
-Un technicien emporte du matériel de l'entrepôt vers sa camionnette, ou le ramène ? Vous le transférez.
+Un technicien emporte du matériel de l'entrepôt vers sa camionnette, ou le ramène ? Vous le transférez. S'il est le
+collaborateur attitré de cette camionnette, il peut aussi le faire lui-même, avec
+[Charger et Décharger](../app/voorraad.md#charger-et-decharger) dans l'app.
 
 1. Cliquez sur **Transférer**, sur la liste ou sur la page d'un emplacement. Sur cette page, l'emplacement figure
    déjà sous **De**.

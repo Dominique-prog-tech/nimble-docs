@@ -31,6 +31,8 @@ Presque tout ce que vous faites sur le chantier est aussi possible sans connexio
 - ajouter du matériel, parmi les **articles proposés** du projet — la recherche dans tous les articles n'est possible
   qu'avec une connexion ;
 - [faire signer le client](laten-tekenen.md) ;
+- [charger ou décharger du matériel](voorraad.md#charger-et-decharger) de votre camionnette, parmi ce qui s'y trouve
+  selon Nimble ;
 - ajouter une photo, un point de réception ou une tâche, cocher des points et des tâches.
 
 Ce qui n'est pas possible sans connexion : envoyer par e-mail ou consulter en PDF un bon de travail signé, et faire

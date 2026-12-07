@@ -30,6 +30,8 @@ Bijna alles wat u op de werf doet, kan ook zonder bereik:
 - materiaal toevoegen, uit de **voorgestelde artikelen** van het project — zoeken in alle artikelen kan enkel met
   bereik;
 - de klant [laten tekenen](laten-tekenen.md);
+- materiaal [laden in of lossen uit uw bestelwagen](voorraad.md#laden-en-lossen), uit wat er volgens Nimble in uw
+  bestelwagen ligt;
 - een foto toevoegen, een opleverpunt of een taak toevoegen, punten en taken afvinken.
 
 Wat niet kan zonder bereik: een getekende werkbon mailen of als PDF bekijken, en de klant **opnieuw** laten tekenen na
