@@ -12,9 +12,11 @@ zelf welke soorten u nodig hebt.
 ## Het scherm openen
 
 1. Klik onderaan in de zijbalk op **Platformbeheer**.
-2. Klik in de groep **CRM** op de tegel **Soorten afspraken**.
+2. Klik in de groep **Leads** op de tegel **Soorten afspraken**.
 
 U hebt hetzelfde recht nodig als voor de leadbronnen.
+
+![De lijst Soorten afspraken met de zes soorten die Nimble klaarmaakt bij het aanzetten: Kennismaking, Plaatsbezoek, Opmeting, Toonzaalbezoek, Telefonisch en Online, elk met een volgorde van 10 tot 60, een code en een naam in het Nederlands en het Frans.](../images/afspraak-soorten.png)
 
 ## Waar de soort gebruikt wordt
 

@@ -143,7 +143,7 @@ combien de fois le client ne s'est pas présenté, par exemple *Non honoré : 2 
 
 **Double-cliquez** sur un rendez-vous pour l'ouvrir. Vous voyez les mêmes champs que lors de la planification.
 
-![La fenêtre du rendez-vous Réunion de chantier chaufferie : Titre, Début et Fin le même jour de 09:00 à 10:30, Journée entière décochée, Responsable Pierre Jadot, Autres participants Sophie Marchal, À propos de Projet P2026-002 Rénovation chaufferie Bellevue, Lieu et Description, et Prévenir le client par e-mail décoché avec l'explication en dessous ; en bas Enregistrer et Fermer, à droite Annuler le rendez-vous et Supprimer.](../images/agenda-afspraak-fr.png)
+![La fenêtre du rendez-vous Réunion de chantier chaufferie : Titre avec à côté Type, vide, Début et Fin le même jour de 09:00 à 10:30, Journée entière décochée, Responsable Pierre Jadot, Autres participants Sophie Marchal, À propos de Projet P2026-002 Rénovation chaufferie Bellevue, Lieu avec à côté Statut Planifié, Description, et Prévenir le client par e-mail et Privé décochés, chacun avec l'explication en dessous ; en bas Enregistrer et Fermer, à droite Annuler le rendez-vous et Supprimer.](../images/agenda-afspraak-fr.png)
 
 Vous déplacez aussi un rendez-vous directement dans l'agenda :
 

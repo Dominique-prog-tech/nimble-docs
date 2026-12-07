@@ -7,7 +7,7 @@ later tellen in plaats van vrije zinnen te lezen. U beheert de lijst zelf.
 ## Het scherm openen
 
 1. Klik onderaan in de zijbalk op **Platformbeheer**.
-2. Klik in de groep **CRM** op de tegel **Verliesredenen**.
+2. Klik in de groep **Leads** op de tegel **Verliesredenen**.
 
 U hebt hetzelfde recht nodig als voor de leadbronnen.
 

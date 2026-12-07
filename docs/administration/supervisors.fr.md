@@ -14,6 +14,8 @@ Le gérant ou le chef d'équipe l'apprend ainsi tout de suite, sans que personne
 
 Vous avez besoin du droit de gérer les rôles.
 
+![L'écran Responsables hiérarchiques : en haut, sous Prévenir lorsque, les quatre événements avec leur interrupteur, dont Un lead est perdu, Un devis est refusé et Un projet dépasse le délai de sa phase sont activés et Un lead est à l'arrêt désactivé ; en dessous, sous Qui est le responsable hiérarchique de qui, les utilisateurs Élodie Warnier, Pierre Jadot et Sophie Marchal, avec pour Sophie Marchal le responsable hiérarchique Pierre Jadot.](../images/leidinggevenden-fr.png)
+
 ## Quand le responsable hiérarchique est prévenu
 
 En haut, chaque événement a un interrupteur. Chaque clic est enregistré immédiatement.

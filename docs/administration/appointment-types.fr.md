@@ -12,9 +12,11 @@ quel rendez-vous il s'agit. Vous choisissez vous-même les types dont vous avez 
 ## Ouvrir l'écran
 
 1. Cliquez en bas de la barre latérale sur **Administration**.
-2. Dans le groupe **CRM**, cliquez sur la tuile **Types de rendez-vous**.
+2. Dans le groupe **Leads**, cliquez sur la tuile **Types de rendez-vous**.
 
 Vous avez besoin du même droit que pour les sources de leads.
+
+![La liste Types de rendez-vous avec les six types que Nimble prépare à l'activation : Prise de contact, Visite sur place, Prise de mesures, Visite au showroom, Par téléphone et En ligne, chacun avec un ordre de 10 à 60, un code et un nom en néerlandais et en français.](../images/afspraak-soorten-fr.png)
 
 ## Où le type est utilisé
 

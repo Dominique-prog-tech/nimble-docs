@@ -14,6 +14,8 @@ teamleider het meteen, zonder dat iemand eraan moet denken.
 
 U hebt het recht nodig om rollen te beheren.
 
+![Het scherm Leidinggevenden: bovenaan, in Verwittigen wanneer, de vier gebeurtenissen met hun schakelaar, waarvan Een lead gaat verloren, Een offerte wordt geweigerd en Een project loopt over de termijn van zijn fase aan staan en Een lead valt stil uit; daaronder, in Wie is wiens leidinggevende, de gebruikers Elke Wouters, Pieter Janssens en Sofie Maes, met bij Sofie Maes de leidinggevende Pieter Janssens.](../images/leidinggevenden.png)
+
 ## Wanneer de leidinggevende verwittigd wordt
 
 Bovenaan staat per gebeurtenis een schakelaar. Elke klik bewaart meteen.

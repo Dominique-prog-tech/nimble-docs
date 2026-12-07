@@ -11,7 +11,7 @@ droit de modifier le stock. **Créer une facture** demande le droit de modifier 
 
 ## La liste
 
-![La liste Bons de livraison avec les colonnes Numéro, Client, Date de livraison, Statut et Facture : deux bons de Dewez Intérieur SRL, LEV-2026-0002 À livrer et LEV-2026-0001 Livré, en haut le bouton Nouveau bon de livraison et à droite la barre étroite Journal.](../images/leverbonnen-lijst-fr.png)
+![La liste Bons de livraison avec les colonnes Numéro, Client, Date de livraison, Statut et Facture : deux bons de Dewez Intérieur SRL, LEV-2026-0002 À livrer et LEV-2026-0001 Livré, et LEV-2026-0003 de Lambert Construction SRL À livrer, que Nimble a préparé après le premier jour de travail du projet ; en haut le bouton Nouveau bon de livraison et à droite la barre étroite Journal.](../images/leverbonnen-lijst-fr.png)
 
 | Colonne | Ce que vous voyez |
 |---|---|
@@ -162,6 +162,8 @@ terminé.
   le projet : ce qui figure déjà sur un bon de travail ne compte plus. Un service et le matériel commandé pour le projet n'y
   figurent pas : ils ne sont pas passés par votre magasin.
 - Le responsable du projet reçoit une tâche *Bon de livraison LEV-… à vérifier et livrer* sur le projet.
+
+![Le bon de livraison LEV-2026-0003 À livrer que Nimble a préparé le matin après le premier jour de travail : client Lambert Construction SRL, projet P2026-001 Construction neuve sanitaire et chauffage, comme date de livraison le 10/11/2026, le jour du premier bon de travail, et dans la carte Lignes les articles en stock qui ne sont pas encore partis vers le chantier : 8 Lavabo céramique 60 cm, 8 Radiateur à panneaux 600x1000 et 6 m Tuyau d'évacuation PVC 40 mm. En bas, les boutons Enregistrer et Livrer.](../images/leverbon-na-werkdag-fr.png)
 
 Vérifiez le bon de livraison, adaptez ce qui n'est pas parti, et cliquez sur **Livrer**.
 

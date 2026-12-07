@@ -7,7 +7,7 @@ au lieu de lire des phrases libres. Vous gérez la liste vous-même.
 ## Ouvrir l'écran
 
 1. Cliquez en bas de la barre latérale sur **Administration**.
-2. Dans le groupe **CRM**, cliquez sur la tuile **Motifs de perte**.
+2. Dans le groupe **Leads**, cliquez sur la tuile **Motifs de perte**.
 
 Vous avez besoin du même droit que pour les sources de leads.
 

@@ -11,7 +11,7 @@ de voorraad te bewerken. **Factuur maken** vraagt het recht om facturen te bewer
 
 ## De lijst
 
-![De lijst Leveringsbonnen met de kolommen Nummer, Klant, Leverdatum, Status en Factuur: twee leverbonnen van De Wilde Interieur BV, LEV-2026-0002 op Te leveren en LEV-2026-0001 op Geleverd, bovenaan de knop Nieuwe leverbon en rechts de smalle balk Journaal.](../images/leverbonnen-lijst.png)
+![De lijst Leveringsbonnen met de kolommen Nummer, Klant, Leverdatum, Status en Factuur: twee leverbonnen van De Wilde Interieur BV, LEV-2026-0002 op Te leveren en LEV-2026-0001 op Geleverd, en LEV-2026-0003 van Vandersteen Bouwprojecten BV op Te leveren, die Nimble na de eerste werkdag van het project klaarzette; bovenaan de knop Nieuwe leverbon en rechts de smalle balk Journaal.](../images/leverbonnen-lijst.png)
 
 | Kolom | Wat u ziet |
 |---|---|
@@ -157,6 +157,8 @@ eerste werkbon van het project; de leverbon komt de ochtend nadien, wanneer die 
   ging: wat al op een werkbon staat, telt niet meer mee. Een dienst en materiaal dat u voor het project bestelde, staan er
   niet op: dat ging niet door uw magazijn.
 - De verantwoordelijke van het project krijgt een taak *Leverbon LEV-… nakijken en leveren* op het project.
+
+![De leverbon LEV-2026-0003 op Te leveren die Nimble de ochtend na de eerste werkdag klaarzette: klant Vandersteen Bouwprojecten BV, project P2026-001 Nieuwbouw sanitair en verwarming, als leverdatum 10/11/2026, de dag van de eerste werkbon, en in de kaart Regels de voorraadartikelen die nog niet naar de werf gingen: 6 m Afvoerbuis PVC 40 mm, 8 Radiator paneel 600x1000 en 8 Wastafel keramiek 60 cm. Onderaan de knoppen Bewaren en Leveren.](../images/leverbon-na-werkdag.png)
 
 Kijk de leverbon na, pas aan wat niet meeging, en klik op **Leveren**.
 

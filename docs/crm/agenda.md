@@ -139,7 +139,7 @@ klant niet kwam opdagen, bijvoorbeeld *Niet gekomen: 2 keer*.
 
 **Dubbelklik** op een afspraak om ze te openen. U ziet dezelfde velden als bij het plannen.
 
-![Het venster van de afspraak Werfvergadering stookplaats: Titel, Begin en Einde op dezelfde dag van 09:00 tot 10:30, Hele dag uitgevinkt, Verantwoordelijke Pieter Janssens, Andere deelnemers Sofie Maes, Waarover Project P2026-002 Renovatie stookplaats Parkzicht, Plaats en Omschrijving, en Klant verwittigen per mail uitgevinkt met de uitleg eronder; onderaan Bewaren en Sluiten, rechts Afspraak annuleren en Verwijderen.](../images/agenda-afspraak.png)
+![Het venster van de afspraak Werfvergadering stookplaats: Titel met ernaast Soort, leeg, Begin en Einde op dezelfde dag van 09:00 tot 10:30, Hele dag uitgevinkt, Verantwoordelijke Pieter Janssens, Andere deelnemers Sofie Maes, Waarover Project P2026-002 Renovatie stookplaats Parkzicht, Plaats met ernaast Status Gepland, Omschrijving, en Klant verwittigen per mail en Privé uitgevinkt, elk met de uitleg eronder; onderaan Bewaren en Sluiten, rechts Afspraak annuleren en Verwijderen.](../images/agenda-afspraak.png)
 
 Een afspraak verschuift u ook rechtstreeks in de agenda:
 
