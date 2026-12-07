@@ -51,9 +51,11 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Werfstart aan de klant** | Werk | Krijgt een werf haar eerste geplande dag of verschuift die, dan krijgt de verantwoordelijke van het project een taak, en kiest hij op de projectfiche of de klant een mail krijgt met de nieuwe startdatum | [De werfstart aan de klant](../work/projects.md#de-werfstart-aan-de-klant) |
 | **De projectfase volgt** | Werk | Zet een project vanzelf in een volgende productiestatus wanneer er iets gebeurt: een aanvaarde offerte, de eerste bestelling, de start van de werf, de oplevering of de eindfactuur. Per gebeurtenis kiest u de status op Opvolging. Enkel vooruit, en elke wissel krijgt een notitie met de reden | [De projectfase volgt](lead-follow-up.md#de-projectfase-volgt) |
 | **Materieel** | Werk | Houdt bij waar uw stellingen, machines, gereedschap en voertuigen zijn: uitgegeven aan wie, op welk project, en wanneer ze terugkwamen. Per stuk een geschiedenis en de keuringen, en op het project en de medewerker wat er nu is | [Materieel](../work/equipment.md) |
+| **Productieopdrachten** | Werk | Bestel bij uw eigen atelier wat het voor een werf op maat maakt. Nimble maakt er een werkorder voor de ploeg van het atelier van, de uren en het materiaal komen op gewone werkbonnen, en per opdracht ziet u wat ze kostte en opbracht. Op een aanvaarde offerte bestelt u per regel | [Productieopdrachten](../work/production-orders.md) |
 | **Uren goedkeuren** | Werk | Een verantwoordelijke keurt op de urenstaat de uren van een medewerker over een periode goed. Goedgekeurde uren liggen vast tot iemand de goedkeuring intrekt, en enkel goedgekeurde uren gaan naar een factuur in regie | [Uren goedkeuren](../work/timesheet.md#uren-goedkeuren) |
 | **Facturatieschema** | Verkoop | Nimble zet de facturen van een aanvaarde offerte op het juiste moment als klad klaar: een voorschot bij de aanvaarding en bij de start van de werken, en het saldo bij de oplevering | [Een facturatieschema](../sales/quotes.md#een-facturatieschema) |
 | **Boekhoudadres** | Verkoop | Elke nacht krijgt het adres van uw boekhouding elke uitgereikte factuur en creditnota, als pdf en als e-factuur. Ook wat via Peppol naar de klant vertrok | [Boekhoudadres](../settings/company-profile.md#boekhoudadres) |
+| **E-mailadres voor facturen per klant** | Verkoop | Een klant krijgt een tweede e-mailadres voor facturen, bijvoorbeeld dat van zijn boekhouding, op zijn fiche of op een factuuradres. Mailt u een factuur, creditnota of aanmaning, dan stelt Nimble dat adres voor. Een offerte gaat naar het gewone e-mailadres | [Het e-mailadres voor facturen](../relations.md#het-e-mailadres-voor-facturen) |
 | **Aanmaningen automatisch versturen** | Verkoop | Op werkdagen vertrekken de aanmaningen die u kiest vanzelf, met de factuur als pdf. Enkel als de bank die dag opgehaald is en er geen betaling op afpunten wacht. De ingebrekestelling verstuurt u altijd zelf | [Automatisch versturen](../sales/reminders.md#automatisch-versturen) |
 | **Reden verplicht bij een geweigerde offerte** | Verkoop | Wie een offerte op geweigerd zet, zegt waarom: een reden uit de lijst Verliesredenen, of zonder lijst een toelichting. Weigert de klant zelf online, dan blijft de reden vrij | [Het antwoord van de klant vastleggen](../sales/quotes.md#het-antwoord-van-de-klant-vastleggen) |
 | **Afspraken van anderen afschermen** | Verkoop | Zonder het recht **Details van andermans afspraken zien** staat een afspraak van een collega als **Bezet**: met haar uur, maar zonder titel, klant of plaats. Een afspraak die u **Privé** zet, ziet enkel wie eraan deelneemt | [Afspraken van anderen afschermen](../crm/agenda.md#afspraken-van-anderen-afschermen) |
@@ -79,6 +81,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Boekhoudadres**: er vertrekt niets meer naar de boekhouding. Het adres blijft bewaard. Een factuur die al naar de
   boekhouding vertrok, blijft vast: ze kan niet meer terug naar klad. Zet u de functie weer aan, dan gaat Nimble verder
   waar het stond; wat al vertrok, vertrekt geen tweede keer.
+- **E-mailadres voor facturen per klant**: het veld verdwijnt van de relatiefiche en van de factuuradressen, en een factuur,
+  creditnota of aanmaning stelt weer het gewone e-mailadres voor. De adressen blijven bewaard en staan er terug wanneer u de
+  functie weer aanzet.
 - **Aanmaningen automatisch versturen**: er vertrekt niets meer vanzelf en de bank wordt enkel nog met de knop opgehaald. De zin
   bovenaan en de regels op de kaarten van Aanmaningen, de velden op de bedrijfsfiche en het vinkje op de relatiefiche verdwijnen, en
   de teller telt weer alles wat verschuldigd is. De instellingen en het vinkje blijven bewaard. Zet u de functie aan terwijl
@@ -106,6 +111,10 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   uit het journaal van project en medewerker, en het blok **Materieel** van Opvolging. De ochtendronde maakt geen taken meer. Het
   register, de bewegingen en de keuringen blijven bewaard. Zet u de functie weer aan, dan staat elk stuk er terug waar zijn laatste
   beweging het zette.
+- **Productieopdrachten**: **Productieopdrachten** verdwijnt uit de zijbalk, de sleutel en de nummers van de offerteregels, de
+  regel **Eigen productie** van het project en de nacalculatie, het materiaalsignaal op het planbord, en het blok van het atelier van de bedrijfsfiche. De opdrachten
+  blijven bewaard. Hun werkorders en werkbonnen zijn gewone werkorders en werkbonnen: ze blijven op het planbord en in de
+  nacalculatie staan, en het werk van het atelier telt nog altijd niet als de start van de werf.
 - **Uren goedkeuren**: de kolommen **Goedgekeurd** en **Status**, de knoppen en de signalen op de urenstaat, het slot op de werkbon,
   het veld op de bedrijfsfiche en het gele kader in het regievenster verdwijnen. Alle uren gaan weer naar een factuur in regie en
   zijn op de werkbon weer te wijzigen. De goedkeuringen blijven bewaard. Zet u de functie weer aan, dan gelden ze opnieuw, behalve voor

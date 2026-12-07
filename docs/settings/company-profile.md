@@ -188,6 +188,18 @@ Daaronder staat bijvoorbeeld *Met deze instellingen vertrekt er de volgende werk
 elke wijziging, nog vóór u bewaart: zet u **Automatisch vanaf** vroeger, dan ziet u meteen hoeveel oudere facturen er de volgende
 werkdag een aanmaning krijgen. Wanneer er precies een vertrekt, staat op [Aanmaningen](../sales/reminders.md#automatisch-versturen).
 
+### Productieopdrachten
+
+Staat de functie **Productieopdrachten** aan op de pagina [Functies](../administration/features.md), dan staan in deze kaart
+twee velden:
+
+| Veld | Wat het doet |
+|---|---|
+| **Ploeg van het atelier** | De ploeg die een nieuwe [productieopdracht](../work/production-orders.md) krijgt. **Geen vaste ploeg** laat de ploeg op elke opdracht open |
+| **Klaar tegen: werkdagen vóór de start** | Hoeveel werkdagen vóór de eerste geplande werfdag een opdracht klaar moet zijn. Leeg is 5 |
+
+Beide zijn een voorstel: op elke opdracht past u ze aan.
+
 ## Projectnummering
 
 Hier kiest u of Nimble een nummer voorstelt voor een nieuw project, en in welke vorm.

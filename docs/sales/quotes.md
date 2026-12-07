@@ -668,6 +668,19 @@ Hangt een andere versie of variant van dezelfde offerte al aan een project, dan 
 Nimble meldt aan welk project de offerte nu hangt. Vul daarna op de projectfiche aan wat nog ontbreekt: het echte
 werfadres, de verantwoordelijke, de fase.
 
+### Bestellen bij het atelier
+
+Staat de functie **Productieopdrachten** aan op de pagina [Functies](../administration/features.md), dan staat op een
+aanvaarde offerte met een project achter elke gewone regel een sleutel: **Bestellen bij het atelier**. Een kop, een
+witregel of een optie die de klant niet koos, heeft er geen. U ziet de sleutel enkel als u werk mag bewerken.
+
+Klik erop, en het venster **Nieuwe productieopdracht** opent met het project, de omschrijving en het aantal van de regel
+al ingevuld. Heeft het artikel een samenstelling, dan komt die als gepland materiaal op de opdracht.
+
+Daarna staat het nummer van de opdracht bij de regel. Klik erop om de opdracht te openen. Zolang die opdracht niet
+geannuleerd is, staat er bij die regel geen sleutel meer. Alles over de opdracht zelf leest u bij
+[Productieopdrachten](../work/production-orders.md).
+
 ## Factureren
 
 Op een aanvaarde offerte maakt **Factureren** een kladfactuur met de regels van de offerte, en opent die

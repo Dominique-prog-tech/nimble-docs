@@ -244,6 +244,7 @@ plugins:
             Medewerkers: Collaborateurs
             Ploegen: Équipes
             Openstaande punten: Points ouverts
+            Productieopdrachten: Ordres de fabrication
             Verkoop: Ventes
             Offertes: Devis
             Video's: Vidéos
@@ -341,6 +342,7 @@ nav:
     - Materieel: work/equipment.md
     - Medewerkers: work/staff.md
     - Afwezigheden: work/absences.md
+    - Productieopdrachten: work/production-orders.md
     - Urenstaat: work/timesheet.md
     - Onkosten: work/expenses.md
     - Ploegen: work/teams.md

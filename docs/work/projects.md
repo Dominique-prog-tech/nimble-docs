@@ -298,6 +298,10 @@ opbrengst. Enkel de onkosten staan inclusief btw, zoals op het ticket.
 | **Nog niet gefactureerd** | De gemaakte kosten waar nog geen factuur tegenover staat. Dit is wat het werk gekost heeft, niet wat het waard is |
 | **Marge** | De brutowinst als percentage van de opbrengst |
 
+Maakt uw eigen atelier iets voor dit project met een [productieopdracht](production-orders.md), dan zit die kost al in
+de tegels. Onder de tegels staat dan hoeveel ervan uit eigen productie komt, bijvoorbeeld *Waarvan eigen productie:
+€ 1.250,00, 18 u*. Dezelfde regel staat in het projectdossier.
+
 Een paar gevallen om te kennen:
 
 - Is er nog niets gefactureerd, dan tonen **Brutowinst** en **Marge** een streepje met *nog niets
@@ -531,6 +535,10 @@ de **onderhoudsbezoeken** die terugkomen. Nimble zet elk bezoek op tijd klaar al
 
 Hier staat het materiaal voor dit project, in twee lijsten die elk de helft van het tabblad krijgen en elk
 apart scrollen.
+
+Heeft het project [productieopdrachten](production-orders.md), dan staat erboven een regel **Eigen productie:** met hoeveel
+opdrachten het zijn en hoeveel er klaar zijn, bijvoorbeeld *2 opdrachten, 1 klaar*, en het nummer van elke opdracht. Klik op
+een nummer om de opdracht te openen. Geannuleerde opdrachten tellen niet mee.
 
 ![Het tabblad Materiaal van P2026-001: bovenaan de Materiaallijst met titels, regels en hun status, onderaan de Projectartikelen met hun leverancier, en bij SAN-1011 3 van 5 besteld.](../images/project-materiaal.png)
 
@@ -819,6 +827,9 @@ Werkuur installateur*, het aantal uren, de prijs en het totaal.
   [bedrijfsfiche](../settings/company-profile.md#uren-goedkeuren) gaan mee zonder goedkeuring.
 - Vink de regels aan die u wilt factureren en klik op **Klad-factuur maken**. U komt op een klad-factuur die u
   nog kunt nakijken; de btw staat op het tarief van de aanvaarde offerte van het project.
+
+- Uren op de werkorder van een [productieopdracht](production-orders.md) krijgen het label **Eigen productie** en staan
+  niet aangevinkt: het stuk heeft meestal al een prijs op de offerte. Vink ze aan als u ze toch wilt aanrekenen.
 
 Uren die op een factuur staan, komen niet meer terug in het venster. Verwijdert u de regel of de klad-factuur,
 dan staan die uren weer open.

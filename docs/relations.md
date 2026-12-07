@@ -109,6 +109,21 @@ haar. Een andere schrijfwijze van hetzelfde nummer telt niet als ander nummer, e
     Onder **Journaal** › **Notities** kan een notitie *Opmerkingen* staan: de vrije opmerkingen die bij deze relatie
     bekend zijn.
 
+#### Het e-mailadres voor facturen
+
+Staat de functie **E-mailadres voor facturen per klant** aan op de pagina [Functies](administration/features.md), dan
+staat bij een klant onder **E-mail** het veld **E-mailadres voor facturen**. Vul er bijvoorbeeld het adres van zijn
+boekhouding in. Ingevuld moet het een geldig adres zijn; meerdere adressen scheidt u met `;` of `,`.
+
+Ook een factuuradres op het tabblad **Adressen** kan een eigen e-mailadres voor facturen krijgen. Mailt u een factuur,
+een creditnota of een aanmaning, dan stelt Nimble bij **Aan** het eerste adres voor dat ingevuld is:
+
+1. het e-mailadres van het factuuradres op het stuk;
+2. het e-mailadres voor facturen van de fiche;
+3. het gewone **E-mail** van de fiche.
+
+Een offerte gaat altijd naar het gewone **E-mail**. Bij **Aan** past u het adres nog aan voor die ene mail.
+
 ### Blok Classificatie
 
 | Veld | Uitleg |
@@ -234,6 +249,7 @@ Klik op **Adres toevoegen**, of op **Bewerken** naast een adres. Mag u de relati
 | **Land** | Verplicht. Bij een nieuw adres staat het land van het hoofdadres al ingevuld |
 | **Standaard leveradres** | Het vinkje draagt de naam van de soort: **Standaard factuuradres**, **Standaard leveradres** of **Standaardadres van deze soort**. Elke soort heeft één standaardadres: vinkt u het aan bij een ander adres van dezelfde soort, dan gaat het bij het vorige uit |
 | **Opmerking** | Vrije tekst bij het adres |
+| **E-mailadres voor facturen** | Enkel bij een factuuradres, met de functie **E-mailadres voor facturen per klant** aan. Facturen voor dit adres gaan naar dit e-mailadres. Leeg: het e-mailadres voor facturen van de fiche (zie [Het e-mailadres voor facturen](#het-e-mailadres-voor-facturen)) |
 
 **Bewaren** in het venster bewaart het adres meteen; daarvoor klikt u niet op **Bewaren** onderaan de fiche.
 **Verwijderen** vraagt eerst een bevestiging en zet het adres in de **Prullenbak**, waar u het kunt herstellen.

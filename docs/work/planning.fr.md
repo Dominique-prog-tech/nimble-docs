@@ -45,7 +45,8 @@ Si un chantier commence bientôt et qu'il manque encore du matériel, la carte a
 ou **Matériel : pas tout reçu** (orange). Le premier indique qu'il reste quelque chose à commander, le second que tout est
 commandé mais pas encore livré. Vous réglez dans [Suivi](../administration/lead-follow-up.md) combien de semaines à
 l'avance le signal apparaît (2 par défaut). Ce qui manque figure dans l'onglet [Matériel](projects.md#onglet-materiel) du
-projet.
+projet. Un [ordre de fabrication](production-orders.md) ouvert compte comme **pas tout reçu** : la pièce est encore à
+l'atelier.
 
 Si un collaborateur fait partie de deux équipes et qu'il est planifié un jour pour plus d'une journée complète
 au total, une marque orange figure sous la date de ce jour, par exemple *Jan Piret est planifié 2×*. Survolez-la

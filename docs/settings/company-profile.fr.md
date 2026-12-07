@@ -195,6 +195,18 @@ chaque modification, avant même l'enregistrement : si vous avancez **Automatiqu
 factures plus anciennes recevront un rappel le prochain jour ouvrable. Quand un rappel part exactement figure sous
 [Rappels](../sales/reminders.md#envoi-automatique).
 
+### Ordres de fabrication
+
+Si la fonction **Ordres de fabrication** est activée sur la page [Fonctions](../administration/features.md), cette carte
+contient deux champs :
+
+| Champ | Ce qu'il fait |
+|---|---|
+| **Équipe de l'atelier** | L'équipe que reçoit un nouvel [ordre de fabrication](../work/production-orders.md). **Pas d'équipe fixe** laisse l'équipe ouverte sur chaque ordre |
+| **Prêt pour : jours ouvrables avant le début** | Combien de jours ouvrables avant le premier jour de chantier planifié un ordre doit être prêt. Vide vaut 5 |
+
+Les deux sont une proposition : vous les adaptez sur chaque ordre.
+
 ## Numérotation des projets
 
 Vous choisissez ici si Nimble propose un numéro pour un nouveau projet, et sous quelle forme.

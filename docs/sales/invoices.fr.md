@@ -310,7 +310,7 @@ la pièce jointe factuur-F-2026-0001.pdf, et les boutons Envoyer et Annuler.](..
 | Champ | Contenu |
 |---|---|
 | **De** | L'adresse d'où part l'e-mail : l'expéditeur du modèle de mail |
-| **À** | L'adresse e-mail du client, que vous pouvez modifier. Séparez plusieurs adresses par un point-virgule : à partir de la deuxième, elles sont mises en copie |
+| **À** | L'adresse e-mail du client, que vous pouvez modifier. Séparez plusieurs adresses par un point-virgule : à partir de la deuxième, elles sont mises en copie. Si le client a une [adresse e-mail pour les factures](../relations.md#ladresse-e-mail-pour-les-factures), c'est elle qui y figure |
 | **Objet** et **Texte** | Du modèle de mail **Facture au client** ou **Note de crédit au client** (voir [Modèles de mail](../settings/mail-templates.md)), dans la **langue des documents** du client. Le numéro, le montant, l'échéance et la communication sont déjà remplis ; pour une note de crédit, la facture qu'elle corrige. Avec **Modifier le texte**, vous adaptez le texte pour cet e-mail seulement |
 | **Pièce jointe** | La facture en pdf, la même que dans l'aperçu avant impression |
 

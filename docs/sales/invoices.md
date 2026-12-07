@@ -301,7 +301,7 @@ tekst met het factuurnummer, het bedrag, de vervaldag en de mededeling, de bijla
 | Veld | Inhoud |
 |---|---|
 | **Van** | Het adres waarmee de mail vertrekt: de afzender van het mailsjabloon |
-| **Aan** | Het e-mailadres van de klant, dat u kunt wijzigen. Meerdere adressen scheidt u met een puntkomma: vanaf het tweede adres gaan ze in kopie |
+| **Aan** | Het e-mailadres van de klant, dat u kunt wijzigen. Meerdere adressen scheidt u met een puntkomma: vanaf het tweede adres gaan ze in kopie. Heeft de klant een [e-mailadres voor facturen](../relations.md#het-e-mailadres-voor-facturen), dan staat dat er |
 | **Onderwerp** en **Tekst** | Uit het mailsjabloon **Factuur naar de klant** of **Creditnota naar de klant** (zie [Mailsjablonen](../settings/mail-templates.md)), in de **documenttaal** van de klant. Nummer, bedrag, vervaldag en mededeling staan al ingevuld; bij een creditnota de factuur die ze rechtzet. Met **Tekst aanpassen** wijzigt u de tekst voor deze ene mail |
 | **Bijlage** | De factuur als pdf, dezelfde als in het afdrukvoorbeeld |
 

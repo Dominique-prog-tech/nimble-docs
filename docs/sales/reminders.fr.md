@@ -71,7 +71,7 @@ Si vous laissez un champ vide, quatorze jours s'y appliquent. Vide ne signifie d
 de cette étape — chaque étape a son propre modèle :
 
 - **De** — l'expéditeur de ce modèle, ou votre expéditeur par défaut ;
-- **À** — l'adresse e-mail du client ;
+- **À** — l'adresse e-mail du client, ou son [adresse e-mail pour les factures](../relations.md#ladresse-e-mail-pour-les-factures) s'il en a une ;
 - **Objet** — issu du modèle, avec le numéro de facture ;
 - **Texte** — le mail tel qu'il partira, dans la langue du client.
 

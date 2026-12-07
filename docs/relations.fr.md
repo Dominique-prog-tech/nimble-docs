@@ -110,6 +110,22 @@ numéro, et compléter un premier numéro non plus.
 !!! note "Remarques sur une relation"
     Sous **Journal** › **Notes** peut figurer une note *Opmerkingen* : les remarques libres connues pour cette relation.
 
+#### L'adresse e-mail pour les factures
+
+Si la fonction **Adresse e-mail de facturation par client** est activée sur la page [Fonctions](administration/features.md),
+le champ **Adresse e-mail pour les factures** figure sous **E-mail** pour un client. Indiquez-y par exemple l'adresse de sa
+comptabilité. S'il est rempli, il doit être valide ; séparez plusieurs adresses par `;` ou `,`.
+
+Une adresse de facturation de l'onglet **Adresses** peut aussi recevoir sa propre adresse e-mail pour les factures. Quand
+vous envoyez une facture, une note de crédit ou un rappel par e-mail, Nimble propose dans **À** la première adresse
+remplie :
+
+1. l'adresse e-mail de l'adresse de facturation du document ;
+2. l'adresse e-mail pour les factures de la fiche ;
+3. l'**E-mail** habituel de la fiche.
+
+Un devis part toujours à l'**E-mail** habituel. Dans **À**, vous adaptez encore l'adresse pour ce seul e-mail.
+
 ### Bloc Classification
 
 | Champ | Explication |
@@ -235,6 +251,7 @@ le bouton s'appelle **Consulter** : vous lisez l'adresse sans pouvoir la changer
 | **Pays** | Obligatoire. Pour une nouvelle adresse, le pays de l'adresse principale est déjà rempli |
 | **Adresse de livraison par défaut** | La case porte le nom du type : **Adresse de facturation par défaut**, **Adresse de livraison par défaut** ou **Adresse par défaut de ce type**. Chaque type a une seule adresse par défaut : si vous cochez la case pour une autre adresse du même type, elle se décoche sur la précédente |
 | **Remarque** | Texte libre sur l'adresse |
+| **Adresse e-mail pour les factures** | Uniquement pour une adresse de facturation, avec la fonction **Adresse e-mail de facturation par client** activée. Les factures pour cette adresse partent à cette adresse e-mail. Vide : l'adresse e-mail pour les factures de la fiche (voir [L'adresse e-mail pour les factures](#ladresse-e-mail-pour-les-factures)) |
 
 **Enregistrer** dans la fenêtre enregistre l'adresse immédiatement ; vous ne cliquez pas pour cela sur **Enregistrer** en
 bas de la fiche. **Supprimer** demande d'abord une confirmation et place l'adresse dans la **Corbeille**, où vous pouvez la

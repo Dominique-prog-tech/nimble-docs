@@ -307,6 +307,10 @@ pas un produit. Seules les dépenses figurent TVA comprise, comme sur le ticket.
 | **Pas encore facturé** | Les coûts engagés qui ne sont pas encore couverts par une facture. C'est ce que le travail a coûté, pas ce qu'il vaut |
 | **Marge** | La marge brute en pourcentage du produit |
 
+Si votre propre atelier fabrique quelque chose pour ce projet avec un [ordre de fabrication](production-orders.md), ce
+coût est déjà compris dans les tuiles. Sous les tuiles figure alors la part qui vient de la production propre, par
+exemple *Dont production propre : 1 250,00 €, 18 h*. La même ligne figure dans le dossier de projet.
+
 Quelques cas à connaître :
 
 - Si rien n'est encore facturé, **Marge brute** et **Marge** affichent un tiret avec *rien encore facturé*.
@@ -550,6 +554,10 @@ expliqué dans [Entretien](maintenance.md#longlet-entretien-du-projet).
 
 Vous trouvez ici le matériel de ce projet, en deux listes qui occupent chacune la moitié de l'onglet et défilent
 chacune séparément.
+
+Si le projet a des [ordres de fabrication](production-orders.md), une ligne **Production propre :** figure au-dessus,
+avec le nombre d'ordres et combien sont terminés, par exemple *2 ordres, terminés : 1*, et le numéro de chaque ordre.
+Cliquez sur un numéro pour ouvrir l'ordre. Les ordres annulés ne comptent pas.
 
 ![L'onglet Matériel de P2026-001 : en haut la Liste de matériel avec titres, lignes et leur statut, en bas les Articles du projet avec leur fournisseur, et pour SAN-1011 3 sur 5 commandés.](../images/project-materiaal-fr.png)
 
@@ -851,6 +859,10 @@ exemple *24/09/2026 — WO-2026-0001 — Heure de travail installateur*, le nomb
   [fiche entreprise](../settings/company-profile.md#approbation-des-heures) y vont sans approbation.
 - Cochez les lignes à facturer et cliquez sur **Créer un brouillon de facture**. Vous arrivez sur un brouillon
   que vous pouvez encore vérifier ; la TVA suit le taux du devis accepté du projet.
+
+- Les heures sur l'ordre de travail d'un [ordre de fabrication](production-orders.md) portent l'étiquette
+  **Production propre** et ne sont pas cochées : la pièce a généralement déjà un prix sur le devis. Cochez-les si vous
+  souhaitez quand même les facturer.
 
 Les heures qui figurent sur une facture ne reviennent plus dans la fenêtre. Si vous supprimez la ligne ou le
 brouillon, ces heures redeviennent ouvertes.

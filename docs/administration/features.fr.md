@@ -54,9 +54,11 @@ droits dans [Rôles](roles.md).
 | **Début de chantier au client** | Travail | Quand un chantier reçoit son premier jour planifié ou qu'il est déplacé, le responsable du projet reçoit une tâche et choisit sur la fiche de projet si le client reçoit un e-mail avec la nouvelle date de début | [Le début de chantier au client](../work/projects.md#le-debut-de-chantier-au-client) |
 | **La phase du projet suit** | Travail | Fait passer un projet automatiquement à un statut de production suivant lorsqu'il se passe quelque chose : un devis accepté, la première commande, le début du chantier, la réception ou la facture finale. Vous choisissez le statut par événement sous Suivi. Uniquement vers l'avant, et chaque changement reçoit une note avec la raison | [La phase du projet suit](lead-follow-up.md#la-phase-du-projet-suit) |
 | **Matériel** | Travail | Suit où se trouvent vos échafaudages, machines, outils et véhicules : remis à qui, sur quel projet, et quand ils sont revenus. Pour chaque pièce un historique et les contrôles, et sur le projet et le collaborateur ce qui s'y trouve | [Matériel](../work/equipment.md) |
+| **Ordres de fabrication** | Travail | Commandez à votre propre atelier ce qu'il fabrique sur mesure pour un chantier. Nimble en fait un ordre de travail pour l'équipe de l'atelier, les heures et le matériel vont sur des bons de travail ordinaires, et pour chaque ordre vous voyez ce qu'il a coûté et rapporté. Sur un devis accepté, vous commandez ligne par ligne | [Ordres de fabrication](../work/production-orders.md) |
 | **Approbation des heures** | Travail | Un responsable approuve sur le relevé des heures les heures d'un collaborateur sur une période. Les heures approuvées sont figées jusqu'au retrait de l'approbation, et seules les heures approuvées vont sur une facture en régie | [Approuver les heures](../work/timesheet.md#approuver-les-heures) |
 | **Échéancier de facturation** | Vente | Nimble prépare en brouillon les factures d'un devis accepté au bon moment : un acompte à l'acceptation et au début des travaux, puis le solde à la réception | [Un échéancier de facturation](../sales/quotes.md#un-echeancier-de-facturation) |
 | **Adresse comptable** | Vente | Chaque nuit, l'adresse de votre comptabilité reçoit chaque facture et note de crédit émise, en pdf et en facture électronique. Y compris ce qui est parti par Peppol | [Adresse comptable](../settings/company-profile.md#adresse-comptable) |
+| **Adresse e-mail de facturation par client** | Vente | Un client reçoit une deuxième adresse e-mail pour les factures, par exemple celle de sa comptabilité, sur sa fiche ou sur une adresse de facturation. Quand vous envoyez une facture, une note de crédit ou un rappel par e-mail, Nimble propose cette adresse. Un devis part à l'adresse e-mail habituelle | [L'adresse e-mail pour les factures](../relations.md#ladresse-e-mail-pour-les-factures) |
 | **Envoi automatique des rappels** | Vente | Les jours ouvrables, les rappels que vous choisissez partent d'eux-mêmes, avec la facture en pdf. Uniquement si la banque a été récupérée ce jour-là et qu'aucun paiement n'attend d'être pointé. La mise en demeure, vous l'envoyez toujours vous-même | [Envoi automatique](../sales/reminders.md#envoi-automatique) |
 | **Motif obligatoire pour un devis refusé** | Vente | Quiconque met un devis sur refusé indique pourquoi : un motif de la liste des motifs de perte, ou sans liste une précision. Si le client refuse lui-même en ligne, le motif reste libre | [Enregistrer la réponse du client](../sales/quotes.md#enregistrer-la-reponse-du-client) |
 | **Masquer les rendez-vous des autres** | Vente | Sans le droit **Voir le détail des rendez-vous des autres**, le rendez-vous d'un collègue apparaît comme **Occupé** : avec son heure, mais sans titre, client ni lieu. Un rendez-vous que vous marquez **Privé** n'est visible que par ses participants | [Masquer les rendez-vous des autres](../crm/agenda.md#masquer-les-rendez-vous-des-autres) |
@@ -82,6 +84,9 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Adresse comptable** : plus rien ne part vers la comptabilité. L'adresse reste enregistrée. Une facture déjà partie
   vers la comptabilité reste figée : elle ne peut plus repasser en brouillon. Si vous réactivez la fonction, Nimble
   reprend là où il en était ; ce qui est déjà parti ne repart pas une seconde fois.
+- **Adresse e-mail de facturation par client** : le champ disparaît de la fiche de relation et des adresses de facturation,
+  et une facture, une note de crédit ou un rappel propose de nouveau l'adresse e-mail habituelle. Les adresses restent
+  enregistrées et reviennent quand vous réactivez la fonction.
 - **Envoi automatique des rappels** : plus rien ne part de lui-même et la banque n'est plus récupérée qu'avec le bouton. La phrase
   en haut et les lignes sur les cartes de Rappels, les champs de la fiche entreprise et la case de la fiche relation disparaissent,
   et le compteur compte à nouveau tout ce qui est dû. Les paramètres et la case restent enregistrés. Si vous activez la fonction
@@ -109,6 +114,11 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   **Matériel** du journal du projet et du collaborateur, et le bloc **Parc de matériel** du Suivi. La tournée du matin ne crée plus de
   tâches. Le registre, les mouvements et les contrôles restent enregistrés. Si vous réactivez la fonction, chaque pièce revient là où
   son dernier mouvement l'a mise.
+- **Ordres de fabrication** : **Ordres de fabrication** disparaît de la barre latérale, ainsi que la clé et les numéros
+  des lignes de devis, la ligne **Production propre** du projet et du post-calcul, le signal matériel sur le planning, et le bloc de l'atelier de la fiche
+  entreprise. Les ordres restent enregistrés. Leurs ordres de travail et bons de travail sont des ordres de travail et bons
+  de travail ordinaires : ils restent sur le planning et dans le post-calcul, et le travail de l'atelier ne compte
+  toujours pas comme le début du chantier.
 - **Approbation des heures** : les colonnes **Approuvé** et **Statut**, les boutons et les signaux du relevé des heures, le verrou du
   bon de travail, le champ de la fiche entreprise et le cadre jaune de la fenêtre de régie disparaissent. Toutes les heures vont à
   nouveau sur une facture en régie et sont à nouveau modifiables sur le bon de travail. Les approbations restent enregistrées. Si vous

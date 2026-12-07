@@ -681,6 +681,19 @@ Si une autre version ou variante du même devis est déjà liée à un projet, l
 à quel projet le devis est lié. Complétez ensuite sur la fiche du projet ce qui manque encore : la vraie
 adresse du chantier, le responsable, la phase.
 
+### Commander à l'atelier
+
+Si la fonction **Ordres de fabrication** est activée sur la page [Fonctions](../administration/features.md), chaque
+ligne ordinaire d'un devis accepté avec un projet porte une clé : **Commander à l'atelier**. Un titre, une ligne vide
+ou une option que le client n'a pas choisie n'en a pas. Vous ne voyez la clé que si vous pouvez modifier le travail.
+
+Cliquez dessus, et la fenêtre **Nouvel ordre de fabrication** s'ouvre avec le projet, la description et la quantité de
+la ligne déjà remplis. Si l'article a une composition, elle va sur l'ordre comme matériel prévu.
+
+Le numéro de l'ordre figure ensuite à côté de la ligne. Cliquez dessus pour ouvrir l'ordre. Tant que cet ordre n'est
+pas annulé, la ligne ne porte plus de clé. Tout sur l'ordre lui-même se trouve dans
+[Ordres de fabrication](../work/production-orders.md).
+
 ## Facturer
 
 Sur un devis accepté, **Facturer** crée un brouillon de facture avec les lignes du devis et l'ouvre

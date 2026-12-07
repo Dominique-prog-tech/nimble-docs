@@ -44,7 +44,8 @@ Start een werf binnenkort en ontbreekt er nog materiaal, dan staat op de kaart *
 **Materiaal: niet alles binnen** (oranje). Het eerste zegt dat er nog iets besteld moet worden, het tweede dat alles besteld
 is maar nog niet geleverd. Hoeveel weken vooraf het signaal verschijnt, stelt u in op
 [Opvolging](../administration/lead-follow-up.md) (standaard 2). Wat er ontbreekt, ziet u op het tabblad
-[Materiaal](projects.md#tabblad-materiaal) van het project.
+[Materiaal](projects.md#tabblad-materiaal) van het project. Een open [productieopdracht](production-orders.md) telt als
+**niet alles binnen**: het stuk staat nog in het atelier.
 
 Zit een medewerker in twee ploegen en staat hij op een dag samen meer dan een volle dag gepland, dan staat onder de
 datum van die dag een oranje markering, bijvoorbeeld *Jan Peeters staat 2× gepland*. Beweeg de muis erover voor de

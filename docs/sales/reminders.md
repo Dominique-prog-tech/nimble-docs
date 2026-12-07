@@ -72,7 +72,7 @@ Laat u een veld leeg, dan geldt daar veertien dagen. Leeg betekent dus niet: gee
 van die stap — elke stap heeft een eigen sjabloon:
 
 - **Van** — de afzender van dat sjabloon, of uw standaardafzender;
-- **Aan** — het e-mailadres van de klant;
+- **Aan** — het e-mailadres van de klant, of zijn [e-mailadres voor facturen](../relations.md#het-e-mailadres-voor-facturen) als hij er een heeft;
 - **Onderwerp** — uit het sjabloon, met het factuurnummer;
 - **Tekst** — de mail zoals ze vertrekt, in de taal van de klant.
 
