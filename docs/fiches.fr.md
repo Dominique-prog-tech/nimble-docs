@@ -91,7 +91,7 @@ prête (**Au …**) et la personne qui la suit.
 Cliquez sur **Enregistrer**. La tâche apparaît aussi dans l'écran [Tâches](crm/tasks.md), rattachée à cet
 enregistrement.
 
-![La fenêtre Nouveau avec les champs vides Objet, Assignée à, Priorité sur Normale, Dès le, Au, Rappel et Texte, et en bas Enregistrer et Annuler.](images/relatie-taak-nieuw-fr.png)
+![La fenêtre Nouvelle tâche avec les champs vides Objet, Assignée à, Priorité sur Normale, Dès le, Au, Rappel et Texte, et en bas Enregistrer et Annuler.](images/relatie-taak-nieuw-fr.png)
 
 ### L'onglet Rendez-vous
 

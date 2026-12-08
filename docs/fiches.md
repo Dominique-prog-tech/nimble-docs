@@ -88,7 +88,7 @@ zijn (**Tot …**) en wie ze opvolgt.
 
 Klik **Bewaren**. De taak verschijnt ook op het scherm [Taken](crm/tasks.md), waar ze aan dit record hangt.
 
-![Het venster Nieuw met de lege velden Onderwerp, Toegewezen aan, Prioriteit op Normaal, Vanaf, Tot, Herinnering en Tekst, en onderaan Bewaren en Annuleren.](images/relatie-taak-nieuw.png)
+![Het venster Nieuwe taak met de lege velden Onderwerp, Toegewezen aan, Prioriteit op Normaal, Vanaf, Tot, Herinnering en Tekst, en onderaan Bewaren en Annuleren.](images/relatie-taak-nieuw.png)
 
 ### Het tabblad Afspraken
 
