@@ -8,7 +8,10 @@ Op **Mijn AI-koppelingen** ziet u welke AI-assistenten u met uw eigen account aa
 
 ## Het scherm openen
 
-Ga naar het adres **/ai-koppelingen** van Nimble.
+1. Klik rechtsboven op het rondje met uw initialen. Het paneel **Voorkeuren** opent.
+2. Klik onder **Mijn AI-koppelingen** op **Mijn koppelingen bekijken**.
+
+Het blok **Mijn AI-koppelingen** staat er enkel als de functie **AI-assistenten** aan staat.
 
 ## Een assistent koppelen
 

@@ -9,7 +9,10 @@ connexion.
 
 ## Ouvrir l'écran
 
-Allez à l'adresse **/ai-koppelingen** de Nimble.
+1. Cliquez en haut à droite sur le rond avec vos initiales. Le panneau **Préférences** s'ouvre.
+2. Sous **Mes connexions IA**, cliquez sur **Voir mes connexions**.
+
+Le bloc **Mes connexions IA** n'apparaît que si la fonction **Assistants IA** est activée.
 
 ## Relier un assistant
 
