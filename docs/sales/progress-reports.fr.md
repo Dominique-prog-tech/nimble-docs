@@ -180,6 +180,7 @@ Si l'état était encore **en préparation**, Nimble vous demande après l'envoi
 de soumission. Si vous choisissez **Laisser ainsi**, il reste en préparation et vous le soumettez plus tard vous-même. Un état déjà
 soumis ou approuvé peut être renvoyé ; son statut ne change alors pas.
 
+Sur l'état lui-même, vous voyez ensuite sous **Envoyé** à qui et quand il a été envoyé, le plus récent en haut, avec les personnes en copie.
 Le mail envoyé et le PDF se retrouvent dans le journal du projet, sous **E-mails** et **Pièces jointes**.
 
 ## Facturer

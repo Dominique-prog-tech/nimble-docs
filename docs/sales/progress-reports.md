@@ -173,6 +173,7 @@ Stond de staat nog **In opmaak**, dan vraagt Nimble na het versturen of ze op **
 **Zo laten**, dan blijft ze in opmaak en zet u ze later zelf op Ingediend. Een staat die al ingediend of goedgekeurd is, kunt u opnieuw
 mailen; haar status verandert dan niet.
 
+Op de staat zelf ziet u daarna bij **Verstuurd** naar wie en wanneer ze gemaild werd, de laatste bovenaan, met wie in kopie stond.
 De verstuurde mail en de PDF vindt u terug in het journaal van het project, bij **Mails** en **Bijlagen**.
 
 ## Factureren
