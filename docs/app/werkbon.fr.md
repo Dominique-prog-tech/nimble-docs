@@ -105,6 +105,8 @@ se trouve à cet emplacement, un message figure sous la quantité, par exemple *
 (62 m)*, même s'il y en a assez ailleurs. Là aussi, vous pouvez ajouter le matériel normalement. Ce qui se trouve dans
 votre camionnette figure sous [Ma camionnette](voorraad.md#ma-camionnette).
 
+![Ajouter du matériel dans l'app : pour chaque article ce qui se trouve dans Bestelwagen sanitair et le total. Pour 70 m de tube multicouche, sous la quantité : Pas assez dans Bestelwagen sanitair (62 m).](../images/app-materiaal-locatie-fr.png){ width="320" }
+
 Le matériel est aussitôt déduit du stock et figure ensuite sur le bon de travail. Modifier ou retirer une ligne
 n'est pas possible dans l'app : une erreur se corrige au bureau.
 

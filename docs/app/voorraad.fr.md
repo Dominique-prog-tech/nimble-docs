@@ -70,6 +70,8 @@ L'écran montre ce qui se trouve dans votre camionnette selon Nimble : pour chaq
 quantité. Ce que vous enregistrez sur un bon de travail est déduit d'ici. Tirez l'écran vers le bas pour le recharger.
 Sans connexion, vous voyez l'état de la dernière fois, avec en haut l'heure de sa mise à jour.
 
+![Ma camionnette dans l'app : Bestelwagen sanitair avec les boutons Charger et Décharger, et pour chaque article ce qui s'y trouve : 62 m de tube multicouche, 40 raccords à sertir et 2 siphons.](../images/app-bestelwagen-fr.png){ width="320" }
+
 - Une quantité négative s'affiche en rouge : on a déduit plus que ce qu'il y avait. Le bureau la corrige par un
   [inventaire](../inventory/stock-locations.md#compter-un-emplacement).
 - Vous enregistrez vous-même le matériel chargé ou rapporté, avec **Charger** et **Décharger** (voir ci-dessous). Le
@@ -79,6 +81,8 @@ Sans connexion, vous voyez l'état de la dernière fois, avec en haut l'heure de
 
 Sous l'état figurent deux boutons : **Charger** amène du matériel d'un dépôt vers votre camionnette, **Décharger** le
 ramène. Si votre camionnette est vide, seul **Charger** apparaît.
+
+![Charger dans l'app : depuis Magazijn, recherche sur 16, pour chaque article ce qui se trouve au dépôt et dans la camionnette, et en bas À charger avec 20 m de tube multicouche et 10 raccords à sertir, et le bouton Charger dans la camionnette.](../images/app-laden-fr.png){ width="320" }
 
 1. Touchez **Charger** ou **Décharger**.
 2. Le dépôt figure en haut : par défaut l'entrepôt principal. Si votre entreprise n'a qu'un seul dépôt, il est

@@ -70,6 +70,8 @@ Het scherm toont wat er volgens Nimble in uw bestelwagen ligt: per artikel de na
 werkbon boekt, gaat hier af. Trek het scherm naar beneden om het opnieuw te laden. Zonder bereik ziet u de stand van de
 laatste keer, met bovenaan het uur waarop hij bijgewerkt werd.
 
+![Mijn bestelwagen in de app: Bestelwagen sanitair met de knoppen Laden en Lossen, en per artikel wat erin ligt: 62 m meerlagenbuis, 40 perskoppelingen en 2 sifons.](../images/app-bestelwagen.png){ width="320" }
+
 - Een aantal onder nul staat in het rood: er werd meer afgeboekt dan er lag. Kantoor zet dat recht met een
   [telling](../inventory/stock-locations.md#een-locatie-tellen).
 - Materiaal bijladen of terugbrengen boekt u zelf, met **Laden** en **Lossen** (zie hieronder). Kantoor kan het ook,
@@ -79,6 +81,8 @@ laatste keer, met bovenaan het uur waarop hij bijgewerkt werd.
 
 Onder de stand staan twee knoppen: **Laden** brengt materiaal van een magazijn naar uw bestelwagen, **Lossen** brengt
 het terug. Is uw bestelwagen leeg, dan staat er enkel **Laden**.
+
+![Laden in de app: uit Magazijn, gezocht op 16, naast elk artikel wat er in het magazijn en in de wagen ligt, en onderaan Te laden met 20 m meerlagenbuis en 10 perskoppelingen, en de knop Laden in de wagen.](../images/app-laden.png){ width="320" }
 
 1. Tik op **Laden** of **Lossen**.
 2. Bovenaan staat het magazijn: standaard het hoofdmagazijn. Heeft uw bedrijf maar één magazijn, dan staat er enkel

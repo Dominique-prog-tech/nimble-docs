@@ -97,6 +97,8 @@ staat onder de hoeveelheid bijvoorbeeld *Te weinig in Bestelwagen sanitair (62 m
 dan kunt u het materiaal gewoon toevoegen. Wat er in uw bestelwagen ligt, ziet u onder
 [Mijn bestelwagen](voorraad.md#mijn-bestelwagen).
 
+![Materiaal toevoegen in de app: naast elk artikel wat er in Bestelwagen sanitair ligt en het totaal. Voor 70 m meerlagenbuis staat onder de hoeveelheid Te weinig in Bestelwagen sanitair (62 m).](../images/app-materiaal-locatie.png){ width="320" }
+
 Het materiaal wordt meteen van de voorraad afgeboekt en staat daarna op de werkbon. Een regel wijzigen of
 weghalen kan in de app niet: een vergissing corrigeert kantoor.
 
