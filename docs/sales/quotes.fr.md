@@ -109,6 +109,8 @@ supplémentaires :
 - **Envoyé le** — quand le devis a été envoyé, et à quelle adresse s'il l'a été par e-mail. Si vous l'avez passé sur Envoyé avec **Marquer comme envoyé**, seule l'heure y figure.
 - **Proposé en ligne** — le lien que reçoit le client, avec sa date de validité. Vous pouvez copier ce lien
   et le transmettre vous-même.
+- **Ouvert** : combien de fois le client a ouvert le devis en ligne, et quand. Uniquement avec la fonction **Devis ouvert**, voir
+  [Savoir quand le client a ouvert le devis](#savoir-quand-le-client-a-ouvert-le-devis).
 
 ## Blocs et lignes
 
@@ -370,6 +372,7 @@ accepté, Refuser, Plus…, Annuler et Supprimer — avec le menu Plus… ouvert
 | **Plus…** → **Proposer en ligne** | Brouillon et Envoyé | Met le devis en ligne, pour que le client puisse l'accepter ou le refuser |
 | **Plus…** → **Proposer à nouveau en ligne** | Brouillon et Envoyé, dès que le devis est en ligne | Affiche le devis tel qu'il est maintenant, derrière le même lien |
 | **Plus…** → **Retirer la version en ligne** | Dès que le devis est en ligne | Supprime la version en ligne |
+| **Plus…** → **Voir comme le client** | Dès que le devis est en ligne, avec la fonction **Devis ouvert** | Ouvre le devis en ligne tel que le client le voit, dans un nouvel onglet. Votre visite ne compte pas comme une ouverture |
 | **Marquer comme envoyé** | Brouillon et Refusé | Change le statut et remplit **Envoyé le** ; rien n'est envoyé |
 | **Marquer comme accepté** · **Refuser** | Envoyé | Enregistre la réponse du client. Si le devis n'est lié à aucun projet, Nimble en crée un lors de l'acceptation — voir *Le travail accepté est lié à un projet* ci-dessous |
 | **Créer un projet** | Accepté, sans projet | Ouvre un nouveau projet avec le client et l'adresse du chantier du devis déjà remplis. À l'enregistrement, le devis et toutes ses versions sont rattachés à ce projet |
@@ -508,6 +511,34 @@ voit le nouveau contenu. Si le client avait encore l'ancienne page ouverte et y 
 comme décrit ci-dessous.
 
 **Plus…** → **Retirer la version en ligne** supprime la page. Le lien ne fonctionne plus, pas même celui déjà envoyé.
+
+### Savoir quand le client a ouvert le devis
+
+Si la fonction **Devis ouvert** est activée sur la page [Fonctions](../administration/features.md), vous savez quand le client a
+consulté le devis en ligne. Vous appelez ainsi au bon moment, et pas une semaine trop tard.
+
+- **Sur la fiche**, le bloc Données du devis comporte la ligne **Ouvert** : *Pas encore ouvert*, *1 fois, le 08/12/2026 à 10:14*
+  ou *3 fois, la première le …, la dernière le …*.
+- **Par e-mail :** quand le client ouvre le devis pour la première fois, les mêmes personnes reçoivent un e-mail que pour une
+  [réponse en ligne](#proposer-le-devis-en-ligne) : la personne qui a envoyé le devis, et l'adresse de **Réponses en ligne aux devis
+  vers** sur la fiche entreprise. Une deuxième ou troisième ouverture ne donne pas de nouvel e-mail ; le nombre figure sur la fiche.
+- **Dans la liste :** avec **Choisir les colonnes**, vous affichez la colonne **Première ouverture**.
+- **Dans l'Historique** du devis figure *Première ouverture en ligne* avec le moment.
+- **Plus…** → **Voir comme le client** affiche le devis en ligne tel que le client le voit. Votre propre visite ne compte pas.
+
+Bon à savoir :
+
+- Nimble sait **que** la page a été ouverte, pas **qui** l'a lue. Si le client a transmis le lien, cette ouverture compte aussi.
+- **Proposer à nouveau en ligne** avec un autre contenu, par exemple un autre montant, recommence à zéro : la fiche affiche alors
+  *Pas encore ouvert*, et la première ouverture de la nouvelle version donne à nouveau un e-mail. Si vous proposez à nouveau le même
+  contenu, le compteur reste.
+- Si vous activez la fonction, Nimble récupère les ouvertures des dernières semaines et les affiche sur la fiche. Vous ne recevez un
+  e-mail que pour une ouverture des trois derniers jours.
+- Si ADM One ne répond pas, la fiche n'affiche pas de ligne **Ouvert**. Elle revient dès qu'ADM One répond à nouveau.
+
+!!! note "Mentionnez-le dans votre déclaration de confidentialité"
+    L'ouverture d'un devis en ligne est enregistrée : le moment et le nombre de fois, rien sur la personne qui l'a consulté.
+    Mentionnez-le dans la déclaration de confidentialité que vous remettez à vos clients.
 
 ### Une réponse en ligne que Nimble ne traite pas
 

@@ -105,6 +105,8 @@ Is de offerte verstuurd of online voorgelegd, dan staan er in het blok Offertege
 - **Verstuurd op** — wanneer de offerte verstuurd is, en naar welk adres als ze gemaild werd. Zette u ze met **Markeren als verstuurd** op Verstuurd, dan staat er enkel het tijdstip.
 - **Online voorgelegd** — de link die de klant krijgt, met de datum tot wanneer ze geldig is. U kunt die
   link kopiëren en zelf doorsturen.
+- **Geopend**: hoe vaak de klant de online offerte opende, en wanneer. Enkel met de functie **Offerte geopend**, zie
+  [Weten wanneer de klant de offerte opende](#weten-wanneer-de-klant-de-offerte-opende).
 
 ## Blokken en regels
 
@@ -366,6 +368,7 @@ Meer…, Annuleren en Verwijderen — met het menu Meer… open op Online voorle
 | **Meer…** → **Online voorleggen** | Klad en Verstuurd | Zet de offerte online, zodat de klant ze kan aanvaarden of weigeren |
 | **Meer…** → **Opnieuw online voorleggen** | Klad en Verstuurd, zodra de offerte online staat | Toont de offerte zoals ze nu is, achter dezelfde link |
 | **Meer…** → **Online intrekken** | Zodra de offerte online staat | Haalt de online versie weg |
+| **Meer…** → **Bekijk zoals de klant** | Zodra de offerte online staat, met de functie **Offerte geopend** | Opent de online offerte zoals de klant ze ziet, in een nieuw tabblad. Uw bezoek telt niet als opening |
 | **Markeren als verstuurd** | Klad en Geweigerd | Zet de status om en vult **Verstuurd op**; er vertrekt niets |
 | **Markeren als aanvaard** · **Weigeren** | Verstuurd | Legt het antwoord van de klant vast. Hangt de offerte nog aan geen project, dan maakt Nimble er bij het aanvaarden een aan — zie *Aanvaard werk hangt aan een project* hieronder |
 | **Project maken** | Aanvaard, zonder project | Opent een nieuw project met de klant en het werfadres van de offerte al ingevuld. Bij het bewaren hangt de offerte, met al haar versies, aan dat project |
@@ -498,6 +501,34 @@ kan Nimble dit niet zien. De link blijft dezelfde: wie de mail al kreeg, ziet de
 pagina nog open en antwoordt hij daarop, dan past Nimble dat niet toe en verneemt u het, zoals hieronder beschreven.
 
 **Meer…** → **Online intrekken** haalt de pagina weg. De link werkt dan niet meer, ook niet de verstuurde.
+
+### Weten wanneer de klant de offerte opende
+
+Staat de functie **Offerte geopend** aan op de pagina [Functies](../administration/features.md), dan weet u wanneer de klant de
+online offerte bekeek. Zo belt u op het juiste moment, en niet een week te laat.
+
+- **Op de fiche** staat bij Offertegegevens de regel **Geopend**: *Nog niet geopend*, *1 keer, op 08/12/2026 om 10:14* of
+  *3 keer, eerst op …, laatst op …*.
+- **Per mail:** opent de klant de offerte voor het eerst, dan krijgen dezelfde mensen een mail als bij een
+  [online antwoord](#de-offerte-online-voorleggen): wie de offerte mailde, en het adres bij **Online offerte-antwoorden naar**
+  op de Bedrijfsfiche. Een tweede of derde opening geeft geen nieuwe mail; het aantal staat op de fiche.
+- **In de lijst:** via **Kolommen kiezen** zet u de kolom **Eerst geopend** aan.
+- **In het Logboek** van de offerte staat *Eerste online opening* met het tijdstip.
+- **Meer…** → **Bekijk zoals de klant** toont de online offerte zoals de klant ze ziet. Uw eigen bezoek telt niet mee.
+
+Goed om te weten:
+
+- Nimble weet **dat** de pagina geopend werd, niet **wie** ze las. Stuurde de klant de link door, dan telt ook die opening.
+- **Opnieuw online voorleggen** met een andere inhoud, bijvoorbeeld een ander bedrag, begint opnieuw: de fiche toont dan
+  *Nog niet geopend*, en de eerste opening van de nieuwe versie geeft opnieuw een mail. Legt u dezelfde inhoud opnieuw voor,
+  dan blijft de telling staan.
+- Zet u de functie aan, dan haalt Nimble de openingen van de voorbije weken op en toont ze op de fiche. Een mail krijgt u enkel
+  over een opening van de laatste drie dagen.
+- Antwoordt ADM One niet, dan toont de fiche geen regel **Geopend**. Ze komt terug zodra ADM One weer antwoordt.
+
+!!! note "Vermeld het in uw privacyverklaring"
+    Het openen van een online offerte wordt geregistreerd: het tijdstip en het aantal, niets over wie keek. Vermeld dat in de
+    privacyverklaring die u aan uw klanten geeft.
 
 ### Een online antwoord dat Nimble niet verwerkt
 
