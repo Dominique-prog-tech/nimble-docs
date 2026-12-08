@@ -72,7 +72,8 @@ laatste keer, met bovenaan het uur waarop hij bijgewerkt werd.
 
 ![Mijn bestelwagen in de app: Bestelwagen sanitair met de knoppen Laden en Lossen, en per artikel wat erin ligt: 62 m meerlagenbuis, 40 perskoppelingen en 2 sifons.](../images/app-bestelwagen.png){ width="320" }
 
-- Een aantal onder nul staat in het rood: er werd meer afgeboekt dan er lag. Kantoor zet dat recht met een
+- Een aantal onder nul staat in het rood: er werd meer afgeboekt dan er lag. U zet dat zelf recht door uw
+  [wagen te tellen](#uw-wagen-tellen); kantoor kan het ook, met een
   [telling](../inventory/stock-locations.md#een-locatie-tellen).
 - Materiaal bijladen of terugbrengen boekt u zelf, met **Laden** en **Lossen** (zie hieronder). Kantoor kan het ook,
   met een [overboeking](../inventory/stock-locations.md#materiaal-overboeken).
@@ -98,8 +99,8 @@ Lukt het, dan staat er **Geladen.** of **Gelost.**, en het aantal in uw bestelwa
 
 - Zodra er een artikel in de lading staat, ligt het magazijn vast: een lading gaat altijd naar één magazijn.
 - Neemt u meer dan er volgens Nimble ligt, dan krijgt u een waarschuwing, bijvoorbeeld *Volgens Nimble ligt er 62 m in
-  Bestelwagen sanitair*. U kunt toch verder: wat u in de hand hebt, telt. De stand gaat dan onder nul, en kantoor zet
-  die recht met een telling.
+  Bestelwagen sanitair*. U kunt toch verder: wat u in de hand hebt, telt. De stand gaat dan onder nul; u zet die recht door
+  uw [wagen te tellen](#uw-wagen-tellen).
 - Weigert Nimble de lading, bijvoorbeeld omdat een artikel intussen niet meer actief is, dan staat de reden in het rood
   onder de lading. Pas de lading aan en probeer opnieuw.
 
@@ -108,6 +109,31 @@ alle artikelen kan enkel met bereik. Na de knop staat er *Bewaard op uw toestel.
 op het uur van nu.* De lading wacht in [Nog niet verstuurd](zonder-bereik.md#nog-niet-verstuurd) en wordt geboekt op
 het moment dat u op de knop tikte, niet op het moment dat ze vertrekt. Zonder bereik weet de app niet wat er in het
 magazijn ligt, en waarschuwt ze bij laden dus niet.
+
+### Uw wagen tellen
+
+Klopt de stand niet meer, dan telt u uw bestelwagen zelf. Tik onder **Laden** en **Lossen** op **Tellen**. Het scherm
+**Wagen tellen** toont elk artikel dat er volgens Nimble ligt, met naast de code bijvoorbeeld *Volgens Nimble 40 st*,
+en rechts een vak **Geteld**.
+
+1. Vul bij elk artikel dat u telde in hoeveel er ligt. Ligt het er niet meer, vul dan 0 in. Een leeg vak is niet
+   geteld en verandert niets.
+2. Wijkt uw aantal af, dan staat het verschil erbij, bijvoorbeeld *verschil -2*. Onderaan ziet u hoeveel artikelen u
+   al telde, bijvoorbeeld *1 van 3 geteld*.
+3. Ligt er iets in uw wagen dat niet in de lijst staat, zoek het dan op naam, code of EAN, of scan de barcode. Wat u
+   vindt, staat onder **Niet in uw wagen volgens Nimble**; een tik zet het bovenaan de lijst, klaar om te tellen. Een
+   scan van een artikel dat al in de lijst staat, zet dat artikel bovenaan.
+4. Tik op **Telling bewaren**.
+
+Nimble boekt per geteld artikel het verschil met wat er op dat moment in uw wagen ligt, en Mijn bestelwagen toont
+meteen de nieuwe stand. Onderaan staat hoeveel verschillen er geboekt zijn, of *Geen verschillen: de stand klopte.*
+
+- Tellen kan **enkel met bereik**: Nimble rekent het verschil tegen wat er op het moment van bewaren in uw wagen ligt.
+  Toont de app de stand van de laatste keer, dan is **Telling bewaren** grijs en staat de reden eronder. Valt het bereik
+  weg terwijl u bewaart, dan blijft het scherm open met wat u telde; probeer opnieuw zodra er bereik is.
+- U telt enkel uw eigen bestelwagen. Een magazijn telt kantoor, met een
+  [telling](../inventory/stock-locations.md#een-locatie-tellen).
+- Weigert Nimble de telling, dan staat de reden in het rood boven de knop.
 
 ## Veelgemaakte fouten
 

@@ -72,7 +72,8 @@ Sans connexion, vous voyez l'état de la dernière fois, avec en haut l'heure de
 
 ![Ma camionnette dans l'app : Bestelwagen sanitair avec les boutons Charger et Décharger, et pour chaque article ce qui s'y trouve : 62 m de tube multicouche, 40 raccords à sertir et 2 siphons.](../images/app-bestelwagen-fr.png){ width="320" }
 
-- Une quantité négative s'affiche en rouge : on a déduit plus que ce qu'il y avait. Le bureau la corrige par un
+- Une quantité négative s'affiche en rouge : on a déduit plus que ce qu'il y avait. Vous la corrigez vous-même en
+  [comptant votre camionnette](#compter-votre-camionnette) ; le bureau peut aussi le faire, par un
   [inventaire](../inventory/stock-locations.md#compter-un-emplacement).
 - Vous enregistrez vous-même le matériel chargé ou rapporté, avec **Charger** et **Décharger** (voir ci-dessous). Le
   bureau peut aussi le faire, par un [transfert](../inventory/stock-locations.md#transferer-du-materiel).
@@ -100,7 +101,7 @@ Si tout va bien, il est indiqué **Chargé.** ou **Déchargé.**, et la quantit�
 - Dès qu'un article figure dans le chargement, le dépôt est fixé : un chargement va toujours vers un seul dépôt.
 - Si vous prenez plus que ce qui s'y trouve selon Nimble, vous recevez un avertissement, par exemple *Selon Nimble, il
   y a 62 m dans Camionnette sanitaire*. Vous pouvez quand même continuer : ce que vous avez en main compte. L'état
-  passe alors sous zéro, et le bureau le corrige par un inventaire.
+  passe alors sous zéro ; vous le corrigez en [comptant votre camionnette](#compter-votre-camionnette).
 - Si Nimble refuse le chargement, par exemple parce qu'un article n'est entre-temps plus actif, la raison s'affiche
   en rouge sous le chargement. Adaptez le chargement et réessayez.
 
@@ -110,6 +111,33 @@ il est indiqué *Enregistré sur votre appareil. Nimble l'enregistre dès qu'il 
 Le chargement attend dans [Pas encore envoyé](zonder-bereik.md#pas-encore-envoye) et est enregistré au moment où vous
 avez touché le bouton, pas au moment où il part. Sans connexion, l'app ne sait pas ce qui se trouve au dépôt, et ne
 vous avertit donc pas au chargement.
+
+### Compter votre camionnette
+
+Si l'état n'est plus correct, vous comptez vous-même votre camionnette. Sous **Charger** et **Décharger**, touchez
+**Compter**. L'écran **Compter la camionnette** montre chaque article qui s'y trouve selon Nimble, avec à côté du code
+par exemple *Selon Nimble 40 st*, et à droite une case **Compté**.
+
+1. Pour chaque article compté, indiquez combien il y en a. S'il n'y en a plus, indiquez 0. Une case vide n'est pas
+   comptée et ne change rien.
+2. Si votre quantité diffère, l'écart s'affiche, par exemple *écart -2*. En bas, vous voyez combien d'articles vous avez
+   déjà comptés, par exemple *1 sur 3 compté(s)*.
+3. Si votre camionnette contient un article qui ne figure pas dans la liste, cherchez-le par nom, code ou EAN, ou
+   scannez le code-barres. Ce que vous trouvez figure sous **Pas dans votre camionnette selon Nimble** ; un toucher le
+   place en haut de la liste, prêt à être compté. Un scan d'un article déjà dans la liste place cet article en haut.
+4. Touchez **Enregistrer le comptage**.
+
+Pour chaque article compté, Nimble enregistre l'écart avec ce qui se trouve à ce moment dans votre camionnette, et Ma
+camionnette montre aussitôt le nouvel état. En bas, il est indiqué combien d'écarts ont été comptabilisés, ou *Aucun
+écart : le stock était correct.*
+
+- Le comptage n'est possible **qu'avec une connexion** : Nimble calcule l'écart par rapport à ce qui se trouve dans
+  votre camionnette au moment de l'enregistrement. Si l'app montre l'état de la dernière fois, **Enregistrer le
+  comptage** est grisé et la raison s'affiche en dessous. Si la connexion tombe pendant l'enregistrement, l'écran reste
+  ouvert avec ce que vous avez compté ; réessayez dès qu'il y a du réseau.
+- Vous ne comptez que votre propre camionnette. Un dépôt est compté par le bureau, par un
+  [inventaire](../inventory/stock-locations.md#compter-un-emplacement).
+- Si Nimble refuse le comptage, la raison s'affiche en rouge au-dessus du bouton.
 
 ## Erreurs fréquentes
 
