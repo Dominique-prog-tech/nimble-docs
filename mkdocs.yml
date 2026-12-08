@@ -269,6 +269,8 @@ plugins:
             Gebruikers: Utilisateurs
             Rollen: Rôles
             Leidinggevenden: Responsables hiérarchiques
+            AI-assistenten: Assistants IA
+            Mijn AI-koppelingen: Mes connexions IA
             App-toegang: Accès à l'app
             Prullenbak: Corbeille
             Actielogboek: Journal d'audit
@@ -300,6 +302,7 @@ nav:
     # goedkeurde, in gewone taal. Geen scherm van de app, dus geen ?-knop die hierheen wijst: de band bovenaan is de ingang.
     - Wanneer uw account beperkt is: getting-started/account-restricted.md
     - Tweestapsverificatie en passkeys: getting-started/tweestapsverificatie.md
+    - Mijn AI-koppelingen: getting-started/ai-connections.md
   - CRM:
     - Leads: crm/leads.md
     - Leads vanaf uw website: crm/leads-webformulier.md
@@ -407,6 +410,7 @@ nav:
     - Gebruikers: administration/users.md
     - Rollen: administration/roles.md
     - Leidinggevenden: administration/supervisors.md
+    - AI-assistenten: administration/ai-assistants.md
     - App-toegang: administration/app-access.md
     - Prullenbak: administration/recycle-bin.md
     - Actielogboek: administration/audit-log.md
