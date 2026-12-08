@@ -649,6 +649,9 @@ zonder werkbon of leverbon op de werf geraakt zijn.
 Een retour boeken en verwijderen mag wie het project mag bewerken. Zet u de functie uit, dan verdwijnen de regel en het venster;
 de geboekte retouren blijven in de voorraad en blijven het verbruik van het project verlagen.
 
+De medewerkers in een ploeg op het project boeken een retour ook zelf in de app, naar hun bestelwagen of een magazijn: zie
+[Materiaal terug](../app/project.md#materiaal-terug). Zo'n retour staat hier in dezelfde lijst.
+
 #### Overnemen uit offerte
 
 Met **Overnemen uit offerte** bovenaan de materiaallijst haalt Nimble het materiaal uit de aanvaarde offertes van

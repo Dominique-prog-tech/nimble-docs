@@ -54,6 +54,42 @@ nouvelle tâche pour ce projet : voir [Tâches et Mes heures](taken-en-uren.md).
   petit bouton à côté, vous le gardez **hors ligne** : il s'ouvre alors aussi sans connexion.
 - **Notes** — les notes les plus récentes du bureau. Les plus anciennes se trouvent dans Nimble au bureau.
 
+## Retour de matériel
+
+Cette partie ne s'applique que si la fonction **Retour de chantier** est activée sur la page
+[Fonctions](../administration/features.md), et que vous faites partie, comme collaborateur, d'une équipe sur le projet.
+La section **Retour de matériel** figure alors sous les ordres de travail.
+
+S'il reste du matériel sur le chantier, vous l'enregistrez ici en retour. Le stock est réalimenté et le projet ne porte
+plus ce coût.
+
+1. Touchez **Enregistrer un retour**. L'écran **Retour de chantier** s'ouvre.
+2. En haut, **Vers** indique où va le matériel : par défaut votre camionnette, si vous en avez une. Vous pouvez aussi
+   choisir un dépôt. Si la fonction **Emplacements de stock** est désactivée, il est indiqué *Vers le dépôt* et il n'y
+   a rien à choisir.
+3. La liste montre ce que le projet a consommé selon Nimble, avec ce qui est déjà revenu, par exemple *180 m consommé ·
+   12 m déjà retourné*. Si l'article n'y figure pas, cherchez-le par nom, code ou EAN, ou touchez l'**icône de scan** et
+   scannez le code-barres.
+4. Touchez l'article et indiquez la **Quantité**. Un **Motif** est facultatif.
+5. Touchez **Enregistrer le retour**.
+
+Il est indiqué par exemple *Retour enregistré : 6 × Automaat 16 A curve C.*, et *déjà retourné* s'adapte pour
+l'article. L'écran reste ouvert, pour que vous puissiez enregistrer tout de suite l'article suivant. Avec la croix en
+haut à gauche, vous revenez au projet.
+
+- Si vous ramenez plus que ce que le projet a consommé selon Nimble, vous recevez un avertissement, par exemple *Selon
+  Nimble, ce projet a consommé 4 st*. Vous pouvez quand même continuer : ce que vous avez en main compte.
+- Si Nimble refuse le retour, par exemple parce que l'article n'est entre-temps plus actif, la raison s'affiche en
+  rouge à l'écran.
+- Corriger ou annuler un retour, c'est le bureau qui le fait, sur la fiche du projet (voir
+  [Retour de chantier](../work/projects.md#retour-de-chantier)).
+
+**Sans connexion**, vous pouvez aussi enregistrer un retour. Vous choisissez alors parmi ce que le projet a consommé ;
+la recherche dans tous les articles n'est possible qu'avec une connexion. Après le bouton, il est indiqué *Enregistré
+sur votre appareil. Nimble l'enregistre dès qu'il y a du réseau, à l'heure de maintenant.* Le retour attend dans
+[Pas encore envoyé](zonder-bereik.md#pas-encore-envoye) et est enregistré au moment où vous avez touché le bouton, pas
+au moment où il part.
+
 ## Ajouter une photo
 
 ![L'écran Projet avec en bas une fenêtre de choix avec Prendre une photo et Choisir dans la galerie.](../images/app-foto-fr.png){ width="560" }

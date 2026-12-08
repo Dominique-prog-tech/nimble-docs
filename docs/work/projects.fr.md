@@ -670,6 +670,9 @@ matériel a pu arriver sur le chantier sans bon de travail ni bon de livraison.
 Enregistrer et supprimer un retour est permis à qui peut modifier le projet. Si vous désactivez la fonction, la ligne et la
 fenêtre disparaissent ; les retours enregistrés restent en stock et continuent de réduire la consommation du projet.
 
+Les collaborateurs d'une équipe sur le projet enregistrent aussi eux-mêmes un retour dans l'app, vers leur camionnette ou
+un dépôt : voir [Retour de matériel](../app/project.md#retour-de-materiel). Un tel retour figure ici dans la même liste.
+
 #### Reprendre du devis
 
 Avec **Reprendre du devis** en haut de la liste de matériel, Nimble reprend le matériel des devis acceptés de ce

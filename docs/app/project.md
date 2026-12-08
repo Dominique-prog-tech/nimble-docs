@@ -52,6 +52,40 @@ taak bij dit project: zie [Taken en Mijn uren](taken-en-uren.md).
   Met het knopje ernaast bewaart u het **offline**: dan opent het ook zonder bereik.
 - **Notities** — de recentste notities van kantoor. De oudere staan in Nimble op kantoor.
 
+## Materiaal terug
+
+Dit deel geldt enkel als de functie **Retour van de werf** aan staat op de pagina
+[Functies](../administration/features.md), en u als medewerker in een ploeg op het project staat. Dan staat onder de
+werkorders de sectie **Materiaal terug**.
+
+Bleef er materiaal over op de werf, dan boekt u het hier terug. De voorraad komt er weer bij en het project draagt die
+kost niet meer.
+
+1. Tik op **Retour boeken**. Het scherm **Retour van de werf** opent.
+2. Bovenaan bij **Naar** staat waar het materiaal naartoe gaat: standaard uw bestelwagen, als u er een hebt. U kunt ook
+   een magazijn kiezen. Staat de functie **Voorraadlocaties** uit, dan staat er *Naar het magazijn* en is er niets te
+   kiezen.
+3. De lijst toont wat het project volgens Nimble verbruikte, met wat er al terugkwam, bijvoorbeeld *180 m verbruikt ·
+   12 m al terug*. Staat het artikel er niet bij, zoek het dan op naam, code of EAN, of tik op het **scanicoon** en
+   scan de barcode.
+4. Tik op het artikel en vul de **Hoeveelheid** in. Een **Reden** is niet verplicht.
+5. Tik op **Terugboeken**.
+
+Er staat bijvoorbeeld *Teruggeboekt: 6 × Automaat 16 A curve C.*, en bij het artikel past *al terug* zich aan. Het scherm
+blijft open, zodat u meteen het volgende artikel terugboekt. Met het kruisje linksboven gaat u terug naar het project.
+
+- Brengt u meer terug dan het project volgens Nimble verbruikte, dan krijgt u een waarschuwing, bijvoorbeeld *Volgens
+  Nimble verbruikte dit project 4 st*. U kunt toch verder: wat u in de hand hebt, telt.
+- Weigert Nimble de retour, bijvoorbeeld omdat het artikel intussen niet meer actief is, dan staat de reden in het rood
+  op het scherm.
+- Een retour verbeteren of ongedaan maken doet kantoor, op de projectfiche (zie
+  [Retour van de werf](../work/projects.md#retour-van-de-werf)).
+
+**Zonder bereik** kunt u ook terugboeken. U kiest dan uit wat het project verbruikte; zoeken in alle artikelen kan
+enkel met bereik. Na de knop staat er *Bewaard op uw toestel. Nimble boekt het zodra er bereik is, op het uur van nu.*
+De retour wacht in [Nog niet verstuurd](zonder-bereik.md#nog-niet-verstuurd) en wordt geboekt op het moment dat u op de
+knop tikte, niet op het moment dat ze vertrekt.
+
 ## Een foto toevoegen
 
 ![Het scherm Project met onderaan een keuzevenster met Foto nemen en Kies uit de galerij.](../images/app-foto.png){ width="560" }
