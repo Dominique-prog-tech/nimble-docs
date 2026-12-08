@@ -60,7 +60,12 @@ Klik op **Leveren** wanneer de goederen vertrekken. Nimble vraagt eerst een beve
 
 - gaan de artikelen met voorraad uit de voorraad. Een dienst en een regel met vrije tekst hebben geen voorraad;
 - ligt het adres vast op de leverbon;
-- staat de leverbon op **Geleverd** en kunt u hem niet wijzigen: de velden zijn vergrendeld.
+- staat de leverbon op **Geleverd** en kunt u hem niet wijzigen: de velden zijn vergrendeld;
+- telt het geleverde materiaal als verbruik van het project, als de leverbon er een heeft: in de
+  [nacalculatie](../work/projects.md#het-blok-nacalculatie), de
+  [nacalculatie per artikelgroep](../work/projects.md#nacalculatie-per-artikelgroep), de marge op het
+  [dashboard](../getting-started/dashboard.md) en de [brutowinst per maand](../sales/statistics.md#winst), tegen de
+  aankoopprijs van vandaag.
 
 Hebt u nog niet bewaard, dan zegt Nimble *Bewaar de leverbon eerst.* Een leverbon zonder regels kan niet geleverd worden.
 
@@ -69,7 +74,7 @@ Hebt u nog niet bewaard, dan zegt Nimble *Bewaar de leverbon eerst.* Een leverbo
 Op een geleverde leverbon staan de knoppen **Levering ongedaan maken**, **Afdrukken**, **Mailen naar de klant** en
 **Factuur maken**.
 
-**Levering ongedaan maken** vraagt eerst een bevestiging. De artikelen komen terug in de voorraad en de leverbon staat
+**Levering ongedaan maken** vraagt eerst een bevestiging. De artikelen komen terug in de voorraad, ze tellen niet meer als verbruik van het project, en de leverbon staat
 weer op **Te leveren**, zodat u hem kunt aanpassen. Het adres volgt dan weer de relatiefiche, tot u opnieuw levert. Staat de
 leverbon op een factuur, dan kan dat niet.
 

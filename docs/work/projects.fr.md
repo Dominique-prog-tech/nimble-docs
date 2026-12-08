@@ -299,7 +299,7 @@ pas un produit. Seules les dépenses figurent TVA comprise, comme sur le ticket.
 | Tuile | Ce qu'elle montre |
 |---|---|
 | **Coût salarial** | Les heures des bons de travail multipliées par le **Coût horaire** de chaque collaborateur, avec en dessous le nombre d'heures. S'il y a du déplacement, la part figure aussi en dessous : *dont 6 h de déplacement*. Avec la fonction [Approbation des heures](timesheet.md#approuver-les-heures) activée, il est aussi indiqué combien d'heures ne sont pas encore approuvées, par exemple *8 h de ce projet pas encore approuvées* ; elles comptent bien dans le coût salarial |
-| **Coût matériel** | Le matériel consommé, au prix d'achat actuel de l'article. Ce qui est revenu par un [retour de chantier](#retour-de-chantier) est déduit |
+| **Coût matériel** | Le matériel consommé, sur les bons de travail et les bons de livraison livrés de ce projet, au prix d'achat actuel de l'article. Ce qui est revenu par un [retour de chantier](#retour-de-chantier) est déduit |
 | **Achats** | Ce qui, dans les factures d'achat, est [attribué](../purchasing/purchase-invoices.md#attribuer-une-facture-a-un-projet) à ce projet. Uniquement s'il y a une attribution |
 | **Dépenses** | Ce que des collaborateurs ont avancé pour ce projet : parking, carburant, un repas (voir [Dépenses](expenses.md)). **TVA comprise**, telles qu'elles sont remboursées. Uniquement s'il y a des dépenses |
 | **Produit** | Ce qui a été facturé, hors TVA |
@@ -375,7 +375,7 @@ et acheté. Si rien n'est budgété, consommé ni acheté, le bloc n'apparaît p
 |---|---|
 | **Groupe d'articles** | La famille de l'article. Ce qui n'a pas d'article figure sur une ligne à part **Sans article** : une ligne libre du devis, ou une ligne de facture d'achat dont le code fournisseur ne correspond à aucun article |
 | **Budgété** | Le matériel des devis acceptés, au prix de revient du devis. Un composant d'une composition compte à son prix d'achat du jour. Un service ne compte pas ici : il figure dans les types de travail |
-| **Consommé** | Le matériel des bons de travail, au prix d'achat du jour |
+| **Consommé** | Le matériel des bons de travail et des bons de livraison livrés, au prix d'achat du jour |
 | **Acheté** | Les parts de factures d'achat sur ce projet |
 | **Écart** | Budgété moins consommé et acheté. En rouge si plus a été consommé et acheté que budgété |
 | **Écart %** | Cet écart par rapport au montant budgété |
@@ -650,8 +650,8 @@ Du matériel revient inutilisé du chantier ? Vous le remettez ici en stock. La 
 et le tableau de bord ne comptent que ce qui est vraiment resté sur le chantier.
 
 1. Cliquez en haut de l'onglet sur **Retour de chantier**. Une fenêtre s'ouvre avec les retours de ce projet.
-2. Sous **Nouveau retour**, cherchez l'article par code ou description et cliquez dessus. Vous voyez combien les bons de travail
-   de ce projet en ont consommé et combien est déjà revenu.
+2. Sous **Nouveau retour**, cherchez l'article par code ou description et cliquez dessus. Vous voyez combien ce projet en a consommé,
+   sur les bons de travail et par les bons de livraison livrés, et combien est déjà revenu.
 3. Indiquez la **Quantité** et éventuellement la **Date** (aujourd'hui par défaut) et un **Motif**, par exemple *commandé en trop*.
 4. Si la fonction [Emplacements de stock](../inventory/stock-locations.md) est activée, choisissez sous **Retour dans** où le
    matériel arrive. Vide, c'est l'entrepôt principal. Sans cette fonction, il va toujours à l'entrepôt.
@@ -660,8 +660,8 @@ et le tableau de bord ne comptent que ce qui est vraiment resté sur le chantier
 Nimble ajoute la quantité comme **Correction** sur l'onglet **Stock** de l'article, avec la note *Retour de chantier*, le numéro
 du projet et le motif.
 
-S'il revient plus que ce que les bons de travail de ce projet ont consommé, vous recevez un avertissement. Vous pouvez quand
-même enregistrer : le matériel a pu arriver sur le chantier par un bon de livraison ou sans bon de travail.
+S'il revient plus que ce que ce projet a consommé, vous recevez un avertissement. Vous pouvez quand même enregistrer : le
+matériel a pu arriver sur le chantier sans bon de travail ni bon de livraison.
 
 !!! info "Corriger une erreur"
     Un retour ne se modifie pas. Cliquez sur la **croix** dans la liste et confirmez : Nimble sort à nouveau le matériel du

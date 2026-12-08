@@ -290,7 +290,7 @@ opbrengst. Enkel de onkosten staan inclusief btw, zoals op het ticket.
 | Tegel | Wat ze toont |
 |---|---|
 | **Loonkost** | De uren op de werkbonnen maal de **Uurkost** van elke medewerker, met eronder het aantal uren. Zit er reistijd bij, dan staat eronder ook hoeveel: *waarvan 6 u reistijd*. Met de functie [Uren goedkeuren](timesheet.md#uren-goedkeuren) aan staat er ook hoeveel uren nog niet goedgekeurd zijn, bijvoorbeeld *8 u op dit project nog niet goedgekeurd*; ze tellen wel mee in de loonkost |
-| **Materiaalkost** | Het verbruikte materiaal, aan de huidige aankoopprijs van het artikel. Wat er met een [retour van de werf](#retour-van-de-werf) terugkwam, gaat eraf |
+| **Materiaalkost** | Het verbruikte materiaal, op de werkbonnen en de geleverde leverbonnen van dit project, aan de huidige aankoopprijs van het artikel. Wat er met een [retour van de werf](#retour-van-de-werf) terugkwam, gaat eraf |
 | **Aankopen** | Wat er van aankoopfacturen aan dit project [toegewezen](../purchasing/purchase-invoices.md#een-factuur-aan-een-project-toewijzen) is. Enkel als er iets toegewezen is |
 | **Onkosten** | Wat medewerkers voor dit project voorschoten: parking, brandstof, een maaltijd (zie [Onkosten](expenses.md)). **Inclusief btw**, zoals ze terugbetaald worden. Enkel als er onkosten zijn |
 | **Opbrengst** | Wat er gefactureerd is, zonder btw |
@@ -363,7 +363,7 @@ verbruikt of aangekocht, dan staat het blok er niet. De bedragen zijn exclusief 
 |---|---|
 | **Artikelgroep** | De familie van het artikel. Wat geen artikel heeft, staat op een aparte regel **Zonder artikel**: een vrije regel op de offerte, of een regel van een aankoopfactuur waarvan de leverancierscode bij geen artikel hoort |
 | **Begroot** | Het materiaal uit de aanvaarde offertes, tegen de kostprijs op de offerte. Een onderdeel van een samenstelling telt tegen zijn aankoopprijs van vandaag. Een dienst telt hier niet: die staat bij de werksoorten |
-| **Verbruikt** | Het materiaal op de werkbonnen, tegen de aankoopprijs van vandaag |
+| **Verbruikt** | Het materiaal op de werkbonnen en de geleverde leverbonnen, tegen de aankoopprijs van vandaag |
 | **Aangekocht** | De delen van aankoopfacturen op dit project |
 | **Verschil** | Begroot min verbruikt en aangekocht. In het rood als er meer verbruikt en aangekocht is dan begroot |
 | **Verschil %** | Dat verschil tegenover het begrote bedrag |
@@ -629,8 +629,8 @@ mee: de **Materiaalkost** in de [nacalculatie](#het-blok-nacalculatie), de [naca
 en het dashboard rekenen enkel wat echt op de werf bleef.
 
 1. Klik bovenaan het tabblad op **Retour van de werf**. Er opent een venster met de retouren van dit project.
-2. Zoek onder **Nieuwe retour** het artikel op code of omschrijving en klik erop. U ziet hoeveel de werkbonnen van dit project
-   ervan verbruikten en hoeveel er al terugkwam.
+2. Zoek onder **Nieuwe retour** het artikel op code of omschrijving en klik erop. U ziet hoeveel dit project ervan verbruikte,
+   op de werkbonnen en met de geleverde leverbonnen, en hoeveel er al terugkwam.
 3. Vul het **Aantal** in en eventueel de **Datum** (standaard vandaag) en een **Reden**, bijvoorbeeld *te veel besteld*.
 4. Staat de functie [Voorraadlocaties](../inventory/stock-locations.md) aan, kies dan bij **Terug in** waar het materiaal
    terechtkomt. Leeg is het hoofdmagazijn. Zonder die functie gaat het altijd naar het magazijn.
@@ -639,8 +639,8 @@ en het dashboard rekenen enkel wat echt op de werf bleef.
 Nimble boekt het aantal bij als **Correctie** op het tabblad **Voorraad** van het artikel, met de notitie *Retour van de werf*,
 het projectnummer en de reden.
 
-Komt er meer terug dan de werkbonnen van dit project verbruikten, dan krijgt u een waarschuwing. U kunt toch bewaren: het
-materiaal kan ook met een leverbon of zonder werkbon op de werf geraakt zijn.
+Komt er meer terug dan dit project verbruikte, dan krijgt u een waarschuwing. U kunt toch bewaren: het materiaal kan ook
+zonder werkbon of leverbon op de werf geraakt zijn.
 
 !!! info "Een fout herstellen"
     Een retour kunt u niet bewerken. Klik in de lijst op het **kruisje** en bevestig: Nimble boekt het materiaal weer af van

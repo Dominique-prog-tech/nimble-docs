@@ -39,7 +39,8 @@ Per artikel kan hier niet: een aankoopfactuur kent haar artikelen niet.
 
 - **Omzet excl. btw**: wat er die maand op projecten gefactureerd is, op factuurdatum.
 - **Loonkost**: de uren op de werkbonnen van die maand, tegen het tarief van de medewerker.
-- **Materiaalkost**: het materiaal op de werkbonnen van die maand, tegen de aankoopprijs van het artikel.
+- **Materiaalkost**: het materiaal op de werkbonnen van die maand en op de leverbonnen met een project die die maand geleverd zijn,
+  tegen de aankoopprijs van het artikel. Wat met een retour van de werf terugkwam, gaat eraf.
 - **Aankopen**: wat er van de aankoopfacturen van die maand aan een project toegewezen is.
 - **Brutowinst** en **Marge**: wat overblijft, en welk deel van de omzet dat is.
 

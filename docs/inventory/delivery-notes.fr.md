@@ -60,7 +60,12 @@ Cliquez sur **Livrer** lorsque les marchandises partent. Nimble demande d'abord 
 
 - les articles en stock sortent du stock. Un service et une ligne de texte libre n'ont pas de stock ;
 - l'adresse est fixée sur le bon de livraison ;
-- le bon passe à **Livré** et vous ne pouvez pas le modifier : les champs sont verrouillés.
+- le bon passe à **Livré** et vous ne pouvez pas le modifier : les champs sont verrouillés ;
+- le matériel livré compte comme consommation du projet, si le bon en a un : dans le
+  [post-calcul](../work/projects.md#le-bloc-post-calcul), le
+  [post-calcul par groupe d'articles](../work/projects.md#post-calcul-par-groupe-darticles), la marge sur le
+  [tableau de bord](../getting-started/dashboard.md) et le [bénéfice brut par mois](../sales/statistics.md#benefice), au prix
+  d'achat du jour.
 
 Si vous n'avez pas encore enregistré, Nimble indique *Enregistrez d'abord le bon de livraison.* Un bon sans lignes ne peut
 pas être livré.
@@ -69,7 +74,7 @@ pas être livré.
 
 Sur un bon livré figurent les boutons **Annuler la livraison**, **Imprimer**, **Envoyer au client** et **Créer une facture**.
 
-**Annuler la livraison** demande d'abord une confirmation. Les articles reviennent en stock et le bon repasse à **À livrer**,
+**Annuler la livraison** demande d'abord une confirmation. Les articles reviennent en stock, ils ne comptent plus comme consommation du projet, et le bon repasse à **À livrer**,
 pour que vous puissiez l'adapter. L'adresse suit alors à nouveau la fiche de relation, jusqu'à la prochaine livraison. Si le
 bon figure sur une facture, ce n'est pas possible.
 

@@ -39,7 +39,8 @@ Par article n'est pas possible ici : une facture d'achat ne connaît pas ses art
 
 - **CA hors TVA** : ce qui a été facturé ce mois-là sur des projets, selon la date de facture.
 - **Coût salarial** : les heures des bons de travail de ce mois, au tarif du collaborateur.
-- **Coût matériel** : le matériel des bons de travail de ce mois, au prix d'achat de l'article.
+- **Coût matériel** : le matériel des bons de travail de ce mois et des bons de livraison avec un projet livrés ce mois,
+  au prix d'achat de l'article. Ce qui est revenu par un retour de chantier est déduit.
 - **Achats** : ce qui, dans les factures d'achat de ce mois, a été imputé à un projet.
 - **Marge brute** et **Marge** : ce qui reste, et quelle part du chiffre d'affaires cela représente.
 
