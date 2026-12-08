@@ -225,7 +225,7 @@ Alle meerwerken over alle projecten heen ziet u op het scherm [Meerwerken](extra
 
 ### Verbruikt materiaal
 
-![Het blok Verbruikt materiaal op een bewaarde werkbon: bovenaan de melding dat het materiaal bij het aanmaken van de voorraad is afgeboekt en hier niet meer wijzigt, daaronder twee regels met artikel, aantal en wat er nu in voorraad is.](../images/werkbon-blok-materiaal.png)
+![Het blok Verbruikt materiaal op een bewaarde werkbon: bovenaan de melding dat het materiaal bij het aanmaken van de voorraad is afgeboekt en hier niet meer wijzigt, bij Materiaal uit dat het materiaal uit deze locatie is afgeboekt, en daaronder twee regels met artikel, aantal en wat er nu in voorraad is.](../images/werkbon-blok-materiaal.png)
 
 Materiaal voegt u toe bij het **aanmaken** van de werkbon: kies een **Artikel**, vul het **Aantal** in en
 klik **Toevoegen**. Bij het bewaren wordt dat materiaal van de voorraad afgeboekt. De keuzelijst toont enkel

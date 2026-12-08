@@ -235,7 +235,7 @@ Tous les travaux supplémentaires, tous projets confondus, figurent sur l'écran
 
 ### Matériel consommé
 
-![Le bloc Matériel consommé sur un bon enregistré : en haut le message indiquant que le matériel a été déduit du stock à la création et ne peut plus être modifié ici, en dessous deux lignes avec l'article, la quantité et ce qui est en stock actuellement.](../images/werkbon-blok-materiaal-fr.png)
+![Le bloc Matériel consommé sur un bon enregistré : en haut le message indiquant que le matériel a été déduit du stock à la création et ne peut plus être modifié ici, sous Matériel depuis que le matériel a été déduit de cet emplacement, et en dessous deux lignes avec l'article, la quantité et ce qui est en stock actuellement.](../images/werkbon-blok-materiaal-fr.png)
 
 Le matériel s'ajoute à la **création** du bon : choisissez un **Article**, saisissez la **Quantité** et
 cliquez sur **Ajouter**. À l'enregistrement, ce matériel est déduit du stock. La liste de choix n'affiche que

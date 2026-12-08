@@ -34,7 +34,7 @@ naar de projectfiche.
 
 ## De posten invullen
 
-![Een ingediende vorderingsstaat: per post de offerte, de vorige staat, deze staat en het cumulatief, met naast elke omschrijving de drie puntjes van het rijmenu. Onder de blokken uit de offerte en Meerwerken staat het blok Bijkomende posten met een extra afvoer en een minderwerk, daaronder de knoppen Post toevoegen en Nieuwe posten ophalen, en onderaan het totaalblok met Totaal van de opdracht.](../images/vorderingsstaat.png)
+![Een ingediende vorderingsstaat: per post de offerte, de vorige staat, deze staat en het cumulatief, met naast elke omschrijving een potlood. Onder de blokken uit de offerte en Meerwerken staat het blok Bijkomende posten met een extra afvoer en een minderwerk, daaronder de knoppen Post toevoegen en Nieuwe posten ophalen, en onderaan het totaalblok met Totaal van de opdracht.](../images/vorderingsstaat.png)
 
 Per post vult u in hoeveel er **in totaal** uitgevoerd is, tot en met deze staat — niet enkel deze periode:
 
