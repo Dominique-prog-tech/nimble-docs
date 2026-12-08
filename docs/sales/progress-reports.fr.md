@@ -88,7 +88,7 @@ fenêtre figure sur l'état dès que vous cliquez sur **Enregistrer**.
 
 ### Modifier ou supprimer un poste
 
-Cliquez sur **⋯** à côté de la description d'un poste et choisissez **Modifier…**.
+Cliquez sur le crayon à côté de la description d'un poste. La fenêtre **Modifier le poste** s'ouvre.
 
 - La **description**, l'**unité** et la **quantité** se modifient toujours.
 - Le **prix unitaire** et la **TVA** se modifient tant que rien n'a encore été facturé sur ce poste. Ensuite, ils sont
@@ -97,8 +97,8 @@ Cliquez sur **⋯** à côté de la description d'un poste et choisissez **Modif
 
 Cliquez sur **Appliquer**, puis sur **Enregistrer**.
 
-**Supprimer** figure dans le même menu pour un poste sur lequel rien n'a encore été facturé et dont le cumulé est à
-0. Des travaux supplémentaires ne se suppriment pas sur l'état : passez-les à **Refusé** (voir
+Un poste sur lequel rien n'a encore été facturé et dont le cumulé est à 0 a, à côté du crayon, une croix rouge : elle
+le supprime. Des travaux supplémentaires ne se suppriment pas sur l'état : passez-les à **Refusé** (voir
 [Travaux supplémentaires](../work/extra-work.md)), sinon l'état suivant les reprend.
 
 ### Ajouter un poste

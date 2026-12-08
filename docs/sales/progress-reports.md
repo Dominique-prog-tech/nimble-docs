@@ -82,7 +82,7 @@ de staat zodra u op **Bewaren** klikt.
 
 ### Een post aanpassen of verwijderen
 
-Klik op **⋯** naast de omschrijving van een post en kies **Aanpassen…**.
+Klik op het potlood naast de omschrijving van een post. Het venster **Post aanpassen** opent.
 
 - De **omschrijving**, de **eenheid** en de **hoeveelheid** kunt u altijd wijzigen.
 - De **eenheidsprijs** en de **btw** wijzigt u zolang er op die post nog niets gevorderd is. Daarna liggen ze vast,
@@ -91,8 +91,8 @@ Klik op **⋯** naast de omschrijving van een post en kies **Aanpassen…**.
 
 Klik op **Toepassen** en daarna op **Bewaren**.
 
-**Verwijderen** staat in hetzelfde menu bij een post waarop nog niets gevorderd is en waarvan het cumulatief op 0
-staat. Een meerwerk verwijdert u niet op de staat: zet het op **Geweigerd** (zie [Meerwerken](../work/extra-work.md)),
+Een post waarop nog niets gevorderd is en waarvan het cumulatief op 0 staat, heeft naast het potlood ook een rood
+kruisje: daarmee verwijdert u hem. Een meerwerk verwijdert u niet op de staat: zet het op **Geweigerd** (zie [Meerwerken](../work/extra-work.md)),
 anders neemt de volgende staat het opnieuw op.
 
 ### Een post toevoegen
