@@ -63,7 +63,7 @@ dus niet terug naar boven om iets toe te voegen.
 
 | Tabblad | In de werkbalk |
 |---|---|
-| **Taken** | **Nieuw**, en rechts het vinkje **Toon afgewerkte**. Standaard ziet u enkel wat nog openstaat |
+| **Taken** | **Taak**, en rechts het vinkje **Toon afgewerkte**. Standaard ziet u enkel wat nog openstaat |
 | **Notities** | **Notitie**, en rechts het zoekvak **Zoeken in de notities…** |
 | **Bijlagen** | **+ Bijlage**, en een zoekvak |
 | **Logboek** | Niets: het Logboek is een naslag, u schrijft er niets in |
@@ -75,7 +75,7 @@ De knoppen om toe te voegen ziet u enkel als u het record mag wijzigen.
 Elke taak is een kaart met de titel, de omschrijving, de prioriteit, de datum waartegen ze klaar hoort te
 zijn (**Tot …**) en wie ze opvolgt.
 
-**Nieuw** opent een venster met deze velden:
+**Taak** opent het venster **Nieuwe taak** met deze velden:
 
 | Veld | |
 |---|---|

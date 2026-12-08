@@ -65,7 +65,7 @@ la liste. Inutile de remonter pour ajouter quelque chose.
 
 | Onglet | Dans la barre d'outils |
 |---|---|
-| **Tâches** | **Nouveau**, et à droite la case **Afficher les terminées**. Par défaut, vous ne voyez que ce qui reste ouvert |
+| **Tâches** | **Tâche**, et à droite la case **Afficher les terminées**. Par défaut, vous ne voyez que ce qui reste ouvert |
 | **Notes** | **Note**, et à droite le champ **Rechercher dans les notes…** |
 | **Pièces jointes** | **+ Pièce jointe**, et un champ de recherche |
 | **Historique** | Rien : l'Historique est une consultation, vous n'y écrivez rien |
@@ -77,7 +77,7 @@ Vous ne voyez les boutons d'ajout que si vous pouvez modifier l'enregistrement.
 Chaque tâche est une carte avec le titre, la description, la priorité, la date à laquelle elle doit être
 prête (**Au …**) et la personne qui la suit.
 
-**Nouveau** ouvre une fenêtre avec ces champs :
+**Tâche** ouvre la fenêtre **Nouvelle tâche** avec ces champs :
 
 | Champ | |
 |---|---|
