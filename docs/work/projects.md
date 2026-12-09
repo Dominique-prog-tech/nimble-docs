@@ -436,7 +436,7 @@ verkoop omdat er iets ontbrak, zet dan hier waarom. Zo staat bij het dossier zel
 
 Met de functie **Belangrijke klantafspraken** aan staat op dit tabblad het veld **Belangrijke klantafspraken**: wat de klant
 uitdrukkelijk vroeg en wat op de werf niet mag misgaan, bijvoorbeeld *de hond blijft binnen* of *niet beginnen vóór 8 uur*. Is het
-ingevuld, dan staat het als oranje balk bovenaan het project, de werkorder en de werkbon, zodat wie er werkt het meteen ziet.
+ingevuld, dan staat het als opvallende balk bovenaan het project, de werkorder en de werkbon, zodat wie er werkt het meteen ziet.
 
 #### Terugsturen naar verkoop
 

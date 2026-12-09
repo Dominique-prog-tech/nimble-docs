@@ -449,7 +449,7 @@ pas figure auprès du dossier lui-même.
 
 Avec la fonction **Accords importants avec le client** activée, cet onglet porte le champ **Accords importants avec le client** : ce
 que le client a demandé expressément et ce qui ne peut pas mal tourner sur le chantier, par exemple *le chien reste à l'intérieur* ou
-*ne pas commencer avant 8 heures*. S'il est rempli, il apparaît comme une barre orange en haut du projet, de l'ordre de travail et du
+*ne pas commencer avant 8 heures*. S'il est rempli, il apparaît comme une barre bien visible en haut du projet, de l'ordre de travail et du
 bon de travail, pour que chacun le voie tout de suite.
 
 #### Renvoyer à la vente
