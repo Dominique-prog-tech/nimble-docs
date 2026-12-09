@@ -657,6 +657,26 @@ Nimble stuurt de klant zelf niets. Wilt u hem herinneren, klik dan **Meer…** �
 met de tekst van de herinnering en de offerte als bijlage; u past de tekst aan en klikt **Versturen**. Die tekst stelt u in bij
 [Mailsjablonen](../settings/mail-templates.md), onder *Herinnering bij een offerte*.
 
+Met de functie **Herinnering aan de klant bij een offerte zonder antwoord** aan vertrekt die herinnering vanzelf, één keer, na het
+aantal dagen dat u kiest bij [Opvolging](../administration/lead-follow-up.md#herinnering-aan-de-klant-bij-een-offerte-zonder-antwoord).
+Met de functie **Grote offertes persoonlijk toelichten** aan krijgt de verkoper bij een grote offerte een taak om ze persoonlijk toe te
+lichten (zie [Opvolging](../administration/lead-follow-up.md#grote-offertes-persoonlijk-toelichten)).
+
+### Een opvolgmoment noteren
+
+Met de functie **Opvolgmomenten op offertes** aan staat op het tabblad **Notities** van de offerte de knop **Opvolgmoment**, naast de
+gewone notitie. Het venster vraagt:
+
+| Veld | Wat u invult |
+|---|---|
+| **Kanaal** | Hoe u de klant sprak, bijvoorbeeld telefoon of e-mail |
+| **Wat er gezegd is** | Het gesprek in een paar zinnen |
+| **Bezwaar van de klant** | Wat hem tegenhoudt, bijvoorbeeld de prijs of de timing |
+| **Volgende stap** | Wat u nu gaat doen |
+| **Datum** | Niet verplicht. Met een datum komt de volgende stap als taak in uw lijst |
+
+Het opvolgmoment staat daarna als notitie onder **Notities**, met het bezwaar en de volgende stap erbij.
+
 ### Het antwoord van de klant vastleggen
 
 Klikt u **Markeren als aanvaard** of **Weigeren**, of sleept u een kaart op het bord naar **Aanvaard** of
@@ -685,6 +705,12 @@ laat de offerte zoals ze was; op het bord springt de kaart terug.
 
 Zet u een geweigerde offerte terug met **Markeren als verstuurd**, dan vervalt die weigering. Het Logboek
 bewaart wat er eerder stond.
+
+### De overdracht na de aanvaarding
+
+Met de functie **Overdracht na een aanvaarde offerte** aan krijgt de verkoper een taak **Overdracht voorbereiden** zodra een offerte
+aanvaard is, met de hand, online of door ondertekening. Zonder verkoper gaat ze naar wie de offerte verstuurde. De taak vervalt twee
+werkdagen later. De overdracht zelf legt u vast op het tabblad [Overdracht](../work/projects.md#tabblad-overdracht) van het project.
 
 ### Opties kiezen na de aanvaarding
 

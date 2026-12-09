@@ -16,7 +16,7 @@ factures échues, points de réception échus, articles sous leur minimum et liv
 
 ## Les quatre chiffres clés
 
-En haut figurent quatre **montants**. Cliquez sur une tuile pour ouvrir le module correspondant.
+En haut figurent quatre **montants**. Un clic sur une tuile montre exactement ce qu'elle compte : **Travaux en cours** ouvre les projets avec des travaux en cours, **Encours clients** les factures ouvertes et **Travaux suppl. à facturer** les travaux supplémentaires approuvés. Le volet d'aide du tableau de bord explique aussi comment chaque chiffre est calculé.
 
 | Chiffre clé | Ce qu'il signifie |
 |---|---|

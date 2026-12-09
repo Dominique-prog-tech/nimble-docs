@@ -144,7 +144,7 @@ De velden staan in twee kaarten: **Algemeen** en **Werf**.
 | **Verantwoordelijke** | Wie het project opvolgt. Kies uit de gebruikers van uw bedrijf. Dit is ook wie het dossier bij de overdracht overneemt |
 | **Verkoper** | Op wiens naam de omzet en de marge van dit project in de [statistieken](../sales/statistics.md#verkopers) staan. Een project uit een aanvaarde offerte neemt de verkoper van die offerte over |
 | **Omschrijving** | Ruimte voor wat er precies afgesproken is |
-| **Status** | Waar het project staat: **Actief**, **In wacht** of **Afgewerkt** |
+| **Status** | Waar het project staat: **Actief**, **In wacht** of **Afgewerkt**. Met de functie **Projecten annuleren** aan ook **Geannuleerd** (zie [Een project annuleren](#een-project-annuleren)) |
 | **Productiestatus** | Waar het werk staat op de werf, bijvoorbeeld **In uitvoering**. Dit staat los van de status. Heeft de productiestatus een termijn, dan staat eronder hoe lang het project al in die status staat, in dezelfde kleuren als op [het bord](#het-bord). Kiest u een andere status, dan ziet u de nieuwe termijn pas na het bewaren |
 | **Projecttype** | Wat voor werk het is, bijvoorbeeld **Nieuwbouw** |
 | **Verkoopfase** | Waar de zaak commercieel staat — niet waar het werk staat |
@@ -177,6 +177,16 @@ Klikt u **Bewaren** terwijl **Nummer** of **Naam** leeg is, dan zegt de fiche bo
 
 Onder de gegevens staan tot vier blokken die Nimble zelf invult. U kunt ze niet wijzigen. Ze verschijnen
 op een bewaard project, en de laatste drie enkel wanneer er iets te tonen is.
+
+#### Een project annuleren
+
+Met de functie **Projecten annuleren** aan staat bij **Status** ook **Geannuleerd**, voor een project dat niet doorgaat. Zo'n project:
+
+- telt niet meer mee in het orderboek, het onderhanden werk, de weekbezetting en de capaciteit;
+- krijgt geen nieuwe werkorder of productieopdracht;
+- geeft het materiaal vrij dat voor het project opzij lag.
+
+Het project en alles wat eraan hangt blijft bewaard. Zet u de functie uit, dan blijft een geannuleerd project geannuleerd.
 
 #### De werfstart aan de klant
 
@@ -418,8 +428,28 @@ In **Afspraken of reden** zet u wat er bij de overdracht is afgesproken. Ging he
 verkoop omdat er iets ontbrak, zet dan hier waarom. Zo staat bij het dossier zelf wat er misging.
 
 !!! warning
-    **Een tweede terugsturing overschrijft de eerste.** Het veld draagt één tekst, geen geschiedenis. Wilt
-    u een verloop bijhouden, zet dan de vorige reden erbij in plaats van hem te vervangen.
+    **Typt u een reden zelf in het veld, dan vervangt ze wat er stond.** Het veld draagt één tekst. Wilt u een
+    verloop bijhouden, zet dan de vorige reden erbij in plaats van hem te vervangen. De knop
+    [Terugsturen naar verkoop](#terugsturen-naar-verkoop) doet dat vanzelf.
+
+#### Belangrijke klantafspraken
+
+Met de functie **Belangrijke klantafspraken** aan staat op dit tabblad het veld **Belangrijke klantafspraken**: wat de klant
+uitdrukkelijk vroeg en wat op de werf niet mag misgaan, bijvoorbeeld *de hond blijft binnen* of *niet beginnen vóór 8 uur*. Is het
+ingevuld, dan staat het als oranje balk bovenaan het project, de werkorder en de werkbon, zodat wie er werkt het meteen ziet.
+
+#### Terugsturen naar verkoop
+
+Met de functie **Overdracht terugsturen** aan staat op een overgedragen project de knop **Terugsturen naar verkoop**. Gebruik ze
+wanneer er iets ontbreekt om het werk te starten.
+
+1. Bewaar eerst uw wijzigingen: met onbewaarde wijzigingen weigert de knop.
+2. Klik **Terugsturen naar verkoop** en vul de **Reden** in. Ze is verplicht.
+3. Bevestig. De datum bij **Overgedragen op** valt weg, de reden komt met de datum van vandaag bovenaan **Afspraken of reden**, en de
+   verkoper van het project krijgt een taak **Overdracht teruggestuurd**.
+
+Met deze knop gaat de vorige tekst niet verloren: hij blijft onder de nieuwe reden staan, zodat het veld leest als een geschiedenis
+van boven naar onder. Heeft het project geen verkoper, dan staat de taak zonder toewijzing in de [takenlijst](../crm/tasks.md).
 
 #### Wat er klaar moet zijn
 

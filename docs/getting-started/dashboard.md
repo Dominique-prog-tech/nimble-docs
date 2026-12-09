@@ -15,7 +15,7 @@ opleverpunten, artikelen onder hun minimum en leveringen die te laat zijn.](../i
 
 ## De vier kerncijfers
 
-Bovenaan staan vier **bedragen**. Klik een tegel om naar de bijhorende module te gaan.
+Bovenaan staan vier **bedragen**. Klik een tegel en u ziet precies wat ze telt: **Onderhanden werk** opent de projecten met onderhanden werk, **Openstaand bij klanten** de openstaande facturen en **Meerwerk te factureren** het goedgekeurde meerwerk. Hoe elk cijfer berekend wordt, staat ook in de hulplade van het dashboard.
 
 | Kerncijfer | Wat het betekent |
 |---|---|

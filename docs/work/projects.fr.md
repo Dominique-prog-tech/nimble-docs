@@ -147,7 +147,7 @@ Les champs figurent dans deux cartes : **Général** et **Chantier**.
 | **Responsable** | Qui suit le projet. Choisissez parmi les utilisateurs de votre entreprise. C'est aussi la personne qui reprend le dossier lors de la transmission |
 | **Vendeur** | Au nom de qui le chiffre d'affaires et la marge de ce projet figurent dans les [statistiques](../sales/statistics.md#vendeurs). Un projet issu d'un devis accepté reprend le vendeur de ce devis |
 | **Description** | De la place pour ce qui a été convenu précisément |
-| **Statut** | Où en est le projet : **Actif**, **En attente** ou **Terminé** |
+| **Statut** | Où en est le projet : **Actif**, **En attente** ou **Terminé**. Avec la fonction **Annuler des projets** activée, aussi **Annulé** (voir [Annuler un projet](#annuler-un-projet)) |
 | **Statut de production** | Où en est le travail sur le chantier, par exemple **En cours**. C'est indépendant du statut. Si le statut de production a un délai, vous voyez en dessous depuis combien de temps le projet est dans ce statut, dans les mêmes couleurs que sur [le tableau](#le-tableau). Si vous choisissez un autre statut, vous ne voyez le nouveau délai qu'après l'enregistrement |
 | **Type de projet** | Le type de travail |
 | **Phase commerciale** | Où en est l'affaire sur le plan commercial — pas où en est le travail |
@@ -183,6 +183,16 @@ qui manque.
 
 Sous les données figurent jusqu'à quatre blocs que Nimble remplit lui-même. Vous ne pouvez pas les modifier.
 Ils apparaissent sur un projet enregistré, et les trois derniers uniquement s'il y a quelque chose à montrer.
+
+#### Annuler un projet
+
+Avec la fonction **Annuler des projets** activée, **Statut** propose aussi **Annulé**, pour un projet qui ne se fait pas. Un tel projet :
+
+- ne compte plus dans le carnet de commandes, les travaux en cours, l'occupation hebdomadaire et la capacité ;
+- ne reçoit plus de nouvel ordre de travail ni d'ordre de fabrication ;
+- libère le matériel mis de côté pour le projet.
+
+Le projet et tout ce qui y est lié restent conservés. Si vous désactivez la fonction, un projet annulé reste annulé.
 
 #### Le début de chantier au client
 
@@ -431,8 +441,29 @@ retourné aux ventes parce qu'il manquait quelque chose, indiquez-en ici la rais
 pas figure auprès du dossier lui-même.
 
 !!! warning
-    **Un second retour écrase le premier.** Le champ ne porte qu'un seul texte, pas d'historique. Si vous
-    souhaitez conserver un suivi, ajoutez le motif précédent au lieu de le remplacer.
+    **Si vous tapez vous-même un motif dans le champ, il remplace ce qui s'y trouvait.** Le champ ne porte
+    qu'un seul texte. Si vous souhaitez conserver un suivi, ajoutez le motif précédent au lieu de le remplacer.
+    Le bouton [Renvoyer à la vente](#renvoyer-a-la-vente) le fait de lui-même.
+
+#### Accords importants avec le client
+
+Avec la fonction **Accords importants avec le client** activée, cet onglet porte le champ **Accords importants avec le client** : ce
+que le client a demandé expressément et ce qui ne peut pas mal tourner sur le chantier, par exemple *le chien reste à l'intérieur* ou
+*ne pas commencer avant 8 heures*. S'il est rempli, il apparaît comme une barre orange en haut du projet, de l'ordre de travail et du
+bon de travail, pour que chacun le voie tout de suite.
+
+#### Renvoyer à la vente
+
+Avec la fonction **Renvoyer une transmission** activée, un projet transmis porte le bouton **Renvoyer à la vente**. Utilisez-le
+lorsqu'il manque quelque chose pour démarrer le travail.
+
+1. Enregistrez d'abord vos modifications : avec des modifications non enregistrées, le bouton refuse.
+2. Cliquez sur **Renvoyer à la vente** et indiquez le **Motif**. Il est obligatoire.
+3. Confirmez. La date à **Transmis le** disparaît, le motif figure avec la date du jour en haut de **Accords ou motif**, et le vendeur
+   du projet reçoit une tâche **Transmission renvoyée**.
+
+Avec ce bouton, le texte précédent n'est pas perdu : il reste sous le nouveau motif, de sorte que le champ se lit comme un historique
+de haut en bas. Si le projet n'a pas de vendeur, la tâche figure sans attribution dans la [liste des tâches](../crm/tasks.md).
 
 #### Ce qui doit être prêt
 

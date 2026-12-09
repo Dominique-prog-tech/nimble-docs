@@ -109,6 +109,44 @@ Nimble n'envoie rien au client ; vous envoyez le rappel depuis le devis avec **P
 
 Cliquez sur **Enregistrer** après une modification.
 
+## Présenter personnellement les gros devis
+
+Ce bloc n'apparaît que si la fonction **Présenter personnellement les gros devis** est activée dans [Fonctions](features.md).
+
+Lorsqu'un devis part à partir du montant indiqué à **À partir de (hors TVA)**, le vendeur reçoit une tâche pour le présenter
+personnellement dans les deux jours ouvrables. Sans vendeur, la tâche va à la personne qui a envoyé le devis. L'envoi par e-mail, la
+présentation en ligne, **Marquer comme envoyé** et le glissement d'une carte vers **Envoyé** comptent tous ; un devis ne reçoit jamais
+deux de ces tâches.
+
+- **À partir de (hors TVA)** : **10 000 €** par défaut. Avec **0**, il n'y a jamais de tâche.
+
+Cliquez sur **Enregistrer** après une modification.
+
+## Rappel au client pour un devis sans réponse
+
+Ce bloc n'apparaît que si la fonction **Rappel au client pour un devis sans réponse** est activée dans [Fonctions](features.md).
+
+Si le client ne répond pas à un devis envoyé, il reçoit après le nombre de jours indiqué à **Après (jours)** un seul rappel par e-mail,
+dans sa propre langue et avec le devis en PDF en pièce jointe. C'est le même e-mail que **Plus…** → **Envoyer un rappel** sur le devis ;
+le texte se trouve dans [Modèles de mail](../settings/mail-templates.md), sous *Rappel d'un devis*.
+
+- **Après (jours)** : **7** par défaut, comptés à partir de l'envoi.
+- L'e-mail ne part qu'un jour ouvrable entre 9 et 18 heures, et pas pour un devis expiré.
+- Si vous avez déjà envoyé un rappel vous-même, il compte : le client n'en reçoit pas un second.
+- Un devis qui a largement dépassé le délai au moment où vous activez la fonction ne reçoit plus de rappel.
+
+Cliquez sur **Enregistrer** après une modification.
+
+## Attribuer les leads automatiquement
+
+Ce bloc n'apparaît que si la fonction **Attribuer les leads automatiquement** est activée dans [Fonctions](features.md).
+
+Par [source de lead](lead-sources.md), vous choisissez un vendeur fixe. Un nouveau lead de cette source le reçoit comme responsable et
+vendeur, même s'il arrive par votre site web ou un rendez-vous en ligne. Si quelqu'un a déjà choisi un responsable ou un vendeur à la
+création, celui-ci reste. Avec **Personne**, rien ne change pour cette source.
+
+Cliquez sur **Enregistrer** après une modification.
+
 ## Demandes de prix
 
 Ce bloc n'apparaît que si la fonction **Demandes de prix** est activée dans [Fonctions](features.md).

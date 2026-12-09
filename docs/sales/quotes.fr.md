@@ -670,6 +670,26 @@ avec le texte du rappel et le devis en pièce jointe ; adaptez le texte et cliqu
 [Modèles de mail](../settings/mail-templates.md), sous *Rappel d'un devis*.
 
 
+Avec la fonction **Rappel au client pour un devis sans réponse** activée, ce rappel part de lui-même, une seule fois, après le nombre
+de jours que vous choisissez dans [Suivi](../administration/lead-follow-up.md#rappel-au-client-pour-un-devis-sans-reponse). Avec la
+fonction **Présenter personnellement les gros devis** activée, le vendeur reçoit pour un gros devis une tâche pour le présenter
+personnellement (voir [Suivi](../administration/lead-follow-up.md#presenter-personnellement-les-gros-devis)).
+
+### Noter un moment de suivi
+
+Avec la fonction **Moments de suivi sur les devis** activée, l'onglet **Notes** du devis porte le bouton **Moment de suivi**, à côté
+de la note ordinaire. La fenêtre demande :
+
+| Champ | Ce que vous indiquez |
+|---|---|
+| **Canal** | Comment vous avez parlé au client, par exemple par téléphone ou par e-mail |
+| **Ce qui a été dit** | La conversation en quelques phrases |
+| **Objection du client** | Ce qui le retient, par exemple le prix ou le calendrier |
+| **Prochaine étape** | Ce que vous allez faire maintenant |
+| **Date** | Facultative. Avec une date, la prochaine étape apparaît comme tâche dans votre liste |
+
+Le moment de suivi figure ensuite comme note sous **Notes**, avec l'objection et la prochaine étape.
+
 ### Enregistrer la réponse du client
 
 Si vous cliquez sur **Marquer comme accepté** ou **Refuser**, ou si vous faites glisser une carte du tableau
@@ -698,6 +718,13 @@ le devis tel quel ; sur le tableau, la carte revient à sa place.
 
 Si vous remettez un devis refusé avec **Marquer comme envoyé**, ce refus est annulé. Le Journal conserve ce
 qui figurait auparavant.
+
+### La transmission après l'acceptation
+
+Avec la fonction **Transmission après un devis accepté** activée, le vendeur reçoit une tâche **Préparer la transmission** dès qu'un
+devis est accepté, manuellement, en ligne ou par signature. Sans vendeur, elle va à la personne qui a envoyé le devis. La tâche échoit
+deux jours ouvrables plus tard. La transmission elle-même se consigne dans l'onglet [Transmission](../work/projects.md#onglet-transmission)
+du projet.
 
 ### Choisir les options après l'acceptation
 

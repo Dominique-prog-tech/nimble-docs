@@ -108,6 +108,43 @@ mailde of op Verstuurd zette. Nimble stuurt de klant zelf niets; de herinnering 
 
 Klik op **Bewaren** na een wijziging.
 
+## Grote offertes persoonlijk toelichten
+
+Dit blok staat er enkel als de functie **Grote offertes persoonlijk toelichten** aan staat op [Functies](features.md).
+
+Vertrekt er een offerte vanaf het bedrag bij **Vanaf (excl. btw)**, dan krijgt de verkoper een taak om ze binnen twee werkdagen
+persoonlijk toe te lichten. Zonder verkoper gaat de taak naar wie de offerte verstuurde. Mailen, online voorleggen, **Markeren als
+verstuurd** en een kaart naar **Verstuurd** slepen tellen allemaal; een offerte krijgt nooit twee van die taken.
+
+- **Vanaf (excl. btw)**: standaard **€ 10.000**. Zet u **0**, dan komt er nooit een taak.
+
+Klik op **Bewaren** na een wijziging.
+
+## Herinnering aan de klant bij een offerte zonder antwoord
+
+Dit blok staat er enkel als de functie **Herinnering aan de klant bij een offerte zonder antwoord** aan staat op [Functies](features.md).
+
+Antwoordt de klant niet op een verstuurde offerte, dan krijgt hij na het aantal dagen bij **Na (dagen)** één herinnering per e-mail,
+in zijn eigen taal en met de offerte als pdf in bijlage. Het is dezelfde mail als **Meer…** → **Herinnering sturen** op de offerte; de
+tekst staat bij [Mailsjablonen](../settings/mail-templates.md), onder *Herinnering bij een offerte*.
+
+- **Na (dagen)**: standaard **7**, geteld vanaf het versturen.
+- De mail vertrekt enkel op een werkdag tussen 9 en 18 uur, en niet voor een vervallen offerte.
+- Stuurde u zelf al een herinnering, dan telt die mee: de klant krijgt er geen tweede.
+- Een offerte die al lang over de termijn is wanneer u de functie aanzet, krijgt geen herinnering meer.
+
+Klik op **Bewaren** na een wijziging.
+
+## Leads automatisch toewijzen
+
+Dit blok staat er enkel als de functie **Leads automatisch toewijzen** aan staat op [Functies](features.md).
+
+Per [leadbron](lead-sources.md) kiest u een vaste verkoper. Een nieuwe lead uit die bron krijgt hem als verantwoordelijke en
+verkoper, ook als de lead via uw website of een online afspraak binnenkomt. Koos iemand bij het aanmaken al een verantwoordelijke of
+verkoper, dan blijft die. Kiest u **Niemand**, dan verandert er niets voor die bron.
+
+Klik op **Bewaren** na een wijziging.
+
 ## Prijsaanvragen
 
 Dit blok staat er enkel als de functie **Prijsaanvragen** aan staat op [Functies](features.md).
