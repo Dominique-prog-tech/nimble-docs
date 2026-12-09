@@ -79,17 +79,23 @@ Op een lijst waarop niet gefilterd is, staat die balk er niet.
 
 ## Uw filter blijft bewaard
 
-Nimble onthoudt per lijst hoe u ze achterlaat: uw filter, uw kolomvolgorde en uw kolombreedtes. Komt u
-morgen terug op de artikelenlijst, dan staat uw filter er nog.
+Nimble onthoudt per lijst hoe u ze achterlaat: uw filter, uw sortering, uw kolomvolgorde en uw
+kolombreedtes. Komt u morgen terug op de artikelenlijst, dan staat uw filter er nog.
 
 **Uw zoekterm hoort daar niet bij**: het vak **Zoeken…** begint elke keer leeg. Een filter stelt u bewust
 in en wilt u terugvinden; een zoekterm typt u om één ding op te zoeken, en die zou u de volgende keer
 alleen maar rijen wegnemen zonder dat u eraan denkt.
 
-!!! warning "Per computer, niet per gebruiker"
-    Die instellingen worden op **uw computer en in uw browser** bewaard, niet in uw account. Werkt u
-    thuis op een andere computer, dan begint die lijst weer blanco. Wist u de gegevens van uw browser,
-    dan verdwijnen ze ook.
+!!! info "Bij uw account, op elke computer"
+    Die instellingen horen bij **uw account**, niet bij de computer. Meldt u zich thuis of op een andere
+    computer aan, dan vindt u uw lijsten terug zoals u ze achterliet. Een collega die op dezelfde computer
+    werkt, krijgt zijn eigen indeling.
+
+### Terug naar de standaardindeling
+
+Klik in de werkbalk boven de lijst op **Standaardindeling**, het pictogram naast **Kolommen kiezen**. Uw
+filter, sortering, kolomvolgorde en kolombreedtes gaan terug naar hoe Nimble de lijst standaard toont.
+Er volgt geen bevestiging: het gaat enkel om hoe u de lijst ziet, er verdwijnen geen gegevens.
 
 ## Veelgemaakte fouten
 

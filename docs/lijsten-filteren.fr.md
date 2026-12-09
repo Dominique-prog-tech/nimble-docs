@@ -84,17 +84,24 @@ Sur une liste non filtrée, cette barre n'apparaît pas.
 
 ## Votre filtre est conservé
 
-Nimble retient, pour chaque liste, l'état dans lequel vous la quittez : votre filtre, l'ordre de vos
-colonnes et leur largeur. Si vous revenez demain sur la liste des articles, votre filtre y est encore.
+Nimble retient, pour chaque liste, l'état dans lequel vous la quittez : votre filtre, votre tri, l'ordre
+de vos colonnes et leur largeur. Si vous revenez demain sur la liste des articles, votre filtre y est encore.
 
 **Votre terme de recherche n'en fait pas partie** : le champ **Rechercher…** repart vide à chaque fois.
 Un filtre, vous le posez sciemment et vous voulez le retrouver ; un terme de recherche sert à trouver une
 chose précise, et la fois suivante il ne ferait qu'écarter des lignes à votre insu.
 
-!!! warning "Par ordinateur, pas par utilisateur"
-    Ces réglages sont conservés sur **votre ordinateur et dans votre navigateur**, pas dans votre
-    compte. Si vous travaillez chez vous sur un autre ordinateur, la liste y repart à blanc. Et si vous
-    effacez les données de votre navigateur, ils disparaissent aussi.
+!!! info "Liés à votre compte, sur chaque ordinateur"
+    Ces réglages sont liés à **votre compte**, pas à l'ordinateur. Si vous vous connectez chez vous ou
+    sur un autre ordinateur, vous retrouvez vos listes telles que vous les avez laissées. Un collègue qui
+    travaille sur le même ordinateur garde sa propre disposition.
+
+### Revenir à la disposition par défaut
+
+Cliquez dans la barre d'outils au-dessus de la liste sur **Disposition par défaut**, l'icône à côté de
+**Choisir les colonnes**. Votre filtre, votre tri, l'ordre et la largeur des colonnes reviennent à
+l'affichage standard de Nimble. Aucune confirmation n'est demandée : seul l'affichage de la liste change,
+aucune donnée ne disparaît.
 
 ## Erreurs fréquentes
 
