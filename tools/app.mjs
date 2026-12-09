@@ -12,7 +12,9 @@ export const PAKKET = {
   // Het wachtwoord komt uit user-secrets van de Host (UserSecretsId in Nimble.Host.Web.csproj). Nooit printen.
   secrets: `${process.env.HOME}/.microsoft/usersecrets/fde8d6e2-f9e0-4397-bd76-17900e705b69/secrets.json`,
   cfg:     '/Users/dominique/projects/adm-nimble/src/Host/Nimble.Host.Web/appsettings.Development.json',
-  tenant:  'demo',
+  // ⚠️ FILM_TENANT kiest een andere tenant voor ÉÉN ronde (09/12/2026): de Franse rondleiding wordt opgenomen in demo-fr, met
+  //    Franse namen (beslist door Dominique). De film `rondleiding` weigert zelf als taal en tenant niet samenpassen.
+  tenant:  process.env.FILM_TENANT ?? 'demo',
   help:    '/Users/dominique/projects/adm-nimble/src/Host/Nimble.Host.Web/Help/NimbleHelpProvider.cs',
 };
 export const BASIS = PAKKET.basis;

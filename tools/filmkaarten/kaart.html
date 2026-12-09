@@ -1,0 +1,119 @@
+<!doctype html>
+<!--
+  Kaarten voor de rondleidingsfilm (draaiboek.mjs, film `rondleiding`, uitvoering `rondleiding`). Naar het model van de
+  rondleiding van CreditSoft (creditsoft-docs/tools/filmkaarten/kaart.html). Eén sjabloon, gekozen met de zoekparameters:
+    ?soort=opening-merk&taal=nl          het logo en de kernbelofte
+    ?soort=slot&taal=fr&link=…           de kernbelofte, dan de vraag met de link
+    ?soort=app&taal=nl&scherm=klok       de mobiele app in een telefoonkader; window.toonScherm('meerwerk') wisselt zonder
+                                         de pagina te herladen (de motor neemt één pagina op)
+  1920×1080, zoals elke film. De teksten komen letterlijk uit content-hub/merken/nimble/rondleiding-film.md (NL en FR
+  goedgekeurd op 09/12/2026); de kernbelofte is die van de site (hero.headlineLine1/2 in nimble-website), geen variant.
+  De app-schermen (app/*.png) komen uit een widgettest van app 2.11.0, gevoed met de echte demo-antwoorden; de Franse
+  met dezelfde gegevens vertaald via het woordenboek van demo-fr. Beslist door Dominique op 09/12/2026.
+-->
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Nimble</title>
+<style>
+  :root { --accent: #7c3aed; --accent2: #c084fc; --inkt: #1b1b1b; --grijs: #5c6670; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; }
+  body {
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    color: var(--inkt);
+    background: radial-gradient(1200px 700px at 50% 38%, #ffffff 0%, #f6f3fb 70%, #eee8f7 100%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .kaart { display: none; flex-direction: column; align-items: center; text-align: center; animation: in .9s ease-out both; }
+  .kaart.aan { display: flex; }
+  @keyframes in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .merk { display: flex; align-items: center; gap: 22px; }
+  .merk img { width: 96px; height: 96px; }
+  .merk span { font-size: 72px; font-weight: 600; letter-spacing: -0.5px; }
+  .klein .merk img { width: 52px; height: 52px; }
+  .klein .merk span { font-size: 38px; }
+  .streep { width: 120px; height: 5px; background: var(--accent); border-radius: 3px; margin: 40px 0 0; }
+  .belofte { font-size: 76px; font-weight: 600; line-height: 1.22; letter-spacing: -0.5px; }
+  .belofte .tweede { color: var(--accent); }
+  .opening .belofte { margin-top: 44px; font-size: 58px; }
+  .vraag { margin-top: 70px; font-size: 40px; color: var(--grijs); }
+  .link { margin-top: 26px; font-size: 44px; font-weight: 600; color: var(--accent); }
+  .slot .klein { margin-top: 80px; }
+  /* de app: een telefoon in het midden, de schermen wisselen met een overvloeiing */
+  .app { flex-direction: row; gap: 90px; }
+  .telefoon {
+    position: relative; width: 470px; height: 1000px; border-radius: 64px; background: #16131c; padding: 18px;
+    box-shadow: 0 30px 80px rgba(76, 29, 149, .22), 0 6px 18px rgba(0, 0, 0, .18);
+  }
+  .scherm { position: relative; width: 100%; height: 100%; border-radius: 48px; overflow: hidden; background: #fff; }
+  .scherm img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top;
+                opacity: 0; transition: opacity .5s ease-in-out; }
+  .scherm img.zichtbaar { opacity: 1; }
+  .app .klein { align-self: center; }
+</style>
+</head>
+<body>
+  <section class="kaart opening" data-soort="opening-merk">
+    <div class="merk"><img src="logo.svg" alt=""><span>Nimble</span></div>
+    <div class="streep"></div>
+    <div class="belofte" data-taal="nl">Eén simpel platform<br><span class="tweede">voor uw hele zaak.</span></div>
+    <div class="belofte" data-taal="fr">Une plateforme simple<br><span class="tweede">pour toute votre activité.</span></div>
+  </section>
+
+  <section class="kaart slot" data-soort="slot">
+    <div class="belofte" data-taal="nl">Eén simpel platform<br><span class="tweede">voor uw hele zaak.</span></div>
+    <div class="belofte" data-taal="fr">Une plateforme simple<br><span class="tweede">pour toute votre activité.</span></div>
+    <div class="vraag" data-taal="nl">Plan een gesprek van twintig minuten</div>
+    <div class="vraag" data-taal="fr">Prenons vingt minutes pour en parler</div>
+    <div class="link"></div>
+    <div class="klein"><div class="merk"><img src="logo.svg" alt=""><span>Nimble</span></div></div>
+  </section>
+
+  <section class="kaart app" data-soort="app">
+    <div class="telefoon"><div class="scherm"></div></div>
+    <div class="klein"><div class="merk"><img src="logo.svg" alt=""><span>Nimble</span></div></div>
+  </section>
+
+<script>
+  const SCHERMEN = ['vandaag', 'klok', 'materiaal', 'meerwerk', 'overzicht', 'handtekening'];
+  const q = new URLSearchParams(location.search);
+  const soort = q.get('soort'), taal = q.get('taal');
+  const kaart = document.querySelector(`.kaart[data-soort="${soort}"]`);
+  const fout = reden => { document.body.textContent = `FOUT: ${reden}`; };
+  // Geen terugval: een onbekende soort, taal of scherm geeft een LEGE pagina met de reden, en het draaiboek meet dat.
+  if (!kaart || !['nl', 'fr'].includes(taal)) {
+    fout(`onbekende kaart (soort=${soort}, taal=${taal})`);
+  } else {
+    document.documentElement.lang = taal;
+    for (const e of kaart.querySelectorAll('[data-taal]')) if (e.dataset.taal !== taal) e.remove();
+    const link = kaart.querySelector('.link');
+    if (link) link.textContent = q.get('link') ?? '';
+    if (soort === 'app') {
+      const doek = kaart.querySelector('.scherm');
+      for (const s of SCHERMEN) {
+        const img = new Image();
+        img.src = `app/${s}${taal === 'fr' ? '-fr' : ''}.png`;
+        img.dataset.scherm = s;
+        img.alt = '';
+        doek.appendChild(img);
+      }
+      // Wisselt naar een scherm en meldt klaar zodra het beeld geladen ÉN zichtbaar is (data-scherm op de kaart).
+      window.toonScherm = naam => {
+        const img = doek.querySelector(`img[data-scherm="${naam}"]`);
+        if (!img) { fout(`onbekend scherm "${naam}"`); return false; }
+        const zet = () => {
+          for (const i of doek.querySelectorAll('img')) i.classList.toggle('zichtbaar', i === img);
+          kaart.dataset.scherm = naam;
+        };
+        if (img.complete && img.naturalWidth) zet(); else img.onload = zet;
+        return true;
+      };
+      window.toonScherm(q.get('scherm') ?? 'vandaag');
+    }
+    kaart.classList.add('aan');
+    kaart.dataset.klaar = 'ja';
+  }
+</script>
+</body>
+</html>
