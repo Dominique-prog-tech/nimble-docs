@@ -1138,5 +1138,157 @@
     "embed": "https://iframe.mediadelivery.net/embed/781262/99c5f846-1ee5-4d81-b392-49e6088fd74c",
     "gepubliceerdeHash": "45a8d2686686bfe2",
     "vorigeGuid": "ce6e185e-f086-4cd5-828a-3f00f7ec187a"
+  },
+  "rondleiding-rondleiding-nl": {
+    "film": "rondleiding",
+    "taal": "nl-BE",
+    "pagina": null,
+    "lengte": 224.2,
+    "uitvoering": "rondleiding",
+    "routes": [
+      "/crm/leads",
+      "/verkoop/offertes",
+      "/werk/projecten",
+      "/werk/planning",
+      "/werk/meerwerken",
+      "/verkoop/facturen",
+      "/dashboard"
+    ],
+    "app": {
+      "sha": "29e8997c8fab64570ff2548669e60702ee05475d",
+      "vuil": false
+    },
+    "titel": "Rondleiding door Nimble: een werf van de eerste aanvraag tot de factuur",
+    "omschrijving": "Een rondleiding door Nimble: een aanvraag als lead, de offerte, het project, de planning, de app op de werf, meerwerk, factureren naar de vordering, de nacalculatie en het dashboard",
+    "hash": "6867b9fe3f81894f",
+    "guid": null,
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.13,
+        "eind": 17.04
+      },
+      {
+        "titel": "Een aanvraag komt binnen",
+        "start": 25.73,
+        "eind": 42.62
+      },
+      {
+        "titel": "De offerte",
+        "start": 49.77,
+        "eind": 72.16
+      },
+      {
+        "titel": "Het project",
+        "start": 79.31,
+        "eind": 86.47
+      },
+      {
+        "titel": "De planning",
+        "start": 90.97,
+        "eind": 104.85
+      },
+      {
+        "titel": "Op de werf",
+        "start": 109.14,
+        "eind": 143.39
+      },
+      {
+        "titel": "Factureren",
+        "start": 152.48,
+        "eind": 181.14
+      },
+      {
+        "titel": "Na de werf",
+        "start": 188.24,
+        "eind": 199.19
+      },
+      {
+        "titel": "Elke ochtend",
+        "start": 203.97,
+        "eind": 212
+      },
+      {
+        "titel": "Slot",
+        "start": 214.49,
+        "eind": 221.78
+      }
+    ]
+  },
+  "rondleiding-rondleiding-fr": {
+    "film": "rondleiding",
+    "taal": "fr-BE",
+    "pagina": null,
+    "lengte": 217,
+    "uitvoering": "rondleiding",
+    "routes": [
+      "/crm/leads",
+      "/verkoop/offertes",
+      "/werk/projecten",
+      "/werk/planning",
+      "/werk/meerwerken",
+      "/verkoop/facturen",
+      "/dashboard"
+    ],
+    "app": {
+      "sha": "29e8997c8fab64570ff2548669e60702ee05475d",
+      "vuil": false
+    },
+    "titel": "Visite guidée de Nimble : un chantier, de la première demande jusqu’à la facture",
+    "omschrijving": "Une visite de Nimble : une demande comme lead, le devis, le projet, le planning, l’app sur le chantier, les travaux supplémentaires, la facturation à l’avancement, le post-calcul et le tableau de bord",
+    "hash": "5c30682c5a070761",
+    "guid": null,
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.13,
+        "eind": 16.49
+      },
+      {
+        "titel": "Une demande arrive",
+        "start": 25.14,
+        "eind": 40.43
+      },
+      {
+        "titel": "Le devis",
+        "start": 47.79,
+        "eind": 67.39
+      },
+      {
+        "titel": "Le projet",
+        "start": 74.54,
+        "eind": 83.85
+      },
+      {
+        "titel": "Le planning",
+        "start": 88.5,
+        "eind": 101.46
+      },
+      {
+        "titel": "Sur le chantier",
+        "start": 105.77,
+        "eind": 138.41
+      },
+      {
+        "titel": "La facturation",
+        "start": 147.66,
+        "eind": 172.32
+      },
+      {
+        "titel": "Après le chantier",
+        "start": 180.22,
+        "eind": 190.05
+      },
+      {
+        "titel": "Chaque matin",
+        "start": 194.76,
+        "eind": 204.05
+      },
+      {
+        "titel": "Fin",
+        "start": 206.54,
+        "eind": 214.56
+      }
+    ]
   }
 }
