@@ -61,6 +61,8 @@ werkorders de sectie **Materiaal terug**.
 Bleef er materiaal over op de werf, dan boekt u het hier terug. De voorraad komt er weer bij en het project draagt die
 kost niet meer.
 
+![Retour van de werf in de app: naar Bestelwagen sanitair, de lijst van wat het project verbruikte, en onderaan Automaat 16 A curve C met 6 st en de waarschuwing Volgens Nimble verbruikte dit project 4 st, een vak Reden en de knop Terugboeken.](../images/app-retour.png){ width="320" }
+
 1. Tik op **Retour boeken**. Het scherm **Retour van de werf** opent.
 2. Bovenaan bij **Naar** staat waar het materiaal naartoe gaat: standaard uw bestelwagen, als u er een hebt. U kunt ook
    een magazijn kiezen. Staat de functie **Voorraadlocaties** uit, dan staat er *Naar het magazijn* en is er niets te

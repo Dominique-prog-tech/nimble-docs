@@ -70,7 +70,7 @@ Het scherm toont wat er volgens Nimble in uw bestelwagen ligt: per artikel de na
 werkbon boekt, gaat hier af. Trek het scherm naar beneden om het opnieuw te laden. Zonder bereik ziet u de stand van de
 laatste keer, met bovenaan het uur waarop hij bijgewerkt werd.
 
-![Mijn bestelwagen in de app: Bestelwagen sanitair met de knoppen Laden en Lossen, en per artikel wat erin ligt: 62 m meerlagenbuis, 40 perskoppelingen en 2 sifons.](../images/app-bestelwagen.png){ width="320" }
+![Mijn bestelwagen in de app: Bestelwagen sanitair met de knoppen Laden, Lossen en Tellen, en per artikel wat erin ligt: 62 m meerlagenbuis, 40 perskoppelingen en 2 sifons.](../images/app-bestelwagen.png){ width="320" }
 
 - Een aantal onder nul staat in het rood: er werd meer afgeboekt dan er lag. U zet dat zelf recht door uw
   [wagen te tellen](#uw-wagen-tellen); kantoor kan het ook, met een
@@ -115,6 +115,8 @@ magazijn ligt, en waarschuwt ze bij laden dus niet.
 Klopt de stand niet meer, dan telt u uw bestelwagen zelf. Tik onder **Laden** en **Lossen** op **Tellen**. Het scherm
 **Wagen tellen** toont elk artikel dat er volgens Nimble ligt, met naast de code bijvoorbeeld *Volgens Nimble 40 st*,
 en rechts een vak **Geteld**.
+
+![Wagen tellen in de app: per artikel wat er volgens Nimble ligt en een vak Geteld; bij de perskoppelingen staat 38 st geteld, met verschil -2 in het oranje, en onderaan 1 van 3 geteld en de knop Telling bewaren.](../images/app-tellen.png){ width="320" }
 
 1. Vul bij elk artikel dat u telde in hoeveel er ligt. Ligt het er niet meer, vul dan 0 in. Een leeg vak is niet
    geteld en verandert niets.

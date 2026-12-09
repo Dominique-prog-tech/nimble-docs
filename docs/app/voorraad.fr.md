@@ -70,7 +70,7 @@ L'écran montre ce qui se trouve dans votre camionnette selon Nimble : pour chaq
 quantité. Ce que vous enregistrez sur un bon de travail est déduit d'ici. Tirez l'écran vers le bas pour le recharger.
 Sans connexion, vous voyez l'état de la dernière fois, avec en haut l'heure de sa mise à jour.
 
-![Ma camionnette dans l'app : Bestelwagen sanitair avec les boutons Charger et Décharger, et pour chaque article ce qui s'y trouve : 62 m de tube multicouche, 40 raccords à sertir et 2 siphons.](../images/app-bestelwagen-fr.png){ width="320" }
+![Ma camionnette dans l'app : Bestelwagen sanitair avec les boutons Charger, Décharger et Compter, et pour chaque article ce qui s'y trouve : 62 m de tube multicouche, 40 raccords à sertir et 2 siphons.](../images/app-bestelwagen-fr.png){ width="320" }
 
 - Une quantité négative s'affiche en rouge : on a déduit plus que ce qu'il y avait. Vous la corrigez vous-même en
   [comptant votre camionnette](#compter-votre-camionnette) ; le bureau peut aussi le faire, par un
@@ -117,6 +117,8 @@ vous avertit donc pas au chargement.
 Si l'état n'est plus correct, vous comptez vous-même votre camionnette. Sous **Charger** et **Décharger**, touchez
 **Compter**. L'écran **Compter la camionnette** montre chaque article qui s'y trouve selon Nimble, avec à côté du code
 par exemple *Selon Nimble 40 st*, et à droite une case **Compté**.
+
+![Compter la camionnette dans l'app : pour chaque article ce qui s'y trouve selon Nimble et une case Compté ; pour les raccords à sertir, 38 st comptés, avec écart -2 en orange, et en bas 1 sur 3 compté(s) et le bouton Enregistrer le comptage.](../images/app-tellen-fr.png){ width="320" }
 
 1. Pour chaque article compté, indiquez combien il y en a. S'il n'y en a plus, indiquez 0. Une case vide n'est pas
    comptée et ne change rien.

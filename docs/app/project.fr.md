@@ -63,6 +63,8 @@ La section **Retour de matériel** figure alors sous les ordres de travail.
 S'il reste du matériel sur le chantier, vous l'enregistrez ici en retour. Le stock est réalimenté et le projet ne porte
 plus ce coût.
 
+![Retour de chantier dans l'app : vers Bestelwagen sanitair, la liste de ce que le projet a consommé, et en bas Automaat 16 A curve C avec 6 st et l'avertissement Selon Nimble, ce projet a consommé 4 st, une case Motif et le bouton Enregistrer le retour.](../images/app-retour-fr.png){ width="320" }
+
 1. Touchez **Enregistrer un retour**. L'écran **Retour de chantier** s'ouvre.
 2. En haut, **Vers** indique où va le matériel : par défaut votre camionnette, si vous en avez une. Vous pouvez aussi
    choisir un dépôt. Si la fonction **Emplacements de stock** est désactivée, il est indiqué *Vers le dépôt* et il n'y
