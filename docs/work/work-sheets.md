@@ -50,7 +50,7 @@ klok blokkeert het tekenen van de werkbon van die dag. Mag u werkbonnen bewerken
 
 U opent een fiche door te dubbelklikken op een rij.
 
-![De fiche van een werkbon: bovenaan het werkordernummer met de datum en een link naar het project, daaronder de blokken De werkdag, Uren per medewerker, Onkosten, Voortgang en meerwerk en Verbruikt materiaal.](../images/werkbon-fiche.png)
+![De fiche van een werkbon: bovenaan de balk Belangrijke klantafspraken van het project, daaronder het werkordernummer met de datum en een link naar het project, daaronder de blokken De werkdag, Uren per medewerker, Onkosten, Voortgang en meerwerk en Verbruikt materiaal.](../images/werkbon-fiche.png)
 
 Bovenaan staat het werkordernummer met de datum, en daaronder een link naar het **project** waar die
 werkorder onder valt. Links staan de tabbladen **De werkdag** en **Installaties**, rechts **Taken**, **Notities**, **Bijlagen**,

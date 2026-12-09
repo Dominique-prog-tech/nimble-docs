@@ -51,7 +51,7 @@ clôturez avec **Clôturer…** : voir [Clôturer un chronomètre oublié](#clot
 
 Vous ouvrez une fiche en double-cliquant sur une ligne.
 
-![La fiche d'un bon de travail : en haut le numéro de l'ordre de travail avec la date et un lien vers le projet, en dessous les blocs La journée de travail, Heures par collaborateur, Dépenses, Avancement et travaux supplémentaires, et Matériel consommé.](../images/werkbon-fiche-fr.png)
+![La fiche d'un bon de travail : en haut la barre Accords importants avec le client du projet, en dessous le numéro de l'ordre de travail avec la date et un lien vers le projet, en dessous les blocs La journée de travail, Heures par collaborateur, Dépenses, Avancement et travaux supplémentaires, et Matériel consommé.](../images/werkbon-fiche-fr.png)
 
 En haut figurent le numéro de l'ordre de travail et la date, et en dessous un lien vers le **projet** dont
 relève cet ordre. À gauche se trouvent les onglets **La journée de travail** et **Installations**, à droite **Tâches**, **Notes**,

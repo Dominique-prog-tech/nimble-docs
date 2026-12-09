@@ -135,7 +135,7 @@ Si la fonction **Suivi des achats** est activée, le responsable du projet reço
 
 ### Onglet Général
 
-![La fiche du projet P2026-001 sur l'onglet Général : la carte Général avec à gauche le numéro, le nom, le client, le responsable, le vendeur avec son explication en dessous et les dates, à droite le statut, le statut de production, le type de projet, la phase commerciale, le budget et la case Commandé, et la description sur toute la largeur ; à côté du titre le signal matériel rouge « Matériel : pas tout commandé », et en bas la barre de boutons avec notamment Dossier de chantier.](../images/project-fiche-fr.png)
+![La fiche du projet P2026-001 sur l'onglet Général : en haut la barre Accords importants avec le client, avec l'accord de ne pas travailler avant 8h30 ; la carte Général avec à gauche le numéro, le nom, le client, le responsable, le vendeur avec son explication en dessous et les dates, à droite le statut, le statut de production, le type de projet, la phase commerciale, le budget et la case Commandé, et la description sur toute la largeur ; à côté du titre le signal matériel rouge « Matériel : pas tout commandé », et en bas la barre de boutons avec notamment Dossier de chantier.](../images/project-fiche-fr.png)
 
 Les champs figurent dans deux cartes : **Général** et **Chantier**.
 
