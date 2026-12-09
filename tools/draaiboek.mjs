@@ -1089,8 +1089,11 @@ export const FILMS = [
           fr: 'Nimble suit ce qui reste à payer.',
         } },
 
-      // 7 · Na de werf: een afgewerkt project met een volledige nacalculatie (P2026-004, gemeten 09/12: marge 57,5 %, geen
-      //     waarschuwingen). Niet P2026-001 (nog geen opbrengst) en niet P2026-002 (81 % marge oogt onecht).
+      // 7 · Na de werf: een afgewerkt project met een sluitende nacalculatie (P2026-004, gemeten 09/12: marge 56 %, geen melding
+      //     "de kosten hierboven zijn onvolledig"). Dat kan sinds adm-nimble 5dda6b62: de leverbon op P2026-004 droeg het bewuste
+      //     gat DIV-8001 (zonder aankoopprijs), dat op P2026-001 hoort. In de lokale demo en demo-fr is die ene leverbonregel met
+      //     de voorraadbeweging erbij aangepast; bij een heropbouw maakt de generator ze zo. Niet P2026-001 (nog geen opbrengst,
+      //     en het bewuste gat) en niet P2026-002 (81 % marge oogt onecht).
       { naam: 'nacalculatie', kop: { nl: 'Na de werf', fr: 'Après le chantier' },
         doe: async (p) => {
           await p.goto(`${BASIS}/werk/projecten`); await p.waitForLoadState('networkidle');
