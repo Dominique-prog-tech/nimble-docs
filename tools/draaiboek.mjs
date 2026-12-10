@@ -41,20 +41,13 @@ const naamIn = (taal, nl) => {
 // tikken. ⚠️ Op 09/12/2026 gaven beide adressen nog 404: content-hub zet ze op nimble-website, en dat moet vóór de film uitgaat.
 const RONDLEIDING_LINK = { nl: 'www.nimble-erp.eu/gesprek', fr: 'www.nimble-erp.eu/fr/entretien', en: 'www.nimble-erp.eu/en/call' };
 
-// De TEKSTtaal van de kaarten. Meestal die van het scherm; de Engelse rondleiding draait over het Nederlandse scherm en zet
-// FILM_TEKST=en (10/12/2026). De motor geeft een scène de teksttaal niet mee, dus die komt hier uit de omgeving, en enkel de
-// rondleiding kent ze. Een andere waarde, of Engels over een Frans scherm, is een fout en geen terugval.
-const TEKST = process.env.FILM_TEKST ?? null;
-if (TEKST && TEKST !== 'en') throw new Error(`FILM_TEKST="${TEKST}" kent het draaiboek niet (wel: en)`);
-async function kaartTaal(p) {
-  const ui = await taalUitCookie(p);
-  if (!TEKST) return ui;
-  if (ui !== 'nl') throw new Error(`FILM_TEKST=en hoort bij het Nederlandse scherm (tenant demo), niet bij ${ui}`);
-  return 'en';
-}
 const KAARTEN = new URL('./filmkaarten/', import.meta.url).pathname;
-async function toonKaart(p, soort, scherm) {
-  const taal = await kaartTaal(p);
+
+// De kaarten volgen de TEKSTtaal, niet die van het scherm: de Engelse rondleiding draait over het Nederlandse scherm. De motor
+// geeft die mee als derde parameter van doe (adm-appkit 4b2fb28, 10/12/2026); tot dan stond hier FILM_TEKST=en. Ontbreekt ze
+// (een motor van vóór die versie), dan is dat een fout en geen terugval op de cultuurcookie: die zegt bij Engels "nl".
+async function toonKaart(p, taal, soort, scherm) {
+  if (!['nl', 'fr', 'en'].includes(taal)) throw new Error(`toonKaart: teksttaal "${taal}" onbekend; de motor geeft { ui, tekst } mee sinds adm-appkit 4b2fb28`);
   const extra = soort === 'slot' ? `&link=${encodeURIComponent(RONDLEIDING_LINK[taal])}` : soort === 'app' ? `&scherm=${scherm}` : '';
   await p.goto(`file://${KAARTEN}kaart.html?soort=${soort}&taal=${taal}${extra}`);
   await p.locator('.kaart[data-klaar="ja"]').waitFor({ timeout: 5000 });
@@ -870,17 +863,14 @@ export const FILMS = [
         + 'the work progresses, the post-calculation and the dashboard',
     },
     uitvoeringen: {
-      // Engels over het Nederlandse scherm (Dominique, 10/12/2026: "Engelse versie maken"; de app spreekt geen Engels). Die film
-      // bestaat ENKEL met FILM_TEKST=en: `--taal=nl` filtert in de motor op teksttaal OF schermtaal, en zou anders ook de Engelse
-      // film opnemen, met kaarten die niet weten dat ze Engels moeten zijn (zie kaartTaal bovenaan).
-      rondleiding: { stem: true, talen: TEKST === 'en'
-        ? [{ ui: 'nl-BE', tekst: 'en' }]
-        : [{ ui: 'nl-BE', tekst: 'nl' }, { ui: 'fr-BE', tekst: 'fr' }] },
+      // Engels over het Nederlandse scherm (Dominique, 10/12/2026: "Engelse versie maken"; de app spreekt geen Engels).
+      // `--taal=en` neemt enkel die film op, `--taal=nl` enkel de Nederlandse (de motor filtert op teksttaal sinds adm-appkit 4b2fb28).
+      rondleiding: { stem: true, talen: [{ ui: 'nl-BE', tekst: 'nl' }, { ui: 'fr-BE', tekst: 'fr' }, { ui: 'nl-BE', tekst: 'en' }] },
     },
     scenes: [
       // 0 · Opening
       { naam: 'opening', kop: { nl: 'Opening', fr: 'Ouverture', en: "Opening" },
-        doe: async (p) => { await toonKaart(p, 'opening-merk'); },
+        doe: async (p, _f, { tekst }) => { await toonKaart(p, tekst, 'opening-merk'); },
         merk: /Nimble/,
         rondleiding: {
           nl: 'Nimble is software voor kleine vakbedrijven: dakdekkers, installateurs, schrijnwerkers, van een eenmanszaak tot een team van twintig. In een paar minuten ziet u hoe een werf erin loopt: van de eerste aanvraag tot de factuur.',
@@ -1021,8 +1011,8 @@ export const FILMS = [
 
       // 5 · Op de werf: de app in een telefoonkader (filmkaarten/app/*.png), dan Meerwerken op kantoor
       { naam: 'werf', kop: { nl: 'Op de werf', fr: 'Sur le chantier', en: "On site" },
-        doe: async (p) => {
-          await toonKaart(p, 'app', 'vandaag');
+        doe: async (p, _f, { tekst }) => {
+          await toonKaart(p, tekst, 'app', 'vandaag');
           await p.waitForTimeout(1200);
           await toonScherm(p, 'klok');
           await wisselStraks(p, 'materiaal', 4000);            // bij "en noteert ze het verbruikte materiaal"
@@ -1161,7 +1151,7 @@ export const FILMS = [
 
       // 9 · Slot
       { naam: 'slot', kop: { nl: 'Slot', fr: 'Fin', en: "Closing" },
-        doe: async (p) => { await toonKaart(p, 'slot'); },
+        doe: async (p, _f, { tekst }) => { await toonKaart(p, tekst, 'slot'); },
         merk: /nimble-erp\.eu/,
         rondleiding: {
           nl: 'Eén simpel platform voor uw hele zaak. Wilt u zien hoe dit voor uw bedrijf werkt? Plan een gesprek van twintig minuten.',
