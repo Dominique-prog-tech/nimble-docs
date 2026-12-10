@@ -1321,7 +1321,7 @@
     "titel": "A tour of Nimble: one job, from the first request to the invoice",
     "omschrijving": "A tour of Nimble: a request as a lead, the quote, the project, the planning, the app on site, extra work, invoicing as the work progresses, the post-calculation and the dashboard",
     "hash": "44f071c88ca00fc5",
-    "guid": null,
+    "guid": "9ac56d73-16e6-4097-a45a-9a3476a3fae9",
     "hoofdstukken": [
       {
         "titel": "Opening",
@@ -1373,6 +1373,10 @@
         "start": 213.86,
         "eind": 220.59
       }
-    ]
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/9ac56d73-16e6-4097-a45a-9a3476a3fae9/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-10T07:26:53.781",
+    "gepubliceerdeHash": "44f071c88ca00fc5",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/9ac56d73-16e6-4097-a45a-9a3476a3fae9"
   }
 }
