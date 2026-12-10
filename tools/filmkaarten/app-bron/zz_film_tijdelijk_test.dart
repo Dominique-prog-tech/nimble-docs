@@ -113,7 +113,7 @@ void main() {
         'soort': 'Werk',
         // ⚠️ De kaart rekent met DateTime.now(): vóór 16 u een start om 07:30, anders 2 u 14 min geleden. Maak dit beeld
         //    's ochtends opnieuw vóór de echte opname, dan staat er een gewoon beginuur.
-        'sinds': (nu.hour < 16 ? DateTime(nu.year, nu.month, nu.day, 7, 30) : nu.subtract(const Duration(hours: 2, minutes: 14)))
+        'sinds': DateTime(nu.year, nu.month, nu.day, 7, 0)
             .toUtc()
             .toIso8601String(),
         'gestartDoor': kort == 'nl' ? 'Kris Van Damme' : 'Kevin Dubois',

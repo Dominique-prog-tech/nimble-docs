@@ -1143,7 +1143,7 @@
     "film": "rondleiding",
     "taal": "nl-BE",
     "pagina": null,
-    "lengte": 224.2,
+    "lengte": 227.04,
     "uitvoering": "rondleiding",
     "routes": [
       "/crm/leads",
@@ -1155,7 +1155,7 @@
       "/dashboard"
     ],
     "app": {
-      "sha": "29e8997c8fab64570ff2548669e60702ee05475d",
+      "sha": "7914fd62b928d64ce8b20ee854f80b21ea16108e",
       "vuil": false
     },
     "titel": "Rondleiding door Nimble: een werf van de eerste aanvraag tot de factuur",
@@ -1170,48 +1170,48 @@
       },
       {
         "titel": "Een aanvraag komt binnen",
-        "start": 25.73,
-        "eind": 42.62
+        "start": 25.95,
+        "eind": 42.91
       },
       {
         "titel": "De offerte",
-        "start": 49.77,
-        "eind": 72.16
+        "start": 51.03,
+        "eind": 72.88
       },
       {
         "titel": "Het project",
-        "start": 79.31,
-        "eind": 86.47
+        "start": 80.67,
+        "eind": 87.83
       },
       {
         "titel": "De planning",
-        "start": 90.97,
-        "eind": 104.85
+        "start": 92.47,
+        "eind": 106.35
       },
       {
         "titel": "Op de werf",
-        "start": 109.14,
-        "eind": 143.39
+        "start": 110.68,
+        "eind": 145.06
       },
       {
         "titel": "Factureren",
-        "start": 152.48,
-        "eind": 181.14
+        "start": 154.19,
+        "eind": 183.34
       },
       {
         "titel": "Na de werf",
-        "start": 188.24,
-        "eind": 199.19
+        "start": 190.96,
+        "eind": 201.91
       },
       {
         "titel": "Elke ochtend",
-        "start": 203.97,
-        "eind": 212
+        "start": 206.78,
+        "eind": 214.81
       },
       {
         "titel": "Slot",
-        "start": 214.49,
-        "eind": 221.78
+        "start": 217.32,
+        "eind": 224.61
       }
     ]
   },
@@ -1219,7 +1219,7 @@
     "film": "rondleiding",
     "taal": "fr-BE",
     "pagina": null,
-    "lengte": 217,
+    "lengte": 216.28,
     "uitvoering": "rondleiding",
     "routes": [
       "/crm/leads",
@@ -1231,7 +1231,7 @@
       "/dashboard"
     ],
     "app": {
-      "sha": "29e8997c8fab64570ff2548669e60702ee05475d",
+      "sha": "7914fd62b928d64ce8b20ee854f80b21ea16108e",
       "vuil": false
     },
     "titel": "Visite guidée de Nimble : un chantier, de la première demande jusqu’à la facture",
@@ -1246,48 +1246,48 @@
       },
       {
         "titel": "Une demande arrive",
-        "start": 25.14,
-        "eind": 40.43
+        "start": 25.24,
+        "eind": 40.59
       },
       {
         "titel": "Le devis",
-        "start": 47.79,
-        "eind": 67.39
+        "start": 47.8,
+        "eind": 67.55
       },
       {
         "titel": "Le projet",
-        "start": 74.54,
-        "eind": 83.85
+        "start": 74.77,
+        "eind": 84.08
       },
       {
         "titel": "Le planning",
-        "start": 88.5,
-        "eind": 101.46
+        "start": 88.6,
+        "eind": 101.57
       },
       {
         "titel": "Sur le chantier",
-        "start": 105.77,
+        "start": 105.87,
         "eind": 138.41
       },
       {
         "titel": "La facturation",
-        "start": 147.66,
-        "eind": 172.32
+        "start": 147.57,
+        "eind": 172.41
       },
       {
         "titel": "Après le chantier",
-        "start": 180.22,
-        "eind": 190.05
+        "start": 179.51,
+        "eind": 189.34
       },
       {
         "titel": "Chaque matin",
-        "start": 194.76,
-        "eind": 204.05
+        "start": 194.07,
+        "eind": 203.36
       },
       {
         "titel": "Fin",
-        "start": 206.54,
-        "eind": 214.56
+        "start": 205.85,
+        "eind": 213.87
       }
     ]
   }
