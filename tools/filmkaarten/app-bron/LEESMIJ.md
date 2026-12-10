@@ -34,3 +34,9 @@ Gebruik voor `FILM_NU` dezelfde datum als de fixtures: de kop van de werkbon too
 
 Daarna de film opnieuw opnemen **zonder nieuwe stemkosten**: `node tools/films.mjs rondleiding --uitvoering=rondleiding --taal=nl
 --uit-cache` (FR: met `FILM_TENANT=demo-fr` en `--taal=fr`).
+
+⚠️ **Een nieuwe opname verschuift de hoofdstuktijden, en de website kent die niet vanzelf.** Sinds 10/12/2026 staat de rondleiding
+op www.nimble-erp.eu/rondleiding (en /fr/visite-guidee, /en/tour) met klikbare hoofdstukken. De begintijden staan met de hand in
+`nimble-website/src/data/rondleiding.ts`. Na een nieuwe upload (`bunny.mjs publiceer`, `naar-website`, push) moet je content-hub dus
+ook per hoofdstuk "stem begint" en "klik" bezorgen. Klik = einde van de stem van het vorige hoofdstuk + 1 s, naar beneden afgerond;
+het eerste hoofdstuk is 0. Beide waarden staan in `films-uitslag.json` onder `hoofdstukken`.
