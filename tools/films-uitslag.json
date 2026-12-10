@@ -1298,5 +1298,81 @@
     "gepubliceerdOp": "2026-12-10T06:11:14.286",
     "gepubliceerdeHash": "5c30682c5a070761",
     "embed": "https://iframe.mediadelivery.net/embed/781262/57d5b1dc-5541-4e4a-b637-afda46fb49b6"
+  },
+  "rondleiding-rondleiding-en": {
+    "film": "rondleiding",
+    "taal": "nl-BE",
+    "pagina": null,
+    "lengte": 223,
+    "uitvoering": "rondleiding",
+    "routes": [
+      "/crm/leads",
+      "/verkoop/offertes",
+      "/werk/projecten",
+      "/werk/planning",
+      "/werk/meerwerken",
+      "/verkoop/facturen",
+      "/dashboard"
+    ],
+    "app": {
+      "sha": "f95bdbe7d8fdf5729f0b18ed51c1f252850477ed",
+      "vuil": false
+    },
+    "titel": "A tour of Nimble: one job, from the first request to the invoice",
+    "omschrijving": "A tour of Nimble: a request as a lead, the quote, the project, the planning, the app on site, extra work, invoicing as the work progresses, the post-calculation and the dashboard",
+    "hash": "44f071c88ca00fc5",
+    "guid": null,
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.14,
+        "eind": 16.88
+      },
+      {
+        "titel": "A request comes in",
+        "start": 25.67,
+        "eind": 43.04
+      },
+      {
+        "titel": "The quote",
+        "start": 50.46,
+        "eind": 72.46
+      },
+      {
+        "titel": "The project",
+        "start": 79.59,
+        "eind": 86.66
+      },
+      {
+        "titel": "The planning",
+        "start": 91.14,
+        "eind": 104.39
+      },
+      {
+        "titel": "On site",
+        "start": 108.67,
+        "eind": 143.23
+      },
+      {
+        "titel": "Invoicing",
+        "start": 152.36,
+        "eind": 180.61
+      },
+      {
+        "titel": "After the job",
+        "start": 187.81,
+        "eind": 198.15
+      },
+      {
+        "titel": "Every morning",
+        "start": 202.72,
+        "eind": 211.36
+      },
+      {
+        "titel": "Closing",
+        "start": 213.86,
+        "eind": 220.59
+      }
+    ]
   }
 }
