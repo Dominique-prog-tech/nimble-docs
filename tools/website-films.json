@@ -52,6 +52,24 @@
         "miniatuur": "https://vz-db1b2088-768.b-cdn.net/327a3e89-b7ee-4aa6-a705-4f318bb36c08/thumbnail.jpg",
         "gepubliceerdOp": "2026-10-19T09:19:23.237Z"
       }
+    },
+    "rondleiding": {
+      "nl": {
+        "guid": "c7ca48e0-e3ec-41a4-9487-9a52076b18aa",
+        "lengte": 227.04,
+        "titel": "Rondleiding door Nimble: een werf van de eerste aanvraag tot de factuur",
+        "omschrijving": "Een rondleiding door Nimble: een aanvraag als lead, de offerte, het project, de planning, de app op de werf, meerwerk, factureren naar de vordering, de nacalculatie en het dashboard",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/c7ca48e0-e3ec-41a4-9487-9a52076b18aa/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-10T06:09:39.52Z"
+      },
+      "fr": {
+        "guid": "57d5b1dc-5541-4e4a-b637-afda46fb49b6",
+        "lengte": 216.28,
+        "titel": "Visite guidée de Nimble : un chantier, de la première demande jusqu’à la facture",
+        "omschrijving": "Une visite de Nimble : une demande comme lead, le devis, le projet, le planning, l’app sur le chantier, les travaux supplémentaires, la facturation à l’avancement, le post-calcul et le tableau de bord",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/57d5b1dc-5541-4e4a-b637-afda46fb49b6/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-10T06:11:14.286Z"
+      }
     }
   }
 }
