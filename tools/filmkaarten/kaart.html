@@ -59,13 +59,16 @@
     <div class="streep"></div>
     <div class="belofte" data-taal="nl">Eén simpel platform<br><span class="tweede">voor uw hele zaak.</span></div>
     <div class="belofte" data-taal="fr">Une plateforme simple<br><span class="tweede">pour toute votre activité.</span></div>
+    <div class="belofte" data-taal="en">One simple platform<br><span class="tweede">for your whole business.</span></div>
   </section>
 
   <section class="kaart slot" data-soort="slot">
     <div class="belofte" data-taal="nl">Eén simpel platform<br><span class="tweede">voor uw hele zaak.</span></div>
     <div class="belofte" data-taal="fr">Une plateforme simple<br><span class="tweede">pour toute votre activité.</span></div>
+    <div class="belofte" data-taal="en">One simple platform<br><span class="tweede">for your whole business.</span></div>
     <div class="vraag" data-taal="nl">Plan een gesprek van twintig minuten</div>
     <div class="vraag" data-taal="fr">Prenons vingt minutes pour en parler</div>
+    <div class="vraag" data-taal="en">Book a twenty-minute call</div>
     <div class="link"></div>
     <div class="klein"><div class="merk"><img src="logo.svg" alt=""><span>Nimble</span></div></div>
   </section>
@@ -82,17 +85,21 @@
   const kaart = document.querySelector(`.kaart[data-soort="${soort}"]`);
   const fout = reden => { document.body.textContent = `FOUT: ${reden}`; };
   // Geen terugval: een onbekende soort, taal of scherm geeft een LEGE pagina met de reden, en het draaiboek meet dat.
-  if (!kaart || !['nl', 'fr'].includes(taal)) {
+  if (!kaart || !['nl', 'fr', 'en'].includes(taal)) {
     fout(`onbekende kaart (soort=${soort}, taal=${taal})`);
   } else {
     document.documentElement.lang = taal;
+    const metTaal = kaart.querySelectorAll('[data-taal]').length;
     for (const e of kaart.querySelectorAll('[data-taal]')) if (e.dataset.taal !== taal) e.remove();
+    // Een kaart met tekst per taal die er voor DEZE taal geen heeft, zou leeg in beeld komen: dat is een fout, geen kaart.
+    if (metTaal && !kaart.querySelector('[data-taal]')) { fout(`kaart "${soort}" heeft geen tekst in "${taal}"`); throw new Error('geen tekst'); }
     const link = kaart.querySelector('.link');
     if (link) link.textContent = q.get('link') ?? '';
     if (soort === 'app') {
       const doek = kaart.querySelector('.scherm');
       for (const s of SCHERMEN) {
         const img = new Image();
+        // De app spreekt enkel NL en FR: de Engelse film (over het Nederlandse scherm) toont de Nederlandse app.
         img.src = `app/${s}${taal === 'fr' ? '-fr' : ''}.png`;
         img.dataset.scherm = s;
         img.alt = '';

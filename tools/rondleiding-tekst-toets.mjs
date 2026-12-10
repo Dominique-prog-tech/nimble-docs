@@ -1,8 +1,8 @@
 // Toetst dat de gesproken tekst van de film `rondleiding` (draaiboek.mjs) LETTERLIJK het goedgekeurde scenario is
-// (content-hub/merken/nimble/rondleiding-film.md, NL en FR goedgekeurd door Dominique op 09/12/2026).
+// (content-hub/merken/nimble/rondleiding-film.md, NL en FR goedgekeurd door Dominique op 09/12/2026; EN sinds 10/12/2026).
 // De scènes verdelen een scenarioalinea over meerdere stukken; samengevoegd moeten ze het scenario opnieuw geven, per taal.
 //
-//   node tools/rondleiding-tekst-toets.mjs        → exitcode 0 enkel als beide talen woord voor woord gelijk zijn
+//   node tools/rondleiding-tekst-toets.mjs        → exitcode 0 enkel als alle drie de talen woord voor woord gelijk zijn
 //
 // Draai hem na elke wijziging aan een rondleidingsscène, en vóór elke opname: een zin die hier afwijkt, spreekt de stem uit.
 import { readFileSync } from 'node:fs';
@@ -26,7 +26,7 @@ const film = FILMS.find(([n]) => n === 'rondleiding')?.[1];
 if (!film) throw new Error('film "rondleiding" niet gevonden in draaiboek.mjs');
 
 let fout = 0;
-for (const [taal, kop] of [['nl', /^## Het scenario \(NL\)/], ['fr', /^## Le scénario \(FR\)/]]) {
+for (const [taal, kop] of [['nl', /^## Het scenario \(NL\)/], ['fr', /^## Le scénario \(FR\)/], ['en', /^## The script \(EN\)/]]) {
   const verwacht = gelijk(citaten(kop));
   const zinnen = film.scenes.map(sc => {
     const t = sc.rondleiding?.[taal];

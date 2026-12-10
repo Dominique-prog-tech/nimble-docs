@@ -39,10 +39,22 @@ const naamIn = (taal, nl) => {
 
 // De link op de slotkaart: het gesprek van twintig minuten. Zonder https:// en zonder slash op het einde: leesbaar en over te
 // tikken. ⚠️ Op 09/12/2026 gaven beide adressen nog 404: content-hub zet ze op nimble-website, en dat moet vóór de film uitgaat.
-const RONDLEIDING_LINK = { nl: 'www.nimble-erp.eu/gesprek', fr: 'www.nimble-erp.eu/fr/entretien' };
+const RONDLEIDING_LINK = { nl: 'www.nimble-erp.eu/gesprek', fr: 'www.nimble-erp.eu/fr/entretien', en: 'www.nimble-erp.eu/en/call' };
+
+// De TEKSTtaal van de kaarten. Meestal die van het scherm; de Engelse rondleiding draait over het Nederlandse scherm en zet
+// FILM_TEKST=en (10/12/2026). De motor geeft een scène de teksttaal niet mee, dus die komt hier uit de omgeving, en enkel de
+// rondleiding kent ze. Een andere waarde, of Engels over een Frans scherm, is een fout en geen terugval.
+const TEKST = process.env.FILM_TEKST ?? null;
+if (TEKST && TEKST !== 'en') throw new Error(`FILM_TEKST="${TEKST}" kent het draaiboek niet (wel: en)`);
+async function kaartTaal(p) {
+  const ui = await taalUitCookie(p);
+  if (!TEKST) return ui;
+  if (ui !== 'nl') throw new Error(`FILM_TEKST=en hoort bij het Nederlandse scherm (tenant demo), niet bij ${ui}`);
+  return 'en';
+}
 const KAARTEN = new URL('./filmkaarten/', import.meta.url).pathname;
 async function toonKaart(p, soort, scherm) {
-  const taal = await taalUitCookie(p);
+  const taal = await kaartTaal(p);
   const extra = soort === 'slot' ? `&link=${encodeURIComponent(RONDLEIDING_LINK[taal])}` : soort === 'app' ? `&scherm=${scherm}` : '';
   await p.goto(`file://${KAARTEN}kaart.html?soort=${soort}&taal=${taal}${extra}`);
   await p.locator('.kaart[data-klaar="ja"]').waitFor({ timeout: 5000 });
@@ -847,28 +859,37 @@ export const FILMS = [
     titel: {
       nl: 'Rondleiding door Nimble: een werf van de eerste aanvraag tot de factuur',
       fr: 'Visite guidée de Nimble : un chantier, de la première demande jusqu’à la facture',
+      en: 'A tour of Nimble: one job, from the first request to the invoice',
     },
     omschrijving: {
       nl: 'Een rondleiding door Nimble: een aanvraag als lead, de offerte, het project, de planning, de app op de werf, '
         + 'meerwerk, factureren naar de vordering, de nacalculatie en het dashboard',
       fr: 'Une visite de Nimble : une demande comme lead, le devis, le projet, le planning, l’app sur le chantier, les travaux '
         + 'supplémentaires, la facturation à l’avancement, le post-calcul et le tableau de bord',
+      en: 'A tour of Nimble: a request as a lead, the quote, the project, the planning, the app on site, extra work, invoicing as '
+        + 'the work progresses, the post-calculation and the dashboard',
     },
     uitvoeringen: {
-      rondleiding: { stem: true, talen: [{ ui: 'nl-BE', tekst: 'nl' }, { ui: 'fr-BE', tekst: 'fr' }] },
+      // Engels over het Nederlandse scherm (Dominique, 10/12/2026: "Engelse versie maken"; de app spreekt geen Engels). Die film
+      // bestaat ENKEL met FILM_TEKST=en: `--taal=nl` filtert in de motor op teksttaal OF schermtaal, en zou anders ook de Engelse
+      // film opnemen, met kaarten die niet weten dat ze Engels moeten zijn (zie kaartTaal bovenaan).
+      rondleiding: { stem: true, talen: TEKST === 'en'
+        ? [{ ui: 'nl-BE', tekst: 'en' }]
+        : [{ ui: 'nl-BE', tekst: 'nl' }, { ui: 'fr-BE', tekst: 'fr' }] },
     },
     scenes: [
       // 0 · Opening
-      { naam: 'opening', kop: { nl: 'Opening', fr: 'Ouverture' },
+      { naam: 'opening', kop: { nl: 'Opening', fr: 'Ouverture', en: "Opening" },
         doe: async (p) => { await toonKaart(p, 'opening-merk'); },
         merk: /Nimble/,
         rondleiding: {
           nl: 'Nimble is software voor kleine vakbedrijven: dakdekkers, installateurs, schrijnwerkers, van een eenmanszaak tot een team van twintig. In een paar minuten ziet u hoe een werf erin loopt: van de eerste aanvraag tot de factuur.',
           fr: "Nimble est un logiciel pour les petites entreprises artisanales : couvreurs, installateurs, menuisiers, de l'indépendant à une équipe de vingt personnes. En quelques minutes, vous allez voir comment un chantier y avance : de la première demande jusqu'à la facture.",
+          en: "Nimble is software for small trade businesses: roofers, installers, joiners, from a one-person business to a team of twenty. In a few minutes, you'll see how a job runs through it: from the first request to the invoice.",
         } },
 
       // 1 · Een aanvraag komt binnen: de lead uit het webformulier, met de taak die erbij hoort
-      { naam: 'aanvraag', kop: { nl: 'Een aanvraag komt binnen', fr: 'Une demande arrive' },
+      { naam: 'aanvraag', kop: { nl: 'Een aanvraag komt binnen', fr: 'Une demande arrive', en: "A request comes in" },
         doe: async (p) => {
           const taal = await taalUitCookie(p);
           await p.goto(`${BASIS}/crm/leads`); await p.waitForLoadState('networkidle');
@@ -892,8 +913,9 @@ export const FILMS = [
         rondleiding: {
           nl: 'Alles begint met een aanvraag. Is het contactformulier van uw website gekoppeld, dan staat ze meteen als lead in Nimble.',
           fr: 'Tout commence par une demande. Si le formulaire de contact de votre site est relié, elle arrive directement dans Nimble, comme lead.',
+          en: "It all starts with a request. If the contact form on your website is connected, it arrives in Nimble straight away, as a lead.",
         } },
-      { naam: 'leadbord', kop: { nl: 'Een aanvraag komt binnen', fr: 'Une demande arrive' },
+      { naam: 'leadbord', kop: { nl: 'Een aanvraag komt binnen', fr: 'Une demande arrive', en: "A request comes in" },
         doe: async (p) => {
           const taal = await taalUitCookie(p);
           await p.goto(`${BASIS}/crm/leads`); await p.waitForLoadState('networkidle');
@@ -904,10 +926,11 @@ export const FILMS = [
         rondleiding: {
           nl: 'Op het bord volgt u elke lead op, van het eerste contact tot de offerte.',
           fr: "Sur le tableau, vous suivez chaque lead, du premier contact jusqu'au devis.",
+          en: "On the board, you follow every lead, from the first contact to the quote.",
         } },
 
       // 2 · De offerte: een ontwerp met blokken (OFF-2026-0003), het menu Meer…, en een aanvaarde offerte met haar project
-      { naam: 'offerte', kop: { nl: 'De offerte', fr: 'Le devis' },
+      { naam: 'offerte', kop: { nl: 'De offerte', fr: 'Le devis', en: "The quote" },
         doe: async (p) => {
           await p.goto(`${BASIS}/verkoop/offertes`); await p.waitForLoadState('networkidle');
           await weergave(p, /^(Lijst|Liste)$/);
@@ -922,8 +945,9 @@ export const FILMS = [
         rondleiding: {
           nl: 'De offerte bouwt u op uit blokken, met werken, materialen en uren.',
           fr: 'Vous composez le devis à partir de blocs : travaux, matériaux et heures.',
+          en: "You build the quote from sections, with work items, materials and hours.",
         } },
-      { naam: 'online', kop: { nl: 'De offerte', fr: 'Le devis' },
+      { naam: 'online', kop: { nl: 'De offerte', fr: 'Le devis', en: "The quote" },
         // Het menu openen en het item aanwijzen; NIET kiezen (dat zet de offerte online). De volgende scène navigeert weg.
         doe: async (p) => {
           await klik(p, p.getByRole('button', { name: /^(Meer…|Plus…)$/ }).first());
@@ -935,8 +959,9 @@ export const FILMS = [
         rondleiding: {
           nl: 'Legt u ze online voor, dan aanvaardt of weigert de klant ze zelf.',
           fr: "Proposé en ligne, le client l'accepte ou le refuse lui-même.",
+          en: "Put it online, and the customer accepts or declines it themselves.",
         } },
-      { naam: 'aanvaard', kop: { nl: 'De offerte', fr: 'Le devis' },
+      { naam: 'aanvaard', kop: { nl: 'De offerte', fr: 'Le devis', en: "The quote" },
         doe: async (p) => {
           await p.keyboard.press('Escape');
           await p.goto(`${BASIS}/verkoop/offertes`); await p.waitForLoadState('networkidle');
@@ -952,10 +977,11 @@ export const FILMS = [
         rondleiding: {
           nl: 'Aanvaardt hij, dan maakt Nimble er een project van.',
           fr: "S'il l'accepte, Nimble en fait un projet.",
+          en: "If they accept, Nimble turns it into a project.",
         } },
 
       // 3 · Het project: tabblad Algemeen, de blokken Offertes en facturen en Werkorders
-      { naam: 'project', kop: { nl: 'Het project', fr: 'Le projet' },
+      { naam: 'project', kop: { nl: 'Het project', fr: 'Le projet', en: "The project" },
         doe: async (p) => {
           await p.goto(`${BASIS}/werk/projecten`); await p.waitForLoadState('networkidle');
           await weergave(p, /^(Lijst|Liste)$/);
@@ -966,10 +992,11 @@ export const FILMS = [
         rondleiding: {
           nl: 'Het project is de werf waar alles aan hangt: offertes, werkorders, werkbonnen en facturen. Per werf één dossier.',
           fr: "Le projet, c'est le chantier auquel tout se rattache : les devis, les ordres de travail, les bons de travail et les factures. Un dossier par chantier.",
+          en: "The project is the job everything hangs on: quotes, work orders, work sheets and invoices. One file per job.",
         } },
 
       // 4 · De planning: een werf in Te plannen AANWIJZEN, niet slepen (slepen bewaart een planning in de demo)
-      { naam: 'planning', kop: { nl: 'De planning', fr: 'Le planning' },
+      { naam: 'planning', kop: { nl: 'De planning', fr: 'Le planning', en: "The planning" },
         doe: async (p) => {
           const taal = await taalUitCookie(p);
           await p.goto(`${BASIS}/werk/planning`); await p.waitForLoadState('networkidle');
@@ -981,17 +1008,19 @@ export const FILMS = [
         rondleiding: {
           nl: 'Op de planning ziet u wie wanneer waar staat, per ploeg en per dag. U plant een werf door ze naar een dag te slepen.',
           fr: 'Le planning montre qui est où, et quand, par équipe et par jour. Vous planifiez un chantier en le faisant glisser vers un jour.',
+          en: "The planning shows who is where, and when, by crew and by day. You schedule a job by dragging it to a day.",
         } },
-      { naam: 'tellers', kop: { nl: 'De planning', fr: 'Le planning' },
+      { naam: 'tellers', kop: { nl: 'De planning', fr: 'Le planning', en: "The planning" },
         doe: async (p) => { await beweegNaar(p, p.getByText(/^(Niet startklaar|Pas prêt à démarrer)/).first()); },
         merk: /Past niet|Ne tient pas/,
         rondleiding: {
           nl: 'Is een werf niet startklaar, of past ze niet, dan ziet u dat bovenaan.',
           fr: "S'il n'est pas prêt à démarrer, ou s'il ne tient pas, vous le voyez tout en haut.",
+          en: "If a job isn't ready to start, or doesn't fit, you see it at the top.",
         } },
 
       // 5 · Op de werf: de app in een telefoonkader (filmkaarten/app/*.png), dan Meerwerken op kantoor
-      { naam: 'werf', kop: { nl: 'Op de werf', fr: 'Sur le chantier' },
+      { naam: 'werf', kop: { nl: 'Op de werf', fr: 'Sur le chantier', en: "On site" },
         doe: async (p) => {
           await toonKaart(p, 'app', 'vandaag');
           await p.waitForTimeout(1200);
@@ -1002,15 +1031,17 @@ export const FILMS = [
         rondleiding: {
           nl: 'Op de werf houdt de ploeg de uren bij met de klok in de app, en noteert ze het verbruikte materiaal op de werkbon.',
           fr: "Sur le chantier, l'équipe enregistre ses heures avec le chronomètre de l'app, et note le matériel consommé sur le bon de travail.",
+          en: "On site, the crew tracks its hours with the timer in the app, and notes the materials used on the work sheet.",
         } },
-      { naam: 'meerwerk', kop: { nl: 'Op de werf', fr: 'Sur le chantier' },
+      { naam: 'meerwerk', kop: { nl: 'Op de werf', fr: 'Sur le chantier', en: "On site" },
         doe: async (p) => { await toonScherm(p, 'meerwerk'); },
         merk: /Nimble/,
         rondleiding: {
           nl: 'Blijkt er werk nodig dat niet in de offerte stond, dan meldt ze dat als meerwerk.',
           fr: "Un travail qui ne figurait pas dans le devis s'avère nécessaire ? Elle le signale comme travail supplémentaire.",
+          en: "If work turns out to be needed that wasn't in the quote, they report it as extra work.",
         } },
-      { naam: 'tekenen', kop: { nl: 'Op de werf', fr: 'Sur le chantier' },
+      { naam: 'tekenen', kop: { nl: 'Op de werf', fr: 'Sur le chantier', en: "On site" },
         doe: async (p) => {
           await toonScherm(p, 'overzicht');
           await wisselStraks(p, 'handtekening', 3600);         // bij "en tekent hij op de telefoon"
@@ -1019,8 +1050,9 @@ export const FILMS = [
         rondleiding: {
           nl: 'Aan het einde van de dag kijkt de klant de werkbon na en tekent hij op de telefoon.',
           fr: 'En fin de journée, le client vérifie le bon de travail et le signe sur le téléphone.',
+          en: "At the end of the day, the customer checks the work sheet and signs on the phone.",
         } },
-      { naam: 'kantoor', kop: { nl: 'Op de werf', fr: 'Sur le chantier' },
+      { naam: 'kantoor', kop: { nl: 'Op de werf', fr: 'Sur le chantier', en: "On site" },
         doe: async (p) => {
           await p.goto(`${BASIS}/werk/meerwerken`); await p.waitForLoadState('networkidle');
           const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: /Kernboring|Carottage/ }).first();
@@ -1032,10 +1064,11 @@ export const FILMS = [
         rondleiding: {
           nl: 'Op kantoor ziet u elk gemeld meerwerk, over alle werven heen. Want meerwerk dat blijft liggen, wordt uitgevoerd zonder dat het aangerekend wordt.',
           fr: 'Au bureau, vous voyez chaque travail supplémentaire signalé, sur tous les chantiers. Car un travail supplémentaire qui traîne est exécuté sans être facturé.',
+          en: "At the office, you see every piece of extra work reported, across all your jobs. Because extra work that is left waiting gets done without ever being invoiced.",
         } },
 
       // 6 · Factureren: de vorderingsstaten van P2026-001, Factureren AANWIJZEN (een klik maakt een factuur), dan een factuur
-      { naam: 'vordering', kop: { nl: 'Factureren', fr: 'La facturation' },
+      { naam: 'vordering', kop: { nl: 'Factureren', fr: 'La facturation', en: "Invoicing" },
         doe: async (p) => {
           await p.goto(`${BASIS}/werk/projecten`); await p.waitForLoadState('networkidle');
           await weergave(p, /^(Lijst|Liste)$/);
@@ -1048,8 +1081,9 @@ export const FILMS = [
         rondleiding: {
           nl: 'Een grote werf factureert u naar de vordering.',
           fr: "Un grand chantier se facture à l'avancement.",
+          en: "A large job is invoiced as the work progresses.",
         } },
-      { naam: 'factureren', kop: { nl: 'Factureren', fr: 'La facturation' },
+      { naam: 'factureren', kop: { nl: 'Factureren', fr: 'La facturation', en: "Invoicing" },
         doe: async (p) => {
           const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: /Goedgekeurd|Approuvé/ }).first();
           await rij.dblclick();
@@ -1062,8 +1096,9 @@ export const FILMS = [
         rondleiding: {
           nl: 'Op een goedgekeurde vorderingsstaat maakt Factureren de factuur.',
           fr: "Sur un état d'avancement approuvé, Facturer crée la facture.",
+          en: "On an approved progress statement, one click creates the invoice.",
         } },
-      { naam: 'peppol', kop: { nl: 'Factureren', fr: 'La facturation' },
+      { naam: 'peppol', kop: { nl: 'Factureren', fr: 'La facturation', en: "Invoicing" },
         // De twee knoppen staan naast elkaar; de cursor wijst Peppol aan, Mailen staat ernaast in beeld. Niets aanklikken.
         doe: async (p) => {
           await p.goto(`${BASIS}/verkoop/facturen`); await p.waitForLoadState('networkidle');
@@ -1075,8 +1110,9 @@ export const FILMS = [
         rondleiding: {
           nl: 'Via Peppol vertrekt ze rechtstreeks naar een Belgische onderneming; een particulier krijgt ze als pdf per mail.',
           fr: 'Via Peppol, elle part directement vers une entreprise belge ; un particulier la reçoit en pdf par e-mail.',
+          en: "Through Peppol, it goes straight to a Belgian business; a private customer gets it as a PDF by email.",
         } },
-      { naam: 'openstaand', kop: { nl: 'Factureren', fr: 'La facturation' },
+      { naam: 'openstaand', kop: { nl: 'Factureren', fr: 'La facturation', en: "Invoicing" },
         doe: async (p) => {
           await p.goto(`${BASIS}/verkoop/facturen`); await p.waitForLoadState('networkidle');
           await p.locator('.dxbl-grid-table tbody tr:visible').first().waitFor({ state: 'visible', timeout: 15000 });
@@ -1087,6 +1123,7 @@ export const FILMS = [
         rondleiding: {
           nl: 'Nimble houdt bij wat er nog openstaat.',
           fr: 'Nimble suit ce qui reste à payer.',
+          en: "Nimble keeps track of what is still outstanding.",
         } },
 
       // 7 · Na de werf: een afgewerkt project met een sluitende nacalculatie (P2026-004, gemeten 09/12: marge 56 %, geen melding
@@ -1094,7 +1131,7 @@ export const FILMS = [
       //     gat DIV-8001 (zonder aankoopprijs), dat op P2026-001 hoort. In de lokale demo en demo-fr is die ene leverbonregel met
       //     de voorraadbeweging erbij aangepast; bij een heropbouw maakt de generator ze zo. Niet P2026-001 (nog geen opbrengst,
       //     en het bewuste gat) en niet P2026-002 (81 % marge oogt onecht).
-      { naam: 'nacalculatie', kop: { nl: 'Na de werf', fr: 'Après le chantier' },
+      { naam: 'nacalculatie', kop: { nl: 'Na de werf', fr: 'Après le chantier', en: "After the job" },
         doe: async (p) => {
           await p.goto(`${BASIS}/werk/projecten`); await p.waitForLoadState('networkidle');
           await weergave(p, /^(Lijst|Liste)$/);
@@ -1105,10 +1142,11 @@ export const FILMS = [
         rondleiding: {
           nl: 'Na de werf zet de nacalculatie de werkelijke kosten tegenover wat u gefactureerd hebt: de loonkost, het materiaal, de aankopen, en wat er overblijft als marge.',
           fr: "Une fois le chantier terminé, le post-calcul confronte les coûts réels à ce que vous avez facturé : la main-d'œuvre, le matériel, les achats, et ce qui reste comme marge.",
+          en: "After the job, the post-calculation compares the actual costs with what you invoiced: labour, materials, purchases, and what is left as margin.",
         } },
 
       // 8 · Elke ochtend
-      { naam: 'dashboard', kop: { nl: 'Elke ochtend', fr: 'Chaque matin' },
+      { naam: 'dashboard', kop: { nl: 'Elke ochtend', fr: 'Chaque matin', en: "Every morning" },
         doe: async (p) => {
           await p.goto(`${BASIS}/dashboard`); await p.waitForLoadState('networkidle');
           await p.waitForTimeout(1500);
@@ -1118,15 +1156,17 @@ export const FILMS = [
         rondleiding: {
           nl: 'En elke ochtend toont het dashboard wat er vandaag ligt en hoe het gaat: vier kerncijfers, en de werven die aandacht vragen.',
           fr: "Et chaque matin, le tableau de bord montre ce qui attend aujourd'hui et comment cela évolue : quatre chiffres clés, et les chantiers qui demandent votre attention.",
+          en: "And every morning, the dashboard shows what's on today and how things are going: four key figures, and the jobs that need your attention.",
         } },
 
       // 9 · Slot
-      { naam: 'slot', kop: { nl: 'Slot', fr: 'Fin' },
+      { naam: 'slot', kop: { nl: 'Slot', fr: 'Fin', en: "Closing" },
         doe: async (p) => { await toonKaart(p, 'slot'); },
         merk: /nimble-erp\.eu/,
         rondleiding: {
           nl: 'Eén simpel platform voor uw hele zaak. Wilt u zien hoe dit voor uw bedrijf werkt? Plan een gesprek van twintig minuten.',
           fr: 'Une plateforme simple pour toute votre activité. Vous voulez voir comment cela fonctionnerait pour votre entreprise ? Prenons vingt minutes pour en parler.',
+          en: "One simple platform for your whole business. Want to see how this works for your company? Book a twenty-minute call.",
         } },
     ],
   }],
