@@ -78,6 +78,24 @@
         "miniatuur": "https://vz-db1b2088-768.b-cdn.net/9ac56d73-16e6-4097-a45a-9a3476a3fae9/thumbnail.jpg",
         "gepubliceerdOp": "2026-12-10T07:26:53.781Z"
       }
+    },
+    "installateur": {
+      "nl": {
+        "guid": "3a54be02-fa84-43e5-91bf-54d7e1b58c7a",
+        "lengte": 165.44,
+        "titel": "Een storing bij een warmtepomp, van het telefoontje tot de factuur",
+        "omschrijving": "Nimble voor installateurs: het serviceverzoek en de werkorder, de installatie met haar garantie en QR-sticker, de planning per ploeg, de werkbon in de app, factureren in regie en het onderhoudscontract",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/3a54be02-fa84-43e5-91bf-54d7e1b58c7a/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-11T09:37:27.827Z"
+      },
+      "fr": {
+        "guid": "afedb413-879a-4324-8e63-9b23d7a73c72",
+        "lengte": 161.12,
+        "titel": "Une panne de pompe à chaleur, du coup de téléphone jusqu'à la facture",
+        "omschrijving": "Nimble pour les installateurs : la demande d'intervention et l'ordre de travail, l'installation avec sa garantie et son autocollant QR, le planning par équipe, le bon de travail dans l'application, la facturation en régie et le contrat d'entretien",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/afedb413-879a-4324-8e63-9b23d7a73c72/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-11T09:40:49.514Z"
+      }
     }
   }
 }
