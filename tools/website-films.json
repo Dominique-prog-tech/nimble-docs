@@ -105,6 +105,60 @@
         "omschrijving": "Nimble voor dakwerkers: het projectdossier, de planning per ploeg, meerwerk melden in de app en laten goedkeuren, en de vorderingsstaat van posten tot factuur",
         "miniatuur": "https://vz-db1b2088-768.b-cdn.net/ce20f414-dca6-4255-bd8e-c918a0fb6ade/thumbnail.jpg",
         "gepubliceerdOp": "2026-12-11T12:42:06.498Z"
+      },
+      "fr": {
+        "guid": "147f7e46-28dc-439e-8ba2-5c6de20c7562",
+        "lengte": 136.72,
+        "titel": "Un toit plat, de l'offre acceptée au deuxième état d'avancement",
+        "omschrijving": "Nimble pour les couvreurs : le dossier du chantier, le planning par équipe, signaler des travaux supplémentaires dans l'application et les faire approuver, et l'état d'avancement des postes jusqu'à la facture",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/147f7e46-28dc-439e-8ba2-5c6de20c7562/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-11T14:35:11.197Z"
+      }
+    },
+    "interieur": {
+      "nl": {
+        "guid": "fa69c0b1-b3a1-42ee-8812-4d30656da473",
+        "lengte": 125.2,
+        "titel": "Een maatkeuken, van de offerte met opties tot een voorbereide plaatsing",
+        "omschrijving": "Nimble voor schrijnwerkers en interieurbouwers: offertes met opties, het materiaal uit de offerte, bestellen bij uw leveranciers, de werfvoorbereiding en het orderboek",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/fa69c0b1-b3a1-42ee-8812-4d30656da473/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-11T15:59:48.879Z"
+      },
+      "fr": {
+        "guid": "e44449cf-a33a-4de9-9051-23d1ea28fe03",
+        "lengte": 115.52,
+        "titel": "Une cuisine sur mesure, du devis avec options à une pose préparée",
+        "omschrijving": "Nimble pour les menuisiers et les agenceurs : des devis avec options, le matériel repris du devis, les commandes à vos fournisseurs, la préparation du chantier et le carnet de commandes",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/e44449cf-a33a-4de9-9051-23d1ea28fe03/thumbnail_324f68c5.jpg",
+        "gepubliceerdOp": "2026-12-11T16:56:09.374Z"
+      }
+    },
+    "tuin": {
+      "nl": {
+        "guid": "9db3cbdf-9287-400f-8ea2-999f6db06caf",
+        "lengte": 97.84,
+        "titel": "Een tuinaanleg, van de planning van de ploeg tot de factuur en de aanmaning",
+        "omschrijving": "Nimble voor tuinaannemers: ploegen plannen door te slepen, de klok van de ploeg in de app, werkbonnen met wie er stond en hoeveel uur, factureren in regie en aanmaningen",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/9db3cbdf-9287-400f-8ea2-999f6db06caf/thumbnail_4409f7ea.jpg",
+        "gepubliceerdOp": "2026-12-11T19:39:17.09Z"
+      },
+      "fr": {
+        "guid": "f0adecf5-b7bd-4cc7-8bd2-9fd0291f4c63",
+        "lengte": 98.4,
+        "titel": "Un aménagement de jardin, du planning de l'équipe à la facture et au rappel",
+        "omschrijving": "Nimble pour les jardiniers et paysagistes : planifier les équipes par glisser-déposer, le chronomètre de l'équipe dans l'app, des bons de travail avec qui était là et combien d'heures, la facturation en régie et les rappels",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/f0adecf5-b7bd-4cc7-8bd2-9fd0291f4c63/thumbnail_f56a528b.jpg",
+        "gepubliceerdOp": "2026-12-11T20:40:07.009Z"
+      }
+    },
+    "wellness": {
+      "nl": {
+        "guid": "e30a3a32-d8d3-4376-abe4-62fd9c5fa18c",
+        "lengte": 101.44,
+        "titel": "Een wellnessruimte op maat, van de offerte tot het laatste opleverpunt",
+        "omschrijving": "Nimble voor wellness en sauna: een offerte in blokken die de klant online aanvaardt, facturen in schijven volgens een schema, opleverpunten met een eigenaar en een datum, het opleverdocument laten tekenen en de open punten van alle projecten",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/e30a3a32-d8d3-4376-abe4-62fd9c5fa18c/thumbnail_003bc9f5.jpg",
+        "gepubliceerdOp": "2026-12-12T05:26:40.503Z"
       }
     }
   }
