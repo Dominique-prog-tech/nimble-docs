@@ -4,6 +4,8 @@
   rondleiding van CreditSoft (creditsoft-docs/tools/filmkaarten/kaart.html). Eén sjabloon, gekozen met de zoekparameters:
     ?soort=opening-merk&taal=nl          het logo en de kernbelofte
     ?soort=slot&taal=fr&link=…           de kernbelofte, dan de vraag met de link
+    ?soort=slot-proef&taal=nl&link=…     idem, met de proefversie in plaats van het gesprek (de segmentfilms, 11/12/2026:
+                                         de installateursfilm eindigt op "Probeer het twee weken", zoals de installateurspagina)
     ?soort=app&taal=nl&scherm=klok       de mobiele app in een telefoonkader; window.toonScherm('meerwerk') wisselt zonder
                                          de pagina te herladen (de motor neemt één pagina op)
   1920×1080, zoals elke film. De teksten komen letterlijk uit content-hub/merken/nimble/rondleiding-film.md (NL en FR
@@ -73,13 +75,24 @@
     <div class="klein"><div class="merk"><img src="logo.svg" alt=""><span>Nimble</span></div></div>
   </section>
 
+  <section class="kaart slot" data-soort="slot-proef">
+    <div class="belofte" data-taal="nl">Eén simpel platform<br><span class="tweede">voor uw hele zaak.</span></div>
+    <div class="belofte" data-taal="fr">Une plateforme simple<br><span class="tweede">pour toute votre activité.</span></div>
+    <div class="vraag" data-taal="nl">Twee weken gratis proberen</div>
+    <div class="vraag" data-taal="fr">Deux semaines d'essai gratuit</div>
+    <div class="link"></div>
+    <div class="klein"><div class="merk"><img src="logo.svg" alt=""><span>Nimble</span></div></div>
+  </section>
+
   <section class="kaart app" data-soort="app">
     <div class="telefoon"><div class="scherm"></div></div>
     <div class="klein"><div class="merk"><img src="logo.svg" alt=""><span>Nimble</span></div></div>
   </section>
 
 <script>
-  const SCHERMEN = ['vandaag', 'klok', 'materiaal', 'meerwerk', 'overzicht', 'handtekening'];
+  // De zes van de rondleiding, het meerwerk van de dakfilm (11/12/2026; sinds dezelfde dag ook in het Frans, voor demo-dak-fr) en de klok van
+  // de tuinfilm (11/12/2026, demo-tuin en demo-tuin-fr).
+  const SCHERMEN = ['vandaag', 'klok', 'materiaal', 'meerwerk', 'overzicht', 'handtekening', 'meerwerk-dak', 'klok-tuin'];
   const q = new URLSearchParams(location.search);
   const soort = q.get('soort'), taal = q.get('taal');
   const kaart = document.querySelector(`.kaart[data-soort="${soort}"]`);

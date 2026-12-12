@@ -11,88 +11,19 @@
 // daarna wordt NIET bewaard. Na de opname opruimen: de offertes, hun blok, record_history, de auditregels in
 // nimble_control en de teller in crm.number_series (een nieuwe offerte openen verbruikt al een nummer).
 
-import { readFileSync } from 'node:fs';
 import { BASIS } from './aansturing.mjs';
 import { beweegNaar, klik, tabblad } from '/Users/dominique/projects/adm-appkit/tools/schermmachinerie/browser.mjs';
 
-// ── Hulp voor de rondleiding (film `rondleiding`, 09/12/2026) ─────────────────────────────────────────────────────────────
-// De schermtaal uit de cultuurcookie (HttpOnly, maar de browsercontext geeft ze). Geen terugval: een onbekende waarde laat
-// de scène vallen in plaats van stil de Nederlandse kaart of namen te tonen. Naar het model van de rondleiding van CreditSoft.
-async function taalUitCookie(p) {
-  const k = (await p.context().cookies()).find(c => c.name === '.AspNetCore.Culture');
-  const w = decodeURIComponent(k?.value ?? '');
-  if (/fr-BE/.test(w)) return 'fr';
-  if (/nl-BE/.test(w)) return 'nl';
-  throw new Error(`taal van de opname onbekend (cultuurcookie: "${w}")`);
-}
-
-// De Franse rondleiding draait in demo-fr (FILM_TENANT=demo-fr, beslist door Dominique op 09/12/2026). Daar heten de records
-// anders: het woordenboek van de demogenerator (TestData/demo-fr.json) is de bron, zoals in de beeldronde. Eén bron, zodat de
-// naam die de generator schrijft en de naam die de film zoekt dezelfde zijn. Een tekst die er niet in staat, is een fout.
-const DEMO_FR = JSON.parse(readFileSync('/Users/dominique/projects/adm-nimble/src/Host/Nimble.Host.Web/TestData/demo-fr.json', 'utf8'));
-const naamIn = (taal, nl) => {
-  if (taal === 'nl') return nl;
-  const v = DEMO_FR[nl];
-  if (!v) throw new Error(`"${nl}" staat niet in demo-fr.json: zoek op een volledige naam zoals de demogenerator ze schrijft`);
-  return v;
-};
-
-// De link op de slotkaart: het gesprek van twintig minuten. Zonder https:// en zonder slash op het einde: leesbaar en over te
-// tikken. ⚠️ Op 09/12/2026 gaven beide adressen nog 404: content-hub zet ze op nimble-website, en dat moet vóór de film uitgaat.
-const RONDLEIDING_LINK = { nl: 'www.nimble-erp.eu/gesprek', fr: 'www.nimble-erp.eu/fr/entretien', en: 'www.nimble-erp.eu/en/call' };
-
-const KAARTEN = new URL('./filmkaarten/', import.meta.url).pathname;
-
-// De kaarten volgen de TEKSTtaal, niet die van het scherm: de Engelse rondleiding draait over het Nederlandse scherm. De motor
-// geeft die mee als derde parameter van doe (adm-appkit 4b2fb28, 10/12/2026); tot dan stond hier FILM_TEKST=en. Ontbreekt ze
-// (een motor van vóór die versie), dan is dat een fout en geen terugval op de cultuurcookie: die zegt bij Engels "nl".
-async function toonKaart(p, taal, soort, scherm) {
-  if (!['nl', 'fr', 'en'].includes(taal)) throw new Error(`toonKaart: teksttaal "${taal}" onbekend; de motor geeft { ui, tekst } mee sinds adm-appkit 4b2fb28`);
-  const extra = soort === 'slot' ? `&link=${encodeURIComponent(RONDLEIDING_LINK[taal])}` : soort === 'app' ? `&scherm=${scherm}` : '';
-  await p.goto(`file://${KAARTEN}kaart.html?soort=${soort}&taal=${taal}${extra}`);
-  await p.locator('.kaart[data-klaar="ja"]').waitFor({ timeout: 5000 });
-  if (soort === 'app') await p.locator(`.kaart[data-scherm="${scherm}"]`).waitFor({ timeout: 5000 });
-  await p.mouse.move(1900, 1060);                          // de cursor uit het midden van de kaart
-  await p.waitForTimeout(900);                             // de kaart schuift in (0,9 s)
-}
-// Een ander scherm van de app op dezelfde kaart (geen nieuwe pagina: het telefoonkader blijft staan en vloeit over).
-async function toonScherm(p, scherm) {
-  const ok = await p.evaluate(s => window.toonScherm?.(s) === true, scherm);
-  if (!ok) throw new Error(`de app-kaart kent het scherm "${scherm}" niet (of staat niet open)`);
-  await p.locator(`.kaart[data-scherm="${scherm}"]`).waitFor({ timeout: 5000 });
-  await p.waitForTimeout(600);                             // de overvloeiing (0,5 s)
-}
-// Wisselt het scherm TERWIJL de stem spreekt: de motor begint pas te spreken als `doe` klaar is, en één zin toont hier twee
-// schermen ("de klok …, en het materiaal …"). Een timer IN de pagina, zodat er niets van Node meeloopt na `doe`. De tijd is
-// afgestemd op de huisstem; is een scherm te vroeg of te laat, pas dan enkel dit getal aan.
-const wisselStraks = (p, scherm, ms) => p.evaluate(([s, t]) => { setTimeout(() => window.toonScherm(s), t); }, [scherm, ms]);
-
-// De weergave Bord of Lijst kiezen bovenaan een lijst met twee weergaven (Leads, Offertes).
-const weergave = async (p, patroon) => {
-  const knop = p.getByText(patroon).first();
-  await knop.waitFor({ state: 'visible', timeout: 15000 });
-  await klik(p, knop);
-  await p.waitForTimeout(1200);
-};
-
-// Een rij in een lijst openen op een tekst die erin staat (dubbelklik, zoals een gebruiker).
-const openRij = async (p, tekst) => {
-  const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: tekst }).first();
-  await rij.waitFor({ state: 'visible', timeout: 15000 });
-  await beweegNaar(p, rij);
-  await rij.dblclick();
-  await p.waitForSelector('.adm-fiche', { timeout: 15000 });
-  await p.waitForTimeout(1200);
-};
-
-// Zoeken in de lijst, letter per letter — de kijker ziet de lijst krimpen.
-const zoek = async (p, tekst) => {
-  const z = p.locator('input[type="search"]:visible, input[placeholder*="oek" i]:visible, input[placeholder*="echerch" i]:visible').first();
-  await klik(p, z);
-  await z.fill('');
-  await z.type(tekst, { delay: 90 });
-  await p.waitForTimeout(1500);
-};
+import { taalUitCookie, naamIn, DEMO_FR, RONDLEIDING_LINK, KAARTEN, toonKaart, toonScherm, wisselStraks, weergave, openRij, zoek } from './filmhulp.mjs';
+// De badkamerfilm is vertrouwelijk (12/12/2026): draaiboek-badkamer.mjs staat enkel lokaal (.gitignore). Is het er niet, dan
+// kent dit draaiboek die film gewoon niet.
+const BADKAMERFILM = await import('./draaiboek-badkamer.mjs').then(m => m.BADKAMERFILM, () => null);
+import { INSTALLATEURSFILM } from './draaiboek-installateur.mjs';
+import { DAKFILM } from './draaiboek-dak.mjs';
+import { INTERIEURFILM } from './draaiboek-interieur.mjs';
+import { TUINFILM } from './draaiboek-tuin.mjs';
+import { WELLNESSFILM } from './draaiboek-wellness.mjs';
+import { AANNEMERSFILM } from './draaiboek-aannemer.mjs';
 
 export const FILMS = [
   // ── AAN DE SLAG (16/10/2026, op vraag van Dominique) ─────────────────────────────────────────────────────
@@ -1160,4 +1091,18 @@ export const FILMS = [
         } },
     ],
   }],
+  // ── DE BADKAMERFILM (10/12/2026), enkel als het lokale draaiboek-badkamer.mjs er is ──
+  ...(BADKAMERFILM ? [BADKAMERFILM] : []),
+  // ── DE INSTALLATEURSFILM (11/12/2026): de eerste segmentfilm, in demo-installateur — zie draaiboek-installateur.mjs ──
+  INSTALLATEURSFILM,
+  // ── DE DAKFILM (11/12/2026): de tweede segmentfilm, in demo-dak, enkel NL — zie draaiboek-dak.mjs ──
+  DAKFILM,
+  // ── DE INTERIEURFILM (11/12/2026): de derde segmentfilm, in demo-interieur, eerst enkel NL — zie draaiboek-interieur.mjs ──
+  INTERIEURFILM,
+  // ── DE TUINFILM (11/12/2026): de vierde segmentfilm, in demo-tuin, eerst enkel NL — zie draaiboek-tuin.mjs ──
+  TUINFILM,
+  // ── DE WELLNESSFILM (11/12/2026): de vijfde segmentfilm, in demo-wellness, eerst enkel NL — zie draaiboek-wellness.mjs ──
+  WELLNESSFILM,
+  // ── DE AANNEMERSFILM (12/12/2026): de zesde segmentfilm, in demo-aannemer, eerst enkel NL — zie draaiboek-aannemer.mjs ──
+  AANNEMERSFILM,
 ];

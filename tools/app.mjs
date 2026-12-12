@@ -7,7 +7,9 @@
 // niet op id: de demo-generator maakt bij een nieuwe aanmaak nieuwe id's, de namen en nummers blijven.
 export const PAKKET = {
   naam:    'Nimble',
-  basis:   'http://localhost:5145',
+  // ⚠️ FILM_BASIS kiest een andere app voor ÉÉN ronde (10/12/2026): de badkamerfilm draait tegen de eigen app op 5197, met tenant
+  //    demo-badkamer (FILM_TENANT). Zonder: de preview op 5145, zoals altijd.
+  basis:   process.env.FILM_BASIS ?? 'http://localhost:5145',
   repo:    '/Users/dominique/projects/adm-nimble',
   // Het wachtwoord komt uit user-secrets van de Host (UserSecretsId in Nimble.Host.Web.csproj). Nooit printen.
   secrets: `${process.env.HOME}/.microsoft/usersecrets/fde8d6e2-f9e0-4397-bd76-17900e705b69/secrets.json`,

@@ -1,0 +1,32 @@
+// Vult de tenant demo-dak met de dakset (de dakfilm, zie docs/scenario-dakfilm.md in adm-nimble), via de knop op /beheer/conversie.
+// Drie rondes: de tweede maakt er nog een paar, de derde hoort er GEEN te maken; anders stopt dit luid.
+//
+//   FILM_BASIS=http://localhost:5197 FILM_TENANT=demo-dak node tools/dak-vul.mjs
+//
+// ⚠️ Enkel op demo-dak en demo-dak-fr (de Franse film, met de gegevens in het Frans): de dakgenerator weigert zelf elke andere
+//    tenant, en dit script ook.
+//   FILM_BASIS=http://localhost:5197 FILM_TENANT=demo-dak-fr node tools/dak-vul.mjs
+import { chromium } from '/Users/dominique/projects/adm-nimble/tests/Nimble.Tests/bin/Debug/net10.0/.playwright/package/index.mjs';
+import { meldAan, gebruiker, wachtwoord, BASIS } from './aansturing.mjs';
+
+const FILMTENANTS = ['demo-dak', 'demo-dak-fr'];
+if (!FILMTENANTS.includes(process.env.FILM_TENANT)) { console.error(`⛔ enkel met FILM_TENANT=${FILMTENANTS.join(' of ')}`); process.exit(1); }
+const b = await chromium.launch();
+const p = await (await b.newContext({ viewport: { width: 1600, height: 1000 } })).newPage();
+let laatste = null;
+try {
+  await meldAan(p, gebruiker, wachtwoord, true);
+  for (const ronde of [1, 2, 3]) {
+    await p.goto(BASIS + '/beheer/conversie'); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200);
+    await p.getByRole('button', { name: /^Genereer demo-gegevens$/ }).click();
+    const klaar = p.getByText(/\d+ aangemaakt, \d+ stonden er al\./);
+    await Promise.race([klaar.waitFor({ timeout: 600000 }), p.locator('.alert-danger').first().waitFor({ timeout: 600000 })]);
+    const fout = await p.locator('.alert-danger').allInnerTexts();
+    if (fout.length) throw new Error(`ronde ${ronde}: ${fout.join(' ')}`);
+    const tekst = await klaar.innerText();
+    laatste = Number(tekst.match(/^(\d+)/)[1]);
+    console.log(`ronde ${ronde}: ${tekst}`);
+  }
+  if (laatste !== 0) throw new Error(`de derde ronde maakte nog ${laatste} aan: de set komt niet tot rust`);
+  console.log(`✅ ${process.env.FILM_TENANT} gevuld`);
+} finally { await b.close(); }

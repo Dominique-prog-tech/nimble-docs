@@ -1378,5 +1378,723 @@
     "gepubliceerdOp": "2026-12-10T07:26:53.781",
     "gepubliceerdeHash": "44f071c88ca00fc5",
     "embed": "https://iframe.mediadelivery.net/embed/781262/9ac56d73-16e6-4097-a45a-9a3476a3fae9"
+  },
+  "installateur-segmentfilm-nl": {
+    "film": "installateur",
+    "taal": "nl-BE",
+    "tekst": "nl",
+    "pagina": null,
+    "lengte": 165.44,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/werk/serviceverzoeken",
+      "/werk/planning",
+      "/werk/werkorders",
+      "/werk/projecten",
+      "/werk/onderhoud"
+    ],
+    "app": {
+      "sha": "6e7e73820e46cbd3f92f46388ddb2c1733e7b097",
+      "vuil": false
+    },
+    "titel": "Een storing bij een warmtepomp, van het telefoontje tot de factuur",
+    "omschrijving": "Nimble voor installateurs: het serviceverzoek en de werkorder, de installatie met haar garantie en QR-sticker, de planning per ploeg, de werkbon in de app, factureren in regie en het onderhoudscontract",
+    "hash": "b60937ee8b281e24",
+    "guid": "3a54be02-fa84-43e5-91bf-54d7e1b58c7a",
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.13,
+        "eind": 10.71
+      },
+      {
+        "titel": "De melding",
+        "start": 15.62,
+        "eind": 58.25
+      },
+      {
+        "titel": "De installatie",
+        "start": 64.6,
+        "eind": 75.42
+      },
+      {
+        "titel": "Planning en werkbon",
+        "start": 84.69,
+        "eind": 117.42
+      },
+      {
+        "titel": "Factuur en onderhoud",
+        "start": 124.94,
+        "eind": 152.06
+      },
+      {
+        "titel": "Slot",
+        "start": 154.53,
+        "eind": 163.02
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/3a54be02-fa84-43e5-91bf-54d7e1b58c7a/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-11T09:37:27.827",
+    "gepubliceerdeHash": "b60937ee8b281e24",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/3a54be02-fa84-43e5-91bf-54d7e1b58c7a"
+  },
+  "installateur-segmentfilm-fr": {
+    "film": "installateur",
+    "taal": "fr-BE",
+    "tekst": "fr",
+    "pagina": null,
+    "lengte": 161.12,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/werk/serviceverzoeken",
+      "/werk/planning",
+      "/werk/werkorders",
+      "/werk/projecten",
+      "/werk/onderhoud"
+    ],
+    "app": {
+      "sha": "615d543b5631919beb04f2c2eb84a86b82debf97",
+      "vuil": false
+    },
+    "titel": "Une panne de pompe à chaleur, du coup de téléphone jusqu'à la facture",
+    "omschrijving": "Nimble pour les installateurs : la demande d'intervention et l'ordre de travail, l'installation avec sa garantie et son autocollant QR, le planning par équipe, le bon de travail dans l'application, la facturation en régie et le contrat d'entretien",
+    "hash": "35ed1dc9d615ff3b",
+    "guid": "afedb413-879a-4324-8e63-9b23d7a73c72",
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.13,
+        "eind": 9.6
+      },
+      {
+        "titel": "La demande",
+        "start": 14.54,
+        "eind": 55.32
+      },
+      {
+        "titel": "L'installation",
+        "start": 61.78,
+        "eind": 72.83
+      },
+      {
+        "titel": "Planning et bon de travail",
+        "start": 82.11,
+        "eind": 114.6
+      },
+      {
+        "titel": "Facture et entretien",
+        "start": 122.09,
+        "eind": 147.98
+      },
+      {
+        "titel": "Pour finir",
+        "start": 150.44,
+        "eind": 158.7
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/afedb413-879a-4324-8e63-9b23d7a73c72/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-11T09:40:49.514",
+    "gepubliceerdeHash": "35ed1dc9d615ff3b",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/afedb413-879a-4324-8e63-9b23d7a73c72"
+  },
+  "dak-segmentfilm-nl": {
+    "film": "dak",
+    "taal": "nl-BE",
+    "tekst": "nl",
+    "pagina": null,
+    "lengte": 136.2,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/werk/projecten",
+      "/werk/planning",
+      "/werk/meerwerken"
+    ],
+    "app": {
+      "sha": "34df614880d41b1dfdf057852960d47879a97920",
+      "vuil": false
+    },
+    "titel": "Een plat dak, van de aanvaarde offerte tot de tweede vorderingsstaat",
+    "omschrijving": "Nimble voor dakwerkers: het projectdossier, de planning per ploeg, meerwerk melden in de app en laten goedkeuren, en de vorderingsstaat van posten tot factuur",
+    "hash": "3f1c6a7f4fcabc6c",
+    "guid": "ce20f414-dca6-4255-bd8e-c918a0fb6ade",
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.13,
+        "eind": 8.24
+      },
+      {
+        "titel": "Het dossier",
+        "start": 16.88,
+        "eind": 23.96
+      },
+      {
+        "titel": "De werf",
+        "start": 31.73,
+        "eind": 49.59
+      },
+      {
+        "titel": "Het meerwerk",
+        "start": 55.02,
+        "eind": 75.62
+      },
+      {
+        "titel": "De vorderingsstaat",
+        "start": 83.61,
+        "eind": 121.84
+      },
+      {
+        "titel": "Slot",
+        "start": 126.84,
+        "eind": 133.78
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/ce20f414-dca6-4255-bd8e-c918a0fb6ade/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-11T12:42:06.498",
+    "gepubliceerdeHash": "3f1c6a7f4fcabc6c",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/ce20f414-dca6-4255-bd8e-c918a0fb6ade"
+  },
+  "dak-segmentfilm-fr": {
+    "film": "dak",
+    "taal": "fr-BE",
+    "tekst": "fr",
+    "pagina": null,
+    "lengte": 136.72,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/werk/projecten",
+      "/werk/planning",
+      "/werk/meerwerken"
+    ],
+    "app": {
+      "sha": "cf91678977d2e7dfbe4a0806a77f351838f6c4da",
+      "vuil": true
+    },
+    "titel": "Un toit plat, de l'offre acceptée au deuxième état d'avancement",
+    "omschrijving": "Nimble pour les couvreurs : le dossier du chantier, le planning par équipe, signaler des travaux supplémentaires dans l'application et les faire approuver, et l'état d'avancement des postes jusqu'à la facture",
+    "hash": "d27ce67114472241",
+    "guid": "147f7e46-28dc-439e-8ba2-5c6de20c7562",
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.12,
+        "eind": 6.46
+      },
+      {
+        "titel": "Le dossier",
+        "start": 14.85,
+        "eind": 22.25
+      },
+      {
+        "titel": "Le chantier",
+        "start": 29.95,
+        "eind": 49.48
+      },
+      {
+        "titel": "Les travaux supplémentaires",
+        "start": 55.02,
+        "eind": 77.5
+      },
+      {
+        "titel": "L'état d'avancement",
+        "start": 85.6,
+        "eind": 120.48
+      },
+      {
+        "titel": "Pour finir",
+        "start": 126.64,
+        "eind": 134.31
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/147f7e46-28dc-439e-8ba2-5c6de20c7562/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-11T14:35:11.197",
+    "gepubliceerdeHash": "d27ce67114472241",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/147f7e46-28dc-439e-8ba2-5c6de20c7562"
+  },
+  "interieur-segmentfilm-nl": {
+    "film": "interieur",
+    "taal": "nl-BE",
+    "tekst": "nl",
+    "pagina": null,
+    "lengte": 125.2,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/verkoop/offertes",
+      "/werk/projecten",
+      "/inkoop/te-bestellen",
+      "/werk/openstaande-punten",
+      "/verkoop/orderboek"
+    ],
+    "app": {
+      "sha": "b3acfc9cce58eda7f1dc0662f0fff2e0b25fbf6a",
+      "vuil": false
+    },
+    "titel": "Een maatkeuken, van de offerte met opties tot een voorbereide plaatsing",
+    "omschrijving": "Nimble voor schrijnwerkers en interieurbouwers: offertes met opties, het materiaal uit de offerte, bestellen bij uw leveranciers, de werfvoorbereiding en het orderboek",
+    "hash": "01c9f1197d48bea7",
+    "guid": "fa69c0b1-b3a1-42ee-8812-4d30656da473",
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.13,
+        "eind": 7.26
+      },
+      {
+        "titel": "De offerte",
+        "start": 14.46,
+        "eind": 44.96
+      },
+      {
+        "titel": "Het materiaal",
+        "start": 52.74,
+        "eind": 79.03
+      },
+      {
+        "titel": "De voorbereiding",
+        "start": 85.82,
+        "eind": 100.9
+      },
+      {
+        "titel": "Het orderboek",
+        "start": 104.36,
+        "eind": 113.34
+      },
+      {
+        "titel": "Slot",
+        "start": 115.84,
+        "eind": 122.78
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/fa69c0b1-b3a1-42ee-8812-4d30656da473/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-11T15:59:48.879",
+    "gepubliceerdeHash": "01c9f1197d48bea7",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/fa69c0b1-b3a1-42ee-8812-4d30656da473"
+  },
+  "interieur-segmentfilm-fr": {
+    "film": "interieur",
+    "taal": "fr-BE",
+    "tekst": "fr",
+    "pagina": null,
+    "lengte": 115.52,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/verkoop/offertes",
+      "/werk/projecten",
+      "/inkoop/te-bestellen",
+      "/werk/openstaande-punten",
+      "/verkoop/orderboek"
+    ],
+    "app": {
+      "sha": "712271964d37bafda0526b4b5ffe4f880064b24a",
+      "vuil": false
+    },
+    "titel": "Une cuisine sur mesure, du devis avec options à une pose préparée",
+    "omschrijving": "Nimble pour les menuisiers et les agenceurs : des devis avec options, le matériel repris du devis, les commandes à vos fournisseurs, la préparation du chantier et le carnet de commandes",
+    "hash": "09f3a8303818059b",
+    "guid": "e44449cf-a33a-4de9-9051-23d1ea28fe03",
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.14,
+        "eind": 5.33
+      },
+      {
+        "titel": "Le devis",
+        "start": 11.68,
+        "eind": 41.08
+      },
+      {
+        "titel": "Le matériel",
+        "start": 48.52,
+        "eind": 72.14
+      },
+      {
+        "titel": "La préparation",
+        "start": 78.73,
+        "eind": 91.72
+      },
+      {
+        "titel": "Le carnet de commandes",
+        "start": 95.14,
+        "eind": 102.96
+      },
+      {
+        "titel": "Pour finir",
+        "start": 105.44,
+        "eind": 113.11
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/e44449cf-a33a-4de9-9051-23d1ea28fe03/thumbnail_324f68c5.jpg",
+    "gepubliceerdOp": "2026-12-11T16:56:09.374",
+    "gepubliceerdeHash": "09f3a8303818059b",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/e44449cf-a33a-4de9-9051-23d1ea28fe03"
+  },
+  "tuin-segmentfilm-nl": {
+    "film": "tuin",
+    "taal": "nl-BE",
+    "tekst": "nl",
+    "pagina": null,
+    "lengte": 97.84,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/werk/ploegen",
+      "/werk/planning",
+      "/werk/werkbonnen",
+      "/werk/projecten",
+      "/verkoop/rappels"
+    ],
+    "app": {
+      "sha": "f1c265896a453ff0eab09ce497995e94d1e7054a",
+      "vuil": false
+    },
+    "titel": "Een tuinaanleg, van de planning van de ploeg tot de factuur en de aanmaning",
+    "omschrijving": "Nimble voor tuinaannemers: ploegen plannen door te slepen, de klok van de ploeg in de app, werkbonnen met wie er stond en hoeveel uur, factureren in regie en aanmaningen",
+    "hash": "cf64ee653c89cebf",
+    "guid": "9db3cbdf-9287-400f-8ea2-999f6db06caf",
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.13,
+        "eind": 6.79
+      },
+      {
+        "titel": "De planning",
+        "start": 10.16,
+        "eind": 32.69
+      },
+      {
+        "titel": "De uren",
+        "start": 35.23,
+        "eind": 52.22
+      },
+      {
+        "titel": "De factuur",
+        "start": 58.23,
+        "eind": 68.62
+      },
+      {
+        "titel": "De aanmaning",
+        "start": 71.67,
+        "eind": 85.99
+      },
+      {
+        "titel": "Slot",
+        "start": 88.48,
+        "eind": 95.42
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/9db3cbdf-9287-400f-8ea2-999f6db06caf/thumbnail_4409f7ea.jpg",
+    "gepubliceerdOp": "2026-12-11T19:39:17.09",
+    "gepubliceerdeHash": "cf64ee653c89cebf",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/9db3cbdf-9287-400f-8ea2-999f6db06caf"
+  },
+  "tuin-segmentfilm-fr": {
+    "film": "tuin",
+    "taal": "fr-BE",
+    "tekst": "fr",
+    "pagina": null,
+    "lengte": 98.4,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/werk/ploegen",
+      "/werk/planning",
+      "/werk/werkbonnen",
+      "/werk/projecten",
+      "/verkoop/rappels"
+    ],
+    "app": {
+      "sha": "70934eda969d342a300336a369eeee70798e60c6",
+      "vuil": false
+    },
+    "titel": "Un aménagement de jardin, du planning de l'équipe à la facture et au rappel",
+    "omschrijving": "Nimble pour les jardiniers et paysagistes : planifier les équipes par glisser-déposer, le chronomètre de l'équipe dans l'app, des bons de travail avec qui était là et combien d'heures, la facturation en régie et les rappels",
+    "hash": "da0617a0625a2774",
+    "guid": "f0adecf5-b7bd-4cc7-8bd2-9fd0291f4c63",
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.14,
+        "eind": 5.88
+      },
+      {
+        "titel": "Le planning",
+        "start": 9.24,
+        "eind": 33.86
+      },
+      {
+        "titel": "Les heures",
+        "start": 36.35,
+        "eind": 53.99
+      },
+      {
+        "titel": "La facture",
+        "start": 59.96,
+        "eind": 69.48
+      },
+      {
+        "titel": "Le rappel",
+        "start": 72.61,
+        "eind": 85.83
+      },
+      {
+        "titel": "Pour finir",
+        "start": 88.31,
+        "eind": 95.98
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/f0adecf5-b7bd-4cc7-8bd2-9fd0291f4c63/thumbnail_f56a528b.jpg",
+    "gepubliceerdOp": "2026-12-11T20:40:07.009",
+    "gepubliceerdeHash": "da0617a0625a2774",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/f0adecf5-b7bd-4cc7-8bd2-9fd0291f4c63"
+  },
+  "wellness-segmentfilm-nl": {
+    "film": "wellness",
+    "taal": "nl-BE",
+    "tekst": "nl",
+    "pagina": null,
+    "lengte": 101.44,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/werk/projecten",
+      "/werk/openstaande-punten"
+    ],
+    "app": {
+      "sha": "695b839ff14281771dd5961d93ee8211124c5d85",
+      "vuil": true
+    },
+    "titel": "Een wellnessruimte op maat, van de offerte tot het laatste opleverpunt",
+    "omschrijving": "Nimble voor wellness en sauna: een offerte in blokken die de klant online aanvaardt, facturen in schijven volgens een schema, opleverpunten met een eigenaar en een datum, het opleverdocument laten tekenen en de open punten van alle projecten",
+    "hash": "40f0ad2200db14d3",
+    "guid": "e30a3a32-d8d3-4376-abe4-62fd9c5fa18c",
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.12,
+        "eind": 7.18
+      },
+      {
+        "titel": "De offerte",
+        "start": 10.3,
+        "eind": 36.66
+      },
+      {
+        "titel": "In schijven",
+        "start": 38.97,
+        "eind": 53.1
+      },
+      {
+        "titel": "De oplevering",
+        "start": 59.95,
+        "eind": 79.51
+      },
+      {
+        "titel": "Openstaande punten",
+        "start": 82.68,
+        "eind": 89.59
+      },
+      {
+        "titel": "Slot",
+        "start": 92.08,
+        "eind": 99.02
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/e30a3a32-d8d3-4376-abe4-62fd9c5fa18c/thumbnail_003bc9f5.jpg",
+    "gepubliceerdOp": "2026-12-12T05:26:40.503",
+    "gepubliceerdeHash": "40f0ad2200db14d3",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/e30a3a32-d8d3-4376-abe4-62fd9c5fa18c"
+  },
+  "wellness-segmentfilm-fr": {
+    "film": "wellness",
+    "taal": "fr-BE",
+    "tekst": "fr",
+    "pagina": null,
+    "lengte": 97.28,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/werk/projecten",
+      "/werk/openstaande-punten"
+    ],
+    "app": {
+      "sha": "49c5cbb06f411db89b8946658350dedf699b9860",
+      "vuil": true
+    },
+    "titel": "Un espace wellness sur mesure, du devis au dernier point de réception",
+    "omschrijving": "Nimble pour le wellness et les saunas : un devis en blocs que le client accepte en ligne, des factures par tranches selon un échéancier, des points de réception avec un responsable et une date, la signature du procès-verbal et les points ouverts de tous les projets",
+    "hash": "8bda40affaf27284",
+    "guid": "c8f36cc6-5dc3-4b15-8df5-3d064d5e47bf",
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.14,
+        "eind": 5.95
+      },
+      {
+        "titel": "Le devis",
+        "start": 9.12,
+        "eind": 33.05
+      },
+      {
+        "titel": "Par tranches",
+        "start": 35.35,
+        "eind": 48.19
+      },
+      {
+        "titel": "La réception",
+        "start": 55.04,
+        "eind": 74.43
+      },
+      {
+        "titel": "Points ouverts",
+        "start": 77.7,
+        "eind": 84.69
+      },
+      {
+        "titel": "Pour finir",
+        "start": 87.17,
+        "eind": 94.84
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/c8f36cc6-5dc3-4b15-8df5-3d064d5e47bf/thumbnail_6fa041b6.jpg",
+    "gepubliceerdOp": "2026-12-12T05:47:14.291",
+    "gepubliceerdeHash": "8bda40affaf27284",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/c8f36cc6-5dc3-4b15-8df5-3d064d5e47bf"
+  },
+  "aannemer-segmentfilm-nl": {
+    "film": "aannemer",
+    "taal": "nl-BE",
+    "tekst": "nl",
+    "pagina": null,
+    "lengte": 93.52,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/crm/leads",
+      "/verkoop/offertes",
+      "/verkoop/facturen",
+      "/financieel/bank",
+      "/financieel/afpunten"
+    ],
+    "app": {
+      "sha": "4bec93b6d3fa56e271aa83d92bdc05077aaa0d45",
+      "vuil": false
+    },
+    "titel": "Van de aanvraag op uw website tot de betaalde factuur",
+    "omschrijving": "Nimble voor aannemers en vakbedrijven: een aanvraag uit het formulier op uw website, met één klik een offerte, factureren vanuit de aanvaarde offerte, de e-factuur bij elke factuur, en de betalingen van de bank afpunten tegen de openstaande facturen",
+    "hash": "3590d4f7b6bd23ba",
+    "guid": "e52b897f-28fa-4eaf-946d-d8123a979d3f",
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.13,
+        "eind": 6.08
+      },
+      {
+        "titel": "De aanvraag",
+        "start": 9.24,
+        "eind": 19.88
+      },
+      {
+        "titel": "De offerte",
+        "start": 22.94,
+        "eind": 31.25
+      },
+      {
+        "titel": "Factureren",
+        "start": 36.8,
+        "eind": 46
+      },
+      {
+        "titel": "De e-factuur",
+        "start": 51.15,
+        "eind": 61.12
+      },
+      {
+        "titel": "De bank",
+        "start": 64.28,
+        "eind": 69.02
+      },
+      {
+        "titel": "Afpunten",
+        "start": 72.13,
+        "eind": 81.69
+      },
+      {
+        "titel": "Slot",
+        "start": 84.17,
+        "eind": 91.11
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/e52b897f-28fa-4eaf-946d-d8123a979d3f/thumbnail_57a0b049.jpg",
+    "gepubliceerdOp": "2026-12-12T06:35:37.148",
+    "gepubliceerdeHash": "3590d4f7b6bd23ba",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/e52b897f-28fa-4eaf-946d-d8123a979d3f"
+  },
+  "aannemer-segmentfilm-fr": {
+    "film": "aannemer",
+    "taal": "fr-BE",
+    "tekst": "fr",
+    "pagina": null,
+    "lengte": 87.2,
+    "uitvoering": "segmentfilm",
+    "routes": [
+      "/crm/leads",
+      "/verkoop/offertes",
+      "/verkoop/facturen",
+      "/financieel/bank",
+      "/financieel/afpunten"
+    ],
+    "app": {
+      "sha": "067644665a58524553d2dc84766d0d284a0a67e6",
+      "vuil": false
+    },
+    "titel": "De la demande sur votre site à la facture payée",
+    "omschrijving": "Nimble pour les entrepreneurs et les artisans : une demande via le formulaire de votre site, un devis en un clic, la facturation depuis le devis accepté, la facture électronique pour chaque facture, et le lettrage des paiements bancaires avec les factures ouvertes",
+    "hash": "517a72c1c8a16f3d",
+    "guid": "b20368ca-1119-4973-aeab-ff64b25e70a1",
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.14,
+        "eind": 5.13
+      },
+      {
+        "titel": "La demande",
+        "start": 8.3,
+        "eind": 17.18
+      },
+      {
+        "titel": "Le devis",
+        "start": 20.21,
+        "eind": 26.45
+      },
+      {
+        "titel": "Facturer",
+        "start": 32.02,
+        "eind": 38.67
+      },
+      {
+        "titel": "La facture électronique",
+        "start": 43.85,
+        "eind": 54.18
+      },
+      {
+        "titel": "La banque",
+        "start": 57.25,
+        "eind": 62.79
+      },
+      {
+        "titel": "Le lettrage",
+        "start": 65.9,
+        "eind": 73.75
+      },
+      {
+        "titel": "Pour finir",
+        "start": 77.12,
+        "eind": 84.79
+      }
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/b20368ca-1119-4973-aeab-ff64b25e70a1/thumbnail_b451f9c1.jpg",
+    "gepubliceerdOp": "2026-12-12T06:44:34.408",
+    "gepubliceerdeHash": "517a72c1c8a16f3d",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/b20368ca-1119-4973-aeab-ff64b25e70a1"
   }
 }

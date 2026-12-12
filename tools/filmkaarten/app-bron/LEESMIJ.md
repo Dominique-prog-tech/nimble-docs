@@ -40,3 +40,40 @@ op www.nimble-erp.eu/rondleiding (en /fr/visite-guidee, /en/tour) met klikbare h
 `nimble-website/src/data/rondleiding.ts`. Na een nieuwe upload (`bunny.mjs publiceer`, `naar-website`, push) moet je content-hub dus
 ook per hoofdstuk "stem begint" en "klik" bezorgen. Klik = einde van de stem van het vorige hoofdstuk + 1 s, naar beneden afgerond;
 het eerste hoofdstuk is 0. Beide waarden staan in `films-uitslag.json` onder `hoofdstukken`.
+
+## De dakfilm (11/12/2026)
+
+Eén scherm, in twee talen: `../app/meerwerk-dak.png` (demo-dak) en `../app/meerwerk-dak-fr.png` (demo-dak-fr, sinds 11/12/2026): de werkbon
+van de dakwerf met het gemelde meerwerk (rot dakbeschot). Een eigen test
+en fixture, zodat de rondleidingsbeelden ongemoeid blijven. Namen, werkorder, uren en meerwerk zijn die van de dakgenerator
+(adm-nimble, `TestData/Dak`): de film toont meteen daarna het scherm Meerwerken met dezelfde rij.
+
+```bash
+git clone --branch v2.11.0 ~/projects/adm-nimble-flutter <kloon>
+cp zz_film_dak_test.dart <kloon>/test/
+python3 film_fixtures_dak.py <kloon> <dag van de werkbon met het meerwerk, JJJJ-MM-DD>
+cd <kloon> && flutter pub get && flutter test test/zz_film_dak_test.dart --dart-define=UIT=<map>
+cp <map>/film-app-meerwerk-dak.png ../app/meerwerk-dak.png         # 804 × 1748
+cp <map>/film-app-meerwerk-dak-fr.png ../app/meerwerk-dak-fr.png   # idem, in het Frans
+```
+
+De klok staat niet in beeld (het scherm is naar het meerwerk gescrold), dus `FILM_NU` is hier niet nodig.
+
+## De tuinfilm (11/12/2026)
+
+Eén scherm, in twee talen: `../app/klok-tuin.png` (demo-tuin) en `../app/klok-tuin-fr.png` (demo-tuin-fr): de werkbon van vandaag op de tuinwerf
+(WO-2026-0008, *Terras afwerken en invoegen*) met de lopende klok, gestart door de ploegbaas om 07:00 voor de drie leden van de ploeg aanleg.
+Namen, werkorder en project zijn die van de tuingenerator (adm-nimble, `TestData/Tuin`).
+
+```bash
+git clone --branch v2.11.0 ~/projects/adm-nimble-flutter <kloon>
+cp zz_film_tuin_test.dart <kloon>/test/
+python3 film_fixtures_tuin.py <kloon> <dag van de opname, JJJJ-MM-DD>
+# de FILM_NU-patch op werkbon_scherm.dart, zoals hierboven bij de rondleiding
+cd <kloon> && flutter pub get && flutter test test/zz_film_tuin_test.dart --dart-define=UIT=<map> --dart-define=FILM_NU=<dag>T09:30:00
+cp <map>/film-app-klok-tuin.png ../app/klok-tuin.png         # 804 × 1748
+cp <map>/film-app-klok-tuin-fr.png ../app/klok-tuin-fr.png   # idem, in het Frans
+```
+
+⚠️ **De kop toont de dag** (*WO-2026-0008 · vrijdag 11 december*). Gemaakt voor een opname op 11/12/2026. Wordt de film een andere dag opgenomen,
+maak het beeld dan opnieuw met die dag, anders staat er een andere dag dan op het planbord.

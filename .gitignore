@@ -10,3 +10,7 @@ tools/.films-uit/
 tools/.films-stem/
 # De gedeelde filmhook lokaal (symlink naar ~/projects/adm-appkit); in de deploy checkt de workflow adm-appkit uit
 _appkit
+
+# Vertrouwelijk (12/12/2026): de badkamerfilm hoort niet in deze publieke repo.
+tools/draaiboek-badkamer.mjs
+tools/badkamer-portaal.mjs
