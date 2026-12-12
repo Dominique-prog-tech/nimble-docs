@@ -6,8 +6,8 @@
 // ⚠️ Enkel op demo-dak en demo-dak-fr (de Franse film, met de gegevens in het Frans): de dakgenerator weigert zelf elke andere
 //    tenant, en dit script ook.
 //   FILM_BASIS=http://localhost:5197 FILM_TENANT=demo-dak-fr node tools/dak-vul.mjs
-import { chromium } from '/Users/dominique/projects/adm-nimble/tests/Nimble.Tests/bin/Debug/net10.0/.playwright/package/index.mjs';
-import { meldAan, gebruiker, wachtwoord, BASIS } from './aansturing.mjs';
+// Playwright via films-instellingen.mjs, de enige plek met het pad naar de bouwuitvoer (CI van adm-nimble, 12/12/2026).
+import { chromium, meldAan, gebruiker, wachtwoord, BASIS } from './films-instellingen.mjs';
 
 const FILMTENANTS = ['demo-dak', 'demo-dak-fr'];
 if (!FILMTENANTS.includes(process.env.FILM_TENANT)) { console.error(`⛔ enkel met FILM_TENANT=${FILMTENANTS.join(' of ')}`); process.exit(1); }
