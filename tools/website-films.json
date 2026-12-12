@@ -168,6 +168,24 @@
         "miniatuur": "https://vz-db1b2088-768.b-cdn.net/c8f36cc6-5dc3-4b15-8df5-3d064d5e47bf/thumbnail_6fa041b6.jpg",
         "gepubliceerdOp": "2026-12-12T05:47:14.291Z"
       }
+    },
+    "aannemer": {
+      "nl": {
+        "guid": "e52b897f-28fa-4eaf-946d-d8123a979d3f",
+        "lengte": 93.52,
+        "titel": "Van de aanvraag op uw website tot de betaalde factuur",
+        "omschrijving": "Nimble voor aannemers en vakbedrijven: een aanvraag uit het formulier op uw website, met één klik een offerte, factureren vanuit de aanvaarde offerte, de e-factuur bij elke factuur, en de betalingen van de bank afpunten tegen de openstaande facturen",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/e52b897f-28fa-4eaf-946d-d8123a979d3f/thumbnail_57a0b049.jpg",
+        "gepubliceerdOp": "2026-12-12T06:35:37.148Z"
+      },
+      "fr": {
+        "guid": "b20368ca-1119-4973-aeab-ff64b25e70a1",
+        "lengte": 87.2,
+        "titel": "De la demande sur votre site à la facture payée",
+        "omschrijving": "Nimble pour les entrepreneurs et les artisans : une demande via le formulaire de votre site, un devis en un clic, la facturation depuis le devis accepté, la facture électronique pour chaque facture, et le lettrage des paiements bancaires avec les factures ouvertes",
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/b20368ca-1119-4973-aeab-ff64b25e70a1/thumbnail_b451f9c1.jpg",
+        "gepubliceerdOp": "2026-12-12T06:44:34.408Z"
+      }
     }
   }
 }
