@@ -8,7 +8,7 @@ medewerker. Handig voor de loonverwerking of om na te kijken wie waar gewerkt he
 
 Klik in de zijbalk op **Werk → Urenstaat**. U hebt het recht nodig om werkorders en werkbonnen te bekijken.
 
-![De urenstaat met bovenaan Van, Tot en met, een lege keuze Medewerker, de keuze Werksoort en het vinkje Enkel te keuren, met eronder de zin dat uren vóór een datum als goedgekeurd gelden; daaronder het blok Totaal per medewerker met per medewerker de uren Werk, de Dagen en Goedgekeurd, zoals 14 van 26 u met de knop Goedkeuren bij Dieter Cools en Alles goedgekeurd bij Kris Van Damme; en de lijst Urenstaat met Datum, Medewerker, Werkorder, Project, Soort, Werksoort, Uren en Status, waar elke zichtbare regel op Goedgekeurd staat en de regels vanaf 23/11 de knop Intrekken dragen.](../images/urenstaat.png)
+![De urenstaat met bovenaan Van, Tot en met, een lege keuze Medewerker, de keuze Werksoort en het vinkje Enkel te keuren, met eronder de zin dat uren vóór een datum als goedgekeurd gelden; daaronder het blok Totaal per medewerker met per medewerker de uren Werk, de Dagen en Goedgekeurd, zoals 22 van 26 u met de knop Goedkeuren bij Dieter Cools en Alles goedgekeurd bij Kris Van Damme; en de lijst Urenstaat met Datum, Medewerker, Werkorder, Project, Soort, Werksoort, Uren en Status, waar elke zichtbare regel op Goedgekeurd staat en de regels vanaf 23/11 de knop Intrekken dragen.](../images/urenstaat.png)
 
 ## De periode en de medewerker
 
@@ -52,7 +52,7 @@ Staat de functie uit, dan staan de kolom en de keuze er niet.
 Staat de functie **Uren goedkeuren** aan op de pagina [Functies](../administration/features.md), dan keurt een verantwoordelijke hier de
 uren goed voor ze naar de loonverwerking of naar een [factuur in regie](projects.md#factureren-in-regie) gaan.
 
-![De urenstaat met het vinkje Enkel te keuren aangevinkt: in het blok Totaal per medewerker staan onder meer Dieter Cools met 14 van 26 u en Elektro Smets bvba met 0 van 4 u, elk met de knop Goedkeuren, en bij de anderen Alles goedgekeurd; de lijst toont enkel de regels met de Status Te keuren, ook twee regels Schrijnwerk op werkorder WO-2026-0012, elk met een knop Goedkeuren.](../images/urenstaat-goedkeuren.png)
+![De urenstaat met het vinkje Enkel te keuren aangevinkt: in het blok Totaal per medewerker staan Dieter Cools met 22 van 26 u en Elektro Smets bvba met 0 van 4 u, elk met de knop Goedkeuren, en bij de anderen Alles goedgekeurd; de lijst toont enkel de regels met de Status Te keuren: twee regels op werkorder WO-2026-004, Montage en Elektriciteit, elk met een knop Goedkeuren.](../images/urenstaat-goedkeuren.png)
 
 - In **Totaal per medewerker** staat de kolom **Goedgekeurd**, bijvoorbeeld *22 van 26 u*. Met **Goedkeuren** keurt u alle te keuren
   uren van die medewerker in de gekozen periode in één keer goed. Zijn ze allemaal goedgekeurd, dan staat er *Alles goedgekeurd*.
