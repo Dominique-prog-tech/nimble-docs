@@ -66,6 +66,8 @@ De **websitesleutel** geeft u apart mee. Die hoort niet in een e-mail met de res
 !!! tip "Uw eigen formuliervelden gaan niet verloren"
     Vraagt uw formulier bijvoorbeeld naar het aantal m² of naar hoe iemand u gevonden heeft, dan komen die
     antwoorden mee als **notitie** bij de lead. U hoeft uw formulier dus niet aan te passen aan Nimble.
+    Wat het formulier zelf meestuurt en geen antwoord van de bezoeker is, zoals de controle tegen robots,
+    laat Nimble weg.
 
 In diezelfde notitie staat ook de **taal waarin de bezoeker het formulier invulde**. Handig om te weten in
 welke taal u terugbelt — de rest van de tekst blijft in uw eigen taal staan.

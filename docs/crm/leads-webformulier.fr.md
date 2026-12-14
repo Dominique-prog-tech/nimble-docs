@@ -67,6 +67,8 @@ explications.
 !!! tip "Vos propres champs de formulaire ne se perdent pas"
     Si votre formulaire demande par exemple le nombre de m² ou comment on vous a connu, ces réponses arrivent
     comme **note** sur le lead. Vous ne devez donc pas adapter votre formulaire à Nimble.
+    Ce que le formulaire envoie lui-même et qui n'est pas une réponse du visiteur, comme le contrôle
+    anti-robots, Nimble le laisse de côté.
 
 Dans cette même note figure aussi la **langue dans laquelle le visiteur a rempli le formulaire**. Pratique
 pour savoir dans quelle langue rappeler — le reste du texte reste dans votre propre langue.
