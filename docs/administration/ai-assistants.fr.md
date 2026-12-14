@@ -1,6 +1,6 @@
 # Assistants IA
 
-Avec **Assistants IA**, vous décidez si vos collaborateurs peuvent relier un assistant IA comme ChatGPT à Nimble. Un collaborateur pose
+Avec **Assistants IA**, vous décidez si vos collaborateurs peuvent relier un assistant IA comme ChatGPT ou Claude à Nimble. Un collaborateur pose
 alors en langage courant des questions sur les clients, les articles et les devis, et l'assistant cherche la réponse dans Nimble.
 
 !!! info "Une fonction que vous activez"
@@ -22,6 +22,19 @@ Tant que l'accord est désactivé, personne de votre entreprise ne peut relier u
 2. Activez l'accord. Dès ce moment, chaque collaborateur peut relier son propre assistant.
 
 Seul un administrateur de votre propre entreprise peut activer l'accord.
+
+## Confirmer un nouvel assistant
+
+Votre accord vaut pour les assistants qui figuraient dans le texte de l'accord au moment où vous l'avez donné. Si un assistant
+s'ajoute plus tard, vous devez d'abord le confirmer vous-même. Ce qu'un assistant récupère est transmis à son fournisseur, et celui-ci
+ne figurait pas encore dans le texte que vous avez lu.
+
+1. L'écran indique quel assistant s'est ajouté après votre accord et affiche le texte avec tous les assistants.
+2. Lisez le texte et confirmez avec la case à cocher.
+
+Tant que vous n'avez pas confirmé, Nimble refuse le nouvel assistant : un collaborateur qui le relie reçoit le message que votre
+organisation ne l'a pas encore autorisé. Les assistants que vous avez déjà autorisés continuent de fonctionner, et confirmer ne retire
+aucune connexion.
 
 ## Ce qu'un assistant peut faire
 

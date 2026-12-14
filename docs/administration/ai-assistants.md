@@ -1,6 +1,6 @@
 # AI-assistenten
 
-Met **AI-assistenten** beslist u of uw medewerkers een AI-assistent zoals ChatGPT aan Nimble mogen koppelen. Een medewerker stelt dan in
+Met **AI-assistenten** beslist u of uw medewerkers een AI-assistent zoals ChatGPT of Claude aan Nimble mogen koppelen. Een medewerker stelt dan in
 gewone taal vragen over klanten, artikelen en offertes, en de assistent zoekt het antwoord op in Nimble.
 
 !!! info "Een functie die u aanzet"
@@ -21,6 +21,17 @@ Zolang het akkoord uit staat, kan niemand van uw bedrijf een assistent koppelen.
 2. Zet het akkoord aan. Vanaf dan kan elke medewerker zijn eigen assistent koppelen.
 
 Enkel een beheerder van uw eigen bedrijf kan het akkoord aanzetten.
+
+## Een nieuwe assistent bevestigen
+
+Uw akkoord geldt voor de assistenten die in de akkoordtekst stonden toen u het gaf. Komt er later een assistent bij, dan moet u die
+eerst zelf bevestigen. Wat een assistent ophaalt, gaat naar zijn aanbieder, en die stond nog niet in de tekst die u las.
+
+1. Het scherm meldt welke assistent er na uw akkoord bijkwam en toont de tekst met alle assistenten.
+2. Lees de tekst en bevestig met het vinkje.
+
+Tot u bevestigt, weigert Nimble de nieuwe assistent: een medewerker die hem koppelt, krijgt de melding dat uw organisatie hem nog
+niet toeliet. De assistenten die u al toeliet, blijven gewoon werken, en bevestigen trekt geen enkele koppeling in.
 
 ## Wat een assistent mag
 
