@@ -90,6 +90,7 @@ droits dans [Rôles](roles.md).
 | **Type de pièce jointe** | Général | Donnez un type aux pièces jointes et aux photos, comme situation existante, détail ou risque : vous le choisissez au chargement, le modifiez et filtrez dessus. Vous gérez la liste vous-même | [Types de pièces jointes](attachment-types.md) |
 | **Prévenir le responsable hiérarchique** | Général | Lorsqu'un lead est perdu, qu'un client refuse un devis ou qu'un projet dépasse le délai de sa phase, le responsable hiérarchique du responsable reçoit une tâche **Pour info** | [Responsables hiérarchiques](supervisors.md) |
 | **Tableau de bord personnalisable** | Général | Chaque utilisateur choisit quels blocs il voit sur son tableau de bord et dans quel ordre, partout où il se connecte. Quatre blocs s'ajoutent : chiffre d'affaires par client, conversion par source, motifs de perte et devis par vendeur, chacun avec sa propre période | [Organiser vous-même le tableau de bord](../getting-started/dashboard.md#organiser-vous-meme-le-tableau-de-bord) |
+| **Assistants IA** | Général | Vos collaborateurs relient ChatGPT ou Claude à Nimble et posent en langage courant des questions sur les clients, les articles et les devis. L'assistant ne fait que lire, avec les droits du collaborateur. Un administrateur donne d'abord son accord | [Assistants IA](ai-assistants.md) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 
@@ -159,6 +160,9 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Tableau de bord personnalisable** : le bouton **Modifier la disposition** et les quatre nouveaux blocs disparaissent, et tout le
   monde voit de nouveau le tableau de bord comme avant. La disposition de chaque utilisateur reste enregistrée et revient quand vous
   réactivez la fonction.
+- **Assistants IA** : la tuile de l'administration de la plateforme et **Mes connexions IA** dans les préférences disparaissent, et
+  Nimble refuse tout assistant, même déjà relié. L'accord et les connexions restent enregistrés : si vous réactivez la fonction, la
+  même connexion fonctionne à nouveau.
 - **Importer des données** : la tuile de l'Administration et les boutons des listes de relations, de personnes de contact, d'articles
   et de projets disparaissent. Ce qui a été importé reste des données ordinaires, et les imports précédents restent enregistrés. Si
   vous réactivez la fonction, ils réapparaissent et vous pouvez encore annuler un import.

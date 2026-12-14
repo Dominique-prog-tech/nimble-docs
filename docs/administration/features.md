@@ -87,6 +87,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Soort van een bijlage** | Algemeen | Geef bijlagen en foto's een soort, zoals bestaande toestand, detail of risico: u kiest ze bij het opladen, past ze aan en filtert erop. De lijst beheert u zelf | [Soorten bijlagen](attachment-types.md) |
 | **De leidinggevende verwittigen** | Algemeen | Gaat een lead verloren, weigert een klant een offerte of loopt een project over de termijn van zijn fase, dan krijgt de leidinggevende van de verantwoordelijke een taak **Ter info** | [Leidinggevenden](supervisors.md) |
 | **Dashboard zelf indelen** | Algemeen | Elke gebruiker kiest welke blokken hij op zijn dashboard ziet en in welke volgorde, overal waar hij aanmeldt. Er komen vier blokken bij: omzet per klant, conversie per bron, verliesredenen en offertes per verkoper, elk met een eigen periode | [Het dashboard zelf indelen](../getting-started/dashboard.md#het-dashboard-zelf-indelen) |
+| **AI-assistenten** | Algemeen | Uw medewerkers koppelen ChatGPT of Claude aan Nimble en stellen in gewone taal vragen over klanten, artikelen en offertes. De assistent leest enkel, met de rechten van de medewerker. Een beheerder geeft eerst het akkoord | [AI-assistenten](ai-assistants.md) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 
@@ -153,6 +154,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   bewaard en staan er terug wanneer u de functie weer aanzet.
 - **Dashboard zelf indelen**: de knop **Indeling aanpassen** en de vier nieuwe blokken verdwijnen, en iedereen ziet weer het
   dashboard zoals vroeger. De indeling van elke gebruiker blijft bewaard en staat er terug wanneer u de functie weer aanzet.
+- **AI-assistenten**: de tegel op Platformbeheer en **Mijn AI-koppelingen** in de voorkeuren verdwijnen, en Nimble weigert elke
+  assistent, ook een die al gekoppeld was. Het akkoord en de koppelingen blijven bewaard: zet u de functie weer aan, dan werkt
+  dezelfde koppeling opnieuw.
 - **Gegevens inlezen**: de tegel op Platformbeheer en de knoppen op de lijsten van relaties, contactpersonen, artikelen en projecten
   verdwijnen. Wat ingelezen werd, blijft gewone gegevens, en de vorige keren blijven bewaard. Zet u de functie weer aan, dan staan ze
   er terug en kunt u een beurt nog terugdraaien.
