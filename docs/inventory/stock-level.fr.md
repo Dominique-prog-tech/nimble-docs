@@ -36,6 +36,9 @@ fiche article. Sans seuil, cet écran ne peut pas dire s'il manque quelque chose
 L'écart entre **Déjà en rupture** et **À recommander** correspond au nombre d'articles dont le
 réapprovisionnement est déjà en route.
 
+Les tuiles ne portent que leur nom. Ce que compte chaque tuile se lit aussi dans l'écran même : cliquez
+sur le i à côté du titre **État du stock**.
+
 ## Les colonnes
 
 | Colonne | Ce qu'elle indique |

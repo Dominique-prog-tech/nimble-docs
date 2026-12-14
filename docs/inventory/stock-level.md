@@ -36,6 +36,9 @@ artikelfiche verwijst. Zonder drempel kan dit scherm niet zeggen of er iets teko
 Het verschil tussen **Nu al tekort** en **Bij te bestellen** is het aantal artikelen waarvan de aanvulling
 al onderweg is.
 
+Op de tegels staat enkel hun naam. Wat elke tegel telt, leest u ook in het scherm zelf: klik op het
+i-teken naast de titel **Voorraadstand**.
+
 ## De kolommen
 
 | Kolom | Wat het zegt |
