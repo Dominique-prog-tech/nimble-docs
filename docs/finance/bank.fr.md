@@ -6,7 +6,7 @@ connectez votre banque une seule fois dans le portail client.
 ## Ouvrir l'écran
 
 Cliquez dans la barre latérale sur **Ventes → Opérations bancaires**. L'écran demande le droit de modifier
-les factures.
+les factures de vente ou les factures d'achat.
 
 ![La liste Opérations bancaires avec les colonnes Date de valeur, Contrepartie, Communication et Montant ; on y voit deux paiements entrants, trois sortants, dont un déjà lettré sur une facture d'achat, et une domiciliation en attente.](../images/bank-lijst-fr.png)
 
@@ -51,8 +51,9 @@ Si une partie seulement d'une opération figure sur des factures, **reste à att
 bouton **Clôturer le reste**. Un reste clôturé indique **reste de … clôturé sans facture**, avec **Rouvrir**. Voir
 [Plus payé que demandé](reconciliation.fr.md#plus-paye-que-demande).
 
-Une opération sortante, ou un paiement sur une facture d'achat, ne se traite ou ne s'annule que si vous pouvez aussi modifier les
-factures d'achat. Sans ce droit, vous voyez l'état, mais pas de boutons.
+Vous voyez toujours tout le compte. Les boutons suivent le côté de l'opération : une opération sortante, ou un paiement sur une
+facture d'achat, ne se traite ou ne s'annule que si vous pouvez modifier les factures d'achat ; tout le reste, si vous pouvez
+modifier les factures de vente. Sans ce droit, vous voyez l'état, mais pas de boutons.
 
 ## Période, filtre et recherche
 

@@ -5,7 +5,8 @@ koppelt u één keer in het klantenportaal.
 
 ## Het scherm openen
 
-Klik in de zijbalk op **Verkoop → Bankverrichtingen**. Het scherm vraagt het recht om facturen te bewerken.
+Klik in de zijbalk op **Verkoop → Bankverrichtingen**. Het scherm vraagt het recht om verkoopfacturen of aankoopfacturen te
+bewerken.
 
 ![De lijst Bankverrichtingen met de kolommen Valutadatum, Tegenpartij, Mededeling en Bedrag; er staan twee inkomende betalingen, drie uitgaande, waarvan één al afgepunt op een aankoopfactuur, en één domiciliëring in afwachting.](../images/bank-lijst.png)
 
@@ -50,8 +51,9 @@ Staat maar een deel van een verrichting op facturen, dan staat daaronder **nog t
 **Rest afsluiten**. Een afgesloten rest toont **rest … afgesloten zonder factuur**, met **Terug openzetten**. Zie
 [Meer betaald dan gevraagd](reconciliation.md#meer-betaald-dan-gevraagd).
 
-Een uitgaande verrichting, of een betaling op een aankoopfactuur, handelt u enkel af of maakt u enkel ongedaan als u ook
-aankoopfacturen mag bewerken. Zonder dat recht ziet u de stand, maar geen knoppen.
+U ziet altijd de hele rekening. De knoppen volgen de kant van de verrichting: een uitgaande verrichting, of een betaling op een
+aankoopfactuur, handelt u enkel af of maakt u enkel ongedaan als u aankoopfacturen mag bewerken; al de rest als u
+verkoopfacturen mag bewerken. Zonder dat recht ziet u de stand, maar geen knoppen.
 
 ## Periode, filter en zoeken
 

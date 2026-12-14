@@ -4,10 +4,12 @@ Quel paiement correspond à quelle facture ouverte. Nimble propose ; **vous** co
 
 ## Ouvrir l'écran
 
-Cliquez dans la barre latérale sur **Ventes → Lettrage**. L'écran demande le droit de modifier les factures.
+Cliquez dans la barre latérale sur **Ventes → Lettrage**. L'écran demande le droit de modifier les factures de vente ou les
+factures d'achat.
 
 L'écran compte deux onglets : **Encaissements**, l'argent reçu, face à vos factures de vente, et **Paiements**, l'argent
-parti, face à vos factures d'achat. Vous voyez l'onglet Paiements si vous pouvez aussi modifier les factures d'achat. Le
+parti, face à vos factures d'achat. Vous ne voyez que le côté pour lequel vous avez le droit : Encaissements si vous pouvez
+modifier les factures de vente, Paiements si vous pouvez modifier les factures d'achat. Le
 nombre après un onglet indique combien d'opérations attendent. Voir [Paiements aux fournisseurs](#paiements-aux-fournisseurs).
 
 En bas figure **Récupérer à la banque**, comme sur [Opérations bancaires](bank.md) : vous récupérez ainsi
