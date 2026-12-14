@@ -2,7 +2,7 @@
 
 In de **Agenda** plant u de afspraken van het kantoor: een plaatsbezoek bij een klant, een gesprek met een lead, een
 werfvergadering. U ziet uw eigen afspraken en die van uw collega's, en u kunt uw afspraken laten verschijnen in uw agenda van
-Microsoft 365 (Outlook).
+Microsoft 365 (Outlook) of Google.
 
 !!! info "Afspraken, geen planning van de werken"
     De ploegen en de werven plant u op het [planbord](../work/planning.md), per dag en zonder uur. De agenda is voor afspraken
@@ -56,7 +56,7 @@ Staat de functie **De agenda onthoudt uw keuze** aan, dan opent de agenda zoals 
 van**, dezelfde **Groep**, **Samen** of **Per persoon**, en dezelfde weergave. Dat geldt per gebruiker, ook op een ander toestel. Er is
 geen knop: elke wijziging wordt meteen onthouden.
 
-- De agenda opent altijd op **vandaag**, of op de dag uit een link in Outlook.
+- De agenda opent altijd op **vandaag**, of op de dag uit een link in Outlook of Google Agenda.
 - Werkt een collega die u aanvinkte niet meer op kantoor, dan valt hij weg. Blijft er niemand over, dan opent uw eigen agenda.
 - Een groep staat er terug als haar mensen nog dezelfde zijn als wat u aanvinkte. Vinkte u er iemand bij, dan staan de mensen
   aangevinkt zonder de naam van de groep.
@@ -183,10 +183,11 @@ zijbalk staat hoeveel er wachten.
 
 ![De agenda met bovenaan het blok Online geboekt, nog toe te wijzen (1): 17/11/2026 10:00, Online afspraak: Annelies Claes, met de knop Toewijzen; in de zijbalk staat 1 naast Agenda.](../images/agenda-wachtlijst.png)
 
-## Uw agenda koppelen met Microsoft 365
+## Uw agenda koppelen met Google of Outlook
 
-Koppelt u uw agenda, dan verschijnen uw afspraken uit Nimble in een **aparte agenda "Nimble"** in uw account van Microsoft 365.
-Uw eigen agenda blijft onaangeroerd. U ziet de agenda Nimble in Outlook naast uw eigen agenda, en u kunt ze aan- of uitvinken.
+Koppelt u uw agenda, dan verschijnen uw afspraken uit Nimble in een **aparte agenda "Nimble"** in uw account van Microsoft 365 of
+Google. Uw eigen agenda blijft onaangeroerd. U ziet de agenda Nimble in Outlook of in Google Agenda naast uw eigen agenda, en u kunt
+ze aan- of uitvinken.
 
 ### Wat er nodig is
 
@@ -194,13 +195,13 @@ Uw eigen agenda blijft onaangeroerd. U ziet de agenda Nimble in Outlook naast uw
   Staat ze uit, dan ziet u het blok niet.
 - Uw account is klaar voor de koppeling. Zegt het blok dat uw account nog niet klaar is, vraag het dan aan de beheerder van uw
   bedrijf.
-- Voorlopig kan u enkel met **Microsoft 365** koppelen. Google volgt later.
+- U koppelt met **Microsoft 365** (Outlook) of met **Google** (Google Agenda), één van beide. Wilt u wisselen, ontkoppel dan eerst.
 
 ### Koppelen
 
 1. Bovenaan de agenda staat het blok **Mijn agenda in Google of Outlook**.
-2. Klik **Koppelen met Microsoft 365**.
-3. U komt bij Microsoft. Meld u aan en geef de toestemming.
+2. Klik **Koppelen met Microsoft 365** of **Koppelen met Google**.
+3. U komt bij Microsoft of Google. Meld u aan en geef de toestemming.
 4. U komt terug in de agenda. Nimble zegt *Uw agenda is gekoppeld* en zet uw afspraken meteen in uw agenda.
 
 Is alles in orde, dan toont het blok één regel: uw account en wanneer uw agenda het laatst bijgewerkt werd. Met **Beheren**
@@ -222,25 +223,25 @@ Een wijziging in Nimble staat binnen het kwartier in uw agenda. Wilt u niet wach
 **Nu bijwerken**.
 
 !!! warning "Enkel van Nimble naar uw agenda"
-    Wijzigt u een afspraak uit Nimble in Outlook, dan zet Nimble ze binnen het kwartier terug. Pas een afspraak dus altijd aan in
+    Wijzigt u een afspraak uit Nimble in Outlook of Google Agenda, dan zet Nimble ze binnen het kwartier terug. Pas een afspraak dus altijd aan in
     Nimble.
 
 ### Als het blok een melding toont
 
 | Melding | Wat u doet |
 |---|---|
-| **Uw toestemming bij Microsoft is verlopen of ingetrokken** | Klik **Opnieuw koppelen**. Tot dan wordt uw agenda niet meer bijgewerkt |
+| **Uw toestemming bij Microsoft 365 is verlopen of ingetrokken** (of bij Google) | Klik **Opnieuw koppelen**. Tot dan wordt uw agenda niet meer bijgewerkt |
 | **Uw agenda zou ineens leeg worden** | Had u veel afspraken en zou uw agenda plots leeg zijn, dan wacht Nimble: dat is vaker een fout dan echt. Klopt het, klik dan **Toch bijwerken** |
 | **Het bijwerken van uw agenda is mislukt** | Nimble probeert het elk kwartier opnieuw. Blijft de melding staan, verwittig dan de beheerder |
 
 ### Ontkoppelen
 
 Klap het blok open en klik **Ontkoppelen**. Nimble werkt uw agenda dan niet meer bij. De agenda **Nimble** blijft in uw account
-staan; die verwijdert u zelf in Outlook.
+staan; die verwijdert u zelf in Outlook of Google Agenda.
 
 ## Bezet uit uw eigen agenda
 
-Wie zijn agenda koppelde, toont in de agenda van Nimble ook zijn persoonlijke afspraken uit Outlook, als een gearceerd grijs blok
+Wie zijn agenda koppelde, toont in de agenda van Nimble ook zijn persoonlijke afspraken uit Outlook of Google Agenda, als een gearceerd grijs blok
 **Bezet**. Zo ziet een collega die een afspraak voor u plant, wanneer u niet vrij bent.
 
 - **U** ziet bij uw eigen blok de titel. Een **collega** ziet enkel *Bezet*.
@@ -278,8 +279,8 @@ Uw eigen agenda koppelen kan met **Agenda bekijken**.
 
 ## Veelgemaakte fouten
 
-!!! warning "Een afspraak gewijzigd in Outlook, en ze springt terug"
-    De koppeling werkt in één richting. Pas de afspraak aan in Nimble: binnen het kwartier staat ze juist in Outlook.
+!!! warning "Een afspraak gewijzigd in Outlook of Google Agenda, en ze springt terug"
+    De koppeling werkt in één richting. Pas de afspraak aan in Nimble: binnen het kwartier staat ze juist in uw agenda.
 
 !!! warning "Een afspraak naar een collega slepen"
     Dat kan niet. Open de afspraak en kies een andere **Verantwoordelijke**.

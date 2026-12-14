@@ -120,7 +120,7 @@ une adresse figure sans **À partir de la date de facture**.
 
 Dans la carte **Banque** figure **Les collaborateurs peuvent envoyer leurs rendez-vous vers leur agenda Google ou Outlook**. Si
 c'est activé, le bloc avec lequel chaque collaborateur lie lui-même son agenda figure en haut de
-l'[agenda](../crm/agenda.fr.md#lier-votre-agenda-a-microsoft-365).
+l'[agenda](../crm/agenda.fr.md#lier-votre-agenda-a-google-ou-outlook).
 
 Par défaut, c'est **désactivé**. Le titre, le client, le lieu et un lien de chaque rendez-vous sont alors envoyés à Microsoft ou
 Google, éventuellement vers une adresse personnelle. Les numéros de téléphone, les adresses e-mail et les montants ne sont pas

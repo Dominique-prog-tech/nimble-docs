@@ -116,7 +116,7 @@ staat zonder **Vanaf factuurdatum**.
 ## Agenda koppelen met Google of Outlook
 
 In de kaart **Bank** staat **Medewerkers mogen hun afspraken naar hun Google- of Outlook-agenda laten gaan**. Staat het aan, dan
-staat bovenaan de [agenda](../crm/agenda.md#uw-agenda-koppelen-met-microsoft-365) het blok waarmee elke medewerker zelf zijn
+staat bovenaan de [agenda](../crm/agenda.md#uw-agenda-koppelen-met-google-of-outlook) het blok waarmee elke medewerker zelf zijn
 agenda koppelt.
 
 Standaard staat het **uit**. De titel, de klant, de plaats en een link van elke afspraak gaan dan naar Microsoft of Google,

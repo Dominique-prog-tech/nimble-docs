@@ -2,7 +2,7 @@
 
 Dans l'**Agenda**, vous planifiez les rendez-vous du bureau : une visite chez un client, un entretien avec un lead, une réunion
 de chantier. Vous voyez vos propres rendez-vous et ceux de vos collègues, et vous pouvez faire apparaître vos rendez-vous dans
-votre agenda Microsoft 365 (Outlook).
+votre agenda Microsoft 365 (Outlook) ou Google.
 
 !!! info "Des rendez-vous, pas le planning des travaux"
     Les équipes et les chantiers se planifient sur le [tableau de planning](../work/planning.fr.md), par jour et sans heure.
@@ -59,7 +59,7 @@ Si la fonction **L'agenda retient votre choix** est activée, l'agenda s'ouvre t
 **Agenda de**, le même **Groupe**, **Ensemble** ou **Par personne**, et le même affichage. Cela vaut par utilisateur, même sur un
 autre appareil. Il n'y a pas de bouton : chaque modification est retenue aussitôt.
 
-- L'agenda s'ouvre toujours sur **aujourd'hui**, ou sur le jour d'un lien dans Outlook.
+- L'agenda s'ouvre toujours sur **aujourd'hui**, ou sur le jour d'un lien dans Outlook ou Google Agenda.
 - Si un collègue que vous aviez coché ne travaille plus au bureau, il disparaît. S'il ne reste personne, votre propre agenda s'ouvre.
 - Un groupe réapparaît si ses membres sont encore ceux que vous aviez cochés. Si vous avez coché quelqu'un en plus, les personnes
   restent cochées sans le nom du groupe.
@@ -187,11 +187,11 @@ personne. À côté d'**Agenda** dans la barre latérale figure le nombre de ren
 
 ![L'agenda avec en haut le bloc Réservés en ligne, à attribuer (1) : 17/11/2026 10:00, Online afspraak: Annelies Claes, avec le bouton Attribuer ; dans la barre latérale, 1 figure à côté d'Agenda.](../images/agenda-wachtlijst-fr.png)
 
-## Lier votre agenda à Microsoft 365
+## Lier votre agenda à Google ou Outlook
 
 Si vous liez votre agenda, vos rendez-vous de Nimble apparaissent dans un **agenda séparé « Nimble »** de votre compte
-Microsoft 365. Votre propre agenda reste intact. Dans Outlook, vous voyez l'agenda Nimble à côté du vôtre, et vous pouvez
-l'afficher ou le masquer.
+Microsoft 365 ou Google. Votre propre agenda reste intact. Dans Outlook ou Google Agenda, vous voyez l'agenda Nimble à côté du
+vôtre, et vous pouvez l'afficher ou le masquer.
 
 ### Ce qu'il faut
 
@@ -199,13 +199,13 @@ l'afficher ou le masquer.
   Si elle est désactivée, vous ne voyez pas le bloc.
 - Votre compte est prêt pour la liaison. Si le bloc indique que votre compte n'est pas encore prêt, demandez-le à
   l'administrateur de votre entreprise.
-- Pour l'instant, vous ne pouvez lier qu'avec **Microsoft 365**. Google suivra plus tard.
+- Vous liez avec **Microsoft 365** (Outlook) ou avec **Google** (Google Agenda), l'un des deux. Pour changer, déliez d'abord.
 
 ### Lier
 
 1. En haut de l'agenda figure le bloc **Mon agenda dans Google ou Outlook**.
-2. Cliquez sur **Lier avec Microsoft 365**.
-3. Vous arrivez chez Microsoft. Connectez-vous et donnez l'autorisation.
+2. Cliquez sur **Lier avec Microsoft 365** ou **Lier avec Google**.
+3. Vous arrivez chez Microsoft ou Google. Connectez-vous et donnez l'autorisation.
 4. Vous revenez dans l'agenda. Nimble indique *Votre agenda est lié* et place aussitôt vos rendez-vous dans votre agenda.
 
 Si tout est en ordre, le bloc n'affiche qu'une ligne : votre compte et la dernière mise à jour de votre agenda. Avec **Gérer**,
@@ -229,25 +229,25 @@ Une modification dans Nimble figure dans votre agenda dans le quart d'heure. Si 
 cliquez sur **Mettre à jour**.
 
 !!! warning "Uniquement de Nimble vers votre agenda"
-    Si vous modifiez un rendez-vous de Nimble dans Outlook, Nimble le rétablit dans le quart d'heure. Modifiez donc toujours un
+    Si vous modifiez un rendez-vous de Nimble dans Outlook ou Google Agenda, Nimble le rétablit dans le quart d'heure. Modifiez donc toujours un
     rendez-vous dans Nimble.
 
 ### Si le bloc affiche un message
 
 | Message | Ce que vous faites |
 |---|---|
-| **Votre autorisation chez Microsoft a expiré ou a été retirée** | Cliquez sur **Lier à nouveau**. D'ici là, votre agenda n'est plus mis à jour |
+| **Votre autorisation chez Microsoft 365 a expiré ou a été retirée** (ou chez Google) | Cliquez sur **Lier à nouveau**. D'ici là, votre agenda n'est plus mis à jour |
 | **Votre agenda deviendrait soudain vide** | Si vous aviez beaucoup de rendez-vous et que votre agenda deviendrait soudain vide, Nimble attend : c'est plus souvent une erreur que la réalité. Si c'est correct, cliquez sur **Mettre à jour quand même** |
 | **La mise à jour de votre agenda a échoué** | Nimble réessaie chaque quart d'heure. Si le message reste, prévenez l'administrateur |
 
 ### Délier
 
 Ouvrez le bloc et cliquez sur **Délier**. Nimble ne met alors plus votre agenda à jour. L'agenda **Nimble** reste dans votre
-compte ; vous le supprimez vous-même dans Outlook.
+compte ; vous le supprimez vous-même dans Outlook ou Google Agenda.
 
 ## Occupé dans votre propre agenda
 
-Celui qui a lié son agenda montre aussi, dans l'agenda de Nimble, ses rendez-vous personnels d'Outlook, sous la forme d'un bloc
+Celui qui a lié son agenda montre aussi, dans l'agenda de Nimble, ses rendez-vous personnels d'Outlook ou de Google Agenda, sous la forme d'un bloc
 gris hachuré **Occupé**. Ainsi, un collègue qui planifie un rendez-vous pour vous voit quand vous n'êtes pas libre.
 
 - **Vous** voyez le titre de votre propre bloc. Un **collègue** ne voit que *Occupé*.
@@ -286,9 +286,9 @@ Lier votre propre agenda est possible avec **Voir l'agenda**.
 
 ## Erreurs fréquentes
 
-!!! warning "Un rendez-vous modifié dans Outlook revient en arrière"
+!!! warning "Un rendez-vous modifié dans Outlook ou Google Agenda revient en arrière"
     La liaison fonctionne dans un seul sens. Modifiez le rendez-vous dans Nimble : dans le quart d'heure, il est correct dans
-    Outlook.
+    votre agenda.
 
 !!! warning "Faire glisser un rendez-vous vers un collègue"
     Ce n'est pas possible. Ouvrez le rendez-vous et choisissez un autre **Responsable**.
