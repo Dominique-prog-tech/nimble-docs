@@ -557,7 +557,9 @@ réceptionnée y figure par exemple comme *Ontvangst bestelling* suivi du numér
 
 Le registre n'est **jamais modifié** : une erreur se corrige par un nouveau mouvement, pas en retouchant
 l'ancien. Ce qui s'est passé, et quand, reste ainsi visible. Les mouvements se suivent, le plus récent en
-haut ; un plus signifie une entrée, un moins une sortie.
+haut ; un plus signifie une entrée, un moins une sortie. Si un article compte plus de 50 mouvements, vous voyez
+d'abord les 50 plus récents, avec en dessous leur nombre total et le bouton **Tout afficher**. Le stock actuel tient
+toujours compte de tous les mouvements.
 
 ### Enregistrer un mouvement à la main
 

@@ -541,7 +541,9 @@ bestelling staat er bijvoorbeeld als *Ontvangst bestelling* gevolgd door het bes
 
 Het grootboek wordt **nooit gewijzigd**: een fout zet u recht met een nieuwe beweging, niet door de oude aan
 te passen. Zo blijft zichtbaar wat er wanneer gebeurd is. De bewegingen staan onder elkaar, met de jongste
-bovenaan; een plus betekent erbij, een min eraf.
+bovenaan; een plus betekent erbij, een min eraf. Heeft een artikel meer dan 50 bewegingen, dan ziet u eerst de 50
+jongste, met eronder hoeveel het er in totaal zijn en de knop **Alle tonen**. De huidige voorraad telt altijd alle
+bewegingen mee.
 
 ### Een beweging met de hand boeken
 
