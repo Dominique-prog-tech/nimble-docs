@@ -75,7 +75,7 @@ Hier koppelt u de persoon aan de relaties waar hij werkt.
 
 | Kolom | Uitleg |
 |---|---|
-| **Relatie** | De klant of leverancier waaraan u de persoon koppelt. |
+| **Relatie** | De klant of leverancier waaraan u de persoon koppelt. Klik op de naam om de fiche van de relatie te openen. |
 | **Rol** | Wat deze persoon bij **deze** relatie doet — los van zijn functietitel hierboven. |
 | **E-mail bij deze relatie** | Een adres dat afwijkt van het persoonlijke. Laat het leeg om het persoonlijke adres te gebruiken; dat staat als grijze suggestie in het veld. |
 

@@ -76,7 +76,7 @@ Vous liez ici la personne aux relations chez qui elle travaille.
 
 | Colonne | Explication |
 |---|---|
-| **Relation** | Le client ou le fournisseur auquel vous liez la personne. |
+| **Relation** | Le client ou le fournisseur auquel vous liez la personne. Cliquez sur le nom pour ouvrir la fiche de la relation. |
 | **Rôle** | Ce que cette personne fait chez **cette** relation — indépendamment de son titre de fonction ci-dessus. |
 | **E-mail auprès de cette relation** | Une adresse différente de l'adresse personnelle. Laissez vide pour utiliser l'adresse personnelle ; elle apparaît en gris dans le champ. |
 

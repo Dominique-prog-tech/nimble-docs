@@ -203,10 +203,10 @@ Bij een nieuwe relatie staat hier: *Bewaar de relatie eerst; daarna kunt u er co
 
 | Kolom | Uitleg |
 |---|---|
-| **Persoon** | De naam. Enkel lezen — de persoon zelf bewerkt u via [Contactpersonen](crm/contactpersonen.md). |
+| **Persoon** | De naam. Klik erop om de fiche van de persoon te openen: daar bewerkt u de persoon zelf (zie [Contactpersonen](crm/contactpersonen.md)). |
 | **Rol** | Wat deze persoon bij **dit** bedrijf doet. Dezelfde persoon kan elders een andere rol hebben. |
 | **E-mail** | Een adres dat afwijkt van dat van de persoon. Laat het leeg om het persoonlijke adres te gebruiken — dat staat als grijze suggestie in het veld. |
-| **Gsm** | Van de persoon zelf, ter info. |
+| **Gsm** | Van de persoon zelf, ter info. U wijzigt hem op de fiche van de persoon. |
 
 - **Koppelen** — kies onderaan een persoon in de zoeklijst en klik op **Koppelen**.
 - **Loskoppelen** — haalt de koppeling weg. De persoon zelf blijft bestaan; hij kan bij een ander bedrijf werken.

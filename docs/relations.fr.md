@@ -205,10 +205,10 @@ Pour une nouvelle relation, vous lisez ici : *Enregistrez d'abord la relation ; 
 
 | Colonne | Explication |
 |---|---|
-| **Personne** | Le nom. En lecture seule — la personne elle-même se modifie via [Personnes de contact](crm/contactpersonen.fr.md). |
+| **Personne** | Le nom. Cliquez dessus pour ouvrir la fiche de la personne : c'est là que vous modifiez la personne elle-même (voir [Personnes de contact](crm/contactpersonen.fr.md)). |
 | **Rôle** | Ce que cette personne fait dans **cette** entreprise. La même personne peut avoir un autre rôle ailleurs. |
 | **E-mail** | Une adresse différente de celle de la personne. Laissez vide pour utiliser l'adresse personnelle — elle apparaît en gris dans le champ. |
-| **GSM** | Celui de la personne, pour information. |
+| **GSM** | Celui de la personne, pour information. Vous le modifiez sur la fiche de la personne. |
 
 - **Lier** — choisissez une personne dans la liste de recherche en bas et cliquez sur **Lier**.
 - **Délier** — supprime le lien. La personne elle-même subsiste ; elle peut travailler dans une autre entreprise.
