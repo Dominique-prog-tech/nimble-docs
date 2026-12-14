@@ -12,7 +12,7 @@ les factures.
 
 ## Récupérer à la banque
 
-**Récupérer à la banque** (en bas de l'écran) demande ce qui est arrivé depuis la dernière fois. Nimble retient où elle s'était
+**Récupérer à la banque** (en haut, à côté des filtres) demande ce qui est arrivé depuis la dernière fois. Nimble retient où elle s'était
 arrêtée : vous ne récupérez donc jamais deux fois la même opération.
 
 Si rien ne vient, l'écran indique *« Rien de nouveau n'est arrivé. »* Cela signifie que la banque n'avait
@@ -34,12 +34,14 @@ récupère aussi la banque lui-même : chaque matin, et juste avant les rappels 
 | **Contrepartie** | Le nom tel que la banque le fournit — pour un paiement entrant, votre client |
 | **Communication** | S'il y a une communication structurée, elle figure sous la forme +++000/0000/01717+++. C'est la clé sur laquelle repose le lettrage |
 | **Montant** | Négatif et en rouge = de l'argent sorti |
+| **Sens** | **Entrant** ou **Sortant** |
+| **État** | Si la ligne demande encore quelque chose, avec les boutons pour la traiter |
 
-À côté du montant figure **Entrant** ou **Sortant**. Ce mot est là à dessein : une ligne qui n'affiche que
+Le mot de la colonne **Sens** est là à dessein : une ligne qui n'affiche que
 `-89,90` se lit, d'un coup d'œil, comme 89,90. Si la banque n'a pas encore comptabilisé l'opération
 définitivement, **En attente à la banque** s'affiche aussi.
 
-Tout à droite, vous voyez si la ligne demande encore quelque chose :
+Dans la colonne **État**, vous voyez si la ligne demande encore quelque chose :
 
 - **À traiter** : rien n'a encore été fait.
 - **Lettré sur** suivi du numéro de facture et du montant : le paiement figure sur cette facture. Cliquez sur le numéro pour ouvrir la facture. Pour un paiement sortant, c'est le numéro de la facture d'achat, tel que le fournisseur l'a écrit.
@@ -52,13 +54,21 @@ bouton **Clôturer le reste**. Un reste clôturé indique **reste de … clôtur
 Une opération sortante, ou un paiement sur une facture d'achat, ne se traite ou ne s'annule que si vous pouvez aussi modifier les
 factures d'achat. Sans ce droit, vous voyez l'état, mais pas de boutons.
 
-Cochez **Uniquement à traiter** pour masquer les opérations traitées.
+## Période, filtre et recherche
+
+La liste affiche par défaut les opérations des **12 derniers mois**. Avec **Période** en haut, vous choisissez une autre
+période, vos propres dates de début et de fin, ou aucune limite. Une opération à traiter reste toujours affichée, même si elle est
+plus ancienne que la période choisie : aucun travail ne disparaît ainsi de la vue.
+
+À côté de la période, choisissez **Uniquement à traiter** au lieu de **Toutes les opérations** pour masquer les opérations
+traitées. Rechercher, trier, choisir les colonnes et exporter fonctionnent comme dans les autres listes (voir
+[Filtrer les listes](../lijsten-filteren.fr.md)).
 
 ## Traiter une opération
 
 Toutes les opérations ne concernent pas une facture. Salaire, loyer, frais bancaires : **Traiter** les met
 sur **Traité**, sans rien comptabiliser. La ligne disparaît alors aussi de l'écran Lettrage. Ici, elle reste
-affichée, sauf si **Uniquement à traiter** est coché. En cas d'erreur, **Rouvrir** la remet sur À traiter.
+affichée, sauf si **Uniquement à traiter** est choisi. En cas d'erreur, **Rouvrir** la remet sur À traiter.
 
 ## Annuler un lettrage
 

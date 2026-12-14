@@ -11,7 +11,7 @@ Klik in de zijbalk op **Verkoop → Bankverrichtingen**. Het scherm vraagt het r
 
 ## Ophalen bij de bank
 
-**Ophalen bij de bank** (onderaan het scherm) vraagt op wat er sinds de vorige keer bij kwam. Nimble onthoudt waar ze gebleven
+**Ophalen bij de bank** (bovenaan, naast de filters) vraagt op wat er sinds de vorige keer bij kwam. Nimble onthoudt waar ze gebleven
 was, dus u haalt nooit twee keer hetzelfde binnen.
 
 Komt er niets, dan staat er *"Er kwam niets nieuws binnen."* Dat betekent dat de bank niets nieuws had —
@@ -33,12 +33,14 @@ Nimble de bank ook zelf op: elke ochtend, en vlak voor de automatische aanmaning
 | **Tegenpartij** | De naam zoals de bank ze aanlevert — bij een inkomende betaling dus uw klant |
 | **Mededeling** | Staat er een gestructureerde mededeling, dan staat ze in de vorm +++000/0000/01717+++. Dat is de sleutel waarmee het afpunten werkt |
 | **Bedrag** | Negatief en in het rood = geld dat wegging |
+| **Richting** | **Inkomend** of **Uitgaand** |
+| **Stand** | Of de rij nog iets van u vraagt, met de knoppen om ze af te handelen |
 
-Naast het bedrag staat **Inkomend** of **Uitgaand**. Dat woord staat er met opzet bij: een rij die enkel
+Het woord in de kolom **Richting** staat er met opzet bij: een rij die enkel
 `-89,90` toont, leest bij vluchtig kijken als 89,90. Heeft de bank de verrichting nog niet definitief
 geboekt, dan staat er ook **In afwachting bij de bank**.
 
-Helemaal rechts ziet u of de rij nog iets van u vraagt:
+In de kolom **Stand** ziet u of de rij nog iets van u vraagt:
 
 - **Nog te doen**: er is nog niets mee gebeurd.
 - **Afgepunt op** gevolgd door het factuurnummer en het bedrag: de betaling staat op die factuur. Klik op het nummer om de factuur te openen. Bij een uitgaande betaling is dat het nummer van de aankoopfactuur, zoals de leverancier het schreef.
@@ -51,13 +53,21 @@ Staat maar een deel van een verrichting op facturen, dan staat daaronder **nog t
 Een uitgaande verrichting, of een betaling op een aankoopfactuur, handelt u enkel af of maakt u enkel ongedaan als u ook
 aankoopfacturen mag bewerken. Zonder dat recht ziet u de stand, maar geen knoppen.
 
-Vink **Enkel wat nog te doen is** aan om de afgehandelde verrichtingen te verbergen.
+## Periode, filter en zoeken
+
+De lijst toont standaard de verrichtingen van de **laatste 12 maanden**. Met **Periode** bovenaan kiest u een andere
+periode, een eigen van en tot, of **Alle**. Een verrichting die nog te doen is, staat er altijd, ook als ze ouder is dan de
+gekozen periode: zo verdwijnt er geen werk uit beeld.
+
+Kies naast de periode **Enkel wat nog te doen is** in plaats van **Alle verrichtingen** om de afgehandelde verrichtingen te
+verbergen. Zoeken, sorteren, kolommen kiezen en exporteren werken zoals in de andere lijsten (zie
+[Lijsten filteren](../lijsten-filteren.md)).
 
 ## Een verrichting afhandelen
 
 Niet elke verrichting hoort bij een factuur. Loon, huur, een bankkost: die zet u met **Afhandelen** op
 **Afgehandeld**, zonder dat er iets geboekt wordt. De rij verdwijnt dan ook van het scherm Afpunten. Hier
-blijft ze staan, tenzij **Enkel wat nog te doen is** aangevinkt is. Vergist u zich, dan zet **Terug
+blijft ze staan, tenzij **Enkel wat nog te doen is** gekozen is. Vergist u zich, dan zet **Terug
 openzetten** de rij weer op Nog te doen.
 
 ## Een afpunting ongedaan maken
