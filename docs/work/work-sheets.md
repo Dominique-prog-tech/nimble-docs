@@ -108,7 +108,7 @@ in de taal van de klant, en staat daarna bij **Mails** op de werkbon.
 |---|---|
 | **Werkorder** | Verplicht. Waar deze dag onder valt |
 | **Datum** | Verplicht |
-| **Totaal uren** | Zolang er geen urenregels zijn, vult u hier zelf het aantal uren in. Zodra er regels zijn, toont het veld hun som |
+| **Totaal uren** | De som van de urenregels. U vult het niet zelf in: uren staan altijd op een medewerker. Een oudere werkbon zonder urenregels toont het totaal dat er toen getypt werd, met **ingevuld zonder urenregels** eronder |
 | **Dagrapport** | Wat er die dag gebeurd is, in gewone taal |
 
 Klikt u **Bewaren** terwijl een verplicht veld leeg is, dan zegt de fiche bovenaan wat er ontbreekt.

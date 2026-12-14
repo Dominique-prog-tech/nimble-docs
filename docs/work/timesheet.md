@@ -23,7 +23,7 @@ bijvoorbeeld van vóór u het uitzette, dan staan er ook de uren **Verplaatsing*
 
 ## Uren zonder medewerker
 
-Een werkbon kan een urentotaal dragen zonder urenregels, bijvoorbeeld "8 u" zonder te zeggen wie. Die uren horen bij niemand en staan dus
+Een oudere werkbon kan een urentotaal dragen zonder urenregels, bijvoorbeeld "8 u" zonder te zeggen wie. Een nieuwe werkbon kan dat niet meer: het totaal is altijd de som van de urenregels. Die uren horen bij niemand en staan dus
 niet in de urenstaat. Bovenaan verschijnt dan een melding met het aantal werkbonnen en hun uren. Open die werkbonnen en zet de uren op een
 medewerker; daarna tellen ze mee.
 

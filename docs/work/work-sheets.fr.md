@@ -111,7 +111,7 @@ dans la langue du client, et figure ensuite sous **E-mails** sur le bon de trava
 |---|---|
 | **Ordre de travail** | Obligatoire. Ce dont relève cette journée |
 | **Date** | Obligatoire |
-| **Total heures** | Tant qu'il n'y a pas de lignes d'heures, vous saisissez ici le nombre d'heures. Dès qu'il y a des lignes, le champ affiche leur somme |
+| **Total heures** | La somme des lignes d'heures. Vous ne le saisissez pas vous-même : les heures sont toujours attribuées à un collaborateur. Un bon plus ancien sans lignes d'heures affiche le total saisi à l'époque, avec **saisi sans lignes d'heures** en dessous |
 | **Rapport journalier** | Ce qui s'est passé ce jour-là, en langage courant |
 
 Si vous cliquez sur **Enregistrer** alors qu'un champ obligatoire est vide, la fiche indique en haut ce qui

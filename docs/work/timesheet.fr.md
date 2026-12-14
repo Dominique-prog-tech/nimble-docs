@@ -25,7 +25,7 @@ choisie contient tout de même des heures de déplacement, par exemple d'avant l
 
 ## Heures sans collaborateur
 
-Un bon de travail peut porter un total d'heures sans lignes d'heures, par exemple « 8 h » sans dire qui. Ces heures n'appartiennent à
+Un bon de travail plus ancien peut porter un total d'heures sans lignes d'heures, par exemple « 8 h » sans dire qui. Un nouveau bon ne le peut plus : le total est toujours la somme des lignes d'heures. Ces heures n'appartiennent à
 personne et ne figurent donc pas dans le relevé. Un message apparaît alors en haut, avec le nombre de bons et leurs heures. Ouvrez ces
 bons et attribuez les heures à un collaborateur ; elles comptent ensuite.
 
