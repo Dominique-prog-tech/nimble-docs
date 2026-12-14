@@ -91,6 +91,7 @@ droits dans [Rôles](roles.md).
 | **Prévenir le responsable hiérarchique** | Général | Lorsqu'un lead est perdu, qu'un client refuse un devis ou qu'un projet dépasse le délai de sa phase, le responsable hiérarchique du responsable reçoit une tâche **Pour info** | [Responsables hiérarchiques](supervisors.md) |
 | **Tableau de bord personnalisable** | Général | Chaque utilisateur choisit quels blocs il voit sur son tableau de bord et dans quel ordre, partout où il se connecte. Quatre blocs s'ajoutent : chiffre d'affaires par client, conversion par source, motifs de perte et devis par vendeur, chacun avec sa propre période | [Organiser vous-même le tableau de bord](../getting-started/dashboard.md#organiser-vous-meme-le-tableau-de-bord) |
 | **Assistants IA** | Général | Vos collaborateurs relient ChatGPT ou Claude à Nimble et posent en langage courant des questions sur les clients, les articles et les devis. L'assistant ne fait que lire, avec les droits du collaborateur. Un administrateur donne d'abord son accord | [Assistants IA](ai-assistants.md) |
+| **E-mails depuis Outlook** | Général | Vos collaborateurs placent depuis Outlook un e-mail, uniquement ses pièces jointes ou les deux dans un projet ou une relation, avec le complément Nimble pour Outlook. Ils se connectent avec leur propre compte et ne voient que ce qu'ils peuvent voir dans Nimble | [E-mails depuis Outlook](../getting-started/outlook.md) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 
@@ -192,6 +193,8 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   première activation, une liste vide reçoit six types pour commencer.
 - **Prévenir le responsable hiérarchique** : la tuile **Responsables hiérarchiques** disparaît et aucune tâche **Pour info** n'est plus
   créée. Qui est le responsable de qui et les coches restent enregistrés, tout comme les tâches déjà créées.
+- **E-mails depuis Outlook** : le volet dans Outlook permet encore de se connecter, mais ne trouve plus de projets ni de relations et
+  ne lie rien. Ce qui est déjà lié reste dans le projet ou la relation.
 
 ## Voir aussi
 

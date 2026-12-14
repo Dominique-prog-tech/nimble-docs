@@ -88,6 +88,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **De leidinggevende verwittigen** | Algemeen | Gaat een lead verloren, weigert een klant een offerte of loopt een project over de termijn van zijn fase, dan krijgt de leidinggevende van de verantwoordelijke een taak **Ter info** | [Leidinggevenden](supervisors.md) |
 | **Dashboard zelf indelen** | Algemeen | Elke gebruiker kiest welke blokken hij op zijn dashboard ziet en in welke volgorde, overal waar hij aanmeldt. Er komen vier blokken bij: omzet per klant, conversie per bron, verliesredenen en offertes per verkoper, elk met een eigen periode | [Het dashboard zelf indelen](../getting-started/dashboard.md#het-dashboard-zelf-indelen) |
 | **AI-assistenten** | Algemeen | Uw medewerkers koppelen ChatGPT of Claude aan Nimble en stellen in gewone taal vragen over klanten, artikelen en offertes. De assistent leest enkel, met de rechten van de medewerker. Een beheerder geeft eerst het akkoord | [AI-assistenten](ai-assistants.md) |
+| **Mails uit Outlook** | Algemeen | Uw medewerkers zetten vanuit Outlook een mail, enkel haar bijlagen of beide bij een project of een relatie, met de invoegtoepassing Nimble voor Outlook. Ze melden aan met hun eigen account en zien enkel wat ze in Nimble mogen zien | [Mails uit Outlook](../getting-started/outlook.md) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 
@@ -185,6 +186,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   krijgt een lege lijst zes soorten om mee te beginnen.
 - **De leidinggevende verwittigen**: de tegel **Leidinggevenden** verdwijnt en er komt geen taak **Ter info** meer. Wie wiens
   leidinggevende is en de vinkjes blijven bewaard, net als de taken die er al staan.
+- **Mails uit Outlook**: het paneel in Outlook meldt nog aan, maar vindt geen projecten of relaties meer en koppelt niets. Wat al
+  gekoppeld is, blijft bij het project of de relatie staan.
 
 ## Zie ook
 
