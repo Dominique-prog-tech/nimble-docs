@@ -68,7 +68,10 @@ Sous **Que voulez-vous faire ?**, vous choisissez :
   **Traiter** : le fournisseur est ajouté sous [Relations](../relations.md) et la facture est créée
   aussitôt. Si vous voulez compléter ou corriger quelque chose, faites-le ensuite sur la fiche de la relation.
 - **Choisir un fournisseur existant.** Choisissez le fournisseur dans la liste et cliquez sur **Traiter**.
-  Utilisez ceci quand le fournisseur existe déjà, mais sans numéro ou avec un autre numéro.
+  Utilisez ceci quand le fournisseur existe déjà, mais sans numéro ou avec un autre numéro. Si ce fournisseur
+  n'avait pas encore de numéro, Nimble inscrit le numéro du document sur sa fiche de relation : sa facture suivante
+  est alors reconnue toute seule. S'il porte déjà un autre numéro, Nimble le laisse tel quel et signale la
+  différence. Vérifiez alors sur la fiche de la relation quel numéro est le bon.
 
 Un fournisseur sans numéro de TVA reçoit son numéro d'entreprise dans le champ **Numéro de TVA**, sans BE devant.
 Nimble le retrouve ainsi tout seul à sa facture suivante.
@@ -77,7 +80,8 @@ La **Note** de la facture indique si le fournisseur a été créé à partir du 
 
 !!! info "Vous ne pouvez pas créer de relations ?"
     La fenêtre s'ouvre alors sur **Choisir un fournisseur existant**. Si le fournisseur n'existe pas encore,
-    demandez à un collègue qui peut modifier les relations de le créer.
+    demandez à un collègue qui peut modifier les relations de le créer. Le numéro du document n'est alors pas
+    inscrit non plus sur la fiche du fournisseur que vous choisissez.
 
 !!! warning "Un numéro qui existe déjà"
     Si le numéro du document désigne un fournisseur qui existe déjà, Nimble n'en crée pas un deuxième.

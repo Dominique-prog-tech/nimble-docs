@@ -66,7 +66,10 @@ Bij **Wat wilt u doen?** kiest u:
   **Verwerken**: de leverancier komt bij [Relaties](../relations.md) en de factuur wordt meteen
   gemaakt. Wilt u iets aanvullen of verbeteren, dan doet u dat daarna op de relatiefiche.
 - **Bestaande leverancier kiezen.** Kies de leverancier in de lijst en klik op **Verwerken**. Gebruik dit
-  wanneer de leverancier er al staat, maar zonder nummer of met een ander nummer.
+  wanneer de leverancier er al staat, maar zonder nummer of met een ander nummer. Had die leverancier nog geen
+  nummer, dan zet Nimble het nummer uit het document op zijn relatiefiche: zijn volgende factuur wordt dan vanzelf
+  herkend. Draagt hij al een ander nummer, dan laat Nimble dat staan en meldt het verschil. Kijk dan op de
+  relatiefiche na welk nummer klopt.
 
 Een leverancier zonder btw-nummer krijgt zijn ondernemingsnummer in het veld **Btw-nummer**, zonder BE ervoor.
 Zo vindt Nimble hem bij zijn volgende factuur vanzelf terug.
@@ -75,7 +78,8 @@ In de **Nota** van de factuur staat of de leverancier uit het document aangemaak
 
 !!! info "Mag u geen relaties aanmaken?"
     Dan opent het venster bij **Bestaande leverancier kiezen**. Staat de leverancier er nog niet, vraag dan
-    een collega die relaties mag bewerken om hem aan te maken.
+    een collega die relaties mag bewerken om hem aan te maken. Het nummer uit het document komt dan ook niet op
+    de fiche van de leverancier die u kiest.
 
 !!! warning "Een nummer dat al bestaat"
     Wijst het nummer uit het document naar een leverancier die er al staat, dan maakt Nimble geen tweede aan.
