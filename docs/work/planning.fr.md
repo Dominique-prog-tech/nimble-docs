@@ -29,8 +29,8 @@ membres sur la [fiche d'équipe](teams.md). Un collaborateur inactif ne compte p
 Chaque ligne est une équipe ; la ligne du haut **Non attribué** contient les chantiers qui n'ont pas encore
 d'équipe. Sous le nom figurent les membres de l'équipe. La couleur que vous avez donnée à l'équipe sur la
 [fiche équipe](teams.md) apparaît comme un trait devant le nom et teinte légèrement toute la ligne, pour voir aussi
-sur un grand écran quelle ligne appartient à quelle équipe. Chaque colonne est un jour. Avec **◀ Semaine précédente**, **Aujourd'hui** et **Semaine suivante ▶**,
-vous naviguez ; **Afficher le week-end** ajoute le samedi et le dimanche. Si votre entreprise travaille le samedi ou
+sur un grand écran quelle ligne appartient à quelle équipe. Chaque colonne est un jour. Avec les flèches à gauche et à droite d'**Aujourd'hui**,
+vous reculez ou avancez d'une semaine ; **Afficher le week-end** ajoute le samedi et le dimanche. Si votre entreprise travaille le samedi ou
 le dimanche, ce jour figure toujours sur le tableau : l'administrateur le règle dans la
 [fiche d'entreprise](../settings/company-profile.md#planning).
 
@@ -86,7 +86,7 @@ préparés. Avec **Rechercher un projet…**, vous retrouvez rapidement un proje
 - **Glisser :** faites glisser un chantier vers un jour, sur la ligne de la bonne équipe. Si vous le déposez
   **sur** un autre chantier, il se place avant celui-ci ; dans l'espace libre d'un jour, il se place à la fin.
   L'ordre d'une journée est l'ordre du travail.
-- **Vers une autre semaine :** pendant le glissement, une bande **◀ Semaine précédente** et **Semaine suivante ▶**
+- **Vers une autre semaine :** pendant le glissement, une bande **Semaine précédente** et **Semaine suivante**
   apparaît à gauche et à droite du tableau. Restez-y un instant : le tableau avance d'une semaine, et continue tant
   que vous y restez. Déposez ensuite le chantier sur un jour.
 - **Cliquer :** cliquez un chantier, puis cliquez un jour. Cela fonctionne aussi avec un doigt sur une tablette, et
@@ -210,8 +210,8 @@ même s'il a commencé avant la période. Deux chantiers le même jour figurent 
 
 ## Graphiques
 
-Avec **Tableau | Graphiques** en haut, vous passez à deux graphiques sur une année ; **◀ Année précédente** et
-**Année suivante ▶** permettent de naviguer.
+Avec **Tableau | Graphiques** en haut, vous passez à deux graphiques sur une année ; les flèches à côté de
+l'année permettent de passer à une autre année.
 
 - **Jours d'équipe par mois et par équipe** — une barre par mois, composée des équipes dans leur couleur ;
   **Non attribué** apparaît en gris. Le calcul est celui du tableau : un chantier sur deux mois compte dans chaque

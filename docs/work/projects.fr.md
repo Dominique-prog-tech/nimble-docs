@@ -88,8 +88,8 @@ Avec **Chronologie** à côté du titre, vous voyez les projets sur un axe du te
   le numéro du projet et le client ; survolez-la pour le nom complet et les dates.
 - Les **jalons** figurent sous forme de losanges : bleus s'ils sont encore ouverts, rouges s'ils sont en retard, gris s'ils sont atteints.
 - Une ligne verticale marque **aujourd'hui**. Sur la période **Trimestre**, les week-ends et les jours fériés sont légèrement grisés.
-- Avec **Trimestre**, **Semestre** et **Année**, vous choisissez la longueur de la période. **◀ Période précédente**,
-  **Aujourd'hui** et **Période suivante ▶** la déplacent. Nimble retient votre choix.
+- Avec **Trimestre**, **Semestre** et **Année**, vous choisissez la longueur de la période. Les flèches à gauche et à
+  droite d'**Aujourd'hui** la déplacent. Nimble retient votre choix.
 - Cliquez sur un projet pour l'ouvrir. Un bloc se déplace dans le [planning](planning.md) ; la chronologie montre ce qui y figure.
 - Avec **Rechercher un projet…**, vous limitez la chronologie aux projets que vous cherchez.
 

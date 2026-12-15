@@ -86,8 +86,8 @@ Met **Tijdlijn** naast de titel ziet u de projecten op een tijdas: elk project m
   balk staan het projectnummer en de klant; beweeg de muis erover voor de volledige naam en de datums.
 - De **mijlpalen** staan als ruitjes: blauw als ze nog open zijn, rood als ze te laat zijn, grijs als ze bereikt zijn.
 - Een verticale lijn markeert **vandaag**. In de periode **Kwartaal** zijn weekends en feestdagen licht getint.
-- Met **Kwartaal**, **Halfjaar** en **Jaar** kiest u hoe lang de periode is. **◀ Vorige periode**, **Vandaag** en
-  **Volgende periode ▶** verschuiven ze. Nimble onthoudt uw keuze.
+- Met **Kwartaal**, **Halfjaar** en **Jaar** kiest u hoe lang de periode is. Met de pijlen links en rechts
+  van **Vandaag** verschuift u ze. Nimble onthoudt uw keuze.
 - Klik op een project om het te openen. Een blok verschuift u op het [planbord](planning.md); de tijdlijn toont wat daar staat.
 - Met **Zoek project…** beperkt u de tijdlijn tot de projecten die u zoekt.
 

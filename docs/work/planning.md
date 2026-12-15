@@ -29,7 +29,7 @@ scherm zegt dat dan onder de tellers: het getal staat dan te laag. Vul de leden 
 Elke rij is een ploeg; de bovenste rij **Niet toegewezen** houdt werven die nog geen ploeg hebben. Onder de naam
 staan de leden van de ploeg. De kleur die u de ploeg gaf op de [ploegenfiche](teams.md) staat als streep voor de
 naam en kleurt de hele rij licht mee, zodat u ook op een groot scherm ziet welke rij van welke ploeg is. Elke kolom
-is een dag. Met **◀ Vorige week**, **Vandaag** en **Volgende week ▶** bladert u; **Weekend tonen** voegt
+is een dag. Met de pijlen links en rechts van **Vandaag** bladert u een week terug of vooruit; **Weekend tonen** voegt
 zaterdag en zondag toe. Werkt uw bedrijf op zaterdag of zondag, dan staat die dag altijd op het bord: dat stelt
 de beheerder in op de [bedrijfsfiche](../settings/company-profile.md#planning).
 
@@ -84,8 +84,8 @@ blokken. Met **Zoek project…** vindt u een project snel terug.
 - **Slepen:** sleep een werf naar een dag in de rij van de juiste ploeg. Laat u ze los **op** een andere werf,
   dan komt ze ervóór; in de lege ruimte van een dag komt ze achteraan. De volgorde op een dag is de volgorde
   van het werk.
-- **Naar een andere week:** tijdens het slepen verschijnt links en rechts van het bord een strook **◀ Vorige
-  week** en **Volgende week ▶**. Blijf er even op: het bord springt een week, en blijft springen zolang u erop
+- **Naar een andere week:** tijdens het slepen verschijnt links en rechts van het bord een strook **Vorige
+  week** en **Volgende week**. Blijf er even op: het bord springt een week, en blijft springen zolang u erop
   blijft. Laat de werf dan los op een dag.
 - **Klikken:** klik een werf aan en klik dan een dag. Dat werkt ook met een vinger op een tablet, en ook in een
   andere week: blader gerust verder voor u de dag aanklikt.
@@ -203,8 +203,8 @@ periode begon. Staan er twee werven op dezelfde dag, dan staan ze naast elkaar, 
 
 ## Grafieken
 
-Met **Bord | Grafieken** bovenaan schakelt u naar twee grafieken over één jaar; met **◀ Vorig jaar** en
-**Volgend jaar ▶** bladert u.
+Met **Bord | Grafieken** bovenaan schakelt u naar twee grafieken over één jaar; met de pijlen naast het
+jaartal bladert u naar een ander jaar.
 
 - **Ploegdagen per maand en per ploeg** — per maand een staaf, opgebouwd uit de ploegen in hun kleur;
   **Niet toegewezen** staat in het grijs. Er telt hetzelfde als op het bord: een werf die over twee maanden

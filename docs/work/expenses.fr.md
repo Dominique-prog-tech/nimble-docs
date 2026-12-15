@@ -13,7 +13,7 @@ ajouter ou modifier des dépenses demande le droit de modifier les ordres et bon
 
 ## La liste
 
-Chaque ligne est une dépense, la plus récente en haut. Avec **◀** et **▶** à côté de l'année, vous choisissez une autre année.
+Chaque ligne est une dépense, la plus récente en haut. Avec les flèches à côté de l'année, vous choisissez une autre année.
 L'icône d'information à côté du titre montre ce qui est encore **ouvert** cette année-là et ce qui est déjà **remboursé**.
 
 Vous recherchez, triez et filtrez comme dans toute [liste](../lijsten-filteren.md) : vous trouvez ainsi par exemple toutes les

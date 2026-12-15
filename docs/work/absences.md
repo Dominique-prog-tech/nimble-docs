@@ -14,7 +14,7 @@ wijzigen vraagt het recht om medewerkers te bewerken.
 ## De lijst
 
 Elke regel is één afwezigheid: de **Medewerker**, de **Soort**, de dagen **Van** en **Tot**, het **Dagdeel** en de **Werkdagen**.
-Met **◀** en **▶** naast het jaartal kiest u een ander jaar. U zoekt, sorteert en filtert zoals in elke
+Met de pijlen naast het jaartal kiest u een ander jaar. U zoekt, sorteert en filtert zoals in elke
 [lijst](../lijsten-filteren.md), en met **Exporteren** neemt u de lijst mee naar Excel of CSV.
 
 **Werkdagen** telt enkel de dagen waarop er gewerkt wordt: weekends en feestdagen tellen niet, en een halve dag telt voor 0,5. Is

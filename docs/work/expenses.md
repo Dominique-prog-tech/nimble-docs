@@ -13,7 +13,7 @@ wijzigen vraagt het recht om werkorders en werkbonnen te bewerken.
 
 ## De lijst
 
-Elke regel is één onkost, de nieuwste bovenaan. Met **◀** en **▶** naast het jaartal kiest u een ander jaar. Het info-icoon naast de
+Elke regel is één onkost, de nieuwste bovenaan. Met de pijlen naast het jaartal kiest u een ander jaar. Het info-icoon naast de
 titel toont wat er dat jaar nog **open** staat en wat al **terugbetaald** is.
 
 U zoekt, sorteert en filtert zoals in elke [lijst](../lijsten-filteren.md): zo vindt u bijvoorbeeld alle open onkosten van één

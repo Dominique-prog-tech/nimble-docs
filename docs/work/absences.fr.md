@@ -14,7 +14,7 @@ modifier des absences demande le droit de modifier les collaborateurs.
 ## La liste
 
 Chaque ligne est une absence : le **Collaborateur**, le **Type**, les jours **De** et **À**, la **Partie du jour** et les **Jours
-ouvrables**. Avec **◀** et **▶** à côté de l'année, vous choisissez une autre année. Vous recherchez, triez et filtrez comme dans
+ouvrables**. Avec les flèches à côté de l'année, vous choisissez une autre année. Vous recherchez, triez et filtrez comme dans
 toute [liste](../lijsten-filteren.md), et **Exporter** emporte la liste vers Excel ou CSV.
 
 **Jours ouvrables** ne compte que les jours travaillés : les week-ends et les jours fériés ne comptent pas, et une demi-journée
