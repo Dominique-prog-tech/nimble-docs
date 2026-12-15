@@ -47,7 +47,7 @@ Un dossier qu'un projet avait déjà, et les documents qui se trouvaient déjà 
 ## Un dossier pour un seul type de projet
 
 Si votre entreprise utilise des [types de projet](project-types.md), vous choisissez aussi un **Type de projet** dans la fenêtre
-d'un dossier. Seuls les projets de ce type reçoivent alors ce dossier. Si vous le laissez vide, chaque projet le reçoit. Les
+d'un dossier. Seuls les projets de ce type reçoivent alors ce dossier. Si vous le laissez vide, chaque projet le reçoit ; la liste affiche alors **Tous les projets**. Les
 sous-dossiers suivent leur dossier : un sous-dossier n'arrive sur un projet que si le dossier au-dessus y arrive aussi. Un projet
 sans type ne reçoit que les dossiers sans type.
 

@@ -14,7 +14,7 @@ Un collaborateur d'une équipe ne figure pas ici. Il reçoit l'accès à l'app s
 
 Vous voyez la tuile si vous pouvez modifier les collaborateurs (le droit *Modifier les collaborateurs et équipes*).
 
-![L'écran Accès à l'app : une liste avec les colonnes Nom, Adresse e-mail, Accès à l'app et Portée, avec trois utilisateurs sans accès à l'app.](../images/app-toegang-lijst-fr.png)
+![L'écran Accès à l'app : une liste avec les colonnes Nom, Adresse e-mail, Accès à l'app et Portée, avec quatre utilisateurs qui n'ont pas encore accès : chacun avec le badge Pas d'accès et un tiret sous Portée.](../images/app-toegang-lijst-fr.png)
 
 ## La liste
 
@@ -23,8 +23,8 @@ La liste affiche les utilisateurs de votre entreprise qui ne sont pas liés à u
 | Colonne | Quoi |
 |---|---|
 | **Nom** et **Adresse e-mail** | L'utilisateur, et l'adresse avec laquelle il se connecte — aussi dans l'app |
-| **Accès à l'app** | *Actif* s'il peut utiliser l'app. *Bloqué* si son compte utilisateur est désactivé : l'app ne fonctionne alors pas, même si l'accès est toujours là |
-| **Portée** | Ce qu'il voit dans l'app : les cases que vous avez cochées et les équipes qu'il suit |
+| **Accès à l'app** | *Actif* s'il peut utiliser l'app. *Bloqué* si son compte utilisateur est désactivé : l'app ne fonctionne alors pas, même si l'accès est toujours là. *Pas d'accès* si vous ne lui avez pas encore donné accès |
+| **Portée** | Ce qu'il voit dans l'app : les cases que vous avez cochées et les équipes qu'il suit. Sans accès, un tiret s'affiche |
 
 ## Donner ou modifier l'accès
 

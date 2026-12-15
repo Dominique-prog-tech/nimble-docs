@@ -14,7 +14,7 @@ Een medewerker in een ploeg staat hier niet. Die krijgt app-toegang op zijn
 
 U ziet de tegel als u medewerkers mag bewerken (het recht *Medewerkers en ploegen bewerken*).
 
-![Het scherm App-toegang: een lijst met de kolommen Naam, E-mailadres, App-toegang en Bereik, met drie gebruikers zonder app-toegang.](../images/app-toegang-lijst.png)
+![Het scherm App-toegang: een lijst met de kolommen Naam, E-mailadres, App-toegang en Bereik, met vier gebruikers die nog geen toegang hebben: bij elk de badge Geen toegang en een streepje bij Bereik.](../images/app-toegang-lijst.png)
 
 ## De lijst
 
@@ -23,8 +23,8 @@ De lijst toont de gebruikers van uw bedrijf die niet aan een medewerker gekoppel
 | Kolom | Wat |
 |---|---|
 | **Naam** en **E-mailadres** | De gebruiker, en het adres waarmee hij zich aanmeldt — ook in de app |
-| **App-toegang** | *Actief* als hij de app mag gebruiken. *Geblokkeerd* als zijn gebruikersaccount gedeactiveerd is: dan werkt de app niet, ook al staat de toegang er nog |
-| **Bereik** | Wat hij in de app ziet: de vinkjes die u koos en de ploegen die hij volgt |
+| **App-toegang** | *Actief* als hij de app mag gebruiken. *Geblokkeerd* als zijn gebruikersaccount gedeactiveerd is: dan werkt de app niet, ook al staat de toegang er nog. *Geen toegang* als u hem nog geen toegang gaf |
+| **Bereik** | Wat hij in de app ziet: de vinkjes die u koos en de ploegen die hij volgt. Zonder toegang staat er een streepje |
 
 ## Toegang geven of aanpassen
 

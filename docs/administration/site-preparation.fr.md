@@ -43,7 +43,7 @@ autre point, il disparaît du point précédent.
 
 Si vous choisissez un type sous **Type de projet**, seuls les projets de ce type reçoivent ce point. Si vous le laissez vide,
 chaque projet le reçoit. Une rénovation reçoit ainsi par exemple un point qui n'a pas sa place dans une construction neuve.
-Un projet sans type ne reçoit que les points sans type. Dans la liste, le type figure dans la colonne **Type de projet**.
+Un projet sans type ne reçoit que les points sans type. Dans la liste, le type figure dans la colonne **Type de projet**, ou **Tous les projets** si vous l'avez laissé vide.
 
 Si le type d'un projet existant change, **Ajouter la liste standard** ajoute les points du nouveau type. Les points que le
 projet avait déjà restent.

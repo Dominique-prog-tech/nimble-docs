@@ -42,7 +42,7 @@ punt aan, dan verdwijnt het bij het vorige.
 
 Kiest u bij **Projecttype** een type, dan krijgen enkel de projecten van dat type dit punt. Laat u het leeg, dan krijgt elk
 project het. Zo krijgt een renovatie bijvoorbeeld een punt dat bij nieuwbouw niet hoort. Een project zonder type krijgt
-enkel de punten zonder type. In de lijst staat het type in de kolom **Projecttype**.
+enkel de punten zonder type. In de lijst staat het type in de kolom **Projecttype**, of **Alle projecten** als u het leeg liet.
 
 Verandert het type van een bestaand project, dan voegt **Standaardlijst toevoegen** de punten van het nieuwe type toe. De
 punten die het project al had, blijven staan.

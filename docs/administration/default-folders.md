@@ -46,7 +46,7 @@ Een map die een project al had, en de documenten die al in een map zaten, blijve
 ## Een map voor één projecttype
 
 Gebruikt uw bedrijf [projecttypes](project-types.md), dan kiest u in het venster van een map ook een **Projecttype**. Dan
-krijgen enkel de projecten van dat type deze map. Laat u het leeg, dan krijgt elk project ze. De submappen volgen hun map: een
+krijgen enkel de projecten van dat type deze map. Laat u het leeg, dan krijgt elk project ze; in de lijst staat er dan **Alle projecten**. De submappen volgen hun map: een
 submap komt enkel op een project als de map erboven er ook komt. Een project zonder type krijgt enkel de mappen zonder type.
 
 !!! info "Een wijziging raakt enkel nieuwe projecten"
