@@ -225,7 +225,7 @@ Een offerte hoort bij een klant. Klik op **Offerte maken**:
   [omzetten](#een-lead-omzetten-naar-klant) als die klant misschien al bestaat. Daarna opent een nieuwe offerte.
 - **Is de lead al klant**, dan opent meteen een nieuwe offerte.
 
-De klant staat al ingevuld, en onder **Uw referentie** ziet u uit welke lead de offerte komt. Bewaar de offerte om
+De klant staat al ingevuld, en onder **Lead** ziet u uit welke lead de offerte komt. Bewaar de offerte om
 er blokken en regels aan toe te voegen; annuleert u, dan wordt er geen offerte gemaakt.
 
 **De fase van de lead verandert niet.** Wordt de offerte aanvaard — door u op de fiche of op het bord, of door de klant

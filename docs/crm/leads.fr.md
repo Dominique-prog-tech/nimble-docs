@@ -232,7 +232,7 @@ Un devis appartient à un client. Cliquez sur **Créer un devis** :
   [conversion](#convertir-un-lead-en-client) si ce client existe peut-être déjà. Ensuite, un nouveau devis s'ouvre.
 - **Si le lead est déjà client**, un nouveau devis s'ouvre directement.
 
-Le client est déjà rempli, et sous **Votre référence** vous voyez de quel lead provient le devis. Enregistrez le devis
+Le client est déjà rempli, et sous **Lead** vous voyez de quel lead provient le devis. Enregistrez le devis
 pour y ajouter des blocs et des lignes ; si vous annulez, aucun devis n'est créé.
 
 **La phase du lead ne change pas.** Lorsque le devis est accepté — par vous sur la fiche ou sur le tableau, ou par le
