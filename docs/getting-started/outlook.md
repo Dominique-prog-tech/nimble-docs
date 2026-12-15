@@ -23,17 +23,28 @@ als op de computer. U hebt er geen app-toegang op een medewerkersfiche voor nodi
 Dit doet u één keer. Daarna staat **Nimble** bij de apps in Outlook, op elke computer waarop u met hetzelfde Microsoft 365-account
 werkt.
 
-1. Open in Outlook **Apps** en kies **Invoegtoepassingen ophalen** (*Get Add-ins*).
-2. Kies **Mijn invoegtoepassingen** en, onderaan, **Aangepaste invoegtoepassing toevoegen** → **Toevoegen via URL**.
-3. Vul dit adres in en bevestig:
+Nimble staat nog niet in de winkel van Outlook (**Apps** → **Invoegtoepassingen ophalen**). Tot het daar staat, voegt u het zo toe:
 
-    ```
-    https://nimble.digitalcloud.be/outlook/manifest.xml
-    ```
+1. **Bewaar het bestand van de invoegtoepassing** op uw computer. Klik met de rechtermuisknop op dit adres en kies **Link opslaan
+   als…** (de naam van die keuze verschilt wat per browser):
+   [https://nimble.digitalcloud.be/outlook/manifest.xml](https://nimble.digitalcloud.be/outlook/manifest.xml)
+2. Open in uw browser het adres [https://aka.ms/olksideload](https://aka.ms/olksideload). Meld u aan met uw Microsoft 365-account als dat gevraagd wordt.
+   Het venster **Invoegtoepassingen voor Outlook** opent.
+3. Kies links **Mijn invoegtoepassingen**. Onderaan, bij **Aangepaste invoegtoepassingen**, klikt u **Aangepaste
+   invoegtoepassing toevoegen** → **Toevoegen uit bestand…** en kiest u het bestand uit stap 1.
+4. Sluit het venster. Open een mail en klik **Apps**: **Nimble** staat er nu bij.
 
-<!-- De menunamen zijn die van Microsoft (Outlook op het web en de nieuwe Outlook, 12/2026); Microsoft verandert ze soms. -->
+!!! warning "Twee wegen die niet werken"
+    **Toevoegen van URL…** staat in dat venster grijs: Microsoft laat die keuze niet meer toe. En **Apps** →
+    **Invoegtoepassingen ophalen** in Outlook zelf biedt geen eigen invoegtoepassing aan. Gebruik daarom het adres uit stap 2.
 
-Uw beheerder van Microsoft 365 kan de invoegtoepassing ook in één keer voor het hele bedrijf toevoegen, met hetzelfde adres.
+<!-- Gemeten op 15/12/2026 door Dominique, in Outlook van ADM-Concept: de menunamen van stap 2 en 3, "Toevoegen van URL…" grijs en
+     "Toevoegen uit bestand…" werkend, en het gekoppelde bestand van productie. De menunamen zijn die van Microsoft; Microsoft
+     verandert ze soms. Staat Nimble in de winkel, dan komt die weg hier bovenaan (docs/outlook-marketplace-indiening.md §6 in
+     adm-nimble). -->
+
+Uw beheerder van Microsoft 365 kan de invoegtoepassing ook in één keer voor het hele bedrijf toevoegen, in het beheercentrum van
+Microsoft 365, met het bestand of het adres uit stap 1.
 
 De invoegtoepassing werkt in Outlook op het web, de nieuwe Outlook voor Windows, de klassieke Outlook voor Windows (Microsoft 365)
 en Outlook voor Mac.

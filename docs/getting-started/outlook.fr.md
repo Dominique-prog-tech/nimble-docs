@@ -25,17 +25,27 @@ complément.
 Vous le faites une seule fois. Ensuite, **Nimble** figure parmi les applications d'Outlook, sur chaque ordinateur où vous
 travaillez avec le même compte Microsoft 365.
 
-1. Dans Outlook, ouvrez **Applications** et choisissez **Obtenir des compléments** (*Get Add-ins*).
-2. Choisissez **Mes compléments** et, en bas, **Ajouter un complément personnalisé** → **Ajouter à partir d'une URL**.
-3. Saisissez cette adresse et confirmez :
+Nimble ne figure pas encore dans la boutique d'Outlook (**Applications** → **Obtenir des compléments**). En attendant, ajoutez-le
+ainsi :
 
-    ```
-    https://nimble.digitalcloud.be/outlook/manifest.xml
-    ```
+1. **Enregistrez le fichier du complément** sur votre ordinateur. Cliquez avec le bouton droit sur cette adresse et choisissez
+   **Enregistrer le lien sous…** (le nom de ce choix varie un peu selon le navigateur) :
+   [https://nimble.digitalcloud.be/outlook/manifest.xml](https://nimble.digitalcloud.be/outlook/manifest.xml)
+2. Ouvrez dans votre navigateur l'adresse [https://aka.ms/olksideload](https://aka.ms/olksideload). Connectez-vous avec votre compte Microsoft 365 si on
+   vous le demande. La fenêtre **Compléments pour Outlook** s'ouvre.
+3. À gauche, choisissez **Mes compléments**. En bas, sous **Compléments personnalisés**, cliquez **Ajouter un complément
+   personnalisé** → **Ajouter à partir d'un fichier…** et choisissez le fichier de l'étape 1.
+4. Fermez la fenêtre. Ouvrez un e-mail et cliquez **Applications** : **Nimble** y figure maintenant.
 
-<!-- Les noms des menus sont ceux de Microsoft (Outlook sur le web et le nouvel Outlook, 12/2026) ; Microsoft les change parfois. -->
+!!! warning "Deux chemins qui ne fonctionnent pas"
+    **Ajouter à partir d'une URL…** est grisé dans cette fenêtre : Microsoft ne permet plus ce choix. Et **Applications** →
+    **Obtenir des compléments** dans Outlook même ne propose pas de complément personnalisé. Utilisez donc l'adresse de l'étape 2.
 
-Votre administrateur Microsoft 365 peut aussi ajouter le complément en une fois pour toute l'entreprise, avec la même adresse.
+<!-- Mesuré le 15/12/2026 en néerlandais (voir la page NL) ; les noms des menus en français sont ceux de Microsoft, non mesurés.
+     Microsoft les change parfois. -->
+
+Votre administrateur Microsoft 365 peut aussi ajouter le complément en une fois pour toute l'entreprise, dans le centre
+d'administration Microsoft 365, avec le fichier ou l'adresse de l'étape 1.
 
 Le complément fonctionne dans Outlook sur le web, le nouvel Outlook pour Windows, Outlook classique pour Windows (Microsoft 365)
 et Outlook pour Mac.
