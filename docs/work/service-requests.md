@@ -186,7 +186,8 @@ Staat **De klant verwittigen over zijn serviceverzoek** aan bij
 - de **ontvangstbevestiging**, wanneer u het verzoek maakt en het vinkje aanlaat;
 - een **bevestiging van de dag**, zodra de werkorder een dag heeft op het planbord, en opnieuw als die dag verschuift.
 
-De mail gaat naar de contactpersoon, anders naar de melder, anders naar de klant, in de taal van de klant. De teksten past u aan op
+De mail gaat naar de contactpersoon, anders naar de melder, anders naar de klant, in de taal van de klant. Meldde
+iemand via de QR-sticker, dan krijgt hij de mail in de taal van het formulier dat hij invulde. De teksten past u aan op
 [Mailsjablonen](../settings/mail-templates.md).
 
 ## Veelgemaakte fouten

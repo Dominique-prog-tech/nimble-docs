@@ -193,7 +193,8 @@ e-mails :
 - l'**accusé de réception**, quand vous créez la demande et laissez la case cochée ;
 - une **confirmation du jour**, dès que l'ordre de travail a un jour au planning, et à nouveau si ce jour change.
 
-L'e-mail part vers la personne de contact, sinon vers le demandeur, sinon vers le client, dans la langue du client. Vous adaptez les
+L'e-mail part vers la personne de contact, sinon vers le demandeur, sinon vers le client, dans la langue du client. Si
+quelqu'un a signalé via l'autocollant QR, il reçoit l'e-mail dans la langue du formulaire qu'il a rempli. Vous adaptez les
 textes dans [Modèles de mail](../settings/mail-templates.md).
 
 ## Erreurs fréquentes
