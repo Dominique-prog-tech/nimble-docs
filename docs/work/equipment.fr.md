@@ -43,7 +43,7 @@ En haut de la liste, vous filtrez :
 Les boutons :
 
 - **Nouveau matériel** ouvre une fiche vide.
-- **Importer du matériel** importe une liste depuis Excel, voir [Importer du matériel](#importer-du-materiel).
+- **Importer** importe une liste depuis Excel, voir [Importer du matériel](#importer-du-materiel).
 - Cochez à droite de la ligne les pièces qui partent ou reviennent ensemble. Les boutons **Sortir** et **Reprendre** apparaissent alors,
   avec le nombre de pièces choisies. Vous remettez ainsi dix pièces à une équipe en une fois. Voir [Sortir et reprendre](#sortir-et-reprendre).
 
@@ -170,7 +170,7 @@ dans [Suivi](../administration/lead-follow-up.md#parc-de-materiel).
 
 ## Importer du matériel
 
-Si votre matériel figure déjà dans une liste Excel, importez-le. Dans la liste, cliquez sur **Importer du matériel**.
+Si votre matériel figure déjà dans une liste Excel, importez-le. Dans la liste, cliquez sur **Importer**.
 
 ![L'écran Importer du matériel avec l'étape 1 Fichier, le bouton Télécharger le modèle et la zone pour choisir un fichier Excel, et l'étape 2 Aperçu qui attend encore un fichier.](../images/materieel-inlezen-fr.png)
 

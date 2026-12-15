@@ -24,7 +24,7 @@ Cliquez sur **CRM → Relations** dans la barre latérale.
 - **Rechercher et filtrer** — utilisez la recherche de la grille pour trouver rapidement une relation.
 - **Exporter** — exportez la liste vers Excel ou CSV.
 - **Nouveau** — cliquez sur **Nouvelle relation**.
-- **Importer des relations** importe une liste de relations depuis Excel ou CSV. Vous voyez le bouton si la fonction
+- **Importer** importe une liste de relations depuis Excel ou CSV. Vous voyez le bouton si la fonction
   [Importer des données](administration/data-import.md) est activée et que vous pouvez modifier les relations.
 - **Modifier** — **double-cliquez** une ligne pour ouvrir la fiche.
 - **Journal** — cliquez à droite sur le rail **Journal** pour le côté de la relation sélectionnée. Il comporte sept onglets :

@@ -41,7 +41,7 @@ Bovenaan de lijst filtert u:
 De knoppen:
 
 - **Nieuw materieel** opent een lege fiche.
-- **Materieel inlezen** leest een lijst in uit Excel, zie [Materieel inlezen](#materieel-inlezen).
+- **Inlezen** leest een lijst in uit Excel, zie [Materieel inlezen](#materieel-inlezen).
 - Vink rechts in de rij de stukken aan die samen vertrekken of terugkomen. Dan verschijnen **Uitgeven** en **Terugnemen**, met het aantal
   gekozen stukken. Zo geeft u een ploeg in één keer tien stuks mee. Zie [Uitgeven en terugnemen](#uitgeven-en-terugnemen).
 
@@ -164,7 +164,7 @@ gehaald, het defecte stuk is weer in orde of naar herstelling. Welke signalen u 
 
 ## Materieel inlezen
 
-Hebt u uw materieel al in een Excel-lijst, lees het dan in. Klik in de lijst op **Materieel inlezen**.
+Hebt u uw materieel al in een Excel-lijst, lees het dan in. Klik in de lijst op **Inlezen**.
 
 ![Het scherm Materieel inlezen met stap 1 Bestand, de knop Sjabloon downloaden en het vak om een Excel-bestand te kiezen, en stap 2 Voorbeeld dat nog wacht op een bestand.](../images/materieel-inlezen.png)
 

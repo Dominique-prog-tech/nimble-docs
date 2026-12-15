@@ -9,7 +9,7 @@ Dans la barre latérale, cliquez sur **Ventes → Statistiques**. Vous avez beso
 **Achats** n'apparaît qu'avec le droit de consulter les achats, les onglets **Bénéfice** et **Vendeurs** qu'avec le droit de voir les
 marges et les prix de revient, et l'onglet **Conversion** qu'avec le droit de consulter les leads.
 
-![Les statistiques dans l'onglet Ventes avec la période Du et Au, la phrase avec le chiffre d'affaires hors TVA de la période, et côte à côte Chiffre d'affaires par client (client, factures, chiffre d'affaires) et Chiffre d'affaires par article (article, quantité, chiffre d'affaires), chacun avec Exporter.](../images/statistieken-fr.png)
+![Les statistiques dans l'onglet Ventes avec la période Du et Au, la phrase avec le chiffre d'affaires hors TVA de la période, et côte à côte CA par client (client, factures, CA hors TVA) et CA par article (article, quantité, CA hors TVA), chacun avec Exporter.](../images/statistieken-fr.png)
 
 ## La période
 
@@ -19,8 +19,8 @@ marges et les prix de revient, et l'onglet **Conversion** qu'avec le droit de co
 
 En haut figure le chiffre d'affaires hors TVA de la période et le nombre de factures. En dessous :
 
-- **Chiffre d'affaires par client** : le chiffre d'affaires hors TVA et le nombre de factures par client, le plus élevé d'abord.
-- **Chiffre d'affaires par article** : la quantité et le chiffre d'affaires hors TVA par article, le plus élevé d'abord. Seules les
+- **CA par client** : le chiffre d'affaires hors TVA et le nombre de factures par client, le plus élevé d'abord.
+- **CA par article** : la quantité et le chiffre d'affaires hors TVA par article, le plus élevé d'abord. Seules les
   lignes avec un article comptent ; une ligne de texte libre non.
 
 Une facture en brouillon et une facture annulée ne comptent pas. Une note de crédit compte en négatif. C'est la même règle que sur le

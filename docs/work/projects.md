@@ -36,7 +36,7 @@ keuzelijst heeft. Die lijsten
 beheert u onder **Platformbeheer**.
 
 - **Nieuw project** opent een lege fiche.
-- **Projecten inlezen** leest een lijst projecten in uit Excel of CSV. U ziet de knop als de functie
+- **Inlezen** leest een lijst projecten in uit Excel of CSV. U ziet de knop als de functie
   [Gegevens inlezen](../administration/data-import.md) aan staat en u projecten mag wijzigen.
 - Met **Lijst**, **Bord** en **Tijdlijn** naast de titel wisselt u tussen deze lijst, het [bord](#het-bord) en de [tijdlijn](#de-tijdlijn).
 - Met **Zoeken** filtert u op alles wat in de lijst staat.

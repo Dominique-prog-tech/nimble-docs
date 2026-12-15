@@ -44,7 +44,7 @@ Si la facture est partie via Peppol, le statut de livraison figure aussi : **Liv
 
 Au-dessus de la liste figurent :
 
-- **Facture à partir d'un devis** — crée une facture sur la base d'un devis accepté.
+- **Facturer un devis** — crée une facture sur la base d'un devis accepté.
 - **Nouvelle facture** — ouvre une fiche vide. Sous **Type**, vous choisissez Facture ou Note de crédit.
 - Une liste de choix à côté du titre : **Factures et notes de crédit**, **Factures ouvertes**, **Factures uniquement**,
   **Notes de crédit uniquement**, **Factures avec garantie** ou **Garantie possible (5 % ouvert)**. **Factures ouvertes**
@@ -76,9 +76,9 @@ Vous définissez vous-même le texte des statuts dans [Statuts de facture](../ad
     présente aucun trou : un brouillon que vous jetez n'a jamais eu de numéro. Un trou dans une série de
     factures est, sur le plan comptable, une facture que quelqu'un doit justifier.
 
-## Facture à partir d'un devis
+## Facturer un devis
 
-Cliquez sur **Facture à partir d'un devis**. Dans la fenêtre, choisissez sous **Devis** un devis accepté qui
+Cliquez sur **Facturer un devis**. Dans la fenêtre, choisissez sous **Devis** un devis accepté qui
 n'a pas encore été facturé, puis cliquez sur **Créer**. Nimble crée un brouillon de facture avec les lignes
 du devis et l'ouvre. Le projet et **Votre référence** du devis suivent.
 

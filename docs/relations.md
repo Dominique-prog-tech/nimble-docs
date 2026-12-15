@@ -24,7 +24,7 @@ Klik in de zijbalk op **CRM → Relaties**.
 - **Zoeken en filteren** — gebruik de rasterzoekfunctie om snel een relatie te vinden.
 - **Exporteren** — exporteer de lijst naar Excel of CSV.
 - **Nieuw** — klik op **Nieuwe relatie**.
-- **Relaties inlezen** leest een lijst relaties in uit Excel of CSV. U ziet de knop als de functie [Gegevens inlezen](administration/data-import.md)
+- **Inlezen** leest een lijst relaties in uit Excel of CSV. U ziet de knop als de functie [Gegevens inlezen](administration/data-import.md)
   aan staat en u relaties mag wijzigen.
 - **Bewerken** — **dubbelklik** een rij om de fiche te openen.
 - **Journaal** — klik rechts op de rail **Journaal** voor de zijkant van de geselecteerde relatie. Die heeft zeven tabbladen:

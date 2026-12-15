@@ -18,10 +18,10 @@ U komt er ook rechtstreeks vanuit de lijsten:
 
 | Lijst | Knop |
 |---|---|
-| [Relaties](../relations.md) | **Relaties inlezen** |
-| [Contactpersonen](../crm/contactpersonen.md) | **Contactpersonen inlezen** |
+| [Relaties](../relations.md) | **Inlezen** |
+| [Contactpersonen](../crm/contactpersonen.md) | **Inlezen** |
 | [Artikelen](../inventory/articles.md) | in het menu **Inlezen**: **Artikellijst inlezen** |
-| [Projecten](../work/projects.md) | **Projecten inlezen** |
+| [Projecten](../work/projects.md) | **Inlezen** |
 
 Wat u mag inlezen, hangt af van uw rechten:
 

@@ -18,10 +18,10 @@ Vous y arrivez aussi directement depuis les listes :
 
 | Liste | Bouton |
 |---|---|
-| [Relations](../relations.md) | **Importer des relations** |
-| [Personnes de contact](../crm/contactpersonen.md) | **Importer des personnes de contact** |
+| [Relations](../relations.md) | **Importer** |
+| [Personnes de contact](../crm/contactpersonen.md) | **Importer** |
 | [Articles](../inventory/articles.md) | dans le menu **Importer** : **Importer une liste d'articles** |
-| [Projets](../work/projects.md) | **Importer des projets** |
+| [Projets](../work/projects.md) | **Importer** |
 
 Ce que vous pouvez importer dépend de vos droits :
 

@@ -37,7 +37,7 @@ historique.
 
 ## Une nouvelle demande
 
-Cliquez sur **Nouvelle demande d'intervention**.
+Dans la liste, cliquez sur **Nouvelle demande**.
 
 ![La fenêtre Nouvelle demande d'intervention, ouverte depuis la pompe à chaleur de Commune de Gembloux : le client et l'installation sont déjà remplis, à côté et en dessous les champs Personne de contact et Description, la case Urgent et la case Envoyer un accusé de réception.](../images/serviceverzoek-nieuw-fr.png)
 
