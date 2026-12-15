@@ -16,7 +16,15 @@ exemple *Devis*, *Plans* et *Photos avant*.
 - **Nouveau dossier** crée un dossier au niveau principal.
 - **Sous-dossier** crée un dossier sous le dossier que vous avez choisi.
 
-Un dossier n'a qu'un nom. Deux dossiers portant le même nom sous le même dossier ne sont pas possibles.
+Un dossier a un nom dans la langue de votre entreprise. Deux dossiers portant le même nom sous le même dossier ne sont pas possibles.
+
+## Un nom pour les clients de l'autre langue
+
+Dans la fenêtre d'un dossier, vous saisissez aussi le nom dans l'autre langue : **Nom (NL)** si votre entreprise est
+francophone, **Naam (FR)** si elle est néerlandophone. Un nouveau projet reçoit les noms de dossiers dans la langue de son
+client, la [langue des documents](../relations.md) sur la fiche relation. Si le projet n'a pas de client, il reçoit les noms
+dans la langue de votre entreprise. Si vous laissez le champ vide, chaque client reçoit le nom habituel. La colonne à côté de
+**Dossier** montre quels dossiers ont un nom dans l'autre langue.
 
 ## Modifier l'ordre
 

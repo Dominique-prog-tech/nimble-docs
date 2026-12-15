@@ -16,7 +16,15 @@ bijvoorbeeld *Offertes*, *Plannen* en *Foto's voor*.
 - **Nieuwe map** maakt een map op het hoogste niveau.
 - **Submap** maakt een map onder de map die u gekozen hebt.
 
-Een map heeft enkel een naam. Twee mappen met dezelfde naam onder dezelfde map kan niet.
+Een map heeft een naam in de taal van uw bedrijf. Twee mappen met dezelfde naam onder dezelfde map kan niet.
+
+## Een naam voor klanten in de andere taal
+
+In het venster van een map vult u ook de naam in de andere taal in: **Naam (FR)** als uw bedrijf Nederlandstalig is,
+**Nom (NL)** als het Franstalig is. Een nieuw project krijgt de mapnamen in de taal van zijn klant, de
+[documenttaal](../relations.md) op de relatiefiche. Heeft het project geen klant, dan krijgt het de namen in de taal van uw
+bedrijf. Laat u het veld leeg, dan krijgt elke klant de gewone naam. De kolom naast **Map** toont welke mappen een naam in de
+andere taal hebben.
 
 ## De volgorde wijzigen
 
