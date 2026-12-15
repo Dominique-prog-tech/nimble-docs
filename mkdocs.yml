@@ -271,6 +271,7 @@ plugins:
             Leidinggevenden: Responsables hiérarchiques
             AI-assistenten: Assistants IA
             Mijn AI-koppelingen: Mes connexions IA
+            Mails uit Outlook: E-mails depuis Outlook
             App-toegang: Accès à l'app
             Prullenbak: Corbeille
             Actielogboek: Journal d'audit
@@ -303,6 +304,9 @@ nav:
     - Wanneer uw account beperkt is: getting-started/account-restricted.md
     - Tweestapsverificatie en passkeys: getting-started/tweestapsverificatie.md
     - Mijn AI-koppelingen: getting-started/ai-connections.md
+    # De invoegtoepassing voor Outlook (NB-237, 14/12/2026). Geen scherm van de app: het paneel in Outlook verwijst hierheen
+    # (AdmOutlookOpties.HulpAdres in Program.cs), en de functie heeft een regel op de pagina Functies.
+    - Mails uit Outlook: getting-started/outlook.md
   - CRM:
     - Leads: crm/leads.md
     - Leads vanaf uw website: crm/leads-webformulier.md

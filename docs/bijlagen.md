@@ -35,6 +35,9 @@ oplaadt — wilt u ze apart omschrijven, dan past u dat achteraf per regel aan v
 Bij elk bestand ziet u de **grootte** en de **datum**. Op een breed scherm staan die in eigen kolommen; in
 het smalle journaalpaneel schuiven ze onder de bestandsnaam, zodat ook een lange naam past.
 
+Op een project of een relatie zet u een mail of haar bijlagen ook rechtstreeks vanuit Outlook hier, met de functie
+**Mails uit Outlook**: zie [Mails uit Outlook](getting-started/outlook.md).
+
 ## Een bestand openen
 
 Klik op de naam.

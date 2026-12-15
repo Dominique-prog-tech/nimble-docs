@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies met vijf groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, De projectfase volgt, Materieel, Productieopdrachten, Uren goedkeuren, Nacalculatie per artikelgroep, Waarschuwen bij te weinig capaciteit, Belangrijke klantafspraken, Overdracht terugsturen en Projecten annuleren, Verkoop met Facturatieschema, Boekhoudadres, E-mailadres voor facturen per klant, Reden verplicht bij een geweigerde offerte, Afspraken van anderen afschermen, Weeknummers in de agenda, De agenda onthoudt uw keuze, Soort van een afspraak, Status van een afspraak, Aanmaningen automatisch versturen, Offerte geopend, Grote offertes persoonlijk toelichten, Herinnering aan de klant bij een offerte zonder antwoord, Leads automatisch toewijzen, Overdracht na een aanvaarde offerte en Opvolgmomenten op offertes, Algemeen met Soort van een bijlage, De leidinggevende verwittigen, Gegevens inlezen, Rechten per handeling, Dashboard zelf indelen en AI-assistenten, Voorraad met Voorraadreservatie, Leverbon na de eerste werkdag, Voorraadlocaties en Retour van de werf, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies met vijf groepen. Werk met Werksoorten, Capaciteit, Doorlooptijd, Werfstart aan de klant, De projectfase volgt, Materieel, Productieopdrachten, Uren goedkeuren, Nacalculatie per artikelgroep, Waarschuwen bij te weinig capaciteit, Belangrijke klantafspraken, Overdracht terugsturen en Projecten annuleren, Verkoop met Facturatieschema, Boekhoudadres, E-mailadres voor facturen per klant, Reden verplicht bij een geweigerde offerte, Afspraken van anderen afschermen, Weeknummers in de agenda, De agenda onthoudt uw keuze, Soort van een afspraak, Status van een afspraak, Aanmaningen automatisch versturen, Offerte geopend, Grote offertes persoonlijk toelichten, Herinnering aan de klant bij een offerte zonder antwoord, Leads automatisch toewijzen, Overdracht na een aanvaarde offerte en Opvolgmomenten op offertes, Algemeen met Soort van een bijlage, De leidinggevende verwittigen, Gegevens inlezen, Rechten per handeling, Dashboard zelf indelen, AI-assistenten en Mails uit Outlook, Voorraad met Voorraadreservatie, Leverbon na de eerste werkdag, Voorraadlocaties en Retour van de werf, en Inkoop met Prijsaanvragen, Inkoopopvolging, Betaalbestand (SEPA) en Reclamaties. Elke functie heeft een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 
@@ -88,6 +88,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **De leidinggevende verwittigen** | Algemeen | Gaat een lead verloren, weigert een klant een offerte of loopt een project over de termijn van zijn fase, dan krijgt de leidinggevende van de verantwoordelijke een taak **Ter info** | [Leidinggevenden](supervisors.md) |
 | **Dashboard zelf indelen** | Algemeen | Elke gebruiker kiest welke blokken hij op zijn dashboard ziet en in welke volgorde, overal waar hij aanmeldt. Er komen vier blokken bij: omzet per klant, conversie per bron, verliesredenen en offertes per verkoper, elk met een eigen periode | [Het dashboard zelf indelen](../getting-started/dashboard.md#het-dashboard-zelf-indelen) |
 | **AI-assistenten** | Algemeen | Uw medewerkers koppelen ChatGPT of Claude aan Nimble en stellen in gewone taal vragen over klanten, artikelen en offertes. De assistent leest enkel, met de rechten van de medewerker. Een beheerder geeft eerst het akkoord | [AI-assistenten](ai-assistants.md) |
+| **Mails uit Outlook** | Algemeen | Uw medewerkers zetten vanuit Outlook een mail, enkel haar bijlagen of beide bij een project of een relatie, met de invoegtoepassing Nimble voor Outlook. Ze melden aan met hun eigen account en zien enkel wat ze in Nimble mogen zien | [Mails uit Outlook](../getting-started/outlook.md) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 
@@ -185,6 +186,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   krijgt een lege lijst zes soorten om mee te beginnen.
 - **De leidinggevende verwittigen**: de tegel **Leidinggevenden** verdwijnt en er komt geen taak **Ter info** meer. Wie wiens
   leidinggevende is en de vinkjes blijven bewaard, net als de taken die er al staan.
+- **Mails uit Outlook**: het paneel in Outlook meldt nog aan, maar vindt geen projecten of relaties meer en koppelt niets. Wat al
+  gekoppeld is, blijft bij het project of de relatie staan.
 
 ## Zie ook
 

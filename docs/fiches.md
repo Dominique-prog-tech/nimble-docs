@@ -156,7 +156,8 @@ bij een mail die binnenkwam. Klik een mail om ze te lezen, met **Van**, **Aan** 
 
 - Op een **offerte**, een **factuur** en een **werkbon** zijn dat de mails die u vanuit Nimble verstuurde: de
   offerte, de [aanmaningen](sales/reminders.md) en de getekende werkbon, zoals ze vertrokken.
-- Op een **relatie** en een **project** zijn dat de mails uit het archief van uw bedrijf.
+- Op een **relatie** en een **project** zijn dat de mails uit het archief van uw bedrijf, en de mails die u er
+  [vanuit Outlook](getting-started/outlook.md) bij zette.
 
 Het tabblad is enkel om te lezen. Een mail versturen doet u vanuit het stuk zelf, met de tekst uit uw
 [mailsjablonen](settings/mail-templates.md).

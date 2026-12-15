@@ -163,7 +163,8 @@ et le destinataire — ou l'expéditeur, pour un e-mail reçu. Cliquez sur un e-
 
 - Sur un **devis**, une **facture** et un **bon de travail**, ce sont les e-mails que vous avez envoyés depuis
   Nimble : le devis, les [rappels](sales/reminders.fr.md) et le bon de travail signé, tels qu'ils sont partis.
-- Sur une **relation** et un **projet**, ce sont les e-mails de l'archive de votre entreprise.
+- Sur une **relation** et un **projet**, ce sont les e-mails de l'archive de votre entreprise, et ceux que vous y
+  avez placés [depuis Outlook](getting-started/outlook.fr.md).
 
 Cet onglet sert uniquement à la lecture. Pour envoyer un e-mail, partez du document lui-même, avec le texte de
 vos [modèles de mail](settings/mail-templates.fr.md).

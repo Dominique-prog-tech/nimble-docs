@@ -38,6 +38,9 @@ Pour chaque fichier, vous voyez la **taille** et la **date**. Sur un écran larg
 propres colonnes ; dans le panneau étroit du journal, elles passent sous le nom du fichier, de sorte qu'un
 nom long tient également.
 
+Sur un projet ou une relation, vous placez aussi un e-mail ou ses pièces jointes ici directement depuis Outlook, avec la
+fonction **E-mails depuis Outlook** : voir [E-mails depuis Outlook](getting-started/outlook.fr.md).
+
 ## Ouvrir un fichier
 
 Cliquez sur son nom.
