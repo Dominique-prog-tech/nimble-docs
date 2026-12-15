@@ -40,7 +40,7 @@ Un type s'ouvre sur sa propre page, avec sa propre adresse web : copiez la barre
 | Champ | Ce que vous saisissez |
 |---|---|
 | **Libellé (NL)** / **Libellé (FR)** | Le nom du champ sur la fiche du lead, p. ex. « Superficie » |
-| **Unité** | P. ex. `m²`, `personnes`, `ml` |
+| **Unité (NL)** / **Unité (FR)** | P. ex. `m²`, `pce`, `ml`. Laissez l'unité française vide si elle est identique dans les deux langues (`m²`, `kW`) ; remplissez-la si elle diffère, p. ex. `pce` pour `st` |
 
 Laissez le libellé vide si la taille n'a pas de sens pour ce type ; le champ n'apparaît alors pas sur la fiche du lead.
 

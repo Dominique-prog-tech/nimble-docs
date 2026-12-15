@@ -40,7 +40,7 @@ Een type opent op een eigen pagina met een eigen webadres: kopieer de adresbalk 
 | Veld | Wat u invult |
 |---|---|
 | **Bijschrift (NL)** / **Bijschrift (FR)** | Hoe het veld heet op de leadfiche, bv. "Oppervlakte" |
-| **Eenheid** | Bv. `m²`, `personen`, `lm` |
+| **Eenheid (NL)** / **Eenheid (FR)** | Bv. `m²`, `st`, `lm`. Laat de Franse leeg als de eenheid in beide talen gelijk is (`m²`, `kW`); vul ze in als ze verschilt, bv. `pce` voor `st` |
 
 Laat het bijschrift leeg als omvang voor dit type geen betekenis heeft; het veld verschijnt dan niet op de leadfiche.
 
