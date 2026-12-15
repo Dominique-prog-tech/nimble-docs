@@ -46,7 +46,7 @@ Boven de lijst staan:
 
 - **Factuur uit offerte** — maakt een factuur op basis van een aanvaarde offerte.
 - **Nieuwe factuur** — opent een lege fiche. Bij **Soort** kiest u Factuur of Creditnota.
-- Een keuzelijst naast de titel: **Facturen en creditnota's**, **Openstaande facturen**, **Enkel facturen**,
+- Een keuzelijst naast de titel: **Alle soorten**, **Openstaande facturen**, **Enkel facturen**,
   **Enkel creditnota's**, **Facturen met borg** of **Mogelijk een borg (5 % open)**. **Openstaande facturen**
   toont enkel de facturen waarop nog iets te betalen is, een ingehouden borg inbegrepen. Creditnota's staan er niet in.
 - **Exporteren**, de filterknoppen en het zoekveld.

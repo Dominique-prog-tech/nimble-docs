@@ -16,8 +16,7 @@ le bouton **Nouvelle demande d'intervention**. Le client est alors déjà rempli
 
 ![La liste Demandes d'intervention avec les colonnes Numéro, Statut, Urgent, Client, Description, Installation, Ouverte depuis et Ordre de travail : en haut une nouvelle demande urgente de Commune de Gembloux pour la pompe à chaleur de la bibliothèque, en dessous une demande en cours de Résidence Bellevue ACP et une demande planifiée de Maison de repos Les Charmes ASBL, chacune avec son ordre de travail.](../images/serviceverzoeken-lijst-fr.png)
 
-Le travail ouvert est en haut : les demandes urgentes d'abord, ensuite la plus ancienne. Cochez **Afficher aussi les terminées et
-clôturées** pour voir aussi les demandes qui sont réglées.
+Le travail ouvert est en haut : les demandes urgentes d'abord, ensuite la plus ancienne. Cochez **Aussi terminées et clôturées** pour voir aussi les demandes qui sont réglées.
 
 | Colonne | Ce que c'est |
 |---|---|

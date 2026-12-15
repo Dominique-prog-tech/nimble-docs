@@ -46,7 +46,7 @@ Au-dessus de la liste figurent :
 
 - **Facturer un devis** — crée une facture sur la base d'un devis accepté.
 - **Nouvelle facture** — ouvre une fiche vide. Sous **Type**, vous choisissez Facture ou Note de crédit.
-- Une liste de choix à côté du titre : **Factures et notes de crédit**, **Factures ouvertes**, **Factures uniquement**,
+- Une liste de choix à côté du titre : **Tous les types**, **Factures ouvertes**, **Factures uniquement**,
   **Notes de crédit uniquement**, **Factures avec garantie** ou **Garantie possible (5 % ouvert)**. **Factures ouvertes**
   affiche uniquement les factures sur lesquelles il reste quelque chose à payer, garantie retenue comprise. Les notes de
   crédit n'y figurent pas.
