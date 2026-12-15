@@ -399,8 +399,10 @@ Le fichier n'est pas construit, et vous lisez pourquoi, lorsque :
 - le pays du client manque. Complétez-le sur la [fiche de relation](../relations.md) ;
 - la facture n'a pas de **Votre référence** et n'est liée à aucun projet. Complétez **Votre référence** — c'est
   encore possible sur une facture émise ;
-- des lignes n'ont pas de code TVA ou pas de prix. Pour une ligne sans code TVA, vous lisez de quel montant il
-  s'agit ;
+- des lignes n'ont pas de prix, ou ont un montant mais pas de code TVA. Pour une ligne sans code TVA, vous
+  lisez de quel montant il s'agit. Une ligne de 0,00 € sans code TVA, comme un intitulé « Travaux de
+  montage », ne bloque pas le fichier : elle ne figure pas parmi les lignes de facture, mais bien sur le PDF
+  joint au fichier ;
 - le client a un numéro de TVA étranger. Peppol ne l'atteint alors pas via un numéro d'entreprise belge, et
   Nimble ne connaît pas encore d'autre adresse Peppol ;
 - la facture calcule encore la TVA par ligne (voir *Comment la TVA est calculée* plus haut) et la norme

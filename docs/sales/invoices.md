@@ -387,8 +387,10 @@ Het bestand wordt niet gebouwd, en u leest waarom, wanneer:
 - het land van de klant ontbreekt. Vul het in op de [relatiefiche](../relations.md);
 - de factuur geen **Uw referentie** heeft en aan geen project hangt. Vul **Uw referentie** in — dat kan ook
   nog op een uitgereikte factuur;
-- er regels zonder btw-code of zonder prijs op staan. Bij een regel zonder btw-code leest u over welk bedrag
-  het gaat;
+- er regels zonder prijs op staan, of regels met een bedrag maar zonder btw-code. Bij een regel zonder
+  btw-code leest u over welk bedrag het gaat. Een regel van € 0,00 zonder btw-code, zoals een kopje
+  "Opbouwwerken", houdt het bestand niet tegen: ze gaat niet mee als factuurregel, maar staat wel op de PDF
+  die met het bestand meegaat;
 - de klant een buitenlands btw-nummer heeft. Peppol bereikt hem dan niet via een Belgisch
   ondernemingsnummer, en een ander Peppol-adres kent Nimble nog niet;
 - de factuur de btw nog per regel rekent (zie *Hoe de btw gerekend wordt* hierboven) en de Europese norm
