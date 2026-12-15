@@ -904,7 +904,8 @@ dossier : à droite, vous ne voyez plus que ses pièces jointes. Ce que vous cha
 choisi va dans ce dossier.
 
 - **Nouveau dossier** crée un dossier au niveau principal, **Sous-dossier** un dossier sous le dossier choisi.
-  **Renommer** en modifie le nom.
+  **Renommer** en modifie le nom. Ces boutons agissent sur le dossier choisi : si **Toutes les pièces jointes** ou
+  **Sans dossier** est choisi, Nimble vous demande d'abord de choisir un dossier.
 - **Supprimer** n'est possible que pour un dossier vide : sans sous-dossiers ni pièces jointes.
 - Pour placer une pièce jointe dans un autre dossier, utilisez le menu en fin de ligne.
 - Un nouveau projet reçoit les [dossiers standard](../administration/default-folders.fr.md) de votre entreprise.

@@ -874,7 +874,8 @@ map staat hoeveel bijlagen erin zitten. Kies een map, dan ziet u rechts enkel ha
 terwijl een map gekozen is, komt in die map.
 
 - **Nieuwe map** maakt een map op het hoogste niveau, **Submap** een map onder de gekozen map. Met
-  **Hernoemen** wijzigt u de naam.
+  **Hernoemen** wijzigt u de naam. Deze knoppen werken op de gekozen map: staat **Alle bijlagen** of **Zonder map**
+  gekozen, dan vraagt Nimble eerst een map te kiezen.
 - **Verwijderen** kan enkel bij een lege map: zonder submappen en zonder bijlagen.
 - Een bijlage in een andere map zetten doet u via het menu achteraan de regel.
 - Een nieuw project krijgt de [standaardmappen](../administration/default-folders.md) van uw bedrijf. Op een
