@@ -12,7 +12,7 @@
 | Kolom | Betekenis |
 |---|---|
 | **Volgorde** | Bepaalt de volgorde in de keuzelijst (laag = bovenaan) |
-| **Code** | Korte, unieke code |
+| **Code** | Korte, unieke code. Bij een nieuwe waarde vult Nimble ze in terwijl u de naam typt, zie [Stamgegevens](master-data.md#een-waarde-aanmaken-of-bewerken) |
 | **Naam (NL)** | Nederlandstalige naam |
 | **Naam (FR)** | Franstalige naam |
 
@@ -23,9 +23,14 @@ Dubbelklik op een rij om ze te bewerken, of klik op **Nieuwe waarde**. Met **Exp
 Er opent een venster **Nieuwe waarde** of **Bewerken**.
 
 1. De **Volgorde** wordt automatisch voorgesteld (hoogste + 10); pas ze aan om de waarde te verplaatsen.
-2. Vul de **Code** in — verplicht en uniek. Bestaat de code al, ook bij een waarde in de [prullenbak](recycle-bin.md), dan zegt Nimble bij welke waarde ze hoort.
+2. De **Code** is verplicht en uniek. Bij een nieuwe waarde vult Nimble ze in terwijl u de naam typt (stap 3): in hoofdletters, zonder
+   accenten en met een liggend streepje tussen de woorden, bijvoorbeeld `ANDERE_LEVERANCIER`. Is die code al bezet, ook bij een waarde
+   in de [prullenbak](recycle-bin.md), dan komt er `_2` achter. U kunt de code aanpassen; daarna volgt ze de naam niet meer, tot u het
+   veld leegmaakt. Typt u een code die al bestaat, dan staat meteen onder het veld bij welke waarde ze hoort.
 3. Vul de naam in de **basistaal van uw bedrijf** in — verplicht. De andere taal draagt het label **optioneel**.
 4. Klik op **Bewaren**, of op **Annuleren** om het venster te sluiten zonder te bewaren.
+
+Bij een bestaande waarde verandert de code niet mee wanneer u de naam wijzigt: andere gegevens kunnen ernaar verwijzen.
 
 ## Verwijderen
 

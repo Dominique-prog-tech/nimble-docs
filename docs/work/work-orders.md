@@ -53,6 +53,7 @@ de lijst** bovenaan.
 |---|---|
 | **Nummer** | Laat u het leeg, dan krijgt de werkorder bij het bewaren het volgende nummer, zoals *WO-2026-0001*. Vult u zelf een nummer in, dan blijft dat staan |
 | **Project** | Verplicht. Het project waar de werkorder onder valt |
+| **Klant** · **Werfadres** | Van het gekozen project, om te lezen. Kiest u een ander project, dan volgen ze mee. U wijzigt ze op het [project](projects.md). Zonder werfadres staat er *—* |
 | **Omschrijving** | Wat er moet gebeuren. Dit is wat de werkorder ván het project onderscheidt |
 | **Ploeg** | Wie de werf doet. U kiest uit de actieve ploegen |
 | **Gepland op** | De voorziene dag |

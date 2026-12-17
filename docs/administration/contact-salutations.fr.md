@@ -12,7 +12,7 @@ Les **formules d'appel** sont celles que vous pouvez attribuer à une personne d
 | Colonne | Signification |
 |---|---|
 | **Ordre** | Détermine l'ordre dans la liste de choix (bas = en haut) |
-| **Code** | Code court et unique |
+| **Code** | Code court et unique. Pour une nouvelle valeur, Nimble le remplit pendant que vous tapez le nom, voir [Données de base](master-data.md#creer-ou-modifier-une-valeur) |
 | **Nom (NL)** | Nom en néerlandais |
 | **Nom (FR)** | Nom en français |
 
@@ -23,9 +23,14 @@ Double-cliquez sur une ligne pour la modifier, ou cliquez sur **Nouvelle valeur*
 Une fenêtre **Nouvelle valeur** ou **Modifier** s'ouvre.
 
 1. L'**Ordre** est proposé automatiquement (le plus élevé + 10) ; modifiez-le pour déplacer la valeur.
-2. Saisissez le **Code** — obligatoire et unique. Si le code existe déjà, même pour une valeur dans la [corbeille](recycle-bin.md), Nimble indique à quelle valeur il appartient.
+2. Le **Code** est obligatoire et unique. Pour une nouvelle valeur, Nimble le remplit pendant que vous tapez le nom (étape 3) : en
+   majuscules, sans accents et avec un tiret bas entre les mots, par exemple `AUTRE_FOURNISSEUR`. Si ce code est déjà pris, même par une
+   valeur dans la [corbeille](recycle-bin.md), `_2` s'y ajoute. Vous pouvez modifier le code ; il ne suit alors plus le nom, jusqu'à ce
+   que vous vidiez le champ. Si vous tapez un code qui existe déjà, la valeur à laquelle il appartient s'affiche aussitôt sous le champ.
 3. Saisissez le nom dans la **langue de base de votre entreprise** — obligatoire. L'autre langue porte la mention **facultatif**.
 4. Cliquez sur **Enregistrer**, ou sur **Annuler** pour fermer la fenêtre sans enregistrer.
+
+Pour une valeur existante, le code ne change pas quand vous modifiez le nom : d'autres données peuvent y faire référence.
 
 ## Supprimer
 

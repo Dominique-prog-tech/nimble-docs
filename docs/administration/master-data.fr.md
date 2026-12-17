@@ -26,7 +26,7 @@ Ces six listes fonctionnent de la même manière.
 | Colonne | Signification |
 |---|---|
 | **Ordre** | Détermine l'ordre dans les listes de choix (petit = en haut) |
-| **Code** | Code court et unique |
+| **Code** | Code court et unique. Pour une nouvelle valeur, Nimble le remplit pendant que vous tapez le nom, voir [plus bas](#creer-ou-modifier-une-valeur) |
 | **Nom (NL)** | Nom néerlandais |
 | **Nom (FR)** | Nom français |
 | **Couleur** | Uniquement pour les statuts de production : un carré coloré avec son code, p. ex. `#28AB45` |
@@ -39,10 +39,15 @@ Double-cliquez sur une ligne pour la modifier, ou cliquez sur **Nouvelle valeur*
 Une fenêtre **Nouvelle valeur** ou **Modifier** s'ouvre.
 
 1. L'**Ordre** est proposé automatiquement (le plus élevé + 10) ; adaptez-le pour déplacer la valeur.
-2. Remplissez le **Code** — obligatoire et unique. Si le code existe déjà, même pour une valeur dans la [corbeille](recycle-bin.md), Nimble indique à quelle valeur il appartient.
+2. Le **Code** est obligatoire et unique. Pour une nouvelle valeur, Nimble le remplit pendant que vous tapez le nom (étape 3) : en
+   majuscules, sans accents et avec un tiret bas entre les mots, par exemple `AUTRE_FOURNISSEUR`. Si ce code est déjà pris, même par une
+   valeur dans la [corbeille](recycle-bin.md), `_2` s'y ajoute. Vous pouvez modifier le code ; il ne suit alors plus le nom, jusqu'à ce
+   que vous vidiez le champ. Si vous tapez un code qui existe déjà, la valeur à laquelle il appartient s'affiche aussitôt sous le champ.
 3. Remplissez le nom dans la **langue de base de votre entreprise** — obligatoire. L'autre langue porte la mention **optionnel**, par exemple **Nom (FR, optionnel)**.
 4. Uniquement pour les statuts de production : choisissez une **Couleur** dans la palette, ou **Aucune couleur**, et indiquez au besoin un **Délai (jours)**.
 5. Cliquez sur **Enregistrer**, ou sur **Annuler** pour fermer la fenêtre sans enregistrer.
+
+Pour une valeur existante, le code ne change pas quand vous modifiez le nom : d'autres données peuvent y faire référence.
 
 S'il manque quelque chose, un message en haut de la fenêtre indique quels champs sont encore vides.
 

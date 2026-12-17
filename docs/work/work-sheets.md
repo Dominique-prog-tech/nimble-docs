@@ -20,6 +20,9 @@ altijd bij een werkorder.
 |---|---|
 | **Datum** | De werkdag |
 | **Werkorder** | De opdracht waar deze dag onder valt |
+| **Project** | Het project van die werkorder, met nummer en naam |
+| **Klant** | De klant van het project |
+| **Medewerkers** | Wie er die dag uren schreef, alfabetisch. Staan er geen uren op de werkbon, dan de monteur die hem liet tekenen |
 | **Uren** | Het totaal van alle medewerkers op die dag |
 | **Einde van de dag** | Op schema · Achterstand · Onderbroken · Afgewerkt |
 | **Meerwerk** | Toont **ja** wanneer de ploeg extra werk vastgesteld heeft |

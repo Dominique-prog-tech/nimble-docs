@@ -55,6 +55,7 @@ bas : vous revenez avec **Vers la liste** en haut.
 |---|---|
 | **Numéro** | Si vous le laissez vide, l'ordre de travail reçoit le numéro suivant à l'enregistrement, comme *WO-2026-0001*. Si vous saisissez vous-même un numéro, il est conservé |
 | **Projet** | Obligatoire. Le projet dont relève l'ordre de travail |
+| **Client** · **Adresse du chantier** | Ceux du projet choisi, en lecture seule. Si vous choisissez un autre projet, ils suivent. Vous les modifiez sur le [projet](projects.md). Sans adresse de chantier, vous voyez *—* |
 | **Description** | Ce qui doit être fait. C'est ce qui distingue l'ordre de travail du projet |
 | **Équipe** | Qui exécute le chantier. Vous choisissez parmi les équipes actives |
 | **Planifié le** | Le jour prévu |

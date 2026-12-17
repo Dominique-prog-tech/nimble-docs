@@ -21,6 +21,9 @@ relève toujours d'un ordre de travail.
 |---|---|
 | **Date** | La journée de travail |
 | **Ordre de travail** | La mission dont relève cette journée |
+| **Projet** | Le projet de cet ordre de travail, avec son numéro et son nom |
+| **Client** | Le client du projet |
+| **Collaborateurs** | Qui a noté des heures ce jour-là, par ordre alphabétique. S'il n'y a pas d'heures sur le bon de travail, le technicien qui l'a fait signer |
 | **Heures** | Le total de tous les collaborateurs ce jour-là |
 | **Fin de journée** | Dans les temps · Retard · Interrompu · Terminé |
 | **Suppl.** | Affiche **oui** lorsque l'équipe a constaté des travaux supplémentaires |

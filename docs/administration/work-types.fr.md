@@ -47,7 +47,7 @@ droite.
 | Champ | Remarque |
 |---|---|
 | **Ordre** | Détermine la place dans la liste de choix ; le plus petit nombre en haut. Les types de travail suivent aussi cet ordre sur le devis et dans la légende du planning |
-| **Code** | Votre propre clé courte, obligatoire et unique |
+| **Code** | Votre propre clé courte, obligatoire et unique. Pour une nouvelle valeur, Nimble le remplit pendant que vous tapez le nom, voir [Données de base](master-data.md#creer-ou-modifier-une-valeur) |
 | **Nom (NL)** et **Nom (FR)** | Le nom dans la langue de base de votre entreprise est obligatoire. Si l'autre langue reste vide, le nom apparaît dans la langue de base |
 | **Couleur** | Choisissez une case de la palette. À côté de la palette figure la couleur choisie avec son code |
 

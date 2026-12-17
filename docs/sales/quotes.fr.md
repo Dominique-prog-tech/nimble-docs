@@ -66,7 +66,7 @@ document, échéancier de facturation).
 | **Adresse** | Visible uniquement si le client a des [adresses](../relations.md#onglet-adresses) supplémentaires. Vide = l'adresse principale du client ; le texte gris indique de quelle adresse il s'agit. Ou choisissez une autre adresse du client. Dès que le devis est envoyé, accepté ou refusé, l'adresse est fixée sur le devis : elle y figure alors comme texte, suivie de *enregistrée sur le document* |
 | **Projet** | Facultatif. Si le devis se rattache à un projet, il fait partie du dossier de ce projet. Il vaut pour toutes les versions et variantes du devis, et vous pouvez encore le choisir ou le modifier après l'acceptation |
 | **Date** | Obligatoire. La date de la proposition ; aujourd'hui par défaut |
-| **Valable jusqu'au** | Facultatif. Jusqu'à quand votre prix s'applique |
+| **Valable jusqu'au** | Facultatif. Jusqu'à quand votre prix s'applique. Un nouveau devis reçoit une proposition : la date plus le nombre de jours sous **Nouveau devis valable (jours)** sur la [fiche entreprise](../settings/company-profile.md#parametres-financiers). Si vous déplacez la date, la proposition suit. Une date que vous choisissez vous-même ou que vous videz reste telle quelle |
 | **Votre référence** | Facultatif. La référence du client : son numéro de bon de commande, son dossier ou son chantier. Elle figure sur le devis près des dates et suit vers la facture. Vous pouvez encore la compléter après l'acceptation — le client envoie souvent son bon de commande avec son accord. Sur un devis accepté, elle est enregistrée aussitôt |
 | **Vendeur** | La personne au nom de laquelle le devis figure dans les [statistiques](statistics.md#vendeurs). Un nouveau devis reçoit une proposition : le vendeur du lead, sinon le responsable de ce lead, sinon le vendeur du projet choisi, sinon vous-même. Une nouvelle version reprend le vendeur, tout comme le projet lors de l'acceptation. Sur un devis accepté, vous pouvez encore le modifier ; il est enregistré aussitôt |
 | **Prix sur le document** | La manière dont les prix figurent sur le document : **Par ligne**, **Uniquement par bloc** ou **Uniquement le total**. Un nouveau devis reprend le choix de la [fiche d'entreprise](../settings/company-profile.md). Voir [Prix sur le document](#prix-sur-le-document) |
@@ -75,11 +75,9 @@ document, échéancier de facturation).
 | **Échéancier de facturation** | **Standard de l'entreprise**, **Échéancier propre** ou **Pas d'échéancier**. Uniquement avec la fonction **Échéancier de facturation** activée. Voir [Un échéancier de facturation](#un-echeancier-de-facturation) |
 | **Lead** | Visible uniquement sur un devis créé avec **Créer un devis** sur un lead : le lead dont il provient, avec un lien vers sa fiche. Lorsque ce devis — ou une nouvelle version — est accepté, ce lead passe automatiquement à **Gagné**. Voir [Leads](../crm/leads.md#creer-un-devis-pour-un-lead) |
 
-Cliquez ensuite sur **Enregistrer**.
-
-!!! info "D'abord enregistrer, ensuite les blocs et les lignes"
-    Les blocs et les lignes appartiennent à un devis enregistré. Tant qu'il ne l'est pas, vous lisez
-    *Enregistrez d'abord le devis ; vous pourrez ensuite ajouter des blocs et des lignes.*
+Sous les données du devis figure d'emblée un premier bloc. Vous pouvez donc déjà ajouter des lignes,
+[insérer un modèle](#utiliser-un-modele) ou choisir la [TVA pour toutes les lignes](#tva-pour-toutes-les-lignes) avant
+d'enregistrer le devis. Cliquez ensuite sur **Enregistrer** : les blocs et les lignes sont enregistrés avec lui.
 
 S'il manque un champ obligatoire, le haut de la fiche indique lequel. Si vous avez modifié quelque chose sans
 enregistrer, *Non enregistré* s'affiche en haut, après le statut.
@@ -249,7 +247,7 @@ Si vous faites souvent un devis semblable, enregistrez les blocs et les lignes c
 - Un modèle dont vous n'avez plus besoin se supprime avec le ✕ rouge dans la fenêtre **Insérer un modèle**. Il va dans la
   [corbeille](../administration/recycle-bin.md). Les devis créés avec lui restent inchangés.
 
-**Insérer un modèle** apparaît dès que le devis a été enregistré une fois.
+**Insérer un modèle** est aussi possible sur un nouveau devis, avant de l'enregistrer une première fois.
 
 ### Les champs d'une ligne
 
@@ -380,6 +378,8 @@ accepté, Refuser, Plus…, Annuler et Supprimer — avec le menu Plus… ouvert
 | **Plus…** → **Facture d'acompte** | Accepté, tant que Facturer est possible | Crée un brouillon de facture pour une partie du devis, voir *Facturer un acompte* |
 | **Plus…** → **Choisir les options** | Accepté, avec au moins une ligne qui est ou était une option | Choisit ou modifie les options que le client prend, voir *Choisir les options après l'acceptation* |
 | **Plus…** → **Nouvelle version** | Accepté, Refusé et Remplacé | Crée une copie modifiable |
+| **Plus…** → **Nouvelle variante** | Tout devis enregistré, avec la fonction **Variantes d'un devis** | Crée une variante qui figure à côté de ce devis, voir *Créer une variante* |
+| **Plus…** → **Renommer la variante** | Une variante qui a un nom, avec la même fonction | Donne un autre nom à la variante, voir *Renommer une variante* |
 | **Plus…** → **Envoyer un rappel** | Envoyé | Ouvre la fenêtre d'envoi avec le rappel, voir *Le suivi du devis* |
 | **Plus…** → **Insérer un modèle** · **Enregistrer comme modèle** | Brouillon et Envoyé · toujours | Voir *Utiliser un modèle* |
 | **Annuler** | Brouillon et Envoyé | Abandonne vos modifications. Sur un devis clôturé, le bouton n'y figure pas : vous revenez avec **Vers la liste** en haut |
@@ -875,6 +875,35 @@ Devis. Cliquez-en un pour ouvrir ce devis ; celui que vous consultez est mis en 
   propre mention *actuelle*.
 
 Chaque bouton indique aussi le statut de cette version.
+
+### Créer une variante
+
+Pour laisser le client choisir entre deux exécutions, par exemple une toiture en EPDM à côté d'une en bitume, créez une variante.
+C'est possible avec la fonction **Variantes d'un devis** activée sur la page [Fonctions](../administration/features.md).
+
+1. Ouvrez le devis de départ et choisissez **Plus…** → **Nouvelle variante**.
+2. Si ce devis n'a pas encore de nom, la fenêtre en demande d'abord un pour lui. Nimble propose *Variante A*.
+3. Donnez un nom à la nouvelle variante. Nimble propose la première lettre libre, par exemple *Variante B*.
+4. Cliquez sur **Créer la variante**.
+
+La nouvelle variante s'ouvre aussitôt. C'est une copie avec tous les blocs et toutes les lignes, en Brouillon et en version 1, pour le
+même client, le même projet et le même lead. Son numéro est celui du devis suivi d'une lettre, par exemple `OFF-2026-0012-B` ; la
+fenêtre indique lequel. La lettre d'une variante dans la corbeille reste prise. Vous pouvez encore modifier le numéro sur la nouvelle
+variante.
+
+Chaque variante a ensuite ses propres versions. Le client en choisit une : si vous acceptez une variante, les autres restent telles quelles.
+
+### Renommer une variante
+
+Choisissez **Plus…** → **Renommer la variante**, tapez le nouveau nom et cliquez sur **Renommer**. Le nom vaut pour toutes les
+versions de la variante.
+
+- Deux variantes du même devis ne peuvent pas porter le même nom. Les majuscules et les espaces n'y comptent pas.
+- Un nom compte 120 caractères au maximum.
+- Si une version de la variante a déjà été envoyée, le nom ne peut plus changer : il figure sur le PDF que le client a reçu. Créez
+  plutôt une nouvelle variante.
+
+Si la fonction est désactivée, les deux actions disparaissent du menu. Les variantes qui existent déjà restent sur la fiche et le PDF.
 
 ### Lorsqu'une nouvelle version est acceptée
 

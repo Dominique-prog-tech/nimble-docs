@@ -75,6 +75,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Overdracht na een aanvaarde offerte** | Verkoop | Wordt een offerte aanvaard, met de hand, online of door te ondertekenen, dan krijgt de verkoper een taak om de overdracht naar de uitvoering binnen twee werkdagen voor te bereiden. | [De overdracht na de aanvaarding](../sales/quotes.md#de-overdracht-na-de-aanvaarding) |
 | **Opvolgmomenten op offertes** | Verkoop | Een knop Opvolgmoment op het tabblad Notities van de offerte. Naast het kanaal en wat er gezegd is, noteert u het bezwaar van de klant en de volgende stap. Krijgt die stap een datum, dan staat ze meteen als taak in uw lijst. | [Een opvolgmoment noteren](../sales/quotes.md#een-opvolgmoment-noteren) |
 | **Factuur uit een vorderingsstaat per post** | Verkoop | De factuur uit een vorderingsstaat toont elke post die in die staat bijkomt, met de hoeveelheid, de eenheidsprijs en de btw, onder de koppen van de offerte. Uit staat er één regel per btw-tarief. | [Factureren](../sales/progress-reports.md#factureren) |
+| **Varianten van een offerte** | Verkoop | Maak van een offerte een variant die ernaast staat, zoals een uitvoering in EPDM naast een in bitumen. Elke variant krijgt een eigen naam en code, de klant kiest er één, en u hernoemt een variant zolang ze niet verstuurd is. | [Een variant maken](../sales/quotes.md#een-variant-maken) |
 | **Bijlagen met de e-factuur** | Verkoop | In het venster van de e-factuur vinkt u aan welke bijlagen van de factuur meegaan, zoals een vorderingsstaat, een meetstaat of foto's. Ze vertrekken mee via Peppol, naar het boekhoudadres en in de mail aan de klant. | [Bijlagen meesturen](../sales/invoices.md#bijlagen-meesturen) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
 | **Leverbon na de eerste werkdag** | Voorraad | De ochtend na de eerste werkdag van een project staat er een leverbon klaar met de voorraadartikelen die nog niet naar de werf gingen, met een taak voor de verantwoordelijke. De voorraad zakt pas bij **Leveren**. **Leverbon maken** stelt dan enkel nog voor wat niet geleverd of verbruikt is | [De leverbon na de eerste werkdag](../inventory/delivery-notes.md#de-leverbon-na-de-eerste-werkdag) |
@@ -192,6 +193,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   gekoppeld is, blijft bij het project of de relatie staan.
 - **Factuur uit een vorderingsstaat per post**: een nieuwe factuur uit een staat krijgt weer één regel per btw-tarief. Een
   factuur die al bestaat, houdt haar regels.
+- **Varianten van een offerte**: **Nieuwe variant** en **Variant hernoemen** verdwijnen uit het menu van de offerte. Varianten die
+  al bestaan, blijven op de fiche en de pdf staan, met hun naam.
 - **Bijlagen met de e-factuur**: de vinkjes verdwijnen uit het venster van de e-factuur, en de e-factuur en de mail dragen
   enkel nog de factuur zelf. Wat u aanvinkte, blijft bewaard en gaat weer mee wanneer u de functie weer aanzet.
 

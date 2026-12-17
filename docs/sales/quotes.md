@@ -65,7 +65,7 @@ facturatieschema).
 | **Adres** | Enkel zichtbaar als de klant extra [adressen](../relations.md#tabblad-adressen) heeft. Leeg = het hoofdadres van de klant; de grijze tekst zegt welk adres het is. Of kies een ander adres van de klant. Zodra de offerte verstuurd, aanvaard of geweigerd is, ligt het adres vast op de offerte: het staat er dan als tekst, met *bewaard op het stuk* erachter |
 | **Project** | Optioneel. Hangt de offerte aan een project, dan hoort ze bij het dossier van dat project. Het geldt voor alle versies en varianten van de offerte, en u kunt het ook na het aanvaarden nog kiezen of wijzigen |
 | **Datum** | Verplicht. De datum van het voorstel; staat standaard op vandaag |
-| **Geldig tot** | Optioneel. Tot wanneer uw prijs geldt |
+| **Geldig tot** | Optioneel. Tot wanneer uw prijs geldt. Een nieuwe offerte krijgt een voorstel: de datum plus het aantal dagen bij **Nieuwe offerte geldig (dagen)** op de [bedrijfsfiche](../settings/company-profile.md#financiele-instellingen). Verzet u de datum, dan schuift het voorstel mee. Een datum die u zelf kiest of leegmaakt, blijft staan |
 | **Uw referentie** | Optioneel. Het kenmerk van de klant: zijn bestelbonnummer, dossier of werf. Het staat op de offerte bij de datums en gaat mee naar de factuur. U kunt het ook na het aanvaarden nog invullen — de klant stuurt zijn bestelbon vaak samen met zijn akkoord. Op een aanvaarde offerte wordt het meteen bewaard |
 | **Verkoper** | Op wiens naam de offerte in de [statistieken](statistics.md#verkopers) staat. Een nieuwe offerte krijgt een voorstel: de verkoper van de lead, anders de verantwoordelijke van die lead, anders de verkoper van het gekozen project, anders uzelf. Een nieuwe versie en het project bij de aanvaarding nemen de verkoper over. Op een aanvaarde offerte kunt u hem nog wijzigen; dat wordt meteen bewaard |
 | **Prijzen op het blad** | Hoe de prijzen op het document staan: **Per regel**, **Enkel per blok** of **Enkel het totaal**. Een nieuwe offerte neemt de keuze van de [bedrijfsfiche](../settings/company-profile.md). Zie [Prijzen op het blad](#prijzen-op-het-blad) |
@@ -74,11 +74,9 @@ facturatieschema).
 | **Facturatieschema** | **Standaard van het bedrijf**, **Eigen schema** of **Geen schema**. Enkel met de functie **Facturatieschema** aan. Zie [Een facturatieschema](#een-facturatieschema) |
 | **Lead** | Enkel zichtbaar bij een offerte die u met **Offerte maken** op een lead maakte: de lead waaruit ze komt, met een link naar zijn fiche. Wordt deze offerte — of een nieuwe versie ervan — aanvaard, dan gaat die lead vanzelf naar **Gewonnen**. Zie [Leads](../crm/leads.md#een-offerte-maken-voor-een-lead) |
 
-Klik daarna op **Bewaren**.
-
-!!! info "Eerst bewaren, dan blokken en regels"
-    Blokken en regels horen bij een bewaarde offerte. Zolang ze niet bewaard is, staat er *Bewaar eerst de
-    offerte; daarna kunt u blokken en regels toevoegen.*
+Onder de offertegegevens staat meteen een eerste blok. U kunt dus al regels toevoegen, een
+[sjabloon invoegen](#een-sjabloon-gebruiken) of de [btw voor alle regels](#btw-voor-alle-regels) kiezen voor u de offerte
+bewaart. Klik daarna op **Bewaren**: de blokken en regels worden mee bewaard.
 
 Ontbreekt er een verplicht veld, dan staat bovenaan de fiche welk. Hebt u iets gewijzigd en nog niet bewaard,
 dan staat *Niet bewaard* bovenaan, na de status.
@@ -244,7 +242,7 @@ Maakt u vaak een gelijkaardige offerte, bewaar dan de blokken en regels als **sj
 - Een sjabloon dat u niet meer nodig hebt, verwijdert u met het rode ✕ in het venster **Sjabloon invoegen**. Het gaat naar de
   [prullenbak](../administration/recycle-bin.md). Offertes die ermee gemaakt zijn, blijven zoals ze zijn.
 
-**Sjabloon invoegen** staat er zodra de offerte één keer bewaard is.
+**Sjabloon invoegen** kan ook op een nieuwe offerte, vóór u ze de eerste keer bewaart.
 
 ### De regelvelden
 
@@ -376,6 +374,8 @@ Meer…, Annuleren en Verwijderen — met het menu Meer… open op Online voorle
 | **Meer…** → **Voorschotfactuur** | Aanvaard, zolang Factureren kan | Maakt een kladfactuur voor een deel van de offerte, zie *Een voorschot factureren* |
 | **Meer…** → **Opties kiezen** | Aanvaard, met minstens één regel die een optie is of was | Kiest of wijzigt de opties die de klant neemt, zie *Opties kiezen na de aanvaarding* |
 | **Meer…** → **Nieuwe versie** | Aanvaard, Geweigerd en Vervangen | Maakt een bewerkbare kopie |
+| **Meer…** → **Nieuwe variant** | Elke bewaarde offerte, met de functie **Varianten van een offerte** | Maakt een variant die naast deze offerte staat, zie *Een variant maken* |
+| **Meer…** → **Variant hernoemen** | Een variant met een naam, met dezelfde functie | Geeft de variant een andere naam, zie *Een variant hernoemen* |
 | **Meer…** → **Herinnering sturen** | Verstuurd | Opent het verzendvenster met de herinnering, zie *De offerte opvolgen* |
 | **Meer…** → **Sjabloon invoegen** · **Opslaan als sjabloon** | Klad en Verstuurd · altijd | Zie *Een sjabloon gebruiken* |
 | **Annuleren** | Klad en Verstuurd | Laat uw wijzigingen vallen. Op een afgesloten offerte staat de knop er niet: u gaat terug met **Naar de lijst** bovenaan |
@@ -858,6 +858,33 @@ elkaar. Klik er één aan om naar die offerte te gaan; de offerte die u bekijkt,
   "B — ligbad". Elke variant heeft haar eigen versienummers, en dus haar eigen *actueel*.
 
 Elke knop toont ook de status van die versie.
+
+### Een variant maken
+
+Wilt u de klant twee uitvoeringen laten kiezen, bijvoorbeeld een dak in EPDM naast een in bitumen, maak dan een variant.
+Dat kan met de functie **Varianten van een offerte** aan op de pagina [Functies](../administration/features.md).
+
+1. Open de offerte waarvan u vertrekt en kies **Meer…** → **Nieuwe variant**.
+2. Heeft deze offerte nog geen naam, dan vraagt het venster er eerst één voor haar. Nimble stelt *Variant A* voor.
+3. Geef de nieuwe variant een naam. Nimble stelt de eerste vrije letter voor, zoals *Variant B*.
+4. Klik **Variant maken**.
+
+De nieuwe variant opent meteen. Ze is een kopie met alle blokken en regels, in Klad en als versie 1, voor dezelfde klant, hetzelfde
+project en dezelfde lead. Haar nummer is dat van de offerte met een letter erachter, zoals `OFF-2026-0012-B`; het venster zegt welk.
+Een letter van een variant in de prullenbak blijft bezet. U kunt het nummer op de nieuwe variant nog aanpassen.
+
+Elke variant heeft daarna haar eigen versies. De klant kiest er één: aanvaardt u een variant, dan blijven de andere staan zoals ze zijn.
+
+### Een variant hernoemen
+
+Kies **Meer…** → **Variant hernoemen**, typ de nieuwe naam en klik **Hernoemen**. De naam geldt voor alle versies van de variant.
+
+- Twee varianten van dezelfde offerte kunnen niet dezelfde naam dragen. Hoofdletters en spaties tellen daarbij niet.
+- Een naam is hoogstens 120 tekens.
+- Is een versie van de variant al verstuurd, dan kan de naam niet meer wijzigen: hij staat op de pdf die de klant kreeg. Maak dan
+  liever een nieuwe variant.
+
+Staat de functie uit, dan verdwijnen beide handelingen uit het menu. Varianten die al bestaan, blijven op de fiche en de pdf staan.
 
 ### Wanneer een nieuwe versie aanvaard wordt
 

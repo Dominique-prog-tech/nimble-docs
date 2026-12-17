@@ -23,7 +23,7 @@ Cliquez sur **Nouvelle valeur**, ou double-cliquez sur une ligne existante. Une 
 | Champ | Remarque |
 |---|---|
 | **Ordre** | Détermine la place dans la liste de choix ; le plus petit nombre en haut |
-| **Code** | Votre propre clé courte — obligatoire et unique |
+| **Code** | Votre propre clé courte — obligatoire et unique. Pour une nouvelle valeur, Nimble le remplit pendant que vous tapez le nom, voir [Données de base](master-data.md#creer-ou-modifier-une-valeur) |
 | **Nom (NL)** et **Nom (FR)** | Le nom dans la langue de base de votre entreprise est obligatoire ; l'autre langue porte la mention *optionnel*. Si elle reste vide, le nom dans la langue de base s'affiche |
 | **Couleur** | Facultatif ; choisissez une case de la palette ou cliquez sur **Aucune couleur** en bas de la palette |
 | **Délai (jours)** | Combien de jours un projet peut rester dans cette étape. Vide = pas de délai. Voir ci-dessous |

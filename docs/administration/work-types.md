@@ -43,7 +43,7 @@ Klik op **Nieuwe waarde**, of dubbelklik op een bestaande rij. Er opent een vens
 | Veld | Opmerking |
 |---|---|
 | **Volgorde** | Bepaalt de plaats in de keuzelijst; laagste getal bovenaan. In die volgorde staan de werksoorten ook op de offerte en in de legende van het planbord |
-| **Code** | Uw eigen korte sleutel, verplicht en uniek |
+| **Code** | Uw eigen korte sleutel, verplicht en uniek. Bij een nieuwe waarde vult Nimble ze in terwijl u de naam typt, zie [Stamgegevens](master-data.md#een-waarde-aanmaken-of-bewerken) |
 | **Naam (NL)** en **Naam (FR)** | De naam in de basistaal van uw bedrijf is verplicht. Blijft de andere taal leeg, dan verschijnt de naam in de basistaal |
 | **Kleur** | Kies een tegel uit het palet. Naast het palet staat de gekozen kleur met haar code |
 

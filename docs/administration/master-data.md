@@ -26,7 +26,7 @@ Deze zes lijsten werken op dezelfde manier.
 | Kolom | Betekenis |
 |---|---|
 | **Volgorde** | Bepaalt de volgorde in de keuzelijsten (laag = bovenaan) |
-| **Code** | Korte, unieke code |
+| **Code** | Korte, unieke code. Bij een nieuwe waarde vult Nimble ze in terwijl u de naam typt, zie [hieronder](#een-waarde-aanmaken-of-bewerken) |
 | **Naam (NL)** | Nederlandstalige naam |
 | **Naam (FR)** | Franstalige naam |
 | **Kleur** | Enkel bij Productiestatus: een gekleurd blokje met de kleurcode, bv. `#28AB45` |
@@ -39,10 +39,15 @@ Dubbelklik op een rij om ze te bewerken, of klik op **Nieuwe waarde**. Met **Exp
 Er opent een venster **Nieuwe waarde** of **Bewerken**.
 
 1. De **Volgorde** wordt automatisch voorgesteld (hoogste + 10); pas ze aan om de waarde te verplaatsen.
-2. Vul de **Code** in — verplicht en uniek. Bestaat de code al, ook bij een waarde in de [prullenbak](recycle-bin.md), dan zegt Nimble bij welke waarde ze hoort.
+2. De **Code** is verplicht en uniek. Bij een nieuwe waarde vult Nimble ze in terwijl u de naam typt (stap 3): in hoofdletters, zonder
+   accenten en met een liggend streepje tussen de woorden, bijvoorbeeld `ANDERE_LEVERANCIER`. Is die code al bezet, ook bij een waarde
+   in de [prullenbak](recycle-bin.md), dan komt er `_2` achter. U kunt de code aanpassen; daarna volgt ze de naam niet meer, tot u het
+   veld leegmaakt. Typt u een code die al bestaat, dan staat meteen onder het veld bij welke waarde ze hoort.
 3. Vul de naam in de **basistaal van uw bedrijf** in — verplicht. De andere taal draagt het label **optioneel**, bijvoorbeeld **Naam (FR, optioneel)**.
 4. Enkel bij Productiestatus: kies een **Kleur** uit het palet, of **Geen kleur**, en vul eventueel een **Termijn (dagen)** in.
 5. Klik op **Bewaren**, of op **Annuleren** om het venster te sluiten zonder te bewaren.
+
+Bij een bestaande waarde verandert de code niet mee wanneer u de naam wijzigt: andere gegevens kunnen ernaar verwijzen.
 
 Ontbreekt er iets, dan noemt een melding bovenaan het venster welke velden nog leeg zijn.
 
