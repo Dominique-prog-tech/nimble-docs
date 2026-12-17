@@ -54,7 +54,7 @@ De **websitesleutel** geeft u apart mee. Die hoort niet in een e-mail met de res
 
 ## Wat er in de lead terechtkomt
 
-![Het tabblad Notities van een lead die via de website binnenkwam: de notitie Offerteaanvraag badkamer met het bericht, en daaronder Naam, Bedrijf, E-mail, Telefoon, Pagina, Formulier, Taal van de bezoeker, Referentie en de eigen velden van het formulier.](../images/lead-tab-notities.png)
+![Het tabblad Notities van een lead die via de website binnenkwam: de notitie Offerteaanvraag badkamer met het bericht, en daaronder Naam, Bedrijf, E-mail, Telefoon, Pagina, Formulier, Taal van de bezoeker en de eigen velden van het formulier.](../images/lead-tab-notities.png)
 
 | Op de leadfiche | Waar het vandaan komt |
 |---|---|
