@@ -74,6 +74,7 @@ bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 | **Leads automatisch toewijzen** | Verkoop | Kies op het scherm Opvolging per leadbron een vaste verkoper. Een nieuwe lead uit die bron krijgt hem als verantwoordelijke en verkoper, tenzij er bij het aanmaken al iemand gekozen is. | [Leads automatisch toewijzen](lead-follow-up.md#leads-automatisch-toewijzen) |
 | **Overdracht na een aanvaarde offerte** | Verkoop | Wordt een offerte aanvaard, met de hand, online of door te ondertekenen, dan krijgt de verkoper een taak om de overdracht naar de uitvoering binnen twee werkdagen voor te bereiden. | [De overdracht na de aanvaarding](../sales/quotes.md#de-overdracht-na-de-aanvaarding) |
 | **Opvolgmomenten op offertes** | Verkoop | Een knop Opvolgmoment op het tabblad Notities van de offerte. Naast het kanaal en wat er gezegd is, noteert u het bezwaar van de klant en de volgende stap. Krijgt die stap een datum, dan staat ze meteen als taak in uw lijst. | [Een opvolgmoment noteren](../sales/quotes.md#een-opvolgmoment-noteren) |
+| **Factuur uit een vorderingsstaat per post** | Verkoop | De factuur uit een vorderingsstaat toont elke post die in die staat bijkomt, met de hoeveelheid, de eenheidsprijs en de btw, onder de koppen van de offerte. Uit staat er één regel per btw-tarief. | [Factureren](../sales/progress-reports.md#factureren) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
 | **Leverbon na de eerste werkdag** | Voorraad | De ochtend na de eerste werkdag van een project staat er een leverbon klaar met de voorraadartikelen die nog niet naar de werf gingen, met een taak voor de verantwoordelijke. De voorraad zakt pas bij **Leveren**. **Leverbon maken** stelt dan enkel nog voor wat niet geleverd of verbruikt is | [De leverbon na de eerste werkdag](../inventory/delivery-notes.md#de-leverbon-na-de-eerste-werkdag) |
 | **Voorraadlocaties** | Voorraad | Houdt de voorraad bij per magazijn en per bestelwagen. U boekt materiaal over van de ene plaats naar de andere en ziet per artikel wat waar ligt. Een werkbon neemt het materiaal uit de bestelwagen van de monteur, anders uit het magazijn | [Voorraadlocaties](../inventory/stock-locations.md) |
@@ -188,6 +189,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   leidinggevende is en de vinkjes blijven bewaard, net als de taken die er al staan.
 - **Mails uit Outlook**: het paneel in Outlook meldt nog aan, maar vindt geen projecten of relaties meer en koppelt niets. Wat al
   gekoppeld is, blijft bij het project of de relatie staan.
+- **Factuur uit een vorderingsstaat per post**: een nieuwe factuur uit een staat krijgt weer één regel per btw-tarief. Een
+  factuur die al bestaat, houdt haar regels.
 
 ## Zie ook
 

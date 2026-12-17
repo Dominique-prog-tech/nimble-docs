@@ -192,6 +192,20 @@ joint à la facture. Le numéro de facture est attribué lorsque vous finalisez 
 
 Si vous supprimez le brouillon de facture, l'état redevient **Approuvé** et peut être facturé à nouveau.
 
+### Par poste
+
+Si la fonction **Facture d'un état d'avancement par poste** est activée (voir [Fonctions](../administration/features.md)),
+la facture compte une ligne par poste qui progresse dans cet état : la description, la quantité de cet état, l'unité,
+le prix unitaire et la TVA. Les titres du devis figurent au-dessus, comme sur le devis. Le total est le même que celui
+de l'état.
+
+- Un poste pour lequel cet état ne réclame rien de plus ne figure pas sur la facture. Un titre sous lequel plus rien ne
+  figure non plus. L'état lui-même, joint à la facture, montre tous les postes avec ce qui a été réclamé la fois
+  précédente.
+- Si la quantité multipliée par le prix différait d'un centime de ce que l'état réclame pour ce poste, le poste figure
+  comme 1 fois le montant de cet état, avec le calcul en dessous. Ainsi, le total correspond toujours à l'état.
+- Dans la facture électronique via Peppol, seuls les postes sont transmis comme lignes ; les titres figurent sur le PDF.
+
 !!! note "Par état ou en une fois"
     Un projet facturé par état d'avancement ne facture pas son devis une seconde fois en une fois : sur le
     devis, **Facturer** est alors grisé, avec la raison à côté. Le travail d'un devis accepté plus tard se

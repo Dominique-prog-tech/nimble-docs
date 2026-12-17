@@ -77,6 +77,7 @@ droits dans [Rôles](roles.md).
 | **Attribuer les leads automatiquement** | Vente | Choisissez sur l'écran Suivi un vendeur fixe par source de lead. Un nouveau lead de cette source le reçoit comme responsable et vendeur, sauf si quelqu'un a déjà été choisi à la création. | [Attribuer les leads automatiquement](lead-follow-up.md#attribuer-les-leads-automatiquement) |
 | **Transmission après un devis accepté** | Vente | Lorsqu'un devis est accepté, manuellement, en ligne ou par signature, le vendeur reçoit une tâche pour préparer la transmission vers l'exécution dans les deux jours ouvrables. | [La transmission après l'acceptation](../sales/quotes.md#la-transmission-apres-lacceptation) |
 | **Moments de suivi sur les devis** | Vente | Un bouton Moment de suivi dans l'onglet Notes du devis. En plus du canal et de ce qui a été dit, vous notez l'objection du client et la prochaine étape. Si cette étape reçoit une date, elle apparaît aussitôt comme tâche dans votre liste. | [Noter un moment de suivi](../sales/quotes.md#noter-un-moment-de-suivi) |
+| **Facture d'un état d'avancement par poste** | Vente | La facture issue d'un état d'avancement reprend chaque poste qui progresse dans cet état, avec la quantité, le prix unitaire et la TVA, sous les titres du devis. Désactivée, elle compte une ligne par taux de TVA. | [Facturer](../sales/progress-reports.md#facturer) |
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
 | **Bon de livraison après le premier jour de travail** | Stock | Le matin après le premier jour de travail d'un projet, un bon de livraison est prêt avec les articles en stock qui ne sont pas encore partis sur le chantier, avec une tâche pour le responsable. Le stock ne diminue qu'avec **Livrer**. **Créer un bon de livraison** ne propose alors plus que ce qui n'a pas été livré ou consommé | [Le bon de livraison après le premier jour de travail](../inventory/delivery-notes.md#le-bon-de-livraison-apres-le-premier-jour-de-travail) |
 | **Emplacements de stock** | Stock | Suit le stock par entrepôt et par camionnette. Vous transférez du matériel d'un endroit à l'autre et voyez par article ce qui se trouve où. Un bon de travail prend le matériel dans la camionnette du technicien, sinon dans l'entrepôt | [Emplacements de stock](../inventory/stock-locations.md) |
@@ -195,6 +196,8 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   créée. Qui est le responsable de qui et les coches restent enregistrés, tout comme les tâches déjà créées.
 - **E-mails depuis Outlook** : le volet dans Outlook permet encore de se connecter, mais ne trouve plus de projets ni de relations et
   ne lie rien. Ce qui est déjà lié reste dans le projet ou la relation.
+- **Facture d'un état d'avancement par poste** : une nouvelle facture issue d'un état compte à nouveau une ligne par taux de TVA.
+  Une facture qui existe déjà garde ses lignes.
 
 ## Voir aussi
 

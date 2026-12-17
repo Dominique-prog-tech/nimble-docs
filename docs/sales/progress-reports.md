@@ -185,6 +185,19 @@ als bijlage aan de factuur. Het factuurnummer komt wanneer u de factuur definiti
 
 Gooit u de kladfactuur weg, dan staat de staat weer op **Goedgekeurd** en kan ze opnieuw gefactureerd worden.
 
+### Per post
+
+Staat de functie **Factuur uit een vorderingsstaat per post** aan (zie [Functies](../administration/features.md)), dan
+krijgt de factuur één regel per post die in deze staat bijkomt: de omschrijving, de hoeveelheid van deze staat, de
+eenheid, de eenheidsprijs en de btw. De koppen van de offerte staan erboven, zoals op de offerte. Het totaal is
+hetzelfde als dat van de staat.
+
+- Een post waarvoor deze staat niets bijvordert, staat niet op de factuur. Een kop waaronder niets meer staat, ook niet.
+  De staat zelf, als bijlage, toont alle posten met wat vorige keer gevorderd werd.
+- Zou hoeveelheid maal prijs een cent verschillen van wat de staat voor die post vordert, dan staat de post er als 1
+  maal het bedrag van deze staat, met de berekening eronder. Zo klopt het totaal altijd met de staat.
+- In de e-factuur via Peppol gaan enkel de posten mee als lijn; de koppen staan op de PDF.
+
 !!! note "Per staat of in één keer"
     Een project dat per vorderingsstaat gefactureerd wordt, factureert zijn offerte niet nog eens in één keer:
     op de offerte staat **Factureren** dan grijs, met de reden ernaast. Het werk van een offerte die later
