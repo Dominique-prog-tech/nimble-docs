@@ -20,7 +20,7 @@ La fiche a deux onglets : **Données de l'entreprise** avec les cartes ci-dessou
 
 | Carte | Champs |
 |---|---|
-| **Identité** | Nom (obligatoire), TVA / n° d'entreprise avec le bouton **Récupérer**, Numéro FSMA |
+| **Identité** | Nom (obligatoire) et TVA / n° d'entreprise avec le bouton **Récupérer** |
 | **Contact** | Téléphone, Fax, E-mail, Site web, **Leads du site web vers**, **Réponses en ligne aux devis vers**, **E-mail lors de l'attribution d'une tâche** |
 | **Paramètres financiers** | Délai de paiement par défaut (jours), Escompte pour paiement comptant (%), Premier rappel après (jours), Ensuite tous les (jours), Marge verte à partir de (%), Marge orange à partir de (%), Prix sur un nouveau devis, Échéancier de facturation (avec la fonction Échéancier de facturation activée), Article horaire standard (régie), Enregistrer le temps de déplacement, Heures sur le bon de travail, Article pour le déplacement (régie), Approbation des heures à partir du (avec la fonction Approbation des heures activée), Automatique à partir du, Heure d'envoi et Envoyer automatiquement (avec la fonction Envoi automatique des rappels activée) |
 | **Numérotation des projets** | Préfixe, Année, Séparateur, Numéro d'ordre, L'année de numérotation commence le. Voir [Numérotation des projets](#numerotation-des-projets) |

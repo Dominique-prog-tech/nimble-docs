@@ -20,7 +20,7 @@ De fiche heeft twee tabbladen: **Bedrijfsgegevens** met de kaarten hieronder, en
 
 | Kaart | Velden |
 |---|---|
-| **Identiteit** | Naam (verplicht), BTW / ondernemingsnr. met de knop **Ophalen**, FSMA-nummer |
+| **Identiteit** | Naam (verplicht) en BTW / ondernemingsnr. met de knop **Ophalen** |
 | **Contact** | Telefoon, Fax, E-mail, Website, **Website-leads naar**, **Online offerte-antwoorden naar**, **Mail bij het toewijzen van een taak** |
 | **Financiële instellingen** | Standaard betalingstermijn (dagen), Korting voor contante betaling (%), Eerste aanmaning na (dagen), Daarna elke (dagen), Marge groen vanaf (%), Marge oranje vanaf (%), Prijzen op een nieuwe offerte, Facturatieschema (met de functie Facturatieschema aan), Standaard-uurartikel (regie), Reistijd registreren, Uren op de werkbon, Artikel voor reistijd (regie), Uren goedkeuren vanaf (met de functie Uren goedkeuren aan), Automatisch vanaf, Uur van vertrek en Automatisch versturen (met de functie Aanmaningen automatisch versturen aan) |
 | **Projectnummering** | Voorvoegsel, Jaartal, Scheidingsteken, Volgnummer, Nummerjaar begint op. Zie [Projectnummering](#projectnummering) |
