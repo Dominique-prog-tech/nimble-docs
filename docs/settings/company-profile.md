@@ -181,7 +181,7 @@ deze kaart drie velden en een telling:
 
 | Veld | Wat het doet |
 |---|---|
-| **Automatisch vanaf** | Enkel facturen die op of na deze dag vervallen, krijgen hun aanmaning automatisch. Bij het aanzetten vult Nimble de dag van vandaag in als het leeg is |
+| **Automatisch vanaf** | Enkel facturen die op of na deze dag vervallen, krijgen hun aanmaning automatisch. Bij elk aanzetten van de functie vult Nimble de dag van vandaag in. Wilt u oudere facturen meenemen, zet de datum dan terug |
 | **Uur van vertrek** | Vanaf welk uur de aanmaningen op een werkdag vertrekken. Leeg is 9u |
 | **Automatisch versturen** | **Eerste aanmaning**, **Tweede aanmaning** en **Laatste aanmaning**: welke vanzelf vertrekken. Bij het eerste aanzetten staan de eerste en de tweede aangevinkt. De ingebrekestelling vertrekt nooit automatisch |
 

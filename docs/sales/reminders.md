@@ -120,6 +120,19 @@ Zo verrekent u:
 Daarna toont de kaart het verminderde openstaande bedrag, en kunt u de aanmaning versturen. Meer uitleg staat
 bij [Facturen](invoices.md).
 
+## Er wacht een betaling op afpunten
+
+Kwam er op de bank een betaling binnen die Nimble aan een factuur koppelt, maar is ze nog niet
+[afgepunt](../finance/reconciliation.md), dan heeft de klant misschien al betaald. Op de kaart staat dan:
+
+> *Er wacht een betaling van … op afpunten voor deze factuur: de klant heeft misschien al betaald.*
+
+Zo'n factuur telt niet mee in de melding bovenaan en in de teller in het menu, ook als de aanmaningen niet automatisch
+vertrekken. Punt de betaling eerst af: dan verdwijnt de aanmaning vanzelf of daalt het openstaande bedrag.
+
+Hoort de betaling toch bij een andere factuur, dan kunt u de aanmaning nog versturen. Het venster **Aanmaning versturen** toont
+dezelfde waarschuwing, en de mail vertrekt pas als u aanvinkt dat u het nagekeken hebt.
+
 ## Een factuur uitsluiten van aanmaningen
 
 Loopt er een betwisting of een afbetalingsplan, dan zet **Uitsluiten van aanmaningen** die factuur
@@ -141,8 +154,8 @@ aanmaning vroeger te versturen.
 Op de [bedrijfsfiche](../settings/company-profile.md#aanmaningen-automatisch-versturen), in de kaart **Financiële instellingen**:
 
 - **Automatisch vanaf**: enkel facturen die op of na deze dag vervallen, krijgen hun aanmaning automatisch. De oudere blijven
-  handwerk. Wanneer u de functie aanzet, vult Nimble de dag van vandaag in, zodat er voor wat al vervallen was niets vanzelf
-  vertrekt.
+  handwerk. Telkens u de functie aanzet, vult Nimble de dag van vandaag in, zodat er voor wat al vervallen was niets vanzelf
+  vertrekt, ook niet voor wat verviel terwijl de functie uit stond.
 - **Automatisch versturen**: welke niveaus: de **eerste**, de **tweede** en de **laatste aanmaning**. Bij het aanzetten staan de
   eerste en de tweede aangevinkt. De ingebrekestelling vertrekt nooit automatisch: daar hoort een mens bij.
 - **Uur van vertrek**: vanaf welk uur ze op een werkdag vertrekken. Leeg is 9u.

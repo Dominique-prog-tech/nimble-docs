@@ -119,6 +119,19 @@ Pour compenser :
 La carte affiche ensuite le solde ouvert diminué, et vous pouvez envoyer le rappel. Plus d'explications dans
 [Factures](invoices.md).
 
+## Un paiement attend d'être lettré
+
+Si un paiement est arrivé sur le compte bancaire et que Nimble le relie à une facture, mais qu'il n'est pas encore
+[lettré](../finance/reconciliation.md), le client a peut-être déjà payé. La carte indique alors :
+
+> *Un paiement de … attend d'être lettré sur cette facture : le client a peut-être déjà payé.*
+
+Une telle facture ne compte pas dans le message en haut ni dans le compteur du menu, même si les rappels ne partent pas
+automatiquement. Lettrez d'abord le paiement : le rappel disparaît alors de lui-même ou le montant ouvert diminue.
+
+Si le paiement concerne malgré tout une autre facture, vous pouvez encore envoyer le rappel. La fenêtre d'envoi affiche le même
+avertissement, et l'e-mail ne part que lorsque vous cochez que vous avez vérifié.
+
 ## Exclure une facture des rappels
 
 En cas de contestation ou de plan de paiement, **Exclure des rappels** met cette facture de côté. Elle ne
@@ -140,8 +153,8 @@ un rappel plus tôt.
 Sur la [fiche entreprise](../settings/company-profile.md#envoi-automatique-des-rappels), dans la carte **Paramètres financiers** :
 
 - **Automatique à partir du** : seules les factures échues à partir de ce jour reçoivent leur rappel automatiquement. Les plus
-  anciennes restent manuelles. Quand vous activez la fonction, Nimble y met le jour même, pour que rien ne parte de lui-même pour
-  ce qui était déjà échu.
+  anciennes restent manuelles. Chaque fois que vous activez la fonction, Nimble y met le jour même, pour que rien ne parte de lui-même
+  pour ce qui était déjà échu, ni pour ce qui est échu pendant que la fonction était désactivée.
 - **Envoyer automatiquement** : quels niveaux : le **premier**, le **deuxième** et le **dernier rappel**. À l'activation, le
   premier et le deuxième sont cochés. La mise en demeure ne part jamais automatiquement : il y faut une personne.
 - **Heure d'envoi** : à partir de quelle heure ils partent un jour ouvrable. Vide, c'est 9h.

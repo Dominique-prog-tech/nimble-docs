@@ -105,8 +105,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   functie weer aanzet.
 - **Aanmaningen automatisch versturen**: er vertrekt niets meer vanzelf en de bank wordt enkel nog met de knop opgehaald. De zin
   bovenaan en de regels op de kaarten van Aanmaningen, de velden op de bedrijfsfiche en het vinkje op de relatiefiche verdwijnen, en
-  de teller telt weer alles wat verschuldigd is. De instellingen en het vinkje blijven bewaard. Zet u de functie aan terwijl
-  **Automatisch vanaf** leeg is, dan vult Nimble daar de dag van vandaag in, met de eerste en de tweede aanmaning aangevinkt.
+  de teller telt weer alles wat verschuldigd is. De instellingen en het vinkje blijven bewaard. Zet u de functie aan, dan wordt
+  **Automatisch vanaf** de dag van vandaag, ook als u ze eerder al eens aanzette: wat verviel terwijl de functie uit stond, vertrekt
+  niet vanzelf. De eerste keer worden ook de eerste en de tweede aanmaning aangevinkt; daarna blijft uw keuze staan.
 - **Voorraadreservatie**: de reservaties blijven bewaard, maar tellen niet meer mee. Zet u de functie weer aan, dan staan
   ze er terug, met wat er intussen verbruikt is.
 - **Leverbon na de eerste werkdag**: de ochtendronde zet geen leverbonnen meer klaar en verdwijnt van Opvolging, en **Leverbon

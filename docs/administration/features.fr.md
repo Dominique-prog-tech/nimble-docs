@@ -108,8 +108,9 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   enregistrées et reviennent quand vous réactivez la fonction.
 - **Envoi automatique des rappels** : plus rien ne part de lui-même et la banque n'est plus récupérée qu'avec le bouton. La phrase
   en haut et les lignes sur les cartes de Rappels, les champs de la fiche entreprise et la case de la fiche relation disparaissent,
-  et le compteur compte à nouveau tout ce qui est dû. Les paramètres et la case restent enregistrés. Si vous activez la fonction
-  alors que **Automatique à partir du** est vide, Nimble y met le jour même, avec le premier et le deuxième rappel cochés.
+  et le compteur compte à nouveau tout ce qui est dû. Les paramètres et la case restent enregistrés. Si vous activez la fonction,
+  **Automatique à partir du** devient le jour même, même si vous l'aviez déjà activée : ce qui est échu pendant que la fonction était
+  désactivée ne part pas de lui-même. La première fois, le premier et le deuxième rappel sont aussi cochés ; ensuite, votre choix reste.
 - **Réservation de stock** : les réservations restent enregistrées, mais ne comptent plus. Si vous réactivez la fonction,
   elles réapparaissent, avec ce qui a été consommé entre-temps.
 - **Bon de livraison après le premier jour de travail** : la tournée du matin ne prépare plus de bons de livraison et disparaît du

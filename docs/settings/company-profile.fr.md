@@ -187,7 +187,7 @@ affiche trois champs et un décompte :
 
 | Champ | Ce qu'il fait |
 |---|---|
-| **Automatique à partir du** | Seules les factures échues à partir de ce jour reçoivent leur rappel automatiquement. À l'activation, Nimble y met le jour même s'il est vide |
+| **Automatique à partir du** | Seules les factures échues à partir de ce jour reçoivent leur rappel automatiquement. À chaque activation de la fonction, Nimble y met le jour même. Pour inclure des factures plus anciennes, avancez la date |
 | **Heure d'envoi** | À partir de quelle heure les rappels partent un jour ouvrable. Vide, c'est 9h |
 | **Envoyer automatiquement** | **Premier rappel**, **Deuxième rappel** et **Dernier rappel** : lesquels partent d'eux-mêmes. À la première activation, le premier et le deuxième sont cochés. La mise en demeure ne part jamais automatiquement |
 
