@@ -294,6 +294,9 @@ Klik op **Mailen naar de klant**, onderaan de fiche of in het afdrukvoorbeeld. D
 betaalde factuur, niet op een klad. Hebt u iets gewijzigd zonder te bewaren, dan vraagt Nimble om eerst te bewaren: de
 klant krijgt het blad zoals het bewaard staat.
 
+Staat de functie **Bijlagen met de e-factuur** aan, dan gaan de bijlagen die u bij de e-factuur aanvinkte ook met de mail mee.
+Het venster noemt ze onder de pdf. Zie [Bijlagen meesturen](#bijlagen-meesturen).
+
 ![Het venster Factuur mailen voor factuur F-2026-0001: bovenaan de waarschuwing dat de klant een Belgisch btw-nummer heeft
 en dat de factuur via Peppol hoort te vertrekken, daaronder Van, het e-mailadres voor facturen van de klant bij Aan, het onderwerp, de
 tekst met het factuurnummer, het bedrag, de vervaldag en de mededeling, de bijlage factuur-F-2026-0001.pdf, en de knoppen Versturen en Annuleren.](../images/factuur-mail-venster.png)
@@ -345,6 +348,27 @@ vragen. Dat duurt enkele seconden: de factuur gaat er ook als PDF in mee, zoals 
 Het venster toont bovenaan **Downloaden**, en daaronder de totalen van het bestand. Die zijn altijd gelijk aan
 die van de factuur: wijkt er één cent af, dan wordt het bestand niet gebouwd. Dien het bestand in via uw
 boekhoudpakket of een portaal, of verstuur het rechtstreeks via Peppol (hieronder).
+
+#### Bijlagen meesturen
+
+Dit deel geldt enkel als de functie **Bijlagen met de e-factuur** aan staat op de pagina
+[Functies](../administration/features.md).
+
+Onder de uitleg staat dan **Bijlagen die meegaan**: elke bijlage van het tabblad **Bijlagen** van de factuur, met een vinkje.
+Wat u aanvinkt, zit meteen in het bestand: het venster bouwt het opnieuw, zodat **Downloaden** altijd geeft wat er
+vertrekt. Dezelfde keuze geldt voor Peppol, voor het [boekhoudadres](#naar-de-boekhouding) en voor
+[Mailen naar de klant](#mailen-naar-de-klant). Nimble onthoudt ze bij de factuur.
+
+- Een factuur uit een [vorderingsstaat](progress-reports.md#factureren) krijgt de pdf van de staat als bijlage, en die
+  staat al aangevinkt.
+- Peppol aanvaardt pdf, png, jpeg, csv, xlsx en ods. Een ander bestand, zoals een Word-document, staat er grijs bij met
+  *Peppol aanvaardt dit soort bestand niet*: zet het om naar pdf en laad het opnieuw op.
+- De kopie van een verstuurde mail en het afleverbewijs van Peppol staan er niet bij: de factuur zit al in het bestand.
+- Is het bestand met de bijlagen te groot voor Peppol (25 MB), of heeft een bijlage dezelfde naam als de factuur-pdf, dan
+  zegt het venster het in het rood. Vink de bijlage uit of geef ze een andere naam.
+
+Hebt u geen bewerkrecht op facturen, dan ziet u de vinkjes, maar kunt u ze niet wijzigen. Heeft de factuur geen bijlagen,
+dan zegt het venster dat.
 
 #### Versturen via Peppol
 
@@ -410,6 +434,7 @@ voor te doen.
 Daarna staat in het blok **Betaling en verzending** de regel **Naar de boekhouding**, met de datum en het uur, het adres
 en *terug naar klad of annuleren kan niet meer: de boekhouder heeft het stuk*. Vertrok enkel de pdf, dan staat er ook
 *enkel de pdf (de e-factuur kon niet gemaakt worden)*. Terwijl Nimble het stuk verstuurt, staat er *Wordt nu verstuurd*.
+Dat gebeurt ook als de e-factuur met haar [bijlagen](#bijlagen-meesturen) groter is dan 10 MB: zoveel draagt een mail niet.
 
 Een factuur die naar de boekhouding vertrok, kan niet meer terug naar klad en niet meer geannuleerd worden: **Meer…** →
 **Terug naar klad** en **Factuur annuleren** staan er niet meer. Rechtzetten gaat met een [creditnota](#creditnotas).

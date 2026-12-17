@@ -302,6 +302,9 @@ Cliquez sur **Envoyer au client**, en bas de la fiche ou dans l'aperçu avant im
 facture émise ou payée, pas sur un brouillon. Si vous avez modifié quelque chose sans enregistrer, Nimble vous demande
 d'enregistrer d'abord : le client reçoit le document tel qu'il est enregistré.
 
+Si la fonction **Pièces jointes à la facture électronique** est activée, les pièces jointes cochées pour la facture électronique
+accompagnent aussi l'e-mail. La fenêtre les cite sous le pdf. Voir [Joindre des documents](#joindre-des-documents).
+
 ![La fenêtre Envoyer la facture pour la facture F-2026-0001 : en haut l'avertissement que le client a un numéro de TVA
 belge et que la facture doit partir via Peppol, ensuite De, l'adresse e-mail pour les factures du client dans À, l'objet et le texte en
 français, la langue des documents de ce client, avec le numéro de facture, le montant, l'échéance et la communication,
@@ -357,6 +360,27 @@ reçoit.
 La fenêtre affiche en haut **Télécharger**, et en dessous les totaux du fichier. Ils sont toujours égaux à
 ceux de la facture : s'il y a un cent d'écart, le fichier n'est pas construit. Déposez le fichier via votre
 logiciel comptable ou un portail, ou envoyez-le directement via Peppol (ci-dessous).
+
+#### Joindre des documents
+
+Cette partie ne vaut que si la fonction **Pièces jointes à la facture électronique** est activée sur la page
+[Fonctions](../administration/features.md).
+
+Sous l'explication figure alors **Pièces jointes envoyées** : chaque pièce jointe de l'onglet **Pièces jointes** de la
+facture, avec une case à cocher. Ce que vous cochez est aussitôt dans le fichier : la fenêtre le reconstruit, de sorte que
+**Télécharger** donne toujours ce qui part. Le même choix vaut pour Peppol, pour l'[adresse comptable](#vers-la-comptabilite)
+et pour [Envoyer au client](#envoyer-au-client). Nimble le retient avec la facture.
+
+- Une facture issue d'un [état d'avancement](progress-reports.md#facturer) reçoit le pdf de l'état en pièce jointe, déjà
+  coché.
+- Peppol accepte les pdf, png, jpeg, csv, xlsx et ods. Un autre fichier, comme un document Word, apparaît en gris avec
+  *Peppol n'accepte pas ce type de fichier* : convertissez-le en pdf et chargez-le à nouveau.
+- La copie d'un e-mail envoyé et la preuve de livraison Peppol n'y figurent pas : la facture est déjà dans le fichier.
+- Si le fichier avec ses pièces jointes est trop volumineux pour Peppol (25 Mo), ou si une pièce jointe porte le même nom que
+  le pdf de la facture, la fenêtre l'indique en rouge. Décochez la pièce jointe ou renommez-la.
+
+Sans droit de modification sur les factures, vous voyez les cases, mais vous ne pouvez pas les changer. Si la facture n'a pas
+de pièces jointes, la fenêtre le dit.
 
 #### Envoyer via Peppol
 
@@ -422,7 +446,8 @@ qui suit son émission, avec le pdf et la facture électronique. Vous n'avez rie
 Ensuite, le bloc **Paiement et envoi** affiche la ligne **Vers la comptabilité**, avec la date et l'heure, l'adresse et
 *retour en brouillon ou annulation impossible : le comptable a le document*. Si seul le pdf est parti, vous lisez aussi
 *uniquement le pdf (la facture électronique n'a pas pu être créée)*. Pendant que Nimble envoie le document, la ligne indique
-*En cours d'envoi*.
+*En cours d'envoi*. C'est aussi le cas quand la facture électronique avec ses [pièces jointes](#joindre-des-documents)
+dépasse 10 Mo : un e-mail n'en porte pas davantage.
 
 Une facture partie vers la comptabilité ne peut plus repasser en brouillon ni être annulée : **Plus…** →
 **Repasser en brouillon** et **Annuler la facture** n'apparaissent plus. La correction se fait par une
