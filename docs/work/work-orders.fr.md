@@ -37,7 +37,7 @@ pièces jointes et l'historique de cet ordre de travail, sans ouvrir la fiche.
 
 Vous ouvrez une fiche en double-cliquant sur une ligne.
 
-![La fiche de l'ordre de travail WO-2026-004 avec en haut le numéro et le statut En cours, le bloc La mission, et en dessous le bloc Exécution avec 36 heures prestées, 3 bons de travail, la tuile Bons avec travaux supplémentaires et la liste des bons avec date, heures et fin de journée.](../images/werkorder-fiche-fr.png)
+![La fiche de l'ordre de travail WO-2026-004 avec en haut le numéro et le statut En cours, le bloc La mission avec sous le projet le client Famille Simon-Wautier et l'adresse du chantier Rue du Sablon 33, 6220 Fleurus, et en dessous le bloc Exécution avec 36 heures prestées, 3 bons de travail, la tuile Bons avec travaux supplémentaires et la liste des bons avec date, heures et fin de journée.](../images/werkorder-fiche-fr.png)
 
 En haut figurent le numéro de l'ordre de travail et son statut. Si l'ordre de travail vient d'une
 [demande d'intervention](service-requests.md), le lien **Créé pour la demande d'intervention** avec le numéro de la demande figure à

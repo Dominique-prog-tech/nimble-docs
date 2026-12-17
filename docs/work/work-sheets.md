@@ -14,7 +14,7 @@ altijd bij een werkorder.
 
 ## De lijst
 
-![De lijst Werkbonnen met de kolommen Datum, Werkorder, Uren, Einde van de dag, Meerwerk en Omschrijving; rechts de dichtgeklapte lade Journaal.](../images/werkbonnen-lijst.png)
+![De lijst Werkbonnen met de kolommen Datum, Werkorder, Project, Klant, Medewerkers, Uren, Einde van de dag, Meerwerk en Omschrijving; rechts de dichtgeklapte lade Journaal.](../images/werkbonnen-lijst.png)
 
 | Kolom | Wat het is |
 |---|---|
