@@ -7,12 +7,24 @@ Onder **Platformbeheer** beheert u ook de sorteerbare keuzelijsten die overal in
 | [Productiestatus](production-statuses.md) | Projecten | Hoever het werk van een project staat |
 | [Verkoopfases](pipeline-statuses.md) | Projecten | Hoever de verkoop van een project staat |
 | [Projecttypes](project-types.md) | Projecten | Indeling van projecten (renovatie, nieuwbouw …) |
+| [Soorten installatie](installation-types.md) | Projecten | De soort van een installatie, met haar vaste controlepunten |
+| [Soorten afwezigheid](absence-types.md) | Projecten | De soort van een afwezigheid (verlof, ziekte …) |
+| [Soorten onkosten](expense-types.md) | Projecten | De soort van een onkost |
+| [Werksoorten](work-types.md) | Projecten | De vakgebieden, voor de diensten en de specialisaties van uw medewerkers |
+| [Soorten materieel](equipment-types.md) | Projecten | Indeling van het register van uw materieel |
+| [Soorten bijlagen](attachment-types.md) | Projecten | De soort van een bijlage of foto, om erop te filteren |
 | [Klantcategorieën](account-categories.md) | Relaties | Indeling van klanten (particulier, architect …) |
 | [Contactfuncties](contact-functions.md) | Relaties | Functietitels op contactpersonen |
 | [Aansprekingen](contact-salutations.md) | Relaties | Aansprekingen op contactpersonen |
 | [Leadbronnen](lead-sources.md) | Leads | Waar een lead vandaan komt |
+| [Verliesredenen](loss-reasons.md) | Leads | Waarom een lead verloren ging of een offerte geweigerd werd |
+| [Soorten afspraken](appointment-types.md) | Leads | De soort van een afspraak, zichtbaar in de agenda |
 
-Deze zes lijsten werken op dezelfde manier.
+Al deze lijsten werken op dezelfde manier. Enkele hebben een extra kolom; die staan hieronder bij [De lijst](#de-lijst).
+
+Vier lijsten horen bij een functie en verschijnen enkel als die functie aan staat op de pagina [Functies](features.md):
+**Werksoorten** (functie Werksoorten), **Soorten materieel** (functie Materieel), **Soorten bijlagen** (functie Soort van een
+bijlage) en **Soorten afspraken** (functie Soort van een afspraak).
 
 ## Het scherm openen
 
@@ -29,8 +41,9 @@ Deze zes lijsten werken op dezelfde manier.
 | **Code** | Korte, unieke code. Bij een nieuwe waarde vult Nimble ze in terwijl u de naam typt, zie [hieronder](#een-waarde-aanmaken-of-bewerken) |
 | **Naam (NL)** | Nederlandstalige naam |
 | **Naam (FR)** | Franstalige naam |
-| **Kleur** | Enkel bij Productiestatus: een gekleurd blokje met de kleurcode, bv. `#28AB45` |
+| **Kleur** | Bij Productiestatus en Werksoorten: een gekleurd blokje met de kleurcode, bv. `#28AB45` |
 | **Termijn (dagen)** | Enkel bij Productiestatus: hoeveel dagen een project in die stap mag staan. Zie [De termijn van een stap](production-statuses.md#de-termijn-van-een-stap) |
+| **Controlepunten** | Enkel bij Soorten installatie: hoeveel vaste controlepunten de soort heeft. Zie [Controlepunten](installation-types.md#controlepunten) |
 
 Dubbelklik op een rij om ze te bewerken, of klik op **Nieuwe waarde**. Met **Exporteren** haalt u de lijst binnen in een bestand.
 
@@ -44,7 +57,7 @@ Er opent een venster **Nieuwe waarde** of **Bewerken**.
    in de [prullenbak](recycle-bin.md), dan komt er `_2` achter. U kunt de code aanpassen; daarna volgt ze de naam niet meer, tot u het
    veld leegmaakt. Typt u een code die al bestaat, dan staat meteen onder het veld bij welke waarde ze hoort.
 3. Vul de naam in de **basistaal van uw bedrijf** in — verplicht. De andere taal draagt het label **optioneel**, bijvoorbeeld **Naam (FR, optioneel)**.
-4. Enkel bij Productiestatus: kies een **Kleur** uit het palet, of **Geen kleur**, en vul eventueel een **Termijn (dagen)** in.
+4. Bij Productiestatus en Werksoorten: kies een **Kleur** uit het palet, of **Geen kleur**. Bij Productiestatus vult u eventueel ook een **Termijn (dagen)** in, bij Soorten installatie de **Controlepunten**, één punt per regel.
 5. Klik op **Bewaren**, of op **Annuleren** om het venster te sluiten zonder te bewaren.
 
 Bij een bestaande waarde verandert de code niet mee wanneer u de naam wijzigt: andere gegevens kunnen ernaar verwijzen.

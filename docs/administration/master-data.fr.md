@@ -7,12 +7,24 @@ Sous **Administration**, vous gérez aussi les listes de choix triables qui appa
 | [Statuts de production](production-statuses.md) | Projets | L'avancement du travail d'un projet |
 | [Phases commerciales](pipeline-statuses.md) | Projets | L'avancement de la vente d'un projet |
 | [Types de projet](project-types.md) | Projets | Classification des projets (rénovation, neuf …) |
+| [Types d'installation](installation-types.md) | Projets | Le type d'une installation, avec ses points de contrôle fixes |
+| [Types d'absence](absence-types.md) | Projets | Le type d'une absence (congé, maladie …) |
+| [Types de dépenses](expense-types.md) | Projets | Le type d'une dépense |
+| [Types de travail](work-types.md) | Projets | Les métiers, pour les services et les spécialités de vos collaborateurs |
+| [Types de matériel](equipment-types.md) | Projets | Classification du registre de votre matériel |
+| [Types de pièces jointes](attachment-types.md) | Projets | Le type d'une pièce jointe ou d'une photo, pour filtrer dessus |
 | [Catégories client](account-categories.md) | Relations | Classification des clients (particulier, architecte …) |
 | [Fonctions de contact](contact-functions.md) | Relations | Titres de fonction sur les personnes de contact |
 | [Formules d'appel](contact-salutations.md) | Relations | Formules d'appel sur les personnes de contact |
 | [Sources de leads](lead-sources.md) | Leads | L'origine d'un lead |
+| [Motifs de perte](loss-reasons.md) | Leads | Pourquoi un lead a été perdu ou un devis refusé |
+| [Types de rendez-vous](appointment-types.md) | Leads | Le type d'un rendez-vous, visible dans l'agenda |
 
-Ces six listes fonctionnent de la même manière.
+Toutes ces listes fonctionnent de la même manière. Certaines ont une colonne en plus ; elles sont indiquées plus bas, sous [La liste](#la-liste).
+
+Quatre listes appartiennent à une fonction et n'apparaissent que si cette fonction est activée sur la page [Fonctions](features.md) :
+**Types de travail** (fonction Types de travail), **Types de matériel** (fonction Matériel), **Types de pièces jointes** (fonction
+Type de pièce jointe) et **Types de rendez-vous** (fonction Type de rendez-vous).
 
 ## Ouvrir l'écran
 
@@ -29,8 +41,9 @@ Ces six listes fonctionnent de la même manière.
 | **Code** | Code court et unique. Pour une nouvelle valeur, Nimble le remplit pendant que vous tapez le nom, voir [plus bas](#creer-ou-modifier-une-valeur) |
 | **Nom (NL)** | Nom néerlandais |
 | **Nom (FR)** | Nom français |
-| **Couleur** | Uniquement pour les statuts de production : un carré coloré avec son code, p. ex. `#28AB45` |
+| **Couleur** | Pour les statuts de production et les types de travail : un carré coloré avec son code, p. ex. `#28AB45` |
 | **Délai (jours)** | Uniquement pour les statuts de production : combien de jours un projet peut rester à cette étape. Voir [Le délai d'une étape](production-statuses.md#le-delai-dune-etape) |
+| **Points de contrôle** | Uniquement pour les types d'installation : combien de points de contrôle fixes le type compte. Voir [Points de contrôle](installation-types.md#points-de-controle) |
 
 Double-cliquez sur une ligne pour la modifier, ou cliquez sur **Nouvelle valeur**. **Exporter** récupère la liste dans un fichier.
 
@@ -44,7 +57,7 @@ Une fenêtre **Nouvelle valeur** ou **Modifier** s'ouvre.
    valeur dans la [corbeille](recycle-bin.md), `_2` s'y ajoute. Vous pouvez modifier le code ; il ne suit alors plus le nom, jusqu'à ce
    que vous vidiez le champ. Si vous tapez un code qui existe déjà, la valeur à laquelle il appartient s'affiche aussitôt sous le champ.
 3. Remplissez le nom dans la **langue de base de votre entreprise** — obligatoire. L'autre langue porte la mention **optionnel**, par exemple **Nom (FR, optionnel)**.
-4. Uniquement pour les statuts de production : choisissez une **Couleur** dans la palette, ou **Aucune couleur**, et indiquez au besoin un **Délai (jours)**.
+4. Pour les statuts de production et les types de travail : choisissez une **Couleur** dans la palette, ou **Aucune couleur**. Pour les statuts de production, indiquez au besoin un **Délai (jours)** ; pour les types d'installation, les **Points de contrôle**, un point par ligne.
 5. Cliquez sur **Enregistrer**, ou sur **Annuler** pour fermer la fenêtre sans enregistrer.
 
 Pour une valeur existante, le code ne change pas quand vous modifiez le nom : d'autres données peuvent y faire référence.
