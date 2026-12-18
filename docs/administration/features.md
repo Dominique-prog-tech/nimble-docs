@@ -41,6 +41,11 @@ Aan- en uitzetten mag wie de **bedrijfsfiche** mag wijzigen. Wie de bedrijfsfich
 elke functie, met bovenaan *U kunt de functies bekijken, maar niet aan- of uitzetten. Dat vraagt het recht om de
 bedrijfsfiche te wijzigen.* De rechten kent u toe bij [Rollen](roles.md).
 
+Twee functies bepalen zelf wat de rollen mogen: **Rechten per handeling** en **Afspraken van anderen afschermen**. Zet u er een uit,
+dan mag een rol meer dan voordien, zonder dat iemand de rollen aanraakt. Die twee schakelt daarom enkel wie ook de **rollen** mag
+beheren. Wie enkel de bedrijfsfiche mag wijzigen, ziet hun schakelaar vast staan, met eronder *Deze functie bepaalt wat de rollen
+mogen: enkel wie de rollen beheert, kan ze schakelen.*
+
 ## De functies
 
 | Functie | Groep | Wat ze doet | Meer uitleg |

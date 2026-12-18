@@ -60,6 +60,10 @@ approuver des heures et retirer une approbation, sur le [relevé des heures](../
 travail. Il s'ajoute à **Voir les ordres et bons de travail**, et ne compte qu'avec la fonction **Approbation des heures**
 activée sur la page [Fonctions](features.md).
 
+**Voir le type et la remarque des absences** ne porte pas non plus sur un domaine : il détermine si quelqu'un voit qu'un collègue
+est malade, ou seulement qu'il est absent. Le rôle intégré **Utilisateur** ne l'a pas ; qui peut modifier les collaborateurs voit
+toujours le type. Plus d'explications dans [Absences](../work/absences.md#qui-voit-le-type-et-la-remarque).
+
 !!! tip "Quelqu'un ne voit plus de boutons ?"
     C'est que son rôle porte le droit de consultation mais pas celui de modification pour ce domaine. Cochez-le sous **Droits** et demandez à la personne de se reconnecter.
 

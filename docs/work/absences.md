@@ -48,6 +48,22 @@ Op de [planning](planning.md) staat een afwezige medewerker met zijn soort in de
 Plant u een blok op een dag dat iemand van de ploeg afwezig is, dan meldt Nimble wie en op welke dagen. Het blok staat er toch:
 het is een waarschuwing, geen verbod.
 
+## Wie de soort en de opmerking ziet
+
+Dat iemand ziek is, is een gegeven over zijn gezondheid. Daarom ziet niet iedereen de soort en de opmerking van een afwezigheid.
+Ze zijn zichtbaar voor wie het recht **Soort en opmerking van afwezigheden zien** heeft, en voor wie afwezigheden mag toevoegen of
+wijzigen (het recht om medewerkers te bewerken). De rechten kent u toe bij [Rollen](../administration/roles.md).
+
+Alle anderen zien enkel wie afwezig is en wanneer:
+
+- in de lijst staat **Afwezig** in de kolom **Soort**, de opmerking blijft leeg en een regel opent niet;
+- het jaaroverzicht toont per medewerker één totaal aan werkdagen, niet per soort;
+- **Exporteren** neemt mee wat het scherm toont;
+- op het planbord staat **Afwezig** in plaats van de soort, en de melding bij het inplannen noemt enkel wie en wanneer.
+
+Op het [grote scherm](planning.md) van het planbord staat altijd **Afwezig**, ook voor een beheerder: wie langs dat scherm loopt,
+heeft geen recht.
+
 ## Veelgemaakte fouten
 
 !!! warning

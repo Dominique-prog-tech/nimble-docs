@@ -44,6 +44,12 @@ consulter la fiche d'entreprise voit l'état de chaque fonction, avec en haut *V
 pas les activer ou les désactiver. Il faut pour cela le droit de modifier la fiche d'entreprise.* Vous attribuez les
 droits dans [Rôles](roles.md).
 
+Deux fonctions déterminent elles-mêmes ce que les rôles peuvent faire : **Droits par action** et **Masquer les rendez-vous des
+autres**. Si vous en désactivez une, un rôle peut plus qu'avant, sans que personne ne touche aux rôles. Seul qui peut aussi gérer
+les **rôles** peut donc les activer ou les désactiver. Celui qui peut seulement modifier la fiche d'entreprise voit leur
+interrupteur figé, avec en dessous *Cette fonction détermine ce que les rôles peuvent faire : seul qui gère les rôles peut
+l'activer ou la désactiver.*
+
 ## Les fonctions
 
 | Fonction | Groupe | Ce qu'elle fait | En savoir plus |

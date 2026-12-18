@@ -50,6 +50,22 @@ Dans le [planning](planning.md), un collaborateur absent figure avec son type da
 là. Si vous planifiez un bloc un jour où quelqu'un de l'équipe est absent, Nimble signale qui et quels jours. Le bloc est quand même
 planifié : c'est un avertissement, pas une interdiction.
 
+## Qui voit le type et la remarque
+
+Qu'une personne soit malade est une donnée sur sa santé. C'est pourquoi tout le monde ne voit pas le type et la remarque d'une
+absence. Ils sont visibles pour qui a le droit **Voir le type et la remarque des absences**, et pour qui peut ajouter ou modifier des
+absences (le droit de modifier les collaborateurs). Vous attribuez les droits dans [Rôles](../administration/roles.md).
+
+Tous les autres voient seulement qui est absent et quand :
+
+- dans la liste, la colonne **Type** affiche **Absent**, la remarque reste vide et une ligne ne s'ouvre pas ;
+- l'aperçu annuel montre par collaborateur un seul total de jours ouvrables, pas par type ;
+- **Exporter** emporte ce que l'écran affiche ;
+- dans le planning, **Absent** remplace le type, et l'avertissement à la planification ne cite que qui et quand.
+
+Sur le [grand écran](planning.md) du planning, c'est toujours **Absent**, même pour un administrateur : qui passe devant cet écran
+n'a pas de droit.
+
 ## Erreurs fréquentes
 
 !!! warning

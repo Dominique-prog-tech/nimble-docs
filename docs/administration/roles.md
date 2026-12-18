@@ -59,6 +59,10 @@ Eén recht in de groep **Werk** hoort bij een handeling en niet bij een gebied: 
 keuren en een goedkeuring in te trekken, op de [urenstaat](../work/timesheet.md#uren-goedkeuren) en op de werkbon. Het komt bovenop
 **Werkorders en werkbonnen bekijken**, en telt enkel met de functie **Uren goedkeuren** aan op de pagina [Functies](features.md).
 
+Ook **Soort en opmerking van afwezigheden zien** hoort bij geen gebied: het bepaalt of iemand ziet dat een collega ziek is, of enkel
+dat hij afwezig is. De ingebouwde rol **Gebruiker** heeft het niet; wie medewerkers mag bewerken, ziet de soort altijd. Meer uitleg
+bij [Afwezigheden](../work/absences.md#wie-de-soort-en-de-opmerking-ziet).
+
 !!! tip "Ziet iemand geen knoppen meer?"
     Dan draagt zijn rol wel het kijkrecht maar niet het bewerkrecht voor dat gebied. Vink het aan bij **Rechten** en laat de persoon zich opnieuw aanmelden.
 
