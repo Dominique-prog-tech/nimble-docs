@@ -17,11 +17,11 @@ Klik onderaan in de zijbalk op **Platformbeheer**.
 |---|---|
 | **Bedrijf** | [Bedrijfsfiche](../settings/company-profile.md), [Functies](features.md), [Gegevens inlezen](data-import.md) |
 | **Artikelen** | [Artikelfamilies](article-families.md), [Eenheden](units.md) |
-| **Projecten** | [Productiestatus](production-statuses.md), [Verkoopfase](pipeline-statuses.md), [Projecttypes](project-types.md), [Soorten installatie](installation-types.md), [Soorten afwezigheid](absence-types.md), [Soorten onkosten](expense-types.md), [Werksoorten](work-types.md), [Werfvoorbereiding](site-preparation.md), [Standaardmappen](default-folders.md) |
+| **Projecten** | [Productiestatus](production-statuses.md), [Verkoopfase](pipeline-statuses.md), [Projecttypes](project-types.md), [Soorten installatie](installation-types.md), [Soorten afwezigheid](absence-types.md), [Soorten onkosten](expense-types.md), [Werksoorten](work-types.md), [Soorten materieel](equipment-types.md), [Soorten bijlagen](attachment-types.md), [Werfvoorbereiding](site-preparation.md), [Standaardmappen](default-folders.md) |
 | **Relaties** | [Klantcategorieën](account-categories.md), [Contactfuncties](contact-functions.md), [Aansprekingen](contact-salutations.md) |
 | **Verkoop** | [Offertestatus](quote-status.md), [Factuurstatus](invoice-status.md), [Btw-codes](vat-codes.md), [Documentsjablonen](../settings/document-templates.md), [Mailsjablonen](../settings/mail-templates.md), [Mailafzenders](../settings/mail-senders.md) |
-| **Leads** | [Leadbronnen](lead-sources.md), [Verliesredenen](loss-reasons.md), [Types aanvraag](lead-request-types.md), [Leadfases](lead-status.md), [Opvolging van leads en offertes](lead-follow-up.md) |
-| **Gegevens en toegang** | [Rollen](roles.md), [App-toegang](app-access.md), [Prullenbak](recycle-bin.md), [Actielogboek](audit-log.md) |
+| **Leads** | [Leadbronnen](lead-sources.md), [Verliesredenen](loss-reasons.md), [Soorten afspraken](appointment-types.md), [Types aanvraag](lead-request-types.md), [Leadfases](lead-status.md), [Opvolging van leads en offertes](lead-follow-up.md) |
+| **Gegevens en toegang** | [Rollen](roles.md), [Leidinggevenden](supervisors.md), [AI-assistenten](ai-assistants.md), [App-toegang](app-access.md), [Prullenbak](recycle-bin.md), [Actielogboek](audit-log.md) |
 | **ADM-beheer** | [Tenants](tenants.md), [Gebruikers](users.md), [Conversie](conversion.md) — enkel voor ADM-operators; u ziet deze groep niet |
 
 Elke tegel opent een beheerscherm. Bovenaan elk scherm brengt **← Terug naar platformbeheer** u terug naar deze hub.
