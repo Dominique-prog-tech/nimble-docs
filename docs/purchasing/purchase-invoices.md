@@ -151,6 +151,40 @@ bewaren blijft de fiche open, zodat u meteen de scan kunt toevoegen.
 
 Een nieuwe factuur staat op *Wacht op goedkeuring* en heeft als herkomst *Ingebracht*.
 
+### De regels ingeven
+
+Dit deel geldt enkel als de functie **Regels op aankoopfacturen** aan staat op de pagina
+[Functies](../administration/features.md).
+
+Een factuur die niet uit Peppol komt, krijgt dan het tabblad **Regels**. Daar geeft u de regels in zoals ze op de factuur
+staan. Klik **Regel toevoegen**, vul de rij in en klik het schijfje achteraan de rij om ze op te slaan.
+
+| Kolom | Opmerking |
+|---|---|
+| **Omschrijving** | Verplicht. Wat er geleverd of gepresteerd werd |
+| **Aantal** en **Eenheid** | Zoals op de factuur |
+| **Eenheidsprijs** | Exclusief btw |
+| **Btw** | 21 %, 12 %, 6 %, 0 %, **Verlegd**, **Intracommunautair** of **Vrijgesteld**. Een nieuwe regel krijgt de btw die u voor de leverancier instelde, anders 21 % |
+| **Bedrag excl. btw** | Rekent Nimble: het aantal maal de eenheidsprijs |
+
+Onder de regels staan het bedrag exclusief btw, de btw en het totaal van de regels. Klik daarna **Bewaren** onderaan de fiche.
+
+- De regels moeten samen optellen tot het **Bedrag incl. btw** op het tabblad Algemeen. Doen ze dat niet, dan staat het
+  verschil onder de regels en bewaart Nimble niets: pas de regels of het bedrag aan. Een halve cent per tarief, door
+  afronding, mag.
+- Bij het bewaren rekent Nimble de btw per tarief, het bedrag exclusief btw en de btw uit de regels.
+- Is een regel al over projecten verdeeld op het tabblad Projecten, dan wijzigt u de regels pas nadat u die verdeling gewist
+  hebt. De melding zegt om welke regel het gaat.
+- Een factuur uit Peppol krijgt haar regels uit het document. Die wijzigt u niet.
+
+Boekt u de facturen van een leverancier altijd met dezelfde btw, bijvoorbeeld **Verlegd** voor een buitenlandse
+onderaannemer, stel die dan in op zijn relatiefiche, in het [blok Aankoopfacturen](../relations.md#blok-aankoopfacturen).
+
+!!! info "Welke btw kiest u?"
+    Kies de btw zoals u de factuur boekt, niet noodzakelijk zoals ze op het stuk staat. Een buitenlandse onderaannemer schrijft
+    bijvoorbeeld *vrijgesteld* op zijn factuur omdat hij in zijn eigen land vrijgesteld is, terwijl u het werk hier misschien
+    als verlegd boekt. Twijfelt u, vraag het dan aan uw boekhouder.
+
 ### Laten lezen door de AI
 
 Hebt u in het portaal van ADM One een eigen **AI-sleutel** ingesteld en toestemming gegeven voor documentanalyse (met
@@ -162,6 +196,10 @@ Sleep de scan of pdf van de factuur erin, of klik om ze te kiezen (pdf, JPG, PNG
 - De **leverancier** zoekt Nimble op zijn btw-nummer. Vindt het er geen (of meer dan één), dan blijft het veld leeg en
   noemt de melding de gelezen naam en het btw-nummer. Nimble maakt nooit zelf een leverancier aan.
 - De **btw per tarief** neemt Nimble enkel over als ze optelt tot het totaal. Ze staat daarna onder het bedrag.
+- Met de functie **Regels op aankoopfacturen** aan leest de AI ook de **regels** en zet ze op het tabblad Regels, met de btw
+  zoals op het stuk. Ook enkel als ze optellen tot het totaal; anders zegt de melding dat. Heeft de leverancier een eigen btw
+  op zijn relatiefiche, dan krijgt elke regel die, en noemt de melding wat het document vermeldde. Een bestaande factuur die al
+  regels heeft, houdt ze.
 - Het document hangt na het bewaren als bijlage aan de factuur, met de omschrijving *Gelezen door de AI*.
 - De kosten van de AI betaalt u **rechtstreeks aan uw AI-leverancier**, via uw eigen sleutel.
 
@@ -185,7 +223,7 @@ leverancier. Komt de factuur uit Peppol, dan staat er ook het label **Peppol**; 
 label **Creditnota**.
 
 Links staat het tabblad **Algemeen**, met dezelfde velden als bij het inbrengen. Een factuur uit Peppol heeft ook het tabblad
-**Regels**, en elke bewaarde factuur het tabblad **Projecten** (zie [Een factuur aan een project toewijzen](#een-factuur-aan-een-project-toewijzen)). Rechts staan **Taken**,
+**Regels**, met de functie **Regels op aankoopfacturen** aan ook een andere factuur (zie [De regels ingeven](#de-regels-ingeven)), en elke bewaarde factuur het tabblad **Projecten** (zie [Een factuur aan een project toewijzen](#een-factuur-aan-een-project-toewijzen)). Rechts staan **Taken**,
 **Notities**, **Bijlagen** en **Logboek**. Zie [Werken met een fiche](../fiches.md).
 
 Onderaan staan **Bewaren** en **Annuleren**, en rechts daarvan **Archiveren**.
@@ -211,7 +249,7 @@ project](../work/projects.md#het-blok-nacalculatie), onder **Aankopen**.
 
 - **Hele factuur naar project…** wijst alles in één keer toe aan één project. Bij een factuur zonder gekende btw vult u
   het bedrag exclusief btw zelf in.
-- Bij een factuur uit Peppol staat elke regel er apart. Met **Verdelen…** naast een regel kiest u een project, of verdeelt
+- Bij een factuur met regels, uit Peppol of zelf ingegeven, staat elke regel er apart. Met **Verdelen…** naast een regel kiest u een project, of verdeelt
   u de regel over meerdere projecten, in een bedrag of een percentage.
 - Bij een factuur zonder regels (papier of scan) voegt u met **Deel toevoegen** zelf een deel toe, met een omschrijving.
 - Is de factuur aan een bestelling gekoppeld waarvan regels een project dragen, dan staat er **Overnemen uit bestelling …**
@@ -219,7 +257,7 @@ project](../work/projects.md#het-blok-nacalculatie), onder **Aankopen**.
   bestelling: wat ontvangen is, anders wat besteld is, maal de prijs. Pas aan waar de factuur afwijkt en klik **Bewaren**.
   Heeft een projectregel geen prijs, dan zegt het venster dat en vult u dat bedrag zelf in.
 
-Bij een factuur uit Peppol staan delen die aan geen factuurregel hangen, zoals het voorstel uit een bestelling, onder de
+Bij een factuur met regels staan delen die aan geen factuurregel hangen, zoals het voorstel uit een bestelling, onder de
 regels apart, onder **Delen zonder factuurregel**.
 
 Wat niet toegewezen is, blijft gewoon op de factuur: dat is voorraad of een algemene kost. Bovenaan staat hoeveel er

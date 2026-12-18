@@ -152,6 +152,42 @@ l'enregistrement, la fiche reste ouverte : vous pouvez ajouter le scan tout de s
 
 Une nouvelle facture est *En attente d'approbation* et son origine est *Saisie*.
 
+### Saisir les lignes
+
+Cette partie ne s'applique que si la fonction **Lignes sur les factures d'achat** est activée sur la page
+[Fonctions](../administration/features.md).
+
+Une facture qui ne vient pas de Peppol reçoit alors l'onglet **Lignes**. Vous y saisissez les lignes telles qu'elles figurent
+sur la facture. Cliquez sur **Ajouter une ligne**, remplissez la rangée et cliquez sur la disquette au bout de la rangée pour
+l'enregistrer.
+
+| Colonne | Remarque |
+|---|---|
+| **Description** | Obligatoire. Ce qui a été livré ou presté |
+| **Quantité** et **Unité** | Comme sur la facture |
+| **Prix unitaire** | Hors TVA |
+| **TVA** | 21 %, 12 %, 6 %, 0 %, **Autoliquidation**, **Intracommunautaire** ou **Exonéré**. Une nouvelle ligne reçoit la TVA que vous avez définie pour le fournisseur, sinon 21 % |
+| **Montant HTVA** | Calculé par Nimble : la quantité fois le prix unitaire |
+
+Sous les lignes figurent le montant hors TVA, la TVA et le total des lignes. Cliquez ensuite sur **Enregistrer** en bas de la
+fiche.
+
+- Le total des lignes doit correspondre au **Montant TVAC** de l'onglet Général. Si ce n'est pas le cas, la différence figure
+  sous les lignes et Nimble n'enregistre rien : adaptez les lignes ou le montant. Un demi-centime par taux, dû à l'arrondi,
+  est accepté.
+- À l'enregistrement, Nimble calcule la TVA par taux, le montant hors TVA et la TVA à partir des lignes.
+- Si une ligne est déjà répartie sur des projets dans l'onglet Projets, vous ne modifiez les lignes qu'après avoir effacé
+  cette répartition. Le message indique de quelle ligne il s'agit.
+- Une facture Peppol reçoit ses lignes du document. Vous ne les modifiez pas.
+
+Si vous comptabilisez toujours les factures d'un fournisseur avec la même TVA, par exemple **Autoliquidation** pour un
+sous-traitant étranger, définissez-la sur sa fiche relation, dans le bloc **Factures d'achat** (voir [Relations](../relations.md)).
+
+!!! info "Quelle TVA choisir ?"
+    Choisissez la TVA telle que vous comptabilisez la facture, pas forcément telle qu'elle figure sur la pièce. Un sous-traitant
+    étranger écrit par exemple *exonéré* sur sa facture parce qu'il est exonéré dans son propre pays, alors qu'ici vous
+    comptabilisez peut-être le travail en autoliquidation. En cas de doute, demandez-le à votre comptable.
+
 ### Faire lire par l'IA
 
 Si vous avez configuré votre propre **clé IA** dans le portail ADM One et autorisé l'analyse de documents (avec la case
@@ -163,6 +199,10 @@ scan ou le PDF de la facture, ou cliquez pour le choisir (PDF, JPG, PNG ou WebP)
 - Nimble recherche le **fournisseur** par son numéro de TVA. S'il n'en trouve aucun (ou plusieurs), le champ reste vide
   et le message indique le nom et le numéro de TVA lus. Nimble ne crée jamais lui-même un fournisseur.
 - Nimble ne reprend la **TVA par taux** que si elle correspond au total. Elle apparaît ensuite sous le montant.
+- Avec la fonction **Lignes sur les factures d'achat** activée, l'IA lit aussi les **lignes** et les place dans l'onglet
+  Lignes, avec la TVA telle que sur la pièce. Uniquement si elles correspondent au total ; sinon, le message le dit. Si le
+  fournisseur a sa propre TVA sur sa fiche relation, chaque ligne la reçoit, et le message indique ce que mentionnait le
+  document. Une facture existante qui a déjà des lignes les garde.
 - Après l'enregistrement, le document est joint à la facture avec la description *Lu par l'IA*.
 - Vous payez les coûts de l'IA **directement à votre fournisseur d'IA**, via votre propre clé.
 
@@ -186,7 +226,7 @@ fournisseur. Si la facture vient de Peppol, l'étiquette **Peppol** y figure aus
 crédit, l'étiquette **Note de crédit**.
 
 À gauche se trouve l'onglet **Général**, avec les mêmes champs que lors de la saisie. Une facture Peppol a aussi l'onglet
-**Lignes**, et toute facture enregistrée l'onglet **Projets** (voir [Attribuer une facture à un projet](#attribuer-une-facture-a-un-projet)). À droite figurent
+**Lignes**, avec la fonction **Lignes sur les factures d'achat** activée aussi une autre facture (voir [Saisir les lignes](#saisir-les-lignes)), et toute facture enregistrée l'onglet **Projets** (voir [Attribuer une facture à un projet](#attribuer-une-facture-a-un-projet)). À droite figurent
 **Tâches**, **Notes**, **Pièces jointes** et **Historique**. Voir [Travailler avec une fiche](../fiches.md).
 
 En bas se trouvent **Enregistrer** et **Annuler**, et à leur droite **Archiver**.
@@ -212,7 +252,7 @@ projet](../work/projects.md#le-bloc-post-calcul), sous **Achats**.
 
 - **Toute la facture vers un projet…** attribue tout en une fois à un seul projet. Pour une facture dont la TVA n'est pas
   connue, vous saisissez vous-même le montant hors TVA.
-- Pour une facture Peppol, chaque ligne figure séparément. Avec **Répartir…** à côté d'une ligne, vous choisissez un projet,
+- Pour une facture avec des lignes, de Peppol ou saisies vous-même, chaque ligne figure séparément. Avec **Répartir…** à côté d'une ligne, vous choisissez un projet,
   ou vous répartissez la ligne entre plusieurs projets, en montant ou en pourcentage.
 - Pour une facture sans lignes (papier ou scan), vous ajoutez vous-même une partie avec **Ajouter une partie**, avec une
   description.
@@ -221,7 +261,7 @@ projet](../work/projects.md#le-bloc-post-calcul), sous **Achats**.
   est réceptionné, sinon ce qui est commandé, fois le prix. Adaptez là où la facture diffère et cliquez **Enregistrer**. Si
   une ligne de projet n'a pas de prix, la fenêtre le dit et vous complétez ce montant vous-même.
 
-Pour une facture Peppol, les parties qui ne sont liées à aucune ligne de facture, comme la proposition d'une commande,
+Pour une facture avec des lignes, les parties qui ne sont liées à aucune ligne de facture, comme la proposition d'une commande,
 figurent à part sous les lignes, sous **Parties sans ligne de facture**.
 
 Ce qui n'est pas attribué reste simplement sur la facture : c'est du stock ou un frais général. En haut figure combien est

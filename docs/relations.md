@@ -169,6 +169,20 @@ Dit blok staat enkel bij een leverancier, en enkel als de functie **Betaalbestan
 Het blok **Rekeningnummers van deze leverancier** hieronder is iets anders: daar staan de rekeningen die Nimble leerde bij het
 afpunten, om een betaling te herkennen. Naar de rekening in het blok **Betalen** gaat het geld.
 
+### Blok Aankoopfacturen
+
+Dit blok staat enkel bij een leverancier, en enkel als de functie **Regels op aankoopfacturen** aan staat op de pagina
+[Functies](administration/features.md).
+
+| Veld | Uitleg |
+|---|---|
+| **Btw op de regels** | De btw die elke nieuwe regel op een aankoopfactuur van deze leverancier krijgt, ook een regel die de AI voorstelt. Leeg (*Zoals op de factuur*): de btw van de factuur zelf. |
+
+Kies bijvoorbeeld **Verlegd** voor een buitenlandse onderaannemer die op zijn factuur *vrijgesteld* schrijft omdat hij in zijn
+eigen land vrijgesteld is. Leest de AI een factuur met een andere btw, dan noemt de melding wat het document vermeldde. Een
+regel die er al staat, verandert niet. Elke wijziging staat in het **Logboek** van de relatie. Zie
+[De regels ingeven](purchasing/purchase-invoices.md#de-regels-ingeven).
+
 ### Blok Rekeningnummers van deze klant
 
 Dit blok verschijnt alleen bij een klant van wie Nimble al een rekeningnummer kent. Nimble leert die nummers bij het

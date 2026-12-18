@@ -93,6 +93,7 @@ l'activer ou la désactiver.*
 | **Demandes de prix** | Achats | Demande les mêmes postes d'un devis ou d'un projet à plusieurs fournisseurs ou sous-traitants, chacun dans son propre e-mail. Vous enregistrez la réponse de chacun, comparez les prix et reprenez le prix choisi dans le devis ou dans une commande | [Demandes de prix](../purchasing/price-requests.md) |
 | **Suivi des achats** | Achats | Montre quelles livraisons ont dépassé leur date prévue, avec une carte sur le tableau de bord. La tournée du matin crée une tâche pour une livraison en retard, et une tâche pour commander le matériel quand un chantier qui démarre bientôt n'a pas encore tout commandé | [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
 | **Fichier de paiement (SEPA)** | Achats | Choisissez les factures d'achat approuvées que vous payez et créez-en un seul fichier SEPA, à charger dans votre banque. Nimble retient quelles factures se trouvent dans le fichier jusqu'à leur paiement ; le fournisseur reçoit son compte sur la fiche relation | [Payer](../purchasing/payments.md) |
+| **Lignes sur les factures d'achat** | Achats | Encodez une facture d'achat reçue par e-mail avec ses lignes et la TVA par ligne, ou laissez l'IA les proposer à partir du pdf. Chaque ligne peut être répartie sur des projets, et par fournisseur vous choisissez la TVA que vous comptabilisez par défaut, comme l'autoliquidation | [Saisir les lignes](../purchasing/purchase-invoices.md#saisir-les-lignes) |
 | **Réclamations** | Achats | Notez à chaque réception, par ligne, si quelque chose s'est mal passé : un manque, des dégâts ou un mauvais article. La commande reçoit alors Réclamation ouverte, vous envoyez un e-mail au fournisseur depuis la commande et clôturez la réclamation quand c'est réglé | [Réclamations](../purchasing/purchase-orders.md#reclamations) |
 | **Importer des données** | Général | Importez vos relations, personnes de contact, articles et projets depuis Excel ou CSV, par exemple lors du passage depuis un autre logiciel. Vous voyez d'abord ce qui va se passer, tout est enregistré en une fois, et un import peut être annulé | [Importer des données](data-import.md) |
 | **Droits par action** | Général | L'envoi et l'approbation demandent un droit propre, en plus du droit de modifier. Un collaborateur prépare ainsi un devis ou une facture, et un collègue l'envoie ou l'approuve. À la première activation, chaque rôle qui le peut à ce moment reçoit le droit | [Envoyer et approuver](roles.md#envoyer-et-approuver) |
@@ -165,6 +166,10 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   ouvre l'adresse de Payer, la page indique que la fonction est désactivée. Les fichiers et les comptes des fournisseurs restent
   enregistrés. Une facture qui se trouvait dans un fichier ouvert y figure à nouveau dès que vous réactivez la fonction, jusqu'à son
   paiement ou au retrait du fichier.
+- **Lignes sur les factures d'achat** : l'onglet **Lignes** disparaît d'une facture qui ne vient pas de Peppol, et avec lui
+  les lignes dans l'onglet Projets ; le bloc **Factures d'achat** disparaît de la fiche relation, et l'IA ne lit plus les lignes.
+  Les lignes, leur répartition sur des projets et la TVA par fournisseur restent enregistrées et réapparaissent quand vous
+  réactivez la fonction.
 - **Réclamations** : les colonnes **Problème** et **Remarque** de la fenêtre de réception, le rouge, la carte et les boutons de la
   commande, la colonne de la liste et le modèle des Modèles de mail disparaissent. Les problèmes et les réclamations clôturées
   restent enregistrés et réapparaissent quand vous réactivez la fonction.

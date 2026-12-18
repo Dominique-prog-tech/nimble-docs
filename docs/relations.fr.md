@@ -171,6 +171,20 @@ Ce bloc ne figure que pour un fournisseur, et seulement si la fonction **Fichier
 Le bloc **Numéros de compte de ce fournisseur** ci-dessous est autre chose : il contient les comptes que Nimble a appris lors du
 lettrage, pour reconnaître un paiement. C'est vers le compte du bloc **Paiement** que part l'argent.
 
+### Bloc Factures d'achat
+
+Ce bloc n'apparaît que pour un fournisseur, et uniquement si la fonction **Lignes sur les factures d'achat** est activée sur
+la page [Fonctions](administration/features.md).
+
+| Champ | Explication |
+|---|---|
+| **TVA sur les lignes** | La TVA que reçoit chaque nouvelle ligne d'une facture d'achat de ce fournisseur, y compris une ligne proposée par l'IA. Vide (*Comme sur la facture*) : la TVA de la facture elle-même. |
+
+Choisissez par exemple **Autoliquidation** pour un sous-traitant étranger qui écrit *exonéré* sur sa facture parce qu'il est
+exonéré dans son propre pays. Si l'IA lit une facture avec une autre TVA, le message indique ce que mentionnait le document.
+Une ligne déjà présente ne change pas. Chaque modification figure dans l'**Historique** de la relation. Voir
+[Saisir les lignes](purchasing/purchase-invoices.md#saisir-les-lignes).
+
 ### Bloc Numéros de compte de ce client
 
 Ce bloc n'apparaît que pour un client dont Nimble connaît déjà un numéro de compte. Nimble apprend ces numéros lors du
