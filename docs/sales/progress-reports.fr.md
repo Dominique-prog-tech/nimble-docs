@@ -12,6 +12,10 @@ projet avec un devis accepté.
 
 ![La liste États d'avancement avec deux états de P2026-001 : un approuvé et un soumis.](../images/vorderingsstaten-lijst-fr.png)
 
+Quand un état est facturé, le numéro de la facture figure dans la colonne **Facture**. Cliquez sur le numéro pour ouvrir
+la facture. Si la facture est encore un brouillon, il y figure *brouillon*. L'onglet **États d'avancement** de la fiche
+projet a la même colonne.
+
 ## Un nouvel état
 
 Sur la fiche projet, onglet **États d'avancement**, cliquez sur **Nouvel état d'avancement**. L'état reprend :
@@ -42,7 +46,8 @@ encore approuvé.
 ## L'en-tête de l'état
 
 En haut de l'état figurent le numéro (par exemple *État 2*), le client, la date, le statut et le projet. Si l'état
-est facturé, le lien **Vers la facture** y figure aussi. À droite figure le **Total TVAC** : ce que le client paie
+est facturé, le numéro de la facture y figure aussi, par exemple *F-2026-0012* : cliquez dessus pour ouvrir la facture.
+Si la facture est encore un brouillon sans numéro, le lien s'appelle **Vers la facture**. À droite figure le **Total TVAC** : ce que le client paie
 pour cet état. Un devis et une facture ont le même en-tête. **Vers le projet** en haut vous ramène à la fiche du projet.
 
 ## Compléter les postes
@@ -240,7 +245,8 @@ Si vous facturez un ancien état dans Nimble, par exemple avec une ou plusieurs 
 3. Cliquez sur **Enregistrer**.
 
 L'état s'appelle ensuite **Facturé (ancien état)** et compte comme facturé pour **Reprendre de l'application précédente** sur
-un état suivant. Une erreur ? Cliquez sur **Facturé avec…** puis sur **Effacer le marquage**.
+un état suivant. Ce que vous avez indiqué sous **Facturé avec** figure dans la colonne **Facture** de la liste. Une erreur ?
+Cliquez sur **Facturé avec…** puis sur **Effacer le marquage**.
 
 Le bouton n'apparaît pas pour un ancien état déjà facturé dans l'ancienne application : il compte déjà.
 

@@ -11,6 +11,10 @@ met een aanvaarde offerte.
 
 ![De lijst Vorderingsstaten met twee staten van P2026-001: een goedgekeurde en een ingediende.](../images/vorderingsstaten-lijst.png)
 
+Is een staat gefactureerd, dan staat het nummer van de factuur in de kolom **Factuur**. Klik op het nummer om de factuur
+te openen. Is de factuur nog een klad, dan staat er *klad*. Het tabblad **Vorderingsstaten** op de projectfiche heeft
+dezelfde kolom.
+
 ## Een nieuwe staat
 
 Op de projectfiche, tabblad **Vorderingsstaten**, klikt u op **Nieuwe vorderingsstaat**. De staat krijgt:
@@ -40,7 +44,8 @@ goedgekeurd is.
 ## De kop van de staat
 
 Bovenaan de staat staan het nummer (bijvoorbeeld *Staat 2*), de klant, de datum, de status en het project. Is de
-staat gefactureerd, dan staat er ook de link **Naar de factuur**. Rechts staat het **Totaal incl. btw**: wat de klant
+staat gefactureerd, dan staat er ook het nummer van de factuur, bijvoorbeeld *F-2026-0012*: klik erop om de factuur te
+openen. Is de factuur nog een klad zonder nummer, dan heet de link **Naar de factuur**. Rechts staat het **Totaal incl. btw**: wat de klant
 voor deze staat betaalt. Een offerte en een factuur hebben dezelfde kop. **Naar het project** bovenaan brengt u terug
 naar de projectfiche.
 
@@ -232,7 +237,8 @@ niet: zijn status komt uit de oude toepassing. Markeer hem dan als gefactureerd:
 3. Klik op **Bewaren**.
 
 De staat heet daarna **Gefactureerd (oude staat)**, en telt mee als gefactureerd bij **Overnemen uit de vorige toepassing**
-op een volgende staat. Vergist? Klik op **Gefactureerd met…** en daarna op **Markering wissen**.
+op een volgende staat. Wat u bij **Gefactureerd met** invulde, staat in de kolom **Factuur** van de lijst. Vergist? Klik
+op **Gefactureerd met…** en daarna op **Markering wissen**.
 
 De knop staat er niet bij een oude staat die in de oude toepassing al gefactureerd was: die telt al mee.
 

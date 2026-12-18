@@ -61,7 +61,7 @@ facturatieschema).
 | Veld | Betekenis |
 |---|---|
 | **Nummer** | Laat u het leeg, dan krijgt de offerte bij het bewaren het volgende nummer (`OFF-2026-0001`). Vult u zelf een nummer in, dan blijft dat staan; het moet uniek zijn |
-| **Klant** | Verplicht. Kies uit uw [relaties](../relations.md) |
+| **Klant** | Verplicht. Kies uit uw [relaties](../relations.md). Onder het veld staat **Naar de klantfiche**: zo past u de klant aan. Heeft u nog wijzigingen die niet bewaard zijn, dan vraagt Nimble eerst of u weg wilt. De knop staat er ook op een offerte die afgesloten is |
 | **Adres** | Enkel zichtbaar als de klant extra [adressen](../relations.md#tabblad-adressen) heeft. Leeg = het hoofdadres van de klant; de grijze tekst zegt welk adres het is. Of kies een ander adres van de klant. Zodra de offerte verstuurd, aanvaard of geweigerd is, ligt het adres vast op de offerte: het staat er dan als tekst, met *bewaard op het stuk* erachter |
 | **Project** | Optioneel. Hangt de offerte aan een project, dan hoort ze bij het dossier van dat project. Het geldt voor alle versies en varianten van de offerte, en u kunt het ook na het aanvaarden nog kiezen of wijzigen |
 | **Datum** | Verplicht. De datum van het voorstel; staat standaard op vandaag |

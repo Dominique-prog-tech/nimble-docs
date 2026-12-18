@@ -62,7 +62,7 @@ document, échéancier de facturation).
 | Champ | Signification |
 |---|---|
 | **Numéro** | Si vous le laissez vide, le devis reçoit le numéro suivant à l'enregistrement (`OFF-2026-0001`). Si vous saisissez vous-même un numéro, il est conservé ; il doit être unique |
-| **Client** | Obligatoire. À choisir parmi vos [relations](../relations.md) |
+| **Client** | Obligatoire. À choisir parmi vos [relations](../relations.md). Sous le champ se trouve **Vers la fiche client** : vous y corrigez le client. Si vous avez des modifications non enregistrées, Nimble vous demande d'abord si vous voulez quitter la page. Le bouton figure aussi sur un devis clôturé |
 | **Adresse** | Visible uniquement si le client a des [adresses](../relations.md#onglet-adresses) supplémentaires. Vide = l'adresse principale du client ; le texte gris indique de quelle adresse il s'agit. Ou choisissez une autre adresse du client. Dès que le devis est envoyé, accepté ou refusé, l'adresse est fixée sur le devis : elle y figure alors comme texte, suivie de *enregistrée sur le document* |
 | **Projet** | Facultatif. Si le devis se rattache à un projet, il fait partie du dossier de ce projet. Il vaut pour toutes les versions et variantes du devis, et vous pouvez encore le choisir ou le modifier après l'acceptation |
 | **Date** | Obligatoire. La date de la proposition ; aujourd'hui par défaut |

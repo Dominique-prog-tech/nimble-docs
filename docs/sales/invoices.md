@@ -114,7 +114,7 @@ staan de mails waarmee u de factuur naar de klant stuurde en de [aanmaningen](re
 | Veld | Opmerking |
 |---|---|
 | **Nummer** | Op een klad staat *— krijgt een nummer bij Definitief maken* |
-| **Klant** | Verplicht. Voor wie de factuur is |
+| **Klant** | Verplicht. Voor wie de factuur is. Onder het veld staat **Naar de klantfiche**: zo past u de klant aan, bijvoorbeeld zijn btw-nummer. Heeft u nog wijzigingen die niet bewaard zijn, dan vraagt Nimble eerst of u weg wilt. De knop staat er ook op een factuur die op slot staat |
 | **Adres** | Enkel zichtbaar als de klant extra [adressen](../relations.md#tabblad-adressen) heeft. Leeg = het standaard factuuradres van de klant, of zijn hoofdadres als hij er geen heeft; de grijze tekst zegt welk adres het is. Of kies een ander adres van de klant. Bij een creditnota werkt het veld hetzelfde. Wanneer u de factuur definitief maakt, ligt het adres vast: het staat er dan als tekst, met *bewaard op het stuk* erachter. Een herdruk toont dat adres, ook als de klant verhuist; zet u de factuur terug naar klad, dan volgt het weer de relatiefiche. Een e-factuur via Peppol draagt dit adres als adres van de koper |
 | **Project** | Optioneel. Hangt de factuur aan een project, dan telt ze mee in het financiële overzicht van dat project |
 | **Uw referentie** | Het kenmerk van de klant: zijn bestelbonnummer, dossier of werf. Komt mee uit de offerte; een creditnota neemt het over van haar factuur. Het staat op de factuur bij de datums, en de e-factuur draagt het als referentie van de klant. U kunt het ook op een uitgereikte factuur nog invullen of wijzigen — daar wordt het meteen bewaard |
@@ -408,6 +408,11 @@ Het bestand wordt niet gebouwd, en u leest waarom, wanneer:
 - uw ondernemingsnummer, uw land of — bij een factuur — uw IBAN ontbreekt in de
   [bedrijfsfiche](../settings/company-profile.md);
 - de klant geen btw- of ondernemingsnummer heeft — Peppol is voor bedrijven onderling;
+- de factuur uitgereikt werd toen de klant nog geen btw-nummer had. [Definitief maken](#definitief-maken) legt het
+  btw-nummer van dat ogenblik vast, dus een nummer dat u later op de klantfiche invult, komt er niet vanzelf op. Kies
+  **Meer…** → **Terug naar klad** en daarna **Definitief maken**: de factuur houdt haar nummer en neemt het btw-nummer
+  van de klantfiche. Ging ze al naar de klant of de boekhouder, dan kan ze niet meer terug naar klad: maak dan een
+  creditnota en een nieuwe factuur. Een creditnota volgt altijd de factuur die ze rechtzet;
 - het land van de klant ontbreekt. Vul het in op de [relatiefiche](../relations.md);
 - de factuur geen **Uw referentie** heeft en aan geen project hangt. Vul **Uw referentie** in — dat kan ook
   nog op een uitgereikte factuur;

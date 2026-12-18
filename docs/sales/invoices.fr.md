@@ -117,7 +117,7 @@ facture au client et les [rappels](reminders.md) pour cette facture.
 | Champ | Remarque |
 |---|---|
 | **Numéro** | Sur un brouillon figure *— recevra un numéro lors de la finalisation* |
-| **Client** | Obligatoire. Pour qui est la facture |
+| **Client** | Obligatoire. Pour qui est la facture. Sous le champ se trouve **Vers la fiche client** : vous y corrigez le client, par exemple son numéro de TVA. Si vous avez des modifications non enregistrées, Nimble vous demande d'abord si vous voulez quitter la page. Le bouton figure aussi sur une facture verrouillée |
 | **Adresse** | Visible uniquement si le client a des [adresses](../relations.md#onglet-adresses) supplémentaires. Vide = l'adresse de facturation par défaut du client, ou son adresse principale s'il n'en a pas ; le texte gris indique de quelle adresse il s'agit. Ou choisissez une autre adresse du client. Le champ fonctionne de la même manière sur une note de crédit. Lorsque vous finalisez la facture, l'adresse est fixée : elle y figure alors comme texte, suivie de *enregistrée sur le document*. Une réimpression montre cette adresse, même si le client déménage ; si vous remettez la facture en brouillon, elle suit à nouveau la fiche de relation. Une facture électronique via Peppol porte cette adresse comme adresse de l'acheteur |
 | **Projet** | Facultatif. Si la facture se rattache à un projet, elle compte dans la situation financière de ce projet |
 | **Votre référence** | La référence du client : son numéro de bon de commande, son dossier ou son chantier. Elle est reprise du devis ; une note de crédit la reprend de sa facture. Elle figure sur la facture près des dates, et la facture électronique la porte comme référence du client. Vous pouvez encore la compléter ou la modifier sur une facture émise — elle y est enregistrée aussitôt |
@@ -420,6 +420,12 @@ Le fichier n'est pas construit, et vous lisez pourquoi, lorsque :
 - votre numéro d'entreprise, votre pays ou — pour une facture — votre IBAN manque dans la
   [fiche d'entreprise](../settings/company-profile.md) ;
 - le client n'a pas de numéro de TVA ou d'entreprise — Peppol s'adresse aux entreprises ;
+- la facture a été émise quand le client n'avait pas encore de numéro de TVA. [Finaliser](#finaliser) fixe le numéro
+  de TVA de ce moment-là : un numéro que vous ajoutez plus tard sur la fiche client n'y est donc pas repris
+  automatiquement. Choisissez **Plus…** → **Repasser en brouillon**, puis **Finaliser** : la facture garde son numéro
+  et reprend le numéro de TVA de la fiche client. Si elle est déjà partie chez le client ou le comptable, elle ne peut
+  plus repasser en brouillon : faites alors une note de crédit et une nouvelle facture. Une note de crédit suit
+  toujours la facture qu'elle corrige ;
 - le pays du client manque. Complétez-le sur la [fiche de relation](../relations.md) ;
 - la facture n'a pas de **Votre référence** et n'est liée à aucun projet. Complétez **Votre référence** — c'est
   encore possible sur une facture émise ;
