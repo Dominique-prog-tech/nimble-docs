@@ -803,6 +803,8 @@ gefactureerd is.
   dan komt het voorschot weer vrij.
 - Een project dat per vorderingsstaat gefactureerd wordt, krijgt geen voorschot: de staten zouden het nooit
   aftrekken.
+- Had de offerte al een uitgereikt voorschot vóór het project per staat gefactureerd werd, dan komt ze niet op de
+  staat en factureert u ze met **Factureren**; zie [Een offerte met een voorschot](progress-reports.md#een-offerte-met-een-voorschot).
 - Een voorschot hoort bij het **aanbod**, niet bij één versie. Maakt u na een voorschot nog een nieuwe versie (v2)
   en aanvaardt de klant die, dan staat het voorschot ook op v2, en trekt de factuur van v2 het af. Een andere
   **variant** (A, B) neemt het niet over: dat is een ander voorstel.

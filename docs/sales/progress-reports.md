@@ -25,6 +25,18 @@ intussen goedgekeurd is.
 Een nieuwe staat kan pas als de vorige **goedgekeurd** is: ze rekent verder op wat die vorige staat vastlegde.
 Anders zegt het tabblad welke staat nog openstaat.
 
+### Een offerte met een voorschot
+
+Een aanvaarde offerte waarop al een voorschotfactuur **uitgereikt** is, komt niet op de staat: een staat trekt geen
+voorschot af, en de klant zou het dan twee keer betalen. Zo'n offerte factureert u met **Factureren** op de offerte
+zelf; die factuur trekt het voorschot af. Bovenaan de staat staat welke offerte dat is, zolang de staat nog niet
+goedgekeurd is.
+
+- Een voorschot in **klad** telt niet: de offerte komt gewoon op de staat. Die klad kan daarna niet meer uitgereikt
+  worden; verwijder ze.
+- Een voorschot dat volledig gecrediteerd is, telt evenmin.
+- Een factuur in klad die u weggooide, houdt de offerte niet van de staat.
+
 ## De kop van de staat
 
 Bovenaan de staat staan het nummer (bijvoorbeeld *Staat 2*), de klant, de datum, de status en het project. Is de
@@ -114,7 +126,8 @@ badkamermeubel dat de klant zelf levert.
 
 **Nieuwe posten ophalen** toont wat er voor dit project nog niet op de staat staat:
 
-- aanvaarde offertes waarvan geen enkele regel op de staat staat, en die niet apart gefactureerd zijn;
+- aanvaarde offertes waarvan geen enkele regel op de staat staat, en die niet apart gefactureerd zijn en geen
+  uitgereikt voorschot hebben (zie [Een offerte met een voorschot](#een-offerte-met-een-voorschot));
 - goedgekeurd meerwerk dat nog niet op de staat staat.
 
 Vink aan wat erbij moet en klik op **Ophalen**. Een offerte komt op de staat onder haar nummer, met haar secties

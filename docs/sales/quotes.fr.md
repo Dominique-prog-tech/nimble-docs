@@ -816,6 +816,8 @@ montant déjà facturé en acompte.
 - Un acompte déjà déduit ne peut plus être crédité. Créditez d'abord la facture qui le déduit ; l'acompte est alors
   libéré.
 - Un projet facturé par état d'avancement ne reçoit pas d'acompte : les états ne le déduiraient jamais.
+- Si le devis avait déjà un acompte émis avant que le projet soit facturé par état, il ne figure pas sur l'état et
+  vous le facturez avec **Facturer** ; voir [Un devis avec un acompte](progress-reports.md#un-devis-avec-un-acompte).
 - Un acompte appartient à l'**offre**, pas à une seule version. Si vous créez une nouvelle version (v2) après un
   acompte et que le client l'accepte, l'acompte figure aussi sur la v2 et la facture de la v2 le déduit. Une autre
   **variante** (A, B) ne le reprend pas : c'est une autre proposition.

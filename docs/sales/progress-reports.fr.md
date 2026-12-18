@@ -27,6 +27,18 @@ supplémentaires approuvés entre-temps.
 Un nouvel état n'est possible que lorsque le précédent est **approuvé** : il poursuit le calcul à partir de ce
 que cet état a figé. Sinon, l'onglet indique quel état est encore ouvert.
 
+### Un devis avec un acompte
+
+Un devis accepté pour lequel une facture d'acompte a déjà été **émise** ne figure pas sur l'état : un état ne
+déduit pas d'acompte, et le client le paierait deux fois. Ce devis se facture avec **Facturer** sur le devis
+lui-même ; cette facture déduit l'acompte. En haut de l'état figure le devis concerné, tant que l'état n'est pas
+encore approuvé.
+
+- Un acompte en **brouillon** ne compte pas : le devis figure normalement sur l'état. Ce brouillon ne peut ensuite
+  plus être émis ; supprimez-le.
+- Un acompte entièrement crédité ne compte pas non plus.
+- Une facture en brouillon que vous avez supprimée n'écarte pas le devis de l'état.
+
 ## L'en-tête de l'état
 
 En haut de l'état figurent le numéro (par exemple *État 2*), le client, la date, le statut et le projet. Si l'état
@@ -120,7 +132,8 @@ meuble de salle de bain que le client fournit lui-même.
 
 **Reprendre de nouveaux postes** montre ce qui ne figure pas encore sur l'état pour ce projet :
 
-- les devis acceptés dont aucune ligne ne figure sur l'état, et qui n'ont pas été facturés séparément ;
+- les devis acceptés dont aucune ligne ne figure sur l'état, qui n'ont pas été facturés séparément et qui n'ont pas
+  d'acompte émis (voir [Un devis avec un acompte](#un-devis-avec-un-acompte)) ;
 - les travaux supplémentaires approuvés qui ne figurent pas encore sur l'état.
 
 Cochez ce qui doit s'y ajouter et cliquez sur **Reprendre**. Un devis figure sur l'état sous son numéro, avec ses
