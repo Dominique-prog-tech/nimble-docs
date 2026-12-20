@@ -22,6 +22,9 @@ Dans la barre latérale, cliquez sur **CRM → Tâches**.
 | **Priorité** | Basse, Normale, Haute ou Urgente |
 | **Responsable** | Qui assure le suivi |
 
+La liste est triée par échéance : ce qui est en retard en haut, ce qui n'a pas d'échéance en bas. Les points de la
+préparation de chantier s'y intercalent, à leur propre date.
+
 ## Filtrer la liste
 
 En haut se trouvent deux filtres et un compteur.

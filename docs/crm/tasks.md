@@ -22,6 +22,9 @@ Klik in de zijbalk op **CRM → Taken**.
 | **Prioriteit** | Laag, Normaal, Hoog of Dringend |
 | **Verantwoordelijke** | Wie de taak opvolgt |
 
+De lijst staat op vervaldag: wat over tijd is bovenaan, wat geen vervaldag heeft onderaan. De punten van de
+werfvoorbereiding staan daar tussen, op hun eigen datum.
+
 ## De lijst filteren
 
 Bovenaan staan twee filters en een teller.
