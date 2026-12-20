@@ -38,12 +38,13 @@ récupère aussi la banque lui-même : chaque matin, et juste avant les rappels 
 | **État** | Si la ligne demande encore quelque chose, avec les boutons pour la traiter |
 
 Le mot de la colonne **Sens** est là à dessein : une ligne qui n'affiche que
-`-89,90` se lit, d'un coup d'œil, comme 89,90. Si la banque n'a pas encore comptabilisé l'opération
-définitivement, **En attente à la banque** s'affiche aussi.
+`-89,90` se lit, d'un coup d'œil, comme 89,90.
 
 Dans la colonne **État**, vous voyez si la ligne demande encore quelque chose :
 
 - **À traiter** : rien n'a encore été fait.
+- **En attente à la banque** : la banque n'a pas encore comptabilisé l'opération définitivement. Elle peut encore changer
+  ou disparaître ; vous ne pouvez la traiter qu'une fois que la banque l'a enregistrée.
 - **Lettré sur** suivi du numéro de facture et du montant : le paiement figure sur cette facture. Cliquez sur le numéro pour ouvrir la facture. Pour un paiement sortant, c'est le numéro de la facture d'achat, tel que le fournisseur l'a écrit.
 - **Traité sans facture** : vous l'avez marquée comme traitée sans rien comptabiliser.
 
@@ -61,7 +62,7 @@ La liste affiche par défaut les opérations des **12 derniers mois**. Avec **P�
 période, vos propres dates de début et de fin, ou aucune limite. Une opération à traiter reste toujours affichée, même si elle est
 plus ancienne que la période choisie : aucun travail ne disparaît ainsi de la vue.
 
-À côté de la période, choisissez **Uniquement à traiter** au lieu de **Toutes les opérations** pour masquer les opérations
+À côté de la période, choisissez **À traiter** au lieu de **Tous les états** pour masquer les opérations
 traitées. Rechercher, trier, choisir les colonnes et exporter fonctionnent comme dans les autres listes (voir
 [Filtrer les listes](../lijsten-filteren.fr.md)).
 
@@ -69,7 +70,7 @@ traitées. Rechercher, trier, choisir les colonnes et exporter fonctionnent comm
 
 Toutes les opérations ne concernent pas une facture. Salaire, loyer, frais bancaires : **Traiter** les met
 sur **Traité**, sans rien comptabiliser. La ligne disparaît alors aussi de l'écran Lettrage. Ici, elle reste
-affichée, sauf si **Uniquement à traiter** est choisi. En cas d'erreur, **Rouvrir** la remet sur À traiter.
+affichée, sauf si **À traiter** est choisi. En cas d'erreur, **Rouvrir** la remet sur À traiter.
 
 ## Annuler un lettrage
 

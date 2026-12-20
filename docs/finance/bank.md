@@ -38,12 +38,13 @@ Nimble de bank ook zelf op: elke ochtend, en vlak voor de automatische aanmaning
 | **Stand** | Of de rij nog iets van u vraagt, met de knoppen om ze af te handelen |
 
 Het woord in de kolom **Richting** staat er met opzet bij: een rij die enkel
-`-89,90` toont, leest bij vluchtig kijken als 89,90. Heeft de bank de verrichting nog niet definitief
-geboekt, dan staat er ook **In afwachting bij de bank**.
+`-89,90` toont, leest bij vluchtig kijken als 89,90.
 
 In de kolom **Stand** ziet u of de rij nog iets van u vraagt:
 
 - **Nog te doen**: er is nog niets mee gebeurd.
+- **In afwachting bij de bank**: de bank heeft de verrichting nog niet definitief geboekt. Ze kan nog wijzigen of
+  verdwijnen, dus u kunt ze pas afhandelen als de bank ze vastlegt.
 - **Afgepunt op** gevolgd door het factuurnummer en het bedrag: de betaling staat op die factuur. Klik op het nummer om de factuur te openen. Bij een uitgaande betaling is dat het nummer van de aankoopfactuur, zoals de leverancier het schreef.
 - **Afgehandeld zonder factuur**: u zette ze op afgehandeld zonder iets te boeken.
 
@@ -61,7 +62,7 @@ De lijst toont standaard de verrichtingen van de **laatste 12 maanden**. Met **P
 periode, een eigen van en tot, of **Alle**. Een verrichting die nog te doen is, staat er altijd, ook als ze ouder is dan de
 gekozen periode: zo verdwijnt er geen werk uit beeld.
 
-Kies naast de periode **Enkel wat nog te doen is** in plaats van **Alle verrichtingen** om de afgehandelde verrichtingen te
+Kies naast de periode **Nog te doen** in plaats van **Alle standen** om de afgehandelde verrichtingen te
 verbergen. Zoeken, sorteren, kolommen kiezen en exporteren werken zoals in de andere lijsten (zie
 [Lijsten filteren](../lijsten-filteren.md)).
 
@@ -69,7 +70,7 @@ verbergen. Zoeken, sorteren, kolommen kiezen en exporteren werken zoals in de an
 
 Niet elke verrichting hoort bij een factuur. Loon, huur, een bankkost: die zet u met **Afhandelen** op
 **Afgehandeld**, zonder dat er iets geboekt wordt. De rij verdwijnt dan ook van het scherm Afpunten. Hier
-blijft ze staan, tenzij **Enkel wat nog te doen is** gekozen is. Vergist u zich, dan zet **Terug
+blijft ze staan, tenzij **Nog te doen** gekozen is. Vergist u zich, dan zet **Terug
 openzetten** de rij weer op Nog te doen.
 
 ## Een afpunting ongedaan maken
