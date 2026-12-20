@@ -108,7 +108,8 @@ elle-même, et sinon **laisser vide**.
 
 - **Nouveau : …** crée la valeur dans votre liste de choix. Ce n'est possible que pour les listes que votre entreprise gère
   elle-même, comme les familles, les unités, les sources, les civilités, les fonctions et les types de projet. Nimble ne crée jamais
-  un pays, une langue, un statut ou un utilisateur.
+  un pays, une langue, un statut ou un utilisateur. Le statut de projet **Annulé** n'y figure que si la fonction **Annuler des projets**
+  est activée.
 - **laisser vide** laisse le champ vide pour ces lignes.
 - **Si la cellule est vide** choisit la valeur pour les lignes où cette cellule est vide.
 

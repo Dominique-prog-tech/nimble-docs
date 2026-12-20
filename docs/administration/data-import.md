@@ -104,6 +104,7 @@ er geen, dan stelt het **Nieuw** voor bij een lijst die uw bedrijf zelf beheert,
 
 - **Nieuw: …** maakt de waarde aan in uw keuzelijst. Dat kan enkel bij de lijsten die uw bedrijf zelf beheert, zoals families,
   eenheden, bronnen, aansprekingen, functies en projecttypes. Een land, een taal, een status of een gebruiker maakt Nimble nooit aan.
+  De projectstatus **Geannuleerd** staat er enkel als de functie **Projecten annuleren** aan staat.
 - **leeg laten** laat het veld leeg voor die regels.
 - **Als de cel leeg is** kiest de waarde voor de regels waar die cel leeg is.
 
