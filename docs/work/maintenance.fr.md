@@ -147,8 +147,12 @@ Cela n'a lieu que si les deux réglages sont activés :
    [Suivi](../administration/lead-follow-up.md#contrats-dentretien). Par défaut, c'est désactivé ;
 2. par contrat : **Avertir le client de ses visites** dans le contrat. Par défaut, c'est activé.
 
-Vous adaptez les textes des deux e-mails dans **Administration → Modèles de mail**. Un client sans adresse e-mail
-ne reçoit rien ; l'e-mail figure sous **Journal** › **E-mails** du projet.
+L'e-mail part vers le **Contact chantier** du projet, s'il a une adresse e-mail ; sinon vers l'adresse e-mail du client.
+Si le contact chantier est aussi une personne de contact du client, c'est l'adresse indiquée chez ce client qui compte. Si aucun
+des deux n'a d'adresse e-mail, rien ne part.
+
+Vous adaptez les textes des deux e-mails dans **Administration → Modèles de mail**. L'e-mail figure sous **Journal** ›
+**E-mails** du projet.
 
 ## Erreurs fréquentes
 

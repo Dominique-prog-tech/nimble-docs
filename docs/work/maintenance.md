@@ -144,8 +144,12 @@ Dat gebeurt enkel als beide aanstaan:
    [Opvolging](../administration/lead-follow-up.md#onderhoudscontracten). Standaard staat dat uit;
 2. per contract: **Klant verwittigen over zijn bezoeken** in het contract. Standaard staat dat aan.
 
-De teksten van beide mails past u aan bij **Platformbeheer → Mailsjablonen**. Een klant zonder e-mailadres krijgt niets; de mail
-staat onder **Journaal** › **Mails** van het project.
+De mail gaat naar de **Werfcontact** van het project, als die een e-mailadres heeft; anders naar het e-mailadres van de klant.
+Is de werfcontact ook een contactpersoon van de klant, dan telt het adres dat bij die klant staat. Heeft geen van beiden een
+e-mailadres, dan vertrekt er niets.
+
+De teksten van beide mails past u aan bij **Platformbeheer → Mailsjablonen**. De mail staat onder **Journaal** › **Mails** van
+het project.
 
 ## Veelgemaakte fouten
 
