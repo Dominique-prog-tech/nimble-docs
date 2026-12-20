@@ -746,6 +746,10 @@ Le choix est possible tant qu'aucune facture n'a été créée à partir du devi
 d'avancement. Une facture d'acompte n'entre pas en compte. Si ce n'est pas possible, la fenêtre indique pourquoi : une
 option que le client choisit encore à ce moment se facture comme [travail supplémentaire](../work/extra-work.md).
 
+Si un acompte a déjà été facturé, le devis ne peut pas descendre sous cet acompte en décochant des options, par taux de TVA :
+la facture finale serait négative. Nimble refuse et indique le montant d'acompte en trop. Créditez d'abord l'acompte, ou une
+partie, puis choisissez à nouveau.
+
 ## Le travail accepté est lié à un projet
 
 Un devis accepté appartient à un projet : le carnet de commandes, le planning et le post-calcul se calculent par

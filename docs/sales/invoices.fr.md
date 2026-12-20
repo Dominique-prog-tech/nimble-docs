@@ -279,6 +279,8 @@ Nimble refuse, en indiquant pourquoi, lorsque :
 - la facture n'a aucune ligne, ou seulement des lignes de titre et des lignes vides ;
 - une ligne n'a pas de prix unitaire — indiquez un prix, ou 0 si la ligne est réellement gratuite ;
 - aucune date d'échéance n'est complétée ;
+- le total d'une facture est négatif, par exemple parce que l'acompte déduit dépasse ce qui reste à facturer. Ce que le
+  client récupère se met sur une note de crédit ;
 - la facture n'a pas encore de numéro et sa date tombe dans une autre année qu'aujourd'hui — le numéro provient de la
   série de l'année en cours ;
 - une note de crédit créditerait plus que ce qui reste à créditer sur la facture ;

@@ -731,6 +731,10 @@ Kiezen kan zolang er geen factuur uit de offerte bestaat en het project niet per
 voorschotfactuur telt daarbij niet mee. Kan het niet, dan zegt het venster waarom: een optie die de klant dan nog kiest,
 rekent u aan als [meerwerk](../work/extra-work.md).
 
+Is er al een voorschot gefactureerd, dan mag de offerte door het uitvinken niet onder dat voorschot zakken, per btw-tarief:
+de eindfactuur zou dan negatief worden. Nimble weigert en zegt hoeveel er te veel voorschot is. Crediteer eerst het voorschot,
+of een deel ervan, en kies dan opnieuw.
+
 ## Aanvaard werk hangt aan een project
 
 Een aanvaarde offerte hoort bij een project: het orderboek, de planning en de nacalculatie rekenen per project.

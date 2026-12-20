@@ -272,6 +272,8 @@ Nimble weigert en zegt waarom, wanneer:
 - de factuur geen enkele regel heeft, of alleen kop- en witregels;
 - er een regel zonder eenheidsprijs op staat — vul een prijs in, of 0 als de regel echt gratis is;
 - er geen vervaldag ingevuld is;
+- het totaal van een factuur negatief is, bijvoorbeeld omdat er meer voorschot afgaat dan er te factureren valt. Wat de klant
+  terugkrijgt, zet u op een creditnota;
 - de factuur nog geen nummer heeft en haar datum in een ander jaar valt dan vandaag — het nummer komt uit de reeks van het
   huidige jaar;
 - een creditnota meer zou crediteren dan er op de factuur nog te crediteren valt;
