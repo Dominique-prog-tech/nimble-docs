@@ -101,20 +101,17 @@ ou par courrier. La chaîne avance alors normalement.
 Si une facture porte une note de crédit émise qui n'est pas encore compensée, le rappel ne peut pas partir.
 La carte affiche en rouge :
 
-> *Une note de crédit de … sur cette facture n'est pas encore compensée. Compensez-la d'abord : enregistrez
-> sur la facture et sur la note de crédit un paiement avec le mode Compensé. D'ici là, ce rappel ne peut pas
-> partir.*
+> *Une note de crédit de … sur cette facture n'est pas encore compensée. Tant qu'elle ne l'est pas, ce rappel
+> ne peut pas partir.*
 
 **Envoyer…** et **Enregistrer seulement** sont alors grisés. Une note de crédit n'est en effet pas déduite
 automatiquement de la facture : sans compensation, le rappel réclamerait de l'argent que le client ne doit
 plus.
 
-Pour compenser :
-
-1. Ouvrez la facture (cliquez le numéro sur la carte) et cliquez sur **Enregistrer un paiement**. Saisissez
-   le montant de la note de crédit et choisissez le mode **Compensé**.
-2. Ouvrez la note de crédit via le bloc **Notes de crédit** et enregistrez-y aussi un paiement **Compensé**.
-   Le montant est déjà rempli.
+Cliquez sur **Compenser la note de crédit** sous cette phrase. Nimble enregistre alors sur la facture et sur
+la note de crédit un paiement avec le mode **Compensé**, comme le bouton **Compenser** de la facture. Jamais
+plus que ce qui reste ouvert sur la facture. Un message indique quelle note de crédit est compensée et pour
+quel montant. Si ce n'est pas correct, supprimez ces deux paiements sur la facture et sur la note de crédit.
 
 La carte affiche ensuite le solde ouvert diminué, et vous pouvez envoyer le rappel. Plus d'explications dans
 [Factures](invoices.md).

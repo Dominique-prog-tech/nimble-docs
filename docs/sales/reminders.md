@@ -103,19 +103,16 @@ keten schuift dan gewoon door.
 Staat er op een factuur een uitgereikte creditnota die nog niet verrekend is, dan kan de aanmaning niet
 vertrekken. Op de kaart staat in het rood:
 
-> *Op deze factuur staat een creditnota van … die nog niet verrekend is. Verreken ze eerst: registreer op de
-> factuur én op de creditnota een betaling met betaalwijze Verrekend. Tot dan kan deze aanmaning niet
-> vertrekken.*
+> *Op deze factuur staat een creditnota van … die nog niet verrekend is. Tot ze verrekend is, kan deze
+> aanmaning niet vertrekken.*
 
 **Versturen…** en **Alleen optekenen** staan dan grijs. Een creditnota wordt namelijk niet vanzelf van de
 factuur afgetrokken: zonder verrekening zou de aanmaning geld vragen dat de klant niet meer verschuldigd is.
 
-Zo verrekent u:
-
-1. Open de factuur (klik het nummer op de kaart) en klik op **Betaling registreren**. Vul het bedrag van de
-   creditnota in en kies betaalwijze **Verrekend**.
-2. Open de creditnota via het blok **Creditnota's** en registreer daar ook een betaling **Verrekend**. Het
-   bedrag staat al ingevuld.
+Klik op **Creditnota verrekenen** onder die zin. Nimble registreert dan op de factuur én op de creditnota een
+betaling met betaalwijze **Verrekend**, zoals de knop **Verrekenen** op de factuur. Nooit meer dan er op de
+factuur openstaat. Een melding zegt welke creditnota verrekend is en voor welk bedrag. Klopt het niet, dan
+verwijdert u die twee betalingen op de factuur en op de creditnota.
 
 Daarna toont de kaart het verminderde openstaande bedrag, en kunt u de aanmaning versturen. Meer uitleg staat
 bij [Facturen](invoices.md).
