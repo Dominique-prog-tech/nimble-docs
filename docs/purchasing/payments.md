@@ -21,7 +21,7 @@ hebt het recht nodig om de inkoop te bewerken, zoals voor **Goedkeuren** en **Ma
 |---|---|
 | **Van rekening** | De rekening van uw bedrijf waarvan de overschrijvingen vertrekken. Ze komt van de [bedrijfsfiche](../settings/company-profile.md). Staan er daar twee, dan kiest u er een. Staat er geen, dan vraagt de pagina om ze eerst in te vullen. |
 | **Uitvoeringsdatum** | De dag waarop de bank betaalt: vandaag of later, tot een jaar vooruit. Staat standaard op vandaag. |
-| **Aanvinken wat vervalt tot** | Nimble vinkt de facturen aan die tot en met die dag vervallen, en de facturen zonder vervaldag. Staat standaard op vandaag. Kiest u een andere dag, dan begint het aanvinken opnieuw. |
+| **Aanvinken wat vervalt tot** | Nimble vinkt de facturen aan die tot en met die dag vervallen, en de facturen zonder vervaldag. Staat standaard op vandaag. Kiest u een andere dag, dan volgen de vinkjes die dag, behalve wat u zelf aan- of uitvinkte: dat blijft zo, net als een bedrag dat u zelf invulde. |
 
 ## De facturen
 

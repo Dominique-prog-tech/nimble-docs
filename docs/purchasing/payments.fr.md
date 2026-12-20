@@ -22,7 +22,7 @@ payée**.
 |---|---|
 | **Du compte** | Le compte de votre entreprise d'où partent les virements. Il vient de la [fiche d'entreprise](../settings/company-profile.md). S'il y en a deux, vous en choisissez un. S'il n'y en a aucun, la page vous demande de le compléter d'abord. |
 | **Date d'exécution** | Le jour où la banque paie : aujourd'hui ou plus tard, jusqu'à un an. Par défaut, aujourd'hui. |
-| **Cocher ce qui échoit jusqu'au** | Nimble coche les factures qui échoient jusqu'à ce jour inclus, et les factures sans échéance. Par défaut, aujourd'hui. Si vous choisissez un autre jour, le cochage recommence. |
+| **Cocher ce qui échoit jusqu'au** | Nimble coche les factures qui échoient jusqu'à ce jour inclus, et les factures sans échéance. Par défaut, aujourd'hui. Si vous choisissez un autre jour, les coches suivent ce jour, sauf ce que vous avez coché ou décoché vous-même : cela reste ainsi, tout comme un montant que vous avez saisi. |
 
 ## Les factures
 
