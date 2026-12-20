@@ -69,6 +69,8 @@ Cliquez sur **Livrer** lorsque les marchandises partent. Nimble demande d'abord 
 
 Si vous n'avez pas encore enregistré, Nimble indique *Enregistrez d'abord le bon de livraison.* Un bon sans lignes ne peut
 pas être livré.
+Si quelqu'un d'autre a modifié le bon depuis que vous l'avez ouvert, Nimble ne livre pas. Vous voyez le message *Ce bon de livraison a
+été modifié entre-temps par quelqu'un d'autre*, et le bon tel qu'il est maintenant. Vérifiez-le et cliquez à nouveau sur **Livrer**.
 
 ![Le bon de livraison LEV-2026-0001 livré pour Dewez Intérieur SRL : le statut Livré, sous Adresse le texte Entrepôt Charleroi avec l'adresse et enregistrée sur le document, le projet Ventilation étage de bureaux, les lignes sans champs de saisie, et en bas les boutons Annuler la livraison, Imprimer, Envoyer au client et Créer une facture.](../images/leverbon-geleverd-fr.png)
 

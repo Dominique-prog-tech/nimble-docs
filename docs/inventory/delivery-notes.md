@@ -68,6 +68,8 @@ Klik op **Leveren** wanneer de goederen vertrekken. Nimble vraagt eerst een beve
   aankoopprijs van vandaag.
 
 Hebt u nog niet bewaard, dan zegt Nimble *Bewaar de leverbon eerst.* Een leverbon zonder regels kan niet geleverd worden.
+Heeft iemand anders de leverbon gewijzigd sinds u hem opende, dan levert Nimble niet. U ziet de melding *Deze leverbon werd intussen
+gewijzigd door iemand anders*, en de leverbon zoals hij nu is. Kijk hem na en klik opnieuw op **Leveren**.
 
 ![De geleverde leverbon LEV-2026-0001 voor De Wilde Interieur BV: de status Geleverd, bij Adres de tekst Magazijn Gent met het adres en bewaard op het stuk, het project Ventilatie kantoorverdieping, de regels zonder invoervelden, en onderaan de knoppen Levering ongedaan maken, Afdrukken, Mailen naar de klant en Factuur maken.](../images/leverbon-geleverd.png)
 
