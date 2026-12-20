@@ -42,7 +42,7 @@ Cliquez sur **Aperçu annuel** à côté du titre. Vous voyez par collaborateur 
 choisie. Une absence à cheval sur deux années compte dans chaque année pour ses propres jours. Cet aperçu s'exporte aussi avec
 **Exporter**.
 
-![L'aperçu annuel de 2026 avec les colonnes Collaborateur, Type et Jours ouvrables : Damien Colin Récupération 0,5, Kevin Dubois Congé 5, Laura Gérard Formation 0,5, Samuel Renard Maladie 1 et Yves Martin Congé 10.](../images/afwezigheden-jaaroverzicht-fr.png)
+![L'aperçu annuel avec les colonnes Collaborateur, Type et Jours ouvrables : par collaborateur une ligne par type d'absence, avec le nombre de jours ouvrables dans l'année choisie.](../images/afwezigheden-jaaroverzicht-fr.png)
 
 ## Dans le planning
 

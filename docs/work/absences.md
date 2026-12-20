@@ -40,7 +40,7 @@ de [prullenbak](../administration/recycle-bin.md); daar haalt u ze terug.
 Klik naast de titel op **Jaaroverzicht**. U ziet per medewerker en per soort het aantal werkdagen in het gekozen jaar. Een
 afwezigheid over de jaarwisseling telt in elk jaar voor haar eigen dagen. Ook dit overzicht exporteert u met **Exporteren**.
 
-![Het jaaroverzicht van 2026 met de kolommen Medewerker, Soort en Werkdagen: Dieter Cools Recuperatie 0,5, Kris Van Damme Verlof 5, Lien Vergauwen Opleiding 0,5, Sam Rombouts Ziekte 1 en Yves Maertens Verlof 10.](../images/afwezigheden-jaaroverzicht.png)
+![Het jaaroverzicht met de kolommen Medewerker, Soort en Werkdagen: per medewerker een regel per soort afwezigheid, met het aantal werkdagen in het gekozen jaar.](../images/afwezigheden-jaaroverzicht.png)
 
 ## Op het planbord
 
