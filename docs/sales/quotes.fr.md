@@ -27,7 +27,7 @@ envoyés ont dépassé leur date de validité : la colonne Valable jusqu'au indi
 | **Statut** | Brouillon, Envoyé, Accepté, Refusé ou Remplacé |
 
 À côté des boutons de vue, une liste déroulante permet de restreindre rapidement l'affichage : **Brouillon**,
-**Envoyé**, **Accepté**, **Refusé**, **Remplacé** ou **Échus**, chaque fois suivi du nombre. Un choix qui ne concerne aucun
+**Envoyé**, **Accepté**, **Refusé**, **Remplacé**, **Anciennes versions** ou **Échus**, chaque fois suivi du nombre. Un choix qui ne concerne aucun
 devis n'apparaît pas. À droite figurent **Nouveau devis**, **Exporter** et le champ de recherche.
 
 **Double-cliquez** une ligne pour ouvrir le devis.
@@ -45,6 +45,12 @@ validité d'un devis envoyé est dépassée, la carte indique *Validité dépass
 
 Une version **remplacée** n'apparaît pas sur le tableau : il montre ce qui reste à faire. Vous la trouvez
 dans la liste, avec le choix **Remplacé**.
+
+Il en va de même pour une **ancienne version** : une version en brouillon ou envoyée dont vous avez déjà envoyé une
+version plus récente. Le client ne regarde plus que la nouvelle : la liste et le tableau n'affichent qu'elle et ne
+comptent son montant qu'une fois. L'ancienne version garde son statut ; vous la trouvez dans la liste avec le choix
+**Anciennes versions**. Une version acceptée reste toujours affichée : tant que la nouvelle n'est pas acceptée, c'est
+elle l'accord. Une ancienne version ne reçoit pas non plus de rappel automatique ni de tâche de suivi.
 
 - **Cliquez** une carte pour ouvrir le devis.
 - **Glissez** une carte vers une autre colonne pour changer le statut. Si ce changement n'est pas permis,

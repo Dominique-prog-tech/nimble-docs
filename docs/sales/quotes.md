@@ -27,7 +27,7 @@ offertes zijn over hun geldigheidsdatum: de kolom Geldig tot toont in het rood V
 | **Status** | Klad, Verstuurd, Aanvaard, Geweigerd of Vervangen |
 
 Naast de weergaveknoppen staat een keuzelijst om snel af te bakenen: **Klad**, **Verstuurd**, **Aanvaard**,
-**Geweigerd**, **Vervangen** of **Verlopen**, telkens met het aantal erachter. Een keuze die nergens voorkomt, staat er
+**Geweigerd**, **Vervangen**, **Oude versies** of **Verlopen**, telkens met het aantal erachter. Een keuze die nergens voorkomt, staat er
 niet bij. Rechts staan **Nieuwe offerte**, **Exporteren** en het zoekveld.
 
 **Dubbelklik** een rij om de offerte te openen.
@@ -45,6 +45,12 @@ is. Is de geldigheid van een verstuurde offerte verstreken, dan staat er *Geldig
 
 Een **vervangen** versie staat niet op het bord: het bord toont wat nog moet gebeuren. U vindt ze in de
 lijst, met de keuze **Vervangen**.
+
+Hetzelfde geldt voor een **oude versie**: een klad of verstuurde versie waarvan u al een nieuwere versie verstuurd hebt.
+De klant bekijkt enkel de nieuwe, dus de lijst en het bord tonen enkel die, en tellen het bedrag ook maar één keer. De
+oude versie houdt haar status; u vindt ze in de lijst met de keuze **Oude versies**. Een aanvaarde versie blijft altijd
+staan: zolang de nieuwe niet aanvaard is, is zij de afspraak. Voor een oude versie vertrekt er ook geen automatische
+herinnering en komt er geen opvolgtaak.
 
 - **Klik** een kaart om de offerte te openen.
 - **Sleep** een kaart naar een andere kolom om de status te wijzigen. Mag die wissel niet, dan leest u
