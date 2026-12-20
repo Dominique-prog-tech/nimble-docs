@@ -135,7 +135,7 @@ Hoe de werkbon de uren vraagt, kiest de beheerder op de [Bedrijfsfiche](../setti
   niet overlappen. Over middernacht werken kan: van 22:00 tot 02:00 is vier uur.
 - **Allebei**: vult u een begin- en einduur in, dan rekent Nimble; laat u ze leeg, dan vult u het aantal uren zelf in.
 
-In de lijst staat dan de kolom **Van–tot** bij elke regel met een begin- en einduur.
+De lijst toont de kolom **Van–tot** zodra minstens één regel een begin- en einduur heeft. Staan er enkel aantallen, dan valt de kolom weg.
 
 Deze uren zijn de bron van de nacalculatie op het project: ze worden vermenigvuldigd met de **Uurkost**
 van de medewerker.

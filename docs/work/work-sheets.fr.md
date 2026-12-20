@@ -140,7 +140,7 @@ sous **Heures sur le bon de travail** :
 - **Les deux** : si vous indiquez une heure de début et de fin, Nimble calcule ; si vous les laissez vides, vous saisissez vous-même
   le nombre d'heures.
 
-La liste affiche alors la colonne **De–à** pour chaque ligne avec une heure de début et de fin.
+La liste affiche la colonne **De–à** dès qu'au moins une ligne a une heure de début et de fin. S'il n'y a que des nombres d'heures, la colonne disparaît.
 
 Ces heures sont la source du post-calcul sur le projet : elles sont multipliées par le **Coût horaire** du
 collaborateur.
