@@ -98,6 +98,9 @@ Un article où vous comptez la même quantité que Nimble ne reçoit aucun mouve
     Si un collègue enregistre entre-temps un mouvement sur cet emplacement, Nimble calcule avec le stock du moment où
     vous enregistrez. Ce que vous avez compté devient le nouveau stock.
 
+Si vous quittez l'écran alors que vous avez déjà compté quelque chose, avec **Annuler**, le bouton de retour ou le menu,
+Nimble vous demande d'abord si vous voulez partir sans enregistrer. Avec **Rester**, vous gardez votre comptage.
+
 ## Sur le bon de travail
 
 Sur un nouveau bon de travail, le champ **Matériel depuis** figure avec le matériel. Si vous le laissez sur

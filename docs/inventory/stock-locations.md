@@ -95,6 +95,9 @@ waar u hetzelfde telt als Nimble, krijgt geen boeking.
     Boekt een collega intussen iets op deze locatie, dan rekent Nimble met de stand van het moment waarop u bewaart.
     Wat u telde, wordt de nieuwe stand.
 
+Klikt u weg terwijl u al iets telde, met **Annuleren**, de terugknop of het menu, dan vraagt Nimble eerst of u wilt
+weggaan zonder bewaren. Met **Blijven** houdt u uw telling.
+
 ## Op de werkbon
 
 Op een nieuwe werkbon staat bij het materiaal het veld **Materiaal uit**. Laat u het op **Automatisch** staan, dan kiest Nimble
