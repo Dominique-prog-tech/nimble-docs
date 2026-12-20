@@ -42,7 +42,7 @@ Er opent een venster **Nieuwe btw-code** of **Btw-code bewerken**.
 | **Code** | Verplicht |
 | **Tarief (%)** | Van 0 tot 100. Een nieuwe code begint op 21 |
 | **Naam (NL)** en **Naam (FR)** | De naam in de basistaal van uw bedrijf is verplicht; de andere taal draagt het label *optioneel* |
-| **Categorie e-factuur** | Verplicht. Een nieuwe code begint op *Standaardtarief (S)*. U kunt in de lijst zoeken |
+| **Categorie e-factuur** | Verplicht. Een nieuwe code begint op *Belast met btw (S)*. U kunt in de lijst zoeken |
 
 Onder de velden herinnert het venster eraan dat tarief en categorie niet hetzelfde zeggen. Klik op
 **Bewaren**, of op **Annuleren** om het venster te sluiten zonder te bewaren.
@@ -53,7 +53,7 @@ Onder de velden herinnert het venster eraan dat tarief en categorie niet hetzelf
 
 | Categorie | Wanneer |
 |---|---|
-| **Standaardtarief (S)** | Een gewoon tarief: 21 %, 12 %, 6 % |
+| **Belast met btw (S)** | Een gewoon tarief: 21 %, 12 %, 6 % |
 | **Nultarief (Z)** | Een levering tegen 0 % die geen vrijstelling is |
 | **Vrijgesteld (E)** | Vrijgesteld van btw |
 | **Medecontractant (AE)** | De btw is verlegd naar de medecontractant |
@@ -73,9 +73,9 @@ Elke nieuwe klant krijgt automatisch een Belgische startset:
 
 | Code | Naam | Tarief | Categorie |
 |---|---|---:|---|
-| `21%` | 21% — standaardtarief | 21 % | Standaardtarief (S) |
-| `6%` | 6% — renovatie en verbouwing | 6 % | Standaardtarief (S) |
-| `12%` | 12% — verlaagd tarief | 12 % | Standaardtarief (S) |
+| `21%` | 21% — standaardtarief | 21 % | Belast met btw (S) |
+| `6%` | 6% — renovatie en verbouwing | 6 % | Belast met btw (S) |
+| `12%` | 12% — verlaagd tarief | 12 % | Belast met btw (S) |
 | `MC` | Btw verlegd — medecontractant | 0 % | Medecontractant (AE) |
 | `INTRA` | Intracommunautaire levering | 0 % | Intracommunautair (K) |
 | `VRIJ` | Vrijgesteld van btw | 0 % | Vrijgesteld (E) |

@@ -42,7 +42,7 @@ Une fenêtre **Nouveau code TVA** ou **Modifier le code TVA** s'ouvre.
 | **Code** | Obligatoire |
 | **Taux (%)** | De 0 à 100. Un nouveau code commence à 21 |
 | **Nom (NL)** et **Nom (FR)** | Le nom dans la langue de base de votre entreprise est obligatoire ; l'autre langue porte la mention *optionnel* |
-| **Catégorie e-facture** | Obligatoire. Un nouveau code commence à *Taux normal (S)*. Vous pouvez chercher dans la liste |
+| **Catégorie e-facture** | Obligatoire. Un nouveau code commence à *Soumis à la TVA (S)*. Vous pouvez chercher dans la liste |
 
 Sous les champs, la fenêtre rappelle que le taux et la catégorie ne disent pas la même chose. Cliquez sur
 **Enregistrer**, ou sur **Annuler** pour fermer la fenêtre sans enregistrer.
@@ -53,7 +53,7 @@ Sous les champs, la fenêtre rappelle que le taux et la catégorie ne disent pas
 
 | Catégorie | Quand |
 |---|---|
-| **Taux normal (S)** | Un taux ordinaire : 21 %, 12 %, 6 % |
+| **Soumis à la TVA (S)** | Un taux ordinaire : 21 %, 12 %, 6 % |
 | **Taux zéro (Z)** | Une livraison à 0 % qui n'est pas une exonération |
 | **Exonéré (E)** | Exonéré de TVA |
 | **Autoliquidation (AE)** | La TVA est reportée sur le cocontractant |
@@ -73,9 +73,9 @@ Chaque nouveau client reçoit automatiquement un jeu de départ belge :
 
 | Code | Nom | Taux | Catégorie |
 |---|---|---:|---|
-| `21%` | 21% — taux normal | 21 % | Taux normal (S) |
-| `6%` | 6% — rénovation et transformation | 6 % | Taux normal (S) |
-| `12%` | 12% — taux réduit | 12 % | Taux normal (S) |
+| `21%` | 21% — taux normal | 21 % | Soumis à la TVA (S) |
+| `6%` | 6% — rénovation et transformation | 6 % | Soumis à la TVA (S) |
+| `12%` | 12% — taux réduit | 12 % | Soumis à la TVA (S) |
 | `MC` | TVA reportée — cocontractant | 0 % | Autoliquidation (AE) |
 | `INTRA` | Livraison intracommunautaire | 0 % | Intracommunautaire (K) |
 | `VRIJ` | Exonéré de TVA | 0 % | Exonéré (E) |
