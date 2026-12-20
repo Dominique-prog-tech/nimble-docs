@@ -18,6 +18,10 @@ De functies staan per thema op een eigen tabblad: **Algemeen**, **CRM**, **Verko
 tabblad staat hoeveel van zijn functies aan staan, bijvoorbeeld *Verkoop 5/13*. Elke functie heeft een schakelaar, haar naam en één
 zin uitleg. Lees die zin voor u een functie aanzet.
 
+Weet u hoe een functie heet maar niet bij welk thema ze hoort, typ dan in het zoekveld boven de tabbladen. De tabbladen maken
+dan plaats voor één lijst met alle functies waarvan de naam of de uitleg elk getypt woord bevat, met het thema naast de naam.
+Hoofdletters en accenten tellen niet. Wis het zoekveld om de tabbladen terug te zien.
+
 - Klik op de **schakelaar** van een functie. Er is geen knop **Bewaren**: de klik bewaart meteen.
 - De stand geldt meteen voor iedereen in uw bedrijf. De pagina laadt opnieuw, zodat het menu en de tegels de nieuwe
   stand tonen. U blijft op hetzelfde tabblad.

@@ -19,6 +19,10 @@ Les fonctions sont classées par thème, chacun sur son propre onglet : **Géné
 **Stock**. Chaque onglet indique combien de ses fonctions sont activées, par exemple *Vente 5/13*. Chaque fonction a un interrupteur, son nom
 et une phrase d'explication. Lisez cette phrase avant d'activer une fonction.
 
+Si vous connaissez le nom d'une fonction mais pas son thème, tapez dans le champ de recherche au-dessus des onglets. Les onglets
+font alors place à une seule liste avec toutes les fonctions dont le nom ou l'explication contient chaque mot tapé, avec le thème à
+côté du nom. Les majuscules et les accents ne comptent pas. Videz le champ de recherche pour revoir les onglets.
+
 - Cliquez sur l'**interrupteur** d'une fonction. Il n'y a pas de bouton **Enregistrer** : le clic enregistre
   immédiatement.
 - Le réglage s'applique immédiatement à toute votre entreprise. La page se recharge, pour que le menu et les tuiles

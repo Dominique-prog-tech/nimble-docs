@@ -49,6 +49,10 @@ avec **Choisir les colonnes** au-dessus de la liste.
 | **En retard** | Le jour de la visite est passé, et rien n'est préparé ou le travail préparé n'est pas terminé |
 | **Hors contrat** | La visite tombe en dehors de la durée du contrat : Nimble ne la prépare pas. Déplacez la date ou adaptez le contrat. Un contrat à reconduction tacite continue tant que vous ne le résiliez pas |
 
+Un nouveau contrat d'entretien commence par **Créer un plan d'entretien** au-dessus de la liste. Choisissez le projet et cliquez
+sur **Vers le plan d'entretien** : vous arrivez dans l'onglet **Entretien** de ce projet. S'il n'y a pas encore de projet, créez-en
+d'abord un.
+
 Double-cliquez sur une ligne pour ouvrir le projet. À droite se trouve le tiroir **Journal** du projet sur lequel se trouve votre
 curseur.
 

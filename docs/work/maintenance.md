@@ -47,6 +47,9 @@ De lijst toont de bezoeken van alle onderhoudscontracten, het vroegste bovenaan.
 | **Te laat** | De dag van het bezoek is voorbij, en er staat niets klaar of het klaargezette werk is nog niet af |
 | **Buiten contract** | Het bezoek valt buiten de looptijd van het contract: Nimble zet het niet klaar. Verzet de datum of pas het contract aan. Een contract dat stilzwijgend verlengt, loopt door zolang u het niet opzegt |
 
+Een nieuw onderhoudscontract begint met **Onderhoudsplan maken** boven de lijst. Kies het project en klik op **Naar het
+onderhoudsplan**: u komt op het tabblad **Onderhoud** van dat project. Is er nog geen project, maak er dan eerst een.
+
 Dubbelklik op een rij om het project te openen. Rechts zit de lade **Journaal** van het project waarop uw cursor staat.
 
 ## Het tabblad Onderhoud van het project
