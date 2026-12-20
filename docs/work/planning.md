@@ -241,7 +241,7 @@ de werkbonnen tegenover wat er gepland stond.
 |---|---|
 | **Beschikbaar** | De **Uren per week** van elke actieve interne medewerker gedeeld door 5, op maandag tot vrijdag, binnen zijn periode in dienst. Feestdagen en [afwezigheden](absences.md) gaan ervan af. Een zaterdag of zondag die bij u een werkdag is, telt geen beschikbare uren |
 | **Gepland** | De uren van de blokken met een werksoort, verdeeld over hun dagen. Een blok zonder werksoort telt voor zijn dagen × de uren van zijn ploegleden. Blokken zonder ploeg en klaargezette blokken tellen niet mee |
-| **Nog in te plannen** | De verkochte uren die nog in geen blok staan |
+| **Nog in te plannen** | De verkochte uren van de lopende projecten die nog in geen blok staan. Een opgeleverd of afgewerkt project telt niet mee, zoals bij **In te plannen** op het planbord |
 | **Werkvoorraad** | Wat gepland staat plus wat nog in te plannen is, gedeeld door de beschikbare uren per week |
 
 Met de functie **Werksoorten** aan telt elke medewerker bij zijn **Hoofdwerksoort**. Onder de cel van een werksoort staat

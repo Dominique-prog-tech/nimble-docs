@@ -250,7 +250,7 @@ planifié* : les heures de travail des bons de travail en regard de ce qui étai
 |---|---|
 | **Disponible** | Les **Heures par semaine** de chaque collaborateur interne actif divisées par 5, du lundi au vendredi, pendant sa période en service. Les jours fériés et les [absences](absences.md) sont déduits. Un samedi ou un dimanche qui est un jour ouvrable chez vous ne compte pas d'heures disponibles |
 | **Planifié** | Les heures des blocs avec un type de travail, réparties sur leurs jours. Un bloc sans type de travail compte pour ses jours × les heures des membres de son équipe. Les blocs sans équipe et les blocs préparés ne comptent pas |
-| **Reste à planifier** | Les heures vendues qui ne figurent encore dans aucun bloc |
+| **Reste à planifier** | Les heures vendues des projets en cours qui ne figurent encore dans aucun bloc. Un projet livré ou terminé ne compte pas, comme pour **À planifier** sur le planning |
 | **Charge** | Ce qui est planifié plus ce qui reste à planifier, divisé par les heures disponibles par semaine |
 
 Avec la fonction **Types de travail** activée, chaque collaborateur compte dans son **Type de travail principal**. Sous la
