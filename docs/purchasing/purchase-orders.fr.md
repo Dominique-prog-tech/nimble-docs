@@ -51,7 +51,7 @@ Dans la carte **Livraison et confirmation** en dessous figurent :
 
 | Champ | Remarque |
 |---|---|
-| **Adresse de livraison** | **Le chantier du projet**, **L'entrepôt (adresse de l'entreprise)** ou **Une autre adresse**. Si la commande n'a pas de projet, le chantier prend l'adresse de votre entreprise |
+| **Adresse de livraison** | **Le chantier du projet**, **L'entrepôt (adresse de l'entreprise)** ou **Une autre adresse**. Si la commande n'a pas de projet, ou si le projet n'a pas d'adresse de chantier, le chantier prend l'adresse de votre entreprise, et c'est indiqué sous le champ |
 | **Adresse** | Uniquement avec **Une autre adresse**, et alors obligatoire |
 | **Sur le bon de commande** | L'adresse telle qu'elle figure sur le bon de commande |
 | **Confirmée par le fournisseur le** | Quand le fournisseur a confirmé la commande. Vide = *Pas encore confirmée* |

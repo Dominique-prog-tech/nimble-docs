@@ -51,7 +51,7 @@ In de kaart **Levering en bevestiging** eronder staat:
 
 | Veld | Opmerking |
 |---|---|
-| **Leveradres** | **De werf van het project**, **Het magazijn (adres van het bedrijf)** of **Een ander adres**. Heeft de bestelling geen project, dan geldt bij de werf het adres van uw bedrijf |
+| **Leveradres** | **De werf van het project**, **Het magazijn (adres van het bedrijf)** of **Een ander adres**. Heeft de bestelling geen project, of het project geen werfadres, dan geldt bij de werf het adres van uw bedrijf, en dat staat onder het veld |
 | **Adres** | Enkel bij **Een ander adres**, en dan verplicht |
 | **Op de bestelbon** | Het adres zoals het op de bestelbon komt |
 | **Bevestigd door de leverancier op** | Wanneer de leverancier de bestelling bevestigde. Leeg = *Nog niet bevestigd* |
