@@ -21,6 +21,9 @@ Per medewerker staan de uren **Werk** en het aantal **Dagen** waarop hij werkte.
 uw bedrijf reistijd op de [bedrijfsfiche](../settings/company-profile.md), of staan er in de gekozen periode toch verplaatsingsuren,
 bijvoorbeeld van vóór u het uitzette, dan staan er ook de uren **Verplaatsing** en de som van beide (**Samen**).
 
+Het blok toont de eerste zes medewerkers. Zijn het er meer, dan staat eronder **+ … meer**: daarmee ziet u ze allemaal, en met
+**Minder tonen** klapt het blok weer dicht. Zo blijft er ruimte voor de lijst eronder.
+
 ## Uren zonder medewerker
 
 Een oudere werkbon kan een urentotaal dragen zonder urenregels, bijvoorbeeld "8 u" zonder te zeggen wie. Een nieuwe werkbon kan dat niet meer: het totaal is altijd de som van de urenregels. Die uren horen bij niemand en staan dus

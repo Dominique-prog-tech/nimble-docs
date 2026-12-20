@@ -23,6 +23,9 @@ fois. Si votre entreprise enregistre le temps de trajet sur la [fiche entreprise
 choisie contient tout de même des heures de déplacement, par exemple d'avant la désactivation, figurent aussi les heures de
 **Déplacement** et la somme des deux (**Ensemble**).
 
+Le bloc affiche les six premiers collaborateurs. S'il y en a plus, **+ … de plus** apparaît en dessous : vous les voyez alors tous,
+et **Afficher moins** referme le bloc. La liste en dessous garde ainsi sa place.
+
 ## Heures sans collaborateur
 
 Un bon de travail plus ancien peut porter un total d'heures sans lignes d'heures, par exemple « 8 h » sans dire qui. Un nouveau bon ne le peut plus : le total est toujours la somme des lignes d'heures. Ces heures n'appartiennent à
