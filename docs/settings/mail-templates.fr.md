@@ -92,7 +92,7 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | `{{werkorder}}` | Ordre de travail | Bon de travail signé |
 | `{{project}}` | Projet | Bon de travail signé, bon de commande, demande de prix, entretien, procès-verbal de réception |
 | `{{getekend_door}}` | Signataire | Bon de travail signé |
-| `{{afzender}}` | Nom de la personne qui envoie | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, bon de commande, demande de prix, procès-verbal de réception, réclamation |
+| `{{afzender}}` | Le nom complet de la personne qui envoie, tel que sous **Utilisateurs**. Pas l'identifiant de connexion ; sans nom, la ligne reste vide | Devis, devis à signer, facture, note de crédit, rappels, bon de travail signé, bon de commande, demande de prix, procès-verbal de réception, réclamation |
 | `{{bedrijf}}` | Nom de votre entreprise | Tous |
 | `{{online_link}}` | Un lien vers le devis en ligne | Devis |
 | `{{ontvanger}}` | Destinataire de la tâche | Tâche attribuée |

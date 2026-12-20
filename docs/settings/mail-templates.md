@@ -94,7 +94,7 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | `{{werkorder}}` | Werkorder | Getekende werkbon |
 | `{{project}}` | Project | Getekende werkbon, bestelbon, prijsaanvraag, onderhoud, opleverdocument |
 | `{{getekend_door}}` | Wie tekende | Getekende werkbon |
-| `{{afzender}}` | Naam van wie verstuurt | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, bestelbon, prijsaanvraag, opleverdocument, reclamatie |
+| `{{afzender}}` | De volledige naam van wie verstuurt, zoals bij **Gebruikers**. Niet de aanmeldnaam; zonder naam blijft de regel leeg | Offerte, offerte ondertekenen, factuur, creditnota, aanmaningen, getekende werkbon, bestelbon, prijsaanvraag, opleverdocument, reclamatie |
 | `{{bedrijf}}` | Uw bedrijfsnaam | Alle |
 | `{{online_link}}` | Een link naar de online offerte | Offerte |
 | `{{ontvanger}}` | Wie de taak krijgt | Taak toegewezen |
