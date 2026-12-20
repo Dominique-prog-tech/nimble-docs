@@ -288,6 +288,8 @@ verwachte dag zelf is nog op tijd.
   Hangt de bestelling aan geen project, dan gaat de taak naar de **Verantwoordelijke voor bestellingen** op
   [Opvolging](../administration/lead-follow-up.md#inkoop). De taak vinkt vanzelf af bij de volledige ontvangst, het annuleren, het
   verwijderen of een nieuwe verwachte datum. Gaat ook die datum voorbij, dan komt er een nieuwe taak. Nimble mailt de leverancier niet.
+  Zet u de opvolging aan, dan krijgen enkel de bestellingen die hooguit 14 dagen te laat zijn een taak. Oudere achterstand ziet u in de
+  lijst en op het dashboard, zonder een golf taken.
 
 Zonder verwachte leverdatum volgt Nimble niets op. Vul ze in bij het bestellen, en zet de nieuwe datum op de bestelling wanneer de
 leverancier een andere belooft.

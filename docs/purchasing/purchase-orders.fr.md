@@ -292,7 +292,9 @@ jour prévu lui-même est encore à temps.
 - Le lendemain de la date prévue, le responsable du projet de la commande reçoit une tâche **Livraison en retard**. Si la commande
   n'est liée à aucun projet, la tâche va au **Responsable des commandes** dans [Suivi](../administration/lead-follow-up.md#achats). La
   tâche se coche d'elle-même à la réception complète, à l'annulation, à la suppression ou avec une nouvelle date prévue. Si cette date
-  est aussi dépassée, une nouvelle tâche suit. Nimble n'envoie rien au fournisseur.
+  est aussi dépassée, une nouvelle tâche suit. Nimble n'envoie rien au fournisseur. Quand vous activez le suivi, seules les commandes
+  en retard de 14 jours au plus reçoivent une tâche. Un retard plus ancien se voit dans la liste et sur le tableau de bord, sans vague
+  de tâches.
 
 Sans date de livraison prévue, Nimble ne suit rien. Indiquez-la à la commande, et mettez la nouvelle date sur la commande quand le
 fournisseur en promet une autre.
