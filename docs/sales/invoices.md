@@ -209,7 +209,7 @@ de klant, Betaling registreren en Meer…, en het menu Meer… open met Opnieuw 
 | **Meer…** → **Creditnota maken** | Factuur met een nummer | Maakt een creditnota bij deze factuur |
 | **Meer…** → **Btw voor alle regels…** | Klad | Zet één btw-code op alle regels. Bewaar daarna om het vast te leggen |
 | **Meer…** → **Ingehouden borg…** | Uitgereikt | Zet, wijzigt of wist de borg die de klant inhield. Zie [Een ingehouden borg](#een-ingehouden-borg) |
-| **Meer…** → **Terug naar klad** | Uitgereikt, nooit verstuurd, zonder betalingen, niet naar de boekhouding | Maakt er opnieuw een klad van, met hetzelfde nummer. Zie [Een factuur terug naar klad zetten](#een-factuur-terug-naar-klad-zetten) |
+| **Meer…** → **Terug naar klad** | Uitgereikt in dit jaar, nooit verstuurd, zonder betalingen, niet naar de boekhouding | Maakt er opnieuw een klad van, met hetzelfde nummer. Zie [Een factuur terug naar klad zetten](#een-factuur-terug-naar-klad-zetten) |
 | **Meer…** → **Factuur annuleren** | Uitgereikt, nooit verstuurd, zonder betalingen, niet naar de boekhouding | Annuleert de factuur. Zie [Een factuur annuleren](#een-factuur-annuleren) |
 | **Meer…** → **Markeren als betaald** | Uitgereikt, totaal € 0,00, zonder betalingen | Zet de factuur op Betaald. Zie [Een factuur zonder bedrag afsluiten](#een-factuur-zonder-bedrag-afsluiten) |
 | **Terug naar openstaand** | Betaald | Zet de factuur terug op Uitgereikt |
@@ -272,7 +272,8 @@ Nimble weigert en zegt waarom, wanneer:
 - de factuur geen enkele regel heeft, of alleen kop- en witregels;
 - er een regel zonder eenheidsprijs op staat — vul een prijs in, of 0 als de regel echt gratis is;
 - er geen vervaldag ingevuld is;
-- de factuurdatum in een ander jaar valt dan vandaag — het nummer komt uit de reeks van het huidige jaar;
+- de factuur nog geen nummer heeft en haar datum in een ander jaar valt dan vandaag — het nummer komt uit de reeks van het
+  huidige jaar;
 - een creditnota meer zou crediteren dan er op de factuur nog te crediteren valt;
 - een klad uit een offerte die u uit de prullenbak terugzette, terwijl die offerte intussen al een andere factuur heeft, of
   een voorschot dat later uitgereikt werd. Die klad trekt dat voorschot niet af. Verwijder ze en factureer de offerte
@@ -621,8 +622,11 @@ Klik onderaan de factuur op **Meer…** → **Terug naar klad** en bevestig.
   factuur.
 - Laat de factuurdatum staan als er al facturen met een hoger nummer zijn. Draagt ze een latere datum dan een factuur met een hoger
   nummer, dan waarschuwt Nimble bij **Definitief maken**: factuurnummers horen in de tijd op te lopen.
+- De factuurdatum blijft in het jaar van haar nummer. Zet u op 31 december een factuur terug naar klad, dan reikt u ze in januari
+  opnieuw uit met haar nummer en een datum van december.
 
-De knop staat er onder dezelfde voorwaarden als **Factuur annuleren** hieronder. Een creditnota die nooit vertrok, zet u op dezelfde
+De knop staat er onder dezelfde voorwaarden als **Factuur annuleren** hieronder, en enkel in het jaar van de factuur: een factuur
+van vorig jaar zet u recht met een creditnota. Een creditnota die nooit vertrok, zet u op dezelfde
 manier terug met **Meer…** → **Creditnota terug naar klad**.
 
 ## Een factuur annuleren

@@ -214,7 +214,7 @@ une note de crédit.](../images/factuur-knoppen-meer-fr.png)
 | **Plus…** → **Créer une note de crédit** | Facture numérotée | Crée une note de crédit pour cette facture |
 | **Plus…** → **TVA pour toutes les lignes…** | Brouillon | Applique un seul code TVA à toutes les lignes. Enregistrez ensuite pour le confirmer |
 | **Plus…** → **Garantie retenue…** | Émise | Définit, modifie ou supprime la garantie retenue par le client. Voir [Une garantie retenue](#une-garantie-retenue) |
-| **Plus…** → **Repasser en brouillon** | Émise, jamais envoyée, sans paiements, pas partie vers la comptabilité | En refait un brouillon, avec le même numéro. Voir [Repasser une facture en brouillon](#repasser-une-facture-en-brouillon) |
+| **Plus…** → **Repasser en brouillon** | Émise cette année, jamais envoyée, sans paiements, pas partie vers la comptabilité | En refait un brouillon, avec le même numéro. Voir [Repasser une facture en brouillon](#repasser-une-facture-en-brouillon) |
 | **Plus…** → **Annuler la facture** | Émise, jamais envoyée, sans paiements, pas partie vers la comptabilité | Annule la facture. Voir [Annuler une facture](#annuler-une-facture) |
 | **Plus…** → **Marquer comme payée** | Émise, total 0,00 €, sans paiements | Passe la facture à Payée. Voir [Clôturer une facture sans montant](#cloturer-une-facture-sans-montant) |
 | **Remettre en ouverte** | Payée | Remet la facture sur Émise |
@@ -279,8 +279,8 @@ Nimble refuse, en indiquant pourquoi, lorsque :
 - la facture n'a aucune ligne, ou seulement des lignes de titre et des lignes vides ;
 - une ligne n'a pas de prix unitaire — indiquez un prix, ou 0 si la ligne est réellement gratuite ;
 - aucune date d'échéance n'est complétée ;
-- la date de facture tombe dans une autre année qu'aujourd'hui — le numéro provient de la série de l'année
-  en cours ;
+- la facture n'a pas encore de numéro et sa date tombe dans une autre année qu'aujourd'hui — le numéro provient de la
+  série de l'année en cours ;
 - une note de crédit créditerait plus que ce qui reste à créditer sur la facture ;
 - un brouillon issu d'un devis que vous avez restauré depuis la corbeille, alors que ce devis a entre-temps une autre
   facture, ou un acompte émis plus tard. Ce brouillon ne déduit pas cet acompte. Supprimez-le et facturez à nouveau le
@@ -595,8 +595,11 @@ Cliquez en bas de la facture sur **Plus…** → **Repasser en brouillon** et co
 - Gardez la date de facture s'il existe déjà des factures avec un numéro plus élevé. Si elle porte une date ultérieure à celle d'une
   facture au numéro plus élevé, Nimble vous avertit lors de **Finaliser** : les numéros de facture doivent suivre l'ordre
   chronologique.
+- La date de facture reste dans l'année de son numéro. Si vous repassez une facture en brouillon le 31 décembre, vous la
+  finalisez en janvier avec son numéro et une date de décembre.
 
-Le bouton apparaît aux mêmes conditions que **Annuler la facture** ci-dessous. Une note de crédit jamais envoyée se repasse en
+Le bouton apparaît aux mêmes conditions que **Annuler la facture** ci-dessous, et uniquement dans l'année de la facture : une
+facture de l'année précédente se corrige avec une note de crédit. Une note de crédit jamais envoyée se repasse en
 brouillon de la même manière, avec **Plus…** → **Repasser la note de crédit en brouillon**.
 
 ## Annuler une facture
