@@ -838,10 +838,13 @@ Op elk moment zet Nimble de factuur **als klad** klaar, met een taak **Factuur u
 
 Op de offerte kiest u bij **Facturatieschema**:
 
-- **Standaard van het bedrijf**: het schema op de [bedrijfsfiche](../settings/company-profile.md).
+- **Standaard van het bedrijf**: het schema op de [bedrijfsfiche](../settings/company-profile.md). Heeft het bedrijf er geen, dan staat er
+  dat er in één keer gefactureerd wordt.
 - **Eigen schema**: een schema voor deze offerte alleen. Een schema dat niet klopt (samen meer dan 100 %), wordt gemeld vóór het
   bewaren.
 - **Geen schema**: Nimble zet niets klaar.
+
+De gekozen knop is blauw gevuld.
 
 Bij de aanvaarding wordt het schema op de offerte vastgelegd: wie daarna de standaard op de bedrijfsfiche wijzigt, verandert geen
 aanvaarde offerte meer. Een offerte die aanvaard werd zonder schema, krijgt er ook later geen.

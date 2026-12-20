@@ -852,10 +852,13 @@ Un échéancier de facturation permet à Nimble de préparer les factures d'un d
 
 Sur le devis, vous choisissez sous **Échéancier de facturation** :
 
-- **Standard de l'entreprise** : l'échéancier de la [fiche d'entreprise](../settings/company-profile.md).
+- **Standard de l'entreprise** : l'échéancier de la [fiche d'entreprise](../settings/company-profile.md). Si l'entreprise n'en a pas,
+  il est indiqué que la facturation se fait en une fois.
 - **Échéancier propre** : un échéancier pour ce seul devis. Un échéancier incorrect (plus de 100 % au total) est signalé avant
   l'enregistrement.
 - **Pas d'échéancier** : Nimble ne prépare rien.
+
+Le bouton choisi est rempli en bleu.
 
 Lors de l'acceptation, l'échéancier est fixé sur le devis : si quelqu'un modifie ensuite le standard sur la fiche d'entreprise, aucun
 devis accepté ne change plus. Un devis accepté sans échéancier n'en reçoit pas non plus par la suite.
