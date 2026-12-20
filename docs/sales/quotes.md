@@ -92,8 +92,8 @@ dan staat *Niet bewaard* bovenaan, na de status.
 Bovenaan staan het nummer, de klant, de datum en de status van de offerte. Rechtsboven staat het **Totaal incl. btw**;
 dat blijft staan wanneer u naar beneden scrolt. Een factuur en een vorderingsstaat hebben dezelfde kop.
 
-![De fiche van offerte OFF-2026-0002 voor Familie Peeters-Claes: bovenaan het nummer, de klant, de datum en rechts het
-Totaal incl. btw van € 9.662,96; daaronder de Offertegegevens met nummer, datum, klant, geldig tot, verkoper, prijzen
+![De fiche van offerte OFF-2026-0002-v3 voor Familie Peeters-Claes: bovenaan het nummer, de klant, de datum en rechts het
+Totaal incl. btw van € 3.298,72; daaronder de Offertegegevens met nummer, datum, klant, geldig tot, verkoper, prijzen
 op het blad, facturatieschema, project en uw referentie, de balk Versies met v1, v2 en v3, het vinkje Marges tonen en het
 eerste blok met de regels. Onderaan de knoppen Bewaren,
 Afdrukvoorbeeld, Mailen, Markeren als aanvaard, Weigeren, Meer…, Annuleren en Verwijderen.](../images/offerte-fiche.png)
