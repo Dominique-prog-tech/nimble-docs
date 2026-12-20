@@ -202,6 +202,8 @@ Dit blok verschijnt alleen bij een relatie die uit een **lead** is ontstaan, en 
 
 Hingen er documenten aan de lead, dan staan ze onderaan het blok onder **Documenten uit de aanvraag**. Klik op een naam om het bestand te openen. De documenten blijven bij de lead bewaard.
 
+Het leadnummer is een link: klik erop om de lead zelf te openen. Kwam de klant later terug met een nieuwe aanvraag, dan staan die leads onderaan onder **Latere aanvragen van deze klant**, de nieuwste eerst, elk met nummer, soort aanvraag, status en datum. Het blok zelf toont altijd de eerste lead: daar komt de klant vandaan.
+
 ![Een klant die uit een lead is ontstaan, met het volledige blok Afkomstig van een lead.](images/relatie-herkomst-lead.png)
 
 !!! note "Waarom niet gewoon velden op de klant?"

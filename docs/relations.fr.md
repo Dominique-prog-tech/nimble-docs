@@ -204,6 +204,8 @@ Ce bloc n'apparaît que pour une relation née d'un **lead**, et uniquement si v
 
 Si des documents étaient joints au lead, ils figurent en bas du bloc sous **Documents de la demande**. Cliquez sur un nom pour ouvrir le fichier. Les documents restent conservés sur le lead.
 
+Le numéro de lead est un lien : cliquez dessus pour ouvrir le lead lui-même. Si le client est revenu plus tard avec une nouvelle demande, ces leads figurent en bas sous **Demandes ultérieures de ce client**, la plus récente en premier, chacune avec son numéro, son type de demande, son statut et sa date. Le bloc lui-même affiche toujours le premier lead : c'est de là que vient le client.
+
 ![Un client issu d'un lead, avec le bloc complet Issu d'un lead.](images/relatie-herkomst-lead-fr.png)
 
 !!! note "Pourquoi pas simplement des champs sur le client ?"
