@@ -969,6 +969,8 @@ brouillon, ces heures redeviennent ouvertes.
 Le bouton **Dossier de projet** ouvre un aperçu avant impression du projet, que vous pouvez enregistrer en
 PDF. Le dossier contient les données et l'adresse du chantier, la situation financière, le post-calcul et
 les ordres de travail. Avec la fonction **Délai d'exécution** activée, le délai d'exécution y figure aussi.
+Avec la fonction **Types de travail** activée, le [post-calcul par type de travail](#post-calcul-par-type-de-travail)
+y figure aussi, avec les mêmes colonnes et messages que sur la fiche.
 
 ## Le dossier de chantier
 

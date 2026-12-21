@@ -934,7 +934,8 @@ dan staan die uren weer open.
 
 Met de knop **Projectdossier** opent u een afdrukvoorbeeld van het project, dat u als PDF kunt bewaren. Het
 dossier bevat de gegevens en het werfadres, de financiële stand, de nacalculatie en de werkorders. Met de functie
-**Doorlooptijd** aan staat ook de doorlooptijd erop.
+**Doorlooptijd** aan staat ook de doorlooptijd erop. Met de functie **Werksoorten** aan staat ook de
+[nacalculatie per werksoort](#nacalculatie-per-werksoort) erop, met dezelfde kolommen en meldingen als op de fiche.
 
 ## De werfmap
 
