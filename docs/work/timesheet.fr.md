@@ -9,7 +9,7 @@ avec un total par collaborateur. Pratique pour la paie ou pour vérifier qui a t
 Dans la barre latérale, cliquez sur **Travail → Relevé des heures**. Vous avez besoin du droit de consulter les ordres et bons de
 travail.
 
-![Le relevé des heures avec en haut Du, Au, un choix Collaborateur vide, le choix Type de travail et la case Seulement à approuver, avec en dessous la phrase indiquant que les heures avant une date sont considérées comme approuvées ; en dessous le bloc Total par collaborateur avec par collaborateur les heures Travail, les Jours et Approuvé, avec le bouton Approuver ou Tout est approuvé ; et la liste Relevé des heures avec Date, Collaborateur, Ordre de travail, Projet, Type, Type de travail, Heures et Statut, où chaque ligne visible est Approuvé et les lignes à partir du 23/11 portent le bouton Retirer.](../images/urenstaat-fr.png)
+![Le relevé des heures avec en haut Du, Au, un choix Collaborateur vide, le choix Type de travail et la case Seulement à approuver, avec en dessous la phrase indiquant que les heures avant une date sont considérées comme approuvées ; en dessous le bloc Total par collaborateur avec par collaborateur les heures Travail, les Jours et Approuvé, avec le bouton Approuver ou Tout est approuvé ; et la liste Relevé des heures avec Date, Collaborateur, Ordre de travail, Projet, Type, Type de travail, Heures et Statut, où chaque ligne visible est Approuvé et les lignes les plus récentes portent le bouton Retirer.](../images/urenstaat-fr.png)
 
 ## La période et le collaborateur
 

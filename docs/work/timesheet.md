@@ -8,7 +8,7 @@ medewerker. Handig voor de loonverwerking of om na te kijken wie waar gewerkt he
 
 Klik in de zijbalk op **Werk → Urenstaat**. U hebt het recht nodig om werkorders en werkbonnen te bekijken.
 
-![De urenstaat met bovenaan Van, Tot en met, een lege keuze Medewerker, de keuze Werksoort en het vinkje Enkel te keuren, met eronder de zin dat uren vóór een datum als goedgekeurd gelden; daaronder het blok Totaal per medewerker met per medewerker de uren Werk, de Dagen en Goedgekeurd, met de knop Goedkeuren bij wie nog uren te keuren heeft, zoals Dieter Cools, en Alles goedgekeurd bij Kris Van Damme; en de lijst Urenstaat met Datum, Medewerker, Werkorder, Project, Soort, Werksoort, Uren en Status, waar elke zichtbare regel op Goedgekeurd staat en de regels vanaf 23/11 de knop Intrekken dragen.](../images/urenstaat.png)
+![De urenstaat met bovenaan Van, Tot en met, een lege keuze Medewerker, de keuze Werksoort en het vinkje Enkel te keuren, met eronder de zin dat uren vóór een datum als goedgekeurd gelden; daaronder het blok Totaal per medewerker met per medewerker de uren Werk, de Dagen en Goedgekeurd, met de knop Goedkeuren bij wie nog uren te keuren heeft, zoals Dieter Cools, en Alles goedgekeurd bij Kris Van Damme; en de lijst Urenstaat met Datum, Medewerker, Werkorder, Project, Soort, Werksoort, Uren en Status, waar elke zichtbare regel op Goedgekeurd staat en de recentste regels de knop Intrekken dragen.](../images/urenstaat.png)
 
 ## De periode en de medewerker
 
