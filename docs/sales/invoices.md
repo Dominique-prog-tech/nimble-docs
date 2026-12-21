@@ -225,6 +225,19 @@ bewerken.
     Het afdrukvoorbeeld werkt ook vóór u de factuur definitief maakt. Zo controleert u het blad terwijl u nog
     kunt wijzigen. Het voorbeeld draagt dan een KLAD-merk.
 
+### Btw, project en werf op het blad
+
+Twee [functies](../administration/features.md) voegen iets toe aan het blad. Ze gelden voor de factuur, de creditnota en de pdf
+die met de e-factuur meegaat.
+
+- **Btw per regel op het blad**: een kolom **Btw** tussen de prijs en het totaal, met de btw-code van elke regel, zoals *21%*,
+  *6%* of *MC*. Zo ziet de klant en zijn boekhouder per regel welke btw u rekent, ook op een factuur met verschillende tarieven.
+  Ook de [vorderingsstaat](progress-reports.md#afdrukken) krijgt die kolom.
+- **Project en werf op de factuur**: hangt de factuur aan een project, dan staan onder de datums het **Project** (code en naam)
+  en de **Werf** (het werfadres van het project). Een project zonder werfadres toont enkel het project.
+
+Staan de functies uit, dan is het blad zoals hierboven.
+
 ### De betaal-QR
 
 Naast de betaalgegevens staat een **QR-code**. De klant scant hem met zijn bankapp, en die vult de overschrijving in:
@@ -266,6 +279,11 @@ Onderaan de knoppen Definitief maken en Annuleren.](../images/factuur-definitief
 Draagt de factuur een datum vóór die van een factuur die al uitgereikt is, dan zegt de vraag dat erbij: welke
 factuur, en met welke datum. Factuurnummers horen in de tijd op te lopen. Pas eerst de factuurdatum aan, of klik op
 **Toch uitreiken** als de datum klopt.
+
+Rekent een btw-code 0 % zonder wettelijke vermelding op het blad, zoals een nultarief, dan staat er al een gele melding bij de
+totalen. Met de functie **Bevestigen bij 0 % btw zonder vermelding** zegt ook de vraag het: welke code, en dat bij verlegde btw
+(medecontractant) de code voor verlegging hoort. Anders ontbreekt de verplichte vermelding op de factuur. Kies de juiste code, of
+klik op **Toch uitreiken** als het nultarief klopt.
 
 Nimble weigert en zegt waarom, wanneer:
 

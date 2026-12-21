@@ -178,6 +178,9 @@ kolommen offerte, vorige staat, deze staat en cumulatief, het totaal met de btw,
 om te ondertekenen. De meerwerken en de bijkomende posten staan elk onder hun eigen kop, zoals op het scherm. Het document volgt de taal van de klant. Een staat in opmaak draagt het merkteken
 **ONTWERP**.
 
+Met de functie **Btw per regel op het blad** staat er naast de eenheid een kolom **Btw**, met de btw-code van elke post, zoals
+*21%* of *MC*.
+
 ## Mailen naar de klant
 
 **Mailen naar de klant** (ook onderaan het afdrukvoorbeeld) opent het verzendvenster: het adres van de klant, een onderwerp en een tekst

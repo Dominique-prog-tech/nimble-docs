@@ -230,6 +230,19 @@ boutons demandent le droit de modifier les factures.
     L'aperçu fonctionne aussi avant la finalisation. Vous contrôlez ainsi le document tant que vous pouvez
     encore le modifier. L'aperçu porte alors une marque de brouillon.
 
+### TVA, projet et chantier sur le document
+
+Deux [fonctions](../administration/features.md) ajoutent quelque chose au document. Elles valent pour la facture, la note de
+crédit et le pdf qui accompagne la facture électronique.
+
+- **TVA par ligne sur le document** : une colonne **TVA** entre le prix et le total, avec le code TVA de chaque ligne, comme
+  *21%*, *6%* ou *MC*. Le client et son comptable voient ainsi par ligne quelle TVA vous appliquez, même sur une facture à
+  plusieurs taux. L'[état d'avancement](progress-reports.md#imprimer) reçoit aussi cette colonne.
+- **Projet et chantier sur la facture** : si la facture est liée à un projet, le **Projet** (code et nom) et le **Chantier**
+  (l'adresse du chantier du projet) figurent sous les dates. Un projet sans adresse de chantier n'affiche que le projet.
+
+Si les fonctions sont désactivées, le document est tel que ci-dessus.
+
 ### Le QR de paiement
 
 À côté des données de paiement figure un **code QR**. Le client le scanne avec son app bancaire, qui remplit le virement :
@@ -273,6 +286,11 @@ Finaliser et Annuler.](../images/factuur-definitief-bevestiging-fr.png)
 Si la facture porte une date antérieure à celle d'une facture déjà émise, la question l'indique : quelle
 facture, et à quelle date. Les numéros de facture doivent suivre l'ordre chronologique. Adaptez d'abord la date de
 facture, ou cliquez sur **Émettre quand même** si la date est correcte.
+
+Si un code TVA applique 0 % sans mention légale sur le document, comme un taux zéro, un avertissement jaune figure déjà près des
+totaux. Avec la fonction **Confirmer à 0 % de TVA sans mention**, la question le dit aussi : quel code, et qu'en cas
+d'autoliquidation (cocontractant) il faut le code d'autoliquidation. Sinon la mention obligatoire manque sur la facture. Choisissez
+le bon code, ou cliquez sur **Émettre quand même** si le taux zéro est correct.
 
 Nimble refuse, en indiquant pourquoi, lorsque :
 

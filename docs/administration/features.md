@@ -15,7 +15,7 @@ U ziet de pagina als u de bedrijfsfiche mag bekijken.
 ## Een functie aan- of uitzetten
 
 De functies staan per thema op een eigen tabblad: **Algemeen**, **CRM**, **Verkoop**, **Inkoop**, **Werk** en **Voorraad**. Op elk
-tabblad staat hoeveel van zijn functies aan staan, bijvoorbeeld *Verkoop 5/13*. Elke functie heeft een schakelaar, haar naam en één
+tabblad staat hoeveel van zijn functies aan staan, bijvoorbeeld *Verkoop 5/16*. Elke functie heeft een schakelaar, haar naam en één
 zin uitleg. Lees die zin voor u een functie aanzet.
 
 Weet u hoe een functie heet maar niet bij welk thema ze hoort, typ dan in het zoekveld boven de tabbladen. De tabbladen maken
@@ -81,6 +81,9 @@ mogen: enkel wie de rollen beheert, kan ze schakelen.*
 | **Factuur uit een vorderingsstaat per post** | Verkoop | De factuur uit een vorderingsstaat toont elke post die in die staat bijkomt, met de hoeveelheid, de eenheidsprijs en de btw, onder de koppen van de offerte. Uit staat er één regel per btw-tarief. | [Factureren](../sales/progress-reports.md#factureren) |
 | **Varianten van een offerte** | Verkoop | Maak van een offerte een variant die ernaast staat, zoals een uitvoering in EPDM naast een in bitumen. Elke variant krijgt een eigen naam en code, de klant kiest er één, en u hernoemt een variant zolang ze niet verstuurd is. | [Een variant maken](../sales/quotes.md#een-variant-maken) |
 | **Bijlagen met de e-factuur** | Verkoop | In het venster van de e-factuur vinkt u aan welke bijlagen van de factuur meegaan, zoals een vorderingsstaat, een meetstaat of foto's. Ze vertrekken mee via Peppol, naar het boekhoudadres en in de mail aan de klant. | [Bijlagen meesturen](../sales/invoices.md#bijlagen-meesturen) |
+| **Btw per regel op het blad** | Verkoop | Factuur, creditnota en vorderingsstaat krijgen een kolom Btw met de btw-code van elke regel, zoals 21%, 6% of MC. Zo ziet de klant en zijn boekhouder per regel welke btw u rekent | [Btw, project en werf op het blad](../sales/invoices.md#btw-project-en-werf-op-het-blad) |
+| **Project en werf op de factuur** | Verkoop | Hangt een factuur aan een project, dan staan het project en het werfadres op het blad, onder de datums | [Btw, project en werf op het blad](../sales/invoices.md#btw-project-en-werf-op-het-blad) |
+| **Bevestigen bij 0 % btw zonder vermelding** | Verkoop | Rekent een btw-code 0 % zonder wettelijke vermelding, zoals een nultarief, dan vraagt Definitief maken eerst om bevestiging, met de raad om bij verlegde btw de code voor verlegging te kiezen | [Definitief maken](../sales/invoices.md#definitief-maken) |
 | **Prijsaanvragen** | Inkoop | Vraagt dezelfde posten van een offerte of een project aan meerdere leveranciers of onderaannemers, elk in een eigen mail. U legt per partij haar antwoord vast, vergelijkt de prijzen en neemt de gekozen prijs over in de offerte of in een bestelling | [Prijsaanvragen](../purchasing/price-requests.md) |
 | **Inkoopopvolging** | Inkoop | Toont welke leveringen hun verwachte datum voorbij zijn, met een kaart op het dashboard. De ochtendronde maakt een taak bij een levering die te laat is, en een taak om materiaal te bestellen wanneer een werf die binnenkort start nog niet alles besteld heeft | [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
 | **Betaalbestand (SEPA)** | Inkoop | Kies de goedgekeurde aankoopfacturen die u betaalt en maak er één SEPA-bestand van, om op te laden in uw bank. Nimble onthoudt welke facturen in het bestand zitten tot ze betaald zijn; de leverancier krijgt zijn rekening op de relatiefiche | [Betalen](../purchasing/payments.md) |

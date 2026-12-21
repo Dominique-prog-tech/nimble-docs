@@ -184,6 +184,9 @@ postes avec les colonnes devis, état précédent, cet état et cumulé, le tota
 accord* à signer. Les travaux supplémentaires et les postes supplémentaires figurent chacun sous leur propre titre,
 comme à l'écran. Le document suit la langue du client. Un état en préparation porte la mention **PROJET**.
 
+Avec la fonction **TVA par ligne sur le document**, une colonne **TVA** figure à côté de l'unité, avec le code TVA de chaque
+poste, comme *21%* ou *MC*.
+
 ## Envoyer au client
 
 **Envoyer au client** (également en bas de l'aperçu avant impression) ouvre la fenêtre d'envoi : l'adresse du client, un objet et un texte
