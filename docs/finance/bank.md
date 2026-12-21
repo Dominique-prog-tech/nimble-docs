@@ -52,7 +52,8 @@ Staat maar een deel van een verrichting op facturen, dan staat daaronder **nog t
 **Rest afsluiten**. Een afgesloten rest toont **rest … afgesloten zonder factuur**, met **Terug openzetten**. Zie
 [Meer betaald dan gevraagd](reconciliation.md#meer-betaald-dan-gevraagd).
 
-U ziet altijd de hele rekening. De knoppen volgen de kant van de verrichting: een uitgaande verrichting, of een betaling op een
+Wie verkoopfacturen mag bewerken, ziet de hele rekening. Wie enkel aankoopfacturen mag bewerken, ziet enkel de uitgaande
+verrichtingen en het geld dat een leverancier terugstortte op een aankoopfactuur: de ontvangsten van klanten blijven verborgen. De knoppen volgen de kant van de verrichting: een uitgaande verrichting, of een betaling op een
 aankoopfactuur, handelt u enkel af of maakt u enkel ongedaan als u aankoopfacturen mag bewerken; al de rest als u
 verkoopfacturen mag bewerken. Zonder dat recht ziet u de stand, maar geen knoppen.
 

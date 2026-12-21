@@ -52,7 +52,8 @@ Si une partie seulement d'une opération figure sur des factures, **reste à att
 bouton **Clôturer le reste**. Un reste clôturé indique **reste de … clôturé sans facture**, avec **Rouvrir**. Voir
 [Plus payé que demandé](reconciliation.fr.md#plus-paye-que-demande).
 
-Vous voyez toujours tout le compte. Les boutons suivent le côté de l'opération : une opération sortante, ou un paiement sur une
+Qui peut modifier les factures de vente voit tout le compte. Qui peut seulement modifier les factures d'achat ne voit que les
+opérations sortantes et l'argent qu'un fournisseur a remboursé sur une facture d'achat : les encaissements des clients restent masqués. Les boutons suivent le côté de l'opération : une opération sortante, ou un paiement sur une
 facture d'achat, ne se traite ou ne s'annule que si vous pouvez modifier les factures d'achat ; tout le reste, si vous pouvez
 modifier les factures de vente. Sans ce droit, vous voyez l'état, mais pas de boutons.
 
