@@ -46,6 +46,10 @@ Tik op een kaart met een werkorder op **Werkbon**. U opent de werkbon van de dag
 
 De knop staat er op de dag zelf en achteraf, tot 30 dagen terug. Voor een dag in de toekomst is er nog geen werkbon.
 
+Staat er voor die werkorder en die dag al een werkbon, dan zegt de kaart het, met de uren die er al op staan: bijvoorbeeld
+*Al 6,5 u op de werkbon*. Dat zijn de uren van de hele ploeg, werk en verplaatsing samen. Staan er nog geen uren op (enkel
+materiaal of een notitie), dan staat er *Werkbon begonnen*. Met **Werkbon** opent u die werkbon en vult u hem verder aan.
+
 ## Een vergeten klok
 
 Bent u ploegbaas en loopt er nog een klok sinds een vorige dag of langer dan 16 uur, dan staat bovenaan

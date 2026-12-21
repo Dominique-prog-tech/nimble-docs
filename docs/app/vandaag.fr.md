@@ -48,6 +48,11 @@ Sur une carte avec un ordre de travail, touchez **Bon de travail**. Vous ouvrez 
 Le bouton est là le jour même et après coup, jusqu'à 30 jours en arrière. Pour un jour futur, il n'y a pas encore de
 bon de travail.
 
+S'il existe déjà un bon pour cet ordre de travail et ce jour, la carte l'indique avec les heures qui y figurent déjà : par
+exemple *Déjà 6,5 h sur le bon*. Ce sont les heures de toute l'équipe, travail et déplacement ensemble. S'il n'y a pas encore
+d'heures (seulement du matériel ou une note), la carte affiche *Bon de travail commencé*. Avec **Bon de travail**, vous ouvrez
+ce bon et vous le complétez.
+
 ## Un chronomètre oublié
 
 Si vous êtes chef d'équipe et qu'un chronomètre tourne depuis un jour précédent ou depuis plus de 16 heures,
