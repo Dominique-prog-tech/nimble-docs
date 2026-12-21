@@ -228,14 +228,15 @@ Alle meerwerken over alle projecten heen ziet u op het scherm [Meerwerken](extra
 
 ### Verbruikt materiaal
 
-![Het blok Verbruikt materiaal op een bewaarde werkbon: bovenaan de melding dat het materiaal bij het aanmaken van de voorraad is afgeboekt en hier niet meer wijzigt, bij Materiaal uit dat het materiaal uit deze locatie is afgeboekt, en daaronder twee regels met artikel, aantal en wat er nu in voorraad is.](../images/werkbon-blok-materiaal.png)
+![Het blok Verbruikt materiaal op een bewaarde werkbon met de functie Werkbonmateriaal corrigeren aan: bovenaan de zin dat u een regel met het potlood corrigeert, bij Materiaal uit dat het materiaal uit deze locatie is afgeboekt, twee regels met artikel, aantal, wat er nu in voorraad is en een potlood, en onderaan een artikel, een aantal en Toevoegen, met de zin dat wat u toevoegt meteen van de voorraad afgeboekt wordt.](../images/werkbon-blok-materiaal.png)
 
 Materiaal voegt u toe bij het **aanmaken** van de werkbon: kies een **Artikel**, vul het **Aantal** in en
 klik **Toevoegen**. Bij het bewaren wordt dat materiaal van de voorraad afgeboekt. De keuzelijst toont enkel
 materiaal; een dienst of een [offerteartikel](../inventory/articles.md#de-soort-van-een-artikel) staat er niet
 in. Werkuren boekt u als uren, niet als materiaal.
 
-Op een bewaarde werkbon kunt u het materiaal daarom niet meer wijzigen. De fiche zegt dat ook.
+Op een bewaarde werkbon kunt u het materiaal daarom niet meer wijzigen. De fiche zegt dat ook. Met de functie
+**Werkbonmateriaal corrigeren** aan kan dat wel: zie [Materiaal corrigeren](#materiaal-corrigeren).
 
 Naast elke regel staat **Nu in voorraad**: wat er op dit moment van dat artikel ligt, niet wat er lag toen de werkbon
 gemaakt werd. Kiest u een artikel om toe te voegen, dan staat de voorraad ook onder de keuzelijst. Op een nieuwe werkbon
@@ -254,9 +255,31 @@ Nimble waarschuwt, maar weigert niet: u kunt de werkbon gewoon bewaren. De waars
 en enkel als er een werkorder gekozen is. Hoe een project materiaal reserveert, leest u bij
 [Materiaal reserveren](projects.md#materiaal-reserveren).
 
-!!! warning "Materiaal wijzigt u niet achteraf op de bon"
-    De voorraad is al bewogen. Klopt er iets niet, corrigeer dat dan met een aparte voorraadcorrectie in
-    plaats van de bon aan te passen — anders lopen uw werkbon en uw voorraad uit elkaar.
+#### Materiaal corrigeren
+
+Dit deel geldt enkel als de functie **Werkbonmateriaal corrigeren** aan staat op de pagina
+[Functies](../administration/features.md). Was de registratie fout, zoals een tikfout, een verkeerd aantal of een
+vergeten artikel, dan corrigeert u het materiaal op de bewaarde werkbon zelf. De voorraad beweegt mee, dus werkbon en
+voorraad blijven gelijk.
+
+- Klik het potlood naast een regel. Het venster **Materiaal corrigeren** toont wat er **Nu op de werkbon** staat en
+  vraagt het **Juist aantal**. Eronder staat wat er met de voorraad gebeurt, bijvoorbeeld *3 gaat terug naar de
+  voorraad*. Een **Reden** is niet verplicht.
+- **Corrigeren** boekt het verschil: wat er minder is, gaat terug naar de voorraad, wat er meer is, wordt bijkomend
+  afgeboekt. Met 0 verdwijnt de regel en gaat alles terug.
+- Materiaal dat u onderaan toevoegt, wordt meteen afgeboekt. Daarvoor hoeft u de werkbon niet te bewaren.
+- Onder de regels staat **Correcties**: wie wat corrigeerde, wanneer en waarom.
+
+Kwam er materiaal ongebruikt terug van de werf, dan was de registratie niet fout. Boek dan een
+[retour van de werf](projects.md#retour-van-de-werf) op het project.
+
+Een correctie kan niet op een werkbon die de klant tekende: trek eerst de
+[handtekening](#de-handtekening-van-de-klant) in. Ook op een werkbon van een financieel afgesloten project weigert
+Nimble; [heropen](projects.md#een-project-heropenen) dan eerst het project.
+
+!!! warning "Zonder de functie wijzigt het materiaal niet meer op de bon"
+    De voorraad is al bewogen. Staat de functie **Werkbonmateriaal corrigeren** uit, corrigeer dan met een aparte
+    voorraadcorrectie. De werkbon blijft dan tonen wat er oorspronkelijk geboekt werd.
 
 ### Installaties
 

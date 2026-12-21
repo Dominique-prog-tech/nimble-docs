@@ -11,7 +11,7 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions sur l'onglet Général. En haut, les onglets Général 7/7, CRM 6/6, Vente 16/16, Achats 5/5, Travail 15/15 et Stock 4/4 : le nombre indique combien de fonctions de ce thème sont activées. Sur l'onglet Général figurent Type de pièce jointe, Prévenir le responsable hiérarchique, Importer des données, Droits par action, Tableau de bord personnalisable, Assistants IA et E-mails depuis Outlook, chacune avec un interrupteur, ici toutes activées, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions sur l'onglet Général. En haut, les onglets Général 7/7, CRM 6/6, Vente 16/16, Achats 5/5, Travail 16/16 et Stock 4/4 : le nombre indique combien de fonctions de ce thème sont activées. Sur l'onglet Général figurent Type de pièce jointe, Prévenir le responsable hiérarchique, Importer des données, Droits par action, Tableau de bord personnalisable, Assistants IA et E-mails depuis Outlook, chacune avec un interrupteur, ici toutes activées, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 
@@ -107,6 +107,7 @@ l'activer ou la désactiver.*
 | **Renvoyer une transmission** | Travail | Dans l'onglet Transmission d'un projet, la direction de projet peut renvoyer un dossier transmis à la vente, avec un motif. La date de transmission disparaît, le motif s'affiche en haut de la note de transmission et le vendeur reçoit une tâche. | [Renvoyer à la vente](../work/projects.md#renvoyer-a-la-vente) |
 | **Prêt avant de démarrer** | Travail | Si vous passez un ordre de travail sur En cours, ou un projet dans la phase qui marque pour vous le début du chantier, alors que la préparation n'est pas terminée, Nimble demande pourquoi. Le motif est ajouté en note au projet. Rien n'est bloqué | [Démarrer quand même](../work/projects.md#demarrer-quand-meme) |
 | **Clôturer financièrement des projets** | Travail | Enregistrez le post-calcul d'un projet, pour que la marge ne bouge plus avec les prix d'achat. Vous clôturez un projet terminé dès qu'il est réceptionné, post-calculé, entièrement facturé et payé, ou avec un motif. La liste des projets reçoit le filtre À clôturer | [Onglet Clôture](../work/projects.md#onglet-cloture) |
+| **Corriger le matériel des bons de travail** | Travail | Corrigez au bureau le matériel d'un bon de travail enregistré : une autre quantité, une ligne retirée ou un article oublié ajouté. Le stock suit, et le bon montre qui a corrigé quoi et pourquoi | [Corriger le matériel](../work/work-sheets.md#corriger-le-materiel) |
 | **Annuler des projets** | Travail | Si un projet ne se fait pas, vous le mettez sur Annulé. Il ne compte alors plus dans le carnet de commandes, les travaux en cours et la capacité, et il ne reçoit plus de nouveaux ordres de travail. Rien n'est effacé. | [Annuler un projet](../work/projects.md#annuler-un-projet) |
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
 | **Bon de livraison après le premier jour de travail** | Stock | Le matin après le premier jour de travail d'un projet, un bon de livraison est prêt avec les articles en stock qui ne sont pas encore partis sur le chantier, avec une tâche pour le responsable. Le stock ne diminue qu'avec **Livrer**. **Créer un bon de livraison** ne propose alors plus que ce qui n'a pas été livré ou consommé | [Le bon de livraison après le premier jour de travail](../inventory/delivery-notes.md#le-bon-de-livraison-apres-le-premier-jour-de-travail) |
@@ -227,6 +228,9 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Pièces jointes à la facture électronique** : les cases disparaissent de la fenêtre de la facture électronique, et la facture
   électronique et l'e-mail ne contiennent plus que la facture elle-même. Vos choix restent enregistrés et s'appliquent à nouveau
   quand vous réactivez la fonction.
+- **Corriger le matériel des bons de travail** : le crayon, la liste **Corrections** et l'ajout sur un bon enregistré disparaissent, et
+  le bon indique à nouveau que le matériel ne se modifie plus. Ce qui a déjà été corrigé reste dans le stock et sur le bon, et les
+  corrections réapparaissent quand vous réactivez la fonction.
 
 ## Voir aussi
 

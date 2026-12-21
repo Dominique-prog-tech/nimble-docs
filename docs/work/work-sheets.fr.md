@@ -238,14 +238,15 @@ Tous les travaux supplémentaires, tous projets confondus, figurent sur l'écran
 
 ### Matériel consommé
 
-![Le bloc Matériel consommé sur un bon enregistré : en haut le message indiquant que le matériel a été déduit du stock à la création et ne peut plus être modifié ici, sous Matériel depuis que le matériel a été déduit de cet emplacement, et en dessous deux lignes avec l'article, la quantité et ce qui est en stock actuellement.](../images/werkbon-blok-materiaal-fr.png)
+![Le bloc Matériel consommé sur un bon enregistré avec la fonction Corriger le matériel des bons de travail activée : en haut la phrase indiquant que vous corrigez une ligne avec le crayon, sous Matériel depuis que le matériel a été déduit de cet emplacement, deux lignes avec l'article, la quantité, ce qui est en stock actuellement et un crayon, et en bas un article, une quantité et Ajouter, avec la phrase indiquant que ce que vous ajoutez est immédiatement déduit du stock.](../images/werkbon-blok-materiaal-fr.png)
 
 Le matériel s'ajoute à la **création** du bon : choisissez un **Article**, saisissez la **Quantité** et
 cliquez sur **Ajouter**. À l'enregistrement, ce matériel est déduit du stock. La liste de choix n'affiche que
 le matériel ; un service ou un [article de devis](../inventory/articles.md#le-type-dun-article) n'y figure
 pas. Les heures de travail s'encodent comme heures, pas comme matériel.
 
-Sur un bon enregistré, vous ne pouvez donc plus modifier le matériel. La fiche l'indique aussi.
+Sur un bon enregistré, vous ne pouvez donc plus modifier le matériel. La fiche l'indique aussi. Avec la fonction
+**Corriger le matériel des bons de travail** activée, c'est possible : voir [Corriger le matériel](#corriger-le-materiel).
 
 À côté de chaque ligne figure **En stock actuellement** : ce qu'il y a en ce moment de cet article, pas ce qu'il y avait lors
 de la création du bon. Lorsque vous choisissez un article à ajouter, le stock figure aussi sous la liste de choix. Sur un
@@ -264,9 +265,31 @@ Nimble avertit, mais ne refuse pas : vous pouvez enregistrer le bon normalement.
 l'enregistrement, et seulement si un ordre de travail est choisi. La manière dont un projet réserve du matériel est décrite
 dans [Réserver du matériel](projects.md#reserver-du-materiel).
 
-!!! warning "Le matériel ne se corrige pas après coup sur le bon"
-    Le stock a déjà bougé. Si quelque chose ne va pas, corrigez-le par un mouvement de stock distinct plutôt
-    que de modifier le bon — sinon votre bon de travail et votre stock divergent.
+#### Corriger le matériel
+
+Cette partie ne vaut que si la fonction **Corriger le matériel des bons de travail** est activée sur la page
+[Fonctions](../administration/features.md). Si l'enregistrement était erroné, comme une faute de frappe, une mauvaise
+quantité ou un article oublié, vous corrigez le matériel sur le bon enregistré lui-même. Le stock suit, donc le bon et le
+stock restent identiques.
+
+- Cliquez sur le crayon à côté d'une ligne. La fenêtre **Corriger le matériel** montre ce qui figure
+  **Actuellement sur le bon** et demande la **Quantité correcte**. En dessous figure ce qui arrive au stock, par exemple
+  *3 retourne au stock*. Un **Motif** est facultatif.
+- **Corriger** enregistre la différence : ce qu'il y a en moins retourne au stock, ce qu'il y a en plus est déduit en
+  plus. Avec 0, la ligne disparaît et tout retourne au stock.
+- Le matériel que vous ajoutez en bas est déduit immédiatement. Vous ne devez pas enregistrer le bon pour cela.
+- Sous les lignes figure **Corrections** : qui a corrigé quoi, quand et pourquoi.
+
+Du matériel est revenu inutilisé du chantier ? L'enregistrement n'était alors pas erroné. Enregistrez un
+[retour de chantier](projects.md#retour-de-chantier) sur le projet.
+
+Une correction n'est pas possible sur un bon signé par le client : retirez d'abord la
+[signature](#la-signature-du-client). Sur un bon d'un projet clôturé financièrement, Nimble refuse aussi ;
+[rouvrez](projects.md#rouvrir-un-projet) alors d'abord le projet.
+
+!!! warning "Sans la fonction, le matériel ne se modifie plus sur le bon"
+    Le stock a déjà bougé. Si la fonction **Corriger le matériel des bons de travail** est désactivée, corrigez par un
+    mouvement de stock distinct. Le bon continue alors de montrer ce qui a été enregistré à l'origine.
 
 ### Installations
 

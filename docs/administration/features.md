@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies op het tabblad Algemeen. Bovenaan staan de tabbladen Algemeen 7/7, CRM 6/6, Verkoop 16/16, Inkoop 5/5, Werk 15/15 en Voorraad 4/4: het getal zegt hoeveel functies van dat thema aan staan. Op het tabblad Algemeen staan Soort van een bijlage, De leidinggevende verwittigen, Gegevens inlezen, Rechten per handeling, Dashboard zelf indelen, AI-assistenten en Mails uit Outlook, elk met een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies op het tabblad Algemeen. Bovenaan staan de tabbladen Algemeen 7/7, CRM 6/6, Verkoop 16/16, Inkoop 5/5, Werk 16/16 en Voorraad 4/4: het getal zegt hoeveel functies van dat thema aan staan. Op het tabblad Algemeen staan Soort van een bijlage, De leidinggevende verwittigen, Gegevens inlezen, Rechten per handeling, Dashboard zelf indelen, AI-assistenten en Mails uit Outlook, elk met een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 
@@ -103,6 +103,7 @@ mogen: enkel wie de rollen beheert, kan ze schakelen.*
 | **Overdracht terugsturen** | Werk | Op het tabblad Overdracht van een project kan de projectleiding een overgedragen dossier terugsturen naar verkoop, met een reden. De overdrachtsdatum valt weg, de reden komt bovenaan de overdrachtsnota en de verkoper krijgt een taak. | [Terugsturen naar verkoop](../work/projects.md#terugsturen-naar-verkoop) |
 | **Startklaar vóór de start** | Werk | Zet u een werkorder op Bezig, of een project in de fase die voor u de start van de werf is, terwijl de voorbereiding niet rond is, dan vraagt Nimble waarom. De reden komt als notitie bij het project. Niets wordt geblokkeerd | [Toch starten](../work/projects.md#toch-starten) |
 | **Projecten financieel afsluiten** | Werk | Leg de nacalculatie van een project vast, zodat de marge niet meer verschuift met de aankoopprijzen. Een afgewerkt project sluit u af zodra het opgeleverd, nagecalculeerd, volledig gefactureerd en betaald is, of met een reden. De projectlijst krijgt de filter Af te sluiten | [Tabblad Afsluiten](../work/projects.md#tabblad-afsluiten) |
+| **Werkbonmateriaal corrigeren** | Werk | Corrigeer het materiaal van een bewaarde werkbon op kantoor: een ander aantal, een regel weg of een vergeten artikel erbij. De voorraad beweegt mee, en de werkbon toont wie wat corrigeerde en waarom | [Materiaal corrigeren](../work/work-sheets.md#materiaal-corrigeren) |
 | **Projecten annuleren** | Werk | Gaat een project niet door, dan zet u het op Geannuleerd. Het telt dan niet meer mee in het orderboek, het onderhanden werk en de capaciteit, en het krijgt geen nieuwe werkorders meer. Niets wordt gewist. | [Een project annuleren](../work/projects.md#een-project-annuleren) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
 | **Leverbon na de eerste werkdag** | Voorraad | De ochtend na de eerste werkdag van een project staat er een leverbon klaar met de voorraadartikelen die nog niet naar de werf gingen, met een taak voor de verantwoordelijke. De voorraad zakt pas bij **Leveren**. **Leverbon maken** stelt dan enkel nog voor wat niet geleverd of verbruikt is | [De leverbon na de eerste werkdag](../inventory/delivery-notes.md#de-leverbon-na-de-eerste-werkdag) |
@@ -217,6 +218,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   al bestaan, blijven op de fiche en de pdf staan, met hun naam.
 - **Bijlagen met de e-factuur**: de vinkjes verdwijnen uit het venster van de e-factuur, en de e-factuur en de mail dragen
   enkel nog de factuur zelf. Wat u aanvinkte, blijft bewaard en gaat weer mee wanneer u de functie weer aanzet.
+- **Werkbonmateriaal corrigeren**: het potlood, de lijst **Correcties** en het toevoegen op een bewaarde werkbon verdwijnen, en de
+  werkbon zegt weer dat het materiaal niet meer wijzigt. Wat al gecorrigeerd werd, blijft in de voorraad en op de werkbon, en de
+  correcties staan er terug wanneer u de functie weer aanzet.
 
 ## Zie ook
 
