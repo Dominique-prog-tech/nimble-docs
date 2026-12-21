@@ -224,7 +224,7 @@ une note de crédit.](../images/factuur-knoppen-meer-fr.png)
 Toute personne autorisée à consulter les factures peut utiliser l'aperçu avant impression. Les autres
 boutons demandent le droit de modifier les factures.
 
-![La première page de la facture F-2026-0001 pour Dewez Intérieur SRL, telle que le client la reçoit — en français, la langue de ce client : vos coordonnées et celles du client avec son numéro de TVA, les dates, le projet, les lignes avec leur taux dans la colonne TVA, les totaux avec la TVA, et le bloc Paiement avec le compte, Déjà payé, Reste à payer, l'échéance, la communication structurée et le code QR pour l'app bancaire.](../images/factuur-afdruk-fr.png)
+![La première page de la facture F-2026-0001 pour Dewez Intérieur SRL, telle que le client la reçoit — en français, la langue de ce client : vos coordonnées et celles du client avec son numéro de TVA, les dates, le projet, les lignes avec leur taux dans la colonne TVA, les totaux avec la TVA, et le bloc Paiement avec le compte, Déjà payé, Reste à payer, l'échéance, la communication structurée et à droite le code avec Scannez avec votre app bancaire.](../images/factuur-afdruk-fr.png)
 
 !!! info "Un brouillon porte la marque BROUILLON"
     L'aperçu fonctionne aussi avant la finalisation. Vous contrôlez ainsi le document tant que vous pouvez
