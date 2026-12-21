@@ -348,6 +348,10 @@ Bezorgt u de factuur later nog eens, gebruik dan **Opnieuw verstuurd**.
 **E-factuur (Peppol)** bouwt de elektronische versie van de factuur, in het formaat dat Peppol en de overheid
 vragen. Dat duurt enkele seconden: de factuur gaat er ook als PDF in mee, zoals de klant ze krijgt.
 
+Hoort de factuur bij een project met een werfadres, dan draagt de e-factuur dat adres als leveradres, met de naam van de
+werf erbij. Het land is dat van de werf; staat er geen land bij de werf, dan dat van de klant. Zonder straat in het
+werfadres gaat er geen leveradres mee.
+
 Het venster toont bovenaan **Downloaden**, en daaronder de totalen van het bestand. Die zijn altijd gelijk aan
 die van de factuur: wijkt er één cent af, dan wordt het bestand niet gebouwd. Dien het bestand in via uw
 boekhoudpakket of een portaal, of verstuur het rechtstreeks via Peppol (hieronder).

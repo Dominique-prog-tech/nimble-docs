@@ -359,6 +359,10 @@ Si vous transmettez la facture une nouvelle fois, utilisez **Envoyée à nouveau
 et les autorités. Cela prend quelques secondes : la facture y est aussi jointe en PDF, telle que le client la
 reçoit.
 
+Si la facture appartient à un projet avec une adresse de chantier, la facture électronique porte cette adresse comme
+adresse de livraison, avec le nom du chantier. Le pays est celui du chantier ; si le chantier n'a pas de pays, celui
+du client. Sans rue dans l'adresse du chantier, aucune adresse de livraison n'est jointe.
+
 La fenêtre affiche en haut **Télécharger**, et en dessous les totaux du fichier. Ils sont toujours égaux à
 ceux de la facture : s'il y a un cent d'écart, le fichier n'est pas construit. Déposez le fichier via votre
 logiciel comptable ou un portail, ou envoyez-le directement via Peppol (ci-dessous).
