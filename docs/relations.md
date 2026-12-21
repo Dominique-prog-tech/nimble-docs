@@ -65,6 +65,8 @@ Het tabblad **Algemeen** is verdeeld in blokken.
 
 Vul het btw-nummer in en klik op **Ophalen**. Naam, straat, nummer, postcode, gemeente en land worden ingevuld met de gegevens uit de Kruispuntbank van Ondernemingen. Bestaat het nummer niet, dan verschijnt een melding en blijft de fiche ongewijzigd.
 
+Onder de knop staat daarna waar de gegevens vandaan komen: de bron, de datum van de gegevens en of het adres de maatschappelijke zetel of een vestiging is. Gaat het om een natuurlijk persoon, dan staat er ook dat u de gegevens niet voor direct marketing mag gebruiken. Is de KBO even niet bereikbaar, dan meldt het scherm **De KBO is nu niet bereikbaar. Probeer het later opnieuw.** en blijft alles zoals het was.
+
 #### Bestaat deze relatie al?
 
 Bij het bewaren van een **nieuwe** relatie kijkt Nimble na of er al een relatie is met hetzelfde **btw-nummer**,

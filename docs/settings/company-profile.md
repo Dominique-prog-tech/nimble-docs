@@ -299,6 +299,8 @@ loopt erover door — ook op de projectfiche, in de app en in de grafieken. Wett
 
 Vindt de KBO geen onderneming voor dat nummer, dan meldt het scherm **Geen onderneming gevonden voor dat nummer.**
 
+Onder de knop staat daarna waar de gegevens vandaan komen: de bron, de datum van de gegevens en of het adres de maatschappelijke zetel of een vestiging is. Gaat het om een natuurlijk persoon, dan staat er ook dat u de gegevens niet voor direct marketing mag gebruiken. Is de KBO even niet bereikbaar, dan meldt het scherm **De KBO is nu niet bereikbaar. Probeer het later opnieuw.** en blijft alles zoals het was.
+
 ## Adres invullen
 
 - Typ in het veld **Postcode** — kies uit de lijst; de gemeente wordt automatisch ingevuld.

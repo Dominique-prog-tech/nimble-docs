@@ -66,6 +66,8 @@ L'onglet **Général** est divisé en blocs.
 
 Saisissez le numéro de TVA et cliquez sur **Récupérer**. Le nom, la rue, le numéro, le code postal, la commune et le pays sont remplis avec les données de la Banque-Carrefour des Entreprises. Si le numéro n'existe pas, un message s'affiche et la fiche reste inchangée.
 
+Sous le bouton figure ensuite l'origine des données : la source, la date des données et s'il s'agit du siège social ou d'un établissement. S'il s'agit d'une personne physique, il est aussi indiqué que vous ne pouvez pas utiliser les données pour du marketing direct. Si la BCE n'est pas joignable, l'écran affiche **La BCE n'est pas joignable pour le moment. Réessayez plus tard.** et tout reste inchangé.
+
 #### Cette relation existe-t-elle déjà ?
 
 À l'enregistrement d'une **nouvelle** relation, Nimble vérifie s'il existe déjà une relation avec le même

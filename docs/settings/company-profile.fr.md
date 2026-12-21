@@ -307,6 +307,8 @@ légaux restent libres.
 
 Si la BCE ne trouve aucune entreprise pour ce numéro, l'écran affiche **Aucune entreprise trouvée pour ce numéro.**
 
+Sous le bouton figure ensuite l'origine des données : la source, la date des données et s'il s'agit du siège social ou d'un établissement. S'il s'agit d'une personne physique, il est aussi indiqué que vous ne pouvez pas utiliser les données pour du marketing direct. Si la BCE n'est pas joignable, l'écran affiche **La BCE n'est pas joignable pour le moment. Réessayez plus tard.** et tout reste inchangé.
+
 ## Remplir l'adresse
 
 - Tapez dans le champ **Code postal** — choisissez dans la liste ; la commune se remplit automatiquement.

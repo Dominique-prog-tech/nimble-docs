@@ -82,6 +82,8 @@ telefoon te horen krijgt.
 automatisch aan vanuit de Kruispuntbank van Ondernemingen (KBO/BCE), in de taal van uw scherm. Wordt er
 niets gevonden, dan verschijnt een melding en blijven de velden zoals u ze zelf invulde.
 
+Onder de knop staat daarna waar de gegevens vandaan komen: de bron, de datum van de gegevens en of het adres de maatschappelijke zetel of een vestiging is. Gaat het om een natuurlijk persoon, dan staat er ook dat u de gegevens niet voor direct marketing mag gebruiken. Is de KBO even niet bereikbaar, dan meldt het scherm **De KBO is nu niet bereikbaar. Probeer het later opnieuw.** en blijft alles zoals het was.
+
 ### Blok Adres
 
 Het adres van de lead staat in een eigen kaart: **Straat** en **Nr** links, **Postcode** en **Gemeente** rechts. Typ in

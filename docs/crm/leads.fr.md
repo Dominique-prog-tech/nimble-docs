@@ -85,6 +85,8 @@ complète automatiquement le nom et l'adresse depuis la Banque-Carrefour des Ent
 la langue de votre écran. Si rien n'est trouvé, un message s'affiche et les champs restent tels que vous
 les avez saisis.
 
+Sous le bouton figure ensuite l'origine des données : la source, la date des données et s'il s'agit du siège social ou d'un établissement. S'il s'agit d'une personne physique, il est aussi indiqué que vous ne pouvez pas utiliser les données pour du marketing direct. Si la BCE n'est pas joignable, l'écran affiche **La BCE n'est pas joignable pour le moment. Réessayez plus tard.** et tout reste inchangé.
+
 ### Bloc Adresse
 
 L'adresse du lead figure dans une carte à part : **Rue** et **N°** à gauche, **Code postal** et **Commune** à droite.
