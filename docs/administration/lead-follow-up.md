@@ -294,10 +294,24 @@ het project, en probeert Nimble het elke ochtend opnieuw.
 Bij het aanzetten van de functie geldt wat elk project al bereikte als gezien: er verschuift niets. Enkel wat daarna gebeurt,
 verzet een project.
 
+Staat ook de functie **Startklaar vóór de start** aan en brengt de opvolging een project naar de status van de start terwijl het
+niet startklaar is, dan zegt de notitie van die wissel dat ook, met de punten die nog open stonden.
+
 !!! tip "Kies de statussen in de volgorde van het werk"
     Omdat een project enkel vooruit gaat, werkt dit het best wanneer de volgorde bij **Productiestatus** de volgorde van het werk
     volgt. Kiest u na de oplevering een status die hoger in de lijst staat dan die na de start, dan gebeurt er na de oplevering
     niets.
+
+## Startklaar vóór de start
+
+Dit blok staat er enkel wanneer de functie **Startklaar vóór de start** aan staat (zie [Functies](features.md)). Bij
+**Productiestatus die de start betekent** kiest u de productiestatus waarmee voor uw bedrijf de werf begint, bijvoorbeeld
+**In uitvoering**.
+
+Brengt iemand een project naar die status terwijl het niet startklaar is, op de fiche of op het bord, dan vraagt Nimble
+een reden. Dat gebeurt ook altijd wanneer iemand een werkorder op **Bezig** zet. Kiest u **Geen: enkel de werkorder**, dan
+vraagt Nimble het enkel bij de werkorder. De reden komt als notitie bij het project. Niets wordt geblokkeerd. Zie
+[Toch starten](../work/projects.md#toch-starten).
 
 ## Afspraken met klanten
 

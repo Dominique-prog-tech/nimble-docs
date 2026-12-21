@@ -21,7 +21,7 @@ uw keuze.
 | **Nummer** | Het projectnummer |
 | **Naam** | Waar het project over gaat |
 | **Klant** | De relatie waarvoor u werkt |
-| **Status** | **Actief**, **In wacht** of **Afgewerkt** |
+| **Status** | **Actief**, **In wacht** of **Afgewerkt**. Met de functie **Projecten financieel afsluiten** staat bij een afgesloten project het label **Afgesloten** |
 | **Verantwoordelijke** | Wie het project opvolgt. Filter op uw eigen naam om uw projecten te zien |
 | **Startdatum** / **Einde** | Wanneer het werk loopt |
 | **Projecttype** | Wat voor werk het is, bijvoorbeeld Nieuwbouw |
@@ -42,6 +42,8 @@ beheert u onder **Platformbeheer**.
 - Met **Zoeken** filtert u op alles wat in de lijst staat.
 - De drie knoppen naast Zoeken zijn de filter, de kolomkiezer en **Exporteren**.
 - Onderaan kiest u hoeveel rijen u per pagina wil zien.
+- Met de functie **Projecten financieel afsluiten** toont de keuzelijst naast de titel ook **Af te sluiten**: de afgewerkte
+  projecten die nog niet afgesloten zijn. Zie [Meerdere projecten samen afsluiten](#meerdere-projecten-samen-afsluiten).
 
 Rechts zit de lade **Journaal**. Die hoort bij het project waarop uw cursor staat: klik een rij aan en klap
 de lade uit met de pijl. U vindt er de taken, notities, bijlagen en het logboek van dat project, zonder de
@@ -70,6 +72,8 @@ Met **Bord** naast de titel ziet u dezelfde projecten als kaarten, met een kolom
   en rood wanneer ze voorbij is. Gaat een project over zijn termijn, dan krijgt de verantwoordelijke de volgende ochtend een
   taak *Fase over tijd*, één keer per keer dat het project in die status komt.
 - **Sleep** een kaart naar een andere kolom om de status van het project te wijzigen. De termijn begint dan opnieuw te lopen.
+  Met de functie **Startklaar vóór de start** vraagt Nimble een reden wanneer u een project dat niet startklaar is naar de
+  status van de start sleept. Zie [Toch starten](#toch-starten).
 - Met de dubbele pijl rechts in de kolomkop klapt u een kolom **in**: ze wordt een smalle strook met haar naam en het
   aantal kaarten. Klik de pijl opnieuw om ze uit te klappen. Welke kolommen ingeklapt zijn, onthoudt Nimble per gebruiker.
 - Met **Zoek project…** vindt u een project op nummer, naam, werfnaam, klant of gemeente. Een kolom toont
@@ -485,6 +489,27 @@ dan is er nog niets voorbereid.
 
 De open punten van alle projecten samen ziet u op [Openstaande punten](open-points.md).
 
+#### Toch starten
+
+Met de functie **Startklaar vóór de start** aan vraagt Nimble een reden wanneer de werf start terwijl het project niet
+startklaar is. Dat gebeurt op twee momenten:
+
+- u zet een [werkorder](work-orders.md) van het project op **Bezig**;
+- u brengt het project naar de **productiestatus van de start**, op de fiche of door de kaart op het [bord](#het-bord) te
+  slepen. Welke status dat is, kiest u op [Opvolging](../administration/lead-follow-up.md#startklaar-voor-de-start).
+
+Het venster **Project niet startklaar** noemt de verplichte punten die nog open staan, of meldt dat het project geen
+voorbereiding heeft. U hebt dan twee keuzes:
+
+- **Annuleren**: er wordt niets bewaard. U werkt eerst de voorbereiding af.
+- **Toch starten**: u vult bij **Reden** in waarom de werf toch begint, bijvoorbeeld *dringende herstelling, vergunning
+  volgt*. Zonder reden gaat het niet. Nimble bewaart de wijziging, en de reden komt als notitie bij het project, onder
+  **Journaal** › **Notities**, met de punten die nog open stonden.
+
+Niets wordt geblokkeerd: de planning, de app en de werkbonnen werken zoals altijd. Zet
+[De projectfase volgt](../administration/lead-follow-up.md#de-projectfase-volgt) het project vanzelf naar de start, dan vraagt
+niemand iets, maar de notitie van die wissel zegt wel dat het project niet startklaar was.
+
 ### Tabblad Planning
 
 Hier staan de blokken van dit project, dezelfde als op het [planbord](planning.md). Elke rij toont de **Dag**,
@@ -862,6 +887,73 @@ project eerst.*
 
 Wilt u het project toch uitdrukkelijk vrijgeven, vink dan **Toch vrijgeven om te factureren** aan en vul bij
 **Waarom** de reden in. Die reden komt in het logboek van het project. Zonder reden telt de vrijgave niet.
+
+### Tabblad Afsluiten
+
+Met de functie **Projecten financieel afsluiten** aan legt u hier de nacalculatie vast en sluit u een afgewerkt project af.
+U ziet het tabblad als u de cijfers van projecten mag zien; de knoppen ziet wie het project mag bewerken.
+
+![Het tabblad Afsluiten van project P2026-004: het label Afgesloten met de dag en wie het afsloot, de reden over de borg, twee voorwaarden met een groen vinkje (opgeleverd, nacalculatie vastgelegd met de kosten, de opbrengst en de marge) en één met een rood kruisje (nog onbetaald, ingehouden borg inbegrepen), en de knop Heropenen.](../images/project-afsluiten.png)
+
+#### De nacalculatie vastleggen
+
+Het [blok Nacalculatie](#het-blok-nacalculatie) rekent altijd met de prijzen van vandaag. Wijzigt een aankoopprijs, dan
+verschuift de marge van een werf die al lang af is. Met **Nacalculatie vastleggen** bewaart Nimble de cijfers van nu:
+de loonkost, de materiaalkost, de aankopen, de onkosten, de opbrengst, de marge en de uren. Die cijfers verschuiven daarna
+niet meer.
+
+- In het venster vult u eventueel een **Toelichting** in.
+- Is de nacalculatie onvolledig, omdat er een uurkost, een aankoopprijs of een kost ontbreekt, dan zegt het venster dat.
+  U kunt toch vastleggen.
+- Met **Opnieuw vastleggen** legt u de cijfers later opnieuw vast, zolang het project niet afgesloten is. De vorige stand
+  blijft bewaard.
+
+Bij de voorwaarde staat wat er vastgelegd is, bijvoorbeeld *Kosten € 1.955,51, opbrengst € 3.890,80, marge 49,7%*, en
+door wie.
+
+#### De voorwaarden
+
+Het tabblad toont per voorwaarde of ze voldaan is:
+
+| Voorwaarde | Voldaan wanneer |
+|---|---|
+| **Opgeleverd** | De datum bij **Opgeleverd op** op het tabblad [Oplevering](#tabblad-oplevering) is ingevuld |
+| **Nacalculatie vastgelegd** | Er is een vastgelegde nacalculatie |
+| **Volledig gefactureerd** | Het gefactureerde bereikt het afgesproken bedrag. Een project zonder afgesproken bedrag krijgt deze voorwaarde niet |
+| **Volledig betaald** | Alles wat gefactureerd is, is ook betaald. Een ingehouden borg telt als onbetaald |
+
+#### Een project afsluiten
+
+**Project afsluiten** staat er enkel bij een project met de status **Afgewerkt**. Afgesloten is geen nieuwe status:
+het project blijft **Afgewerkt**, met het label **Afgesloten**, de dag en wie het afsloot.
+
+- Is elke voorwaarde voldaan, dan is een reden niet nodig.
+- Is een voorwaarde niet voldaan, dan kunt u het project toch afsluiten, met een **Reden**. Bijvoorbeeld *De borg van 5 %
+  komt pas vrij na de definitieve oplevering*. De reden staat daarna bovenaan het tabblad.
+
+Wordt er na de vastlegging nog iets geboekt, zoals uren, materiaal, een aankoop, een onkost of een factuur, dan staat
+dat bovenaan in een kader, met het verschil in kosten en opbrengst. Op een afgesloten project is dat kader rood: heropen
+het project om de nacalculatie opnieuw vast te leggen. Een gewijzigde aankoopprijs alleen telt niet als boeking.
+
+#### Een project heropenen
+
+Met **Heropenen** is het project niet meer afgesloten. Een reden is altijd nodig. De vastgelegde nacalculaties blijven
+bewaard. Afsluiten en heropenen staan in het **Logboek** van het project.
+
+#### Meerdere projecten samen afsluiten
+
+Kies in de [lijst](#de-lijst) bij de keuzelijst naast de titel **Af te sluiten**. U ziet dan de afgewerkte projecten die nog
+niet afgesloten zijn.
+
+1. Vink rechts de projecten aan die u wilt afsluiten.
+2. Klik op **Afsluiten** in de werkbalk.
+3. Vul in het venster **Projecten afsluiten** een **Reden** in en klik op **Projecten afsluiten**.
+
+Het venster zegt hoeveel van de gekozen projecten afgewerkt en nog open zijn; de andere slaat Nimble over. De voorwaarden
+per project staan niet in dit venster, en daarom is een reden hier altijd nodig.
+
+!!! tip "Eerst vastleggen"
+    Leg de nacalculatie vast vóór u afsluit. Zo bewaart Nimble de marge zoals ze was op het moment dat de werf rond was.
 
 ### Tabblad Documenten
 

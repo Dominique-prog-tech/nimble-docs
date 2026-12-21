@@ -22,7 +22,7 @@ liste ; Nimble retient votre choix.
 | **Numéro** | Le numéro de projet |
 | **Nom** | L'objet du projet |
 | **Client** | La relation pour laquelle vous travaillez |
-| **Statut** | **Actif**, **En attente** ou **Terminé** |
+| **Statut** | **Actif**, **En attente** ou **Terminé**. Avec la fonction **Clôturer financièrement des projets**, un projet clôturé porte l'étiquette **Clôturé** |
 | **Responsable** | Qui suit le projet. Filtrez sur votre nom pour voir vos projets |
 | **Date de début** / **Fin** | La période d'exécution |
 | **Type de projet** | Le type de travail, par exemple une construction neuve |
@@ -43,6 +43,8 @@ Ces listes se gèrent sous **Administration**.
 - **Rechercher** filtre sur tout ce qui figure dans la liste.
 - Les trois boutons à côté de Rechercher sont le filtre, le sélecteur de colonnes et **Exporter**.
 - En bas, vous choisissez le nombre de lignes par page.
+- Avec la fonction **Clôturer financièrement des projets**, la liste déroulante à côté du titre propose aussi **À clôturer** :
+  les projets terminés qui ne sont pas encore clôturés. Voir [Clôturer plusieurs projets ensemble](#cloturer-plusieurs-projets-ensemble).
 
 À droite se trouve le tiroir **Journal**. Il correspond au projet sur lequel se trouve votre curseur :
 cliquez sur une ligne et dépliez le tiroir avec la flèche. Vous y trouvez les tâches, notes, pièces jointes
@@ -71,6 +73,8 @@ Votre choix entre **Liste**, **Tableau** et **Chronologie** est conservé.
   de la moitié du délai et en rouge lorsqu'il est dépassé. Si un projet dépasse son délai, le responsable reçoit le
   lendemain matin une tâche *Phase dépassée*, une seule fois chaque fois que le projet arrive dans ce statut.
 - **Glissez** une carte vers une autre colonne pour changer le statut du projet. Le délai recommence alors à courir.
+  Avec la fonction **Prêt avant de démarrer**, Nimble demande un motif lorsque vous glissez un projet qui n'est pas prêt vers
+  le statut du démarrage. Voir [Démarrer quand même](#demarrer-quand-meme).
 - Avec la double flèche à droite de l'en-tête, vous **repliez** une colonne : elle devient une bande étroite avec son nom
   et le nombre de cartes. Cliquez à nouveau sur la flèche pour la déplier. Nimble retient par utilisateur les colonnes
   repliées.
@@ -501,6 +505,27 @@ n'a encore été préparé.
 
 Les points ouverts de tous les projets figurent ensemble dans [Points ouverts](open-points.md).
 
+#### Démarrer quand même
+
+Avec la fonction **Prêt avant de démarrer** activée, Nimble demande un motif lorsque le chantier démarre alors que le projet
+n'est pas prêt. Cela se produit à deux moments :
+
+- vous passez un [ordre de travail](work-orders.md) du projet sur **En cours** ;
+- vous amenez le projet au **statut de production du démarrage**, sur la fiche ou en glissant la carte sur le
+  [tableau](#le-tableau). Vous choisissez ce statut dans [Suivi](../administration/lead-follow-up.md#pret-avant-de-demarrer).
+
+La fenêtre **Projet pas prêt à démarrer** cite les points obligatoires encore ouverts, ou signale que le projet n'a pas de
+préparation. Vous avez alors deux choix :
+
+- **Annuler** : rien n'est enregistré. Vous terminez d'abord la préparation.
+- **Démarrer quand même** : sous **Motif**, vous indiquez pourquoi le chantier démarre quand même, par exemple *réparation
+  urgente, permis à suivre*. Sans motif, ce n'est pas possible. Nimble enregistre la modification, et le motif est ajouté en
+  note au projet, sous **Journal** › **Notes**, avec les points qui étaient encore ouverts.
+
+Rien n'est bloqué : le planning, l'application et les bons de travail fonctionnent comme toujours. Si
+[La phase du projet suit](../administration/lead-follow-up.md#la-phase-du-projet-suit) amène le projet automatiquement au
+démarrage, personne ne reçoit de question, mais la note de ce changement indique que le projet n'était pas prêt.
+
 ### Onglet Planning
 
 Ici figurent les blocs de ce projet, les mêmes que sur le [tableau de planning](planning.md). Chaque ligne indique
@@ -890,6 +915,74 @@ lisez *Enregistrez d'abord le projet.*
 Pour autoriser malgré tout la facturation de façon explicite, cochez **Autoriser malgré tout la
 facturation** et indiquez le motif sous **Pourquoi**. Ce motif figure dans l'historique du projet. Sans
 motif, l'autorisation ne compte pas.
+
+### Onglet Clôture
+
+Avec la fonction **Clôturer financièrement des projets** activée, vous enregistrez ici le post-calcul et clôturez un projet
+terminé. Vous voyez l'onglet si vous pouvez voir les chiffres des projets ; les boutons sont visibles pour qui peut modifier le
+projet.
+
+![L'onglet Clôture du projet P2026-004 : l'étiquette Clôturé avec la date et qui l'a clôturé, le motif sur la retenue de garantie, deux conditions avec une coche verte (réceptionné, post-calcul enregistré avec les coûts, les produits et la marge) et une avec une croix rouge (encore impayé, retenue de garantie comprise), et le bouton Rouvrir.](../images/project-afsluiten-fr.png)
+
+#### Enregistrer le post-calcul
+
+Le [bloc Post-calcul](#le-bloc-post-calcul) calcule toujours avec les prix d'aujourd'hui. Si un prix d'achat change, la marge
+d'un chantier terminé depuis longtemps bouge. Avec **Enregistrer le post-calcul**, Nimble conserve les chiffres actuels : le
+coût de la main-d'œuvre, le coût du matériel, les achats, les dépenses, les produits, la marge et les heures. Ces chiffres ne
+bougent plus ensuite.
+
+- Dans la fenêtre, vous indiquez éventuellement une **Remarque**.
+- Si le post-calcul est incomplet, parce qu'un coût horaire, un prix d'achat ou un coût manque, la fenêtre le signale. Vous
+  pouvez quand même enregistrer.
+- Avec **Enregistrer à nouveau**, vous enregistrez les chiffres plus tard une nouvelle fois, tant que le projet n'est pas
+  clôturé. L'état précédent reste conservé.
+
+Sous la condition figure ce qui a été enregistré, par exemple *Coûts 1 955,51 €, produits 3 890,80 €, marge 49,7%*, et par qui.
+
+#### Les conditions
+
+L'onglet indique pour chaque condition si elle est remplie :
+
+| Condition | Remplie lorsque |
+|---|---|
+| **Réceptionné** | La date sous **Réceptionné le** de l'onglet [Réception](#onglet-reception) est remplie |
+| **Post-calcul enregistré** | Un post-calcul a été enregistré |
+| **Entièrement facturé** | Le montant facturé atteint le montant convenu. Un projet sans montant convenu n'a pas cette condition |
+| **Entièrement payé** | Tout ce qui a été facturé est aussi payé. Une retenue de garantie compte comme impayée |
+
+#### Clôturer un projet
+
+**Clôturer le projet** n'apparaît que pour un projet au statut **Terminé**. Clôturé n'est pas un nouveau statut : le projet
+reste **Terminé**, avec l'étiquette **Clôturé**, la date et qui l'a clôturé.
+
+- Si toutes les conditions sont remplies, un motif n'est pas nécessaire.
+- Si une condition n'est pas remplie, vous pouvez quand même clôturer le projet, avec un **Motif**. Par exemple *La garantie
+  de 5 % n'est libérée qu'après la réception définitive*. Le motif figure ensuite en haut de l'onglet.
+
+Si quelque chose est encore comptabilisé après l'enregistrement, comme des heures, du matériel, un achat, une dépense ou une
+facture, un cadre l'indique en haut, avec la différence de coûts et de produits. Sur un projet clôturé, ce cadre est rouge :
+rouvrez le projet pour enregistrer à nouveau le post-calcul. Un prix d'achat modifié seul ne compte pas comme une écriture.
+
+#### Rouvrir un projet
+
+Avec **Rouvrir**, le projet n'est plus clôturé. Un motif est toujours nécessaire. Les post-calculs enregistrés restent
+conservés. La clôture et la réouverture figurent dans l'**Historique** du projet.
+
+#### Clôturer plusieurs projets ensemble
+
+Dans la [liste](#la-liste), choisissez **À clôturer** dans la liste déroulante à côté du titre. Vous voyez alors les projets
+terminés qui ne sont pas encore clôturés.
+
+1. Cochez à droite les projets que vous voulez clôturer.
+2. Cliquez sur **Clôturer** dans la barre d'outils.
+3. Dans la fenêtre **Clôturer des projets**, indiquez un **Motif** et cliquez sur **Clôturer des projets**.
+
+La fenêtre indique combien des projets choisis sont terminés et encore ouverts ; Nimble ignore les autres. Les conditions par
+projet ne figurent pas dans cette fenêtre, c'est pourquoi un motif est toujours nécessaire ici.
+
+!!! tip "Enregistrez d'abord"
+    Enregistrez le post-calcul avant de clôturer. Nimble conserve ainsi la marge telle qu'elle était au moment où le chantier
+    était terminé.
 
 ### Onglet Documents
 

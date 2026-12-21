@@ -118,6 +118,11 @@ préparation, le chantier n'est pas prêt.
     **À démarrer** — c'est alors la question que vous vous posez. Dès que le chantier est **En cours** ou
     **Terminé**, les points restent affichés comme référence de ce qui était en ordre avant le démarrage.
 
+Avec la fonction **Prêt avant de démarrer** activée, Nimble demande un motif lorsque vous passez un ordre de travail sur
+**En cours** alors que le projet n'est pas prêt. Vous choisissez **Annuler**, ou vous indiquez un motif et choisissez
+**Démarrer quand même** : l'ordre de travail passe sur **En cours** et le motif est ajouté en note au projet. Voir
+[Démarrer quand même](projects.md#demarrer-quand-meme).
+
 ## Supprimer un ordre de travail
 
 Ce n'est possible **que si aucun bon de travail n'y est rattaché**. S'il y en a, Nimble refuse et indique

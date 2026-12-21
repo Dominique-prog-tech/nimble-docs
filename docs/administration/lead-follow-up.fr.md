@@ -302,10 +302,24 @@ Jusque-là, une note figure sur le projet et Nimble réessaie chaque matin.
 À l'activation de la fonction, ce que chaque projet a déjà atteint compte comme vu : rien ne bouge. Seul ce qui se passe ensuite
 déplace un projet.
 
+Si la fonction **Prêt avant de démarrer** est aussi activée et que le suivi amène un projet au statut du démarrage alors qu'il
+n'est pas prêt, la note de ce changement le dit aussi, avec les points qui étaient encore ouverts.
+
 !!! tip "Choisissez les statuts dans l'ordre du travail"
     Comme un projet ne fait qu'avancer, cela fonctionne le mieux quand l'ordre des **Statuts de production** suit l'ordre du travail.
     Si vous choisissez après la réception un statut placé plus haut dans la liste que celui du début du chantier, rien ne se passe
     après la réception.
+
+## Prêt avant de démarrer
+
+Ce bloc n'apparaît que lorsque la fonction **Prêt avant de démarrer** est activée (voir [Fonctions](features.md)). Sous
+**Statut de production qui marque le démarrage**, vous choisissez le statut de production avec lequel le chantier commence
+pour votre entreprise, par exemple **En cours**.
+
+Si quelqu'un amène un projet à ce statut alors qu'il n'est pas prêt, sur la fiche ou sur le tableau, Nimble demande un motif.
+C'est aussi toujours le cas quand quelqu'un passe un ordre de travail sur **En cours**. Si vous choisissez **Aucun : uniquement
+l'ordre de travail**, Nimble ne le demande que pour l'ordre de travail. Le motif est ajouté en note au projet. Rien n'est
+bloqué. Voir [Démarrer quand même](../work/projects.md#demarrer-quand-meme).
 
 ## Rendez-vous avec les clients
 

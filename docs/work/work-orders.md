@@ -114,6 +114,10 @@ werf niet startklaar.
     starten** staat — dan is het ook de vraag die u zich stelt. Zodra de werf **Bezig** of **Afgewerkt**
     is, blijven de punten staan als naslag van wat er vóór de start in orde was, en zegt het scherm dat.
 
+Met de functie **Startklaar vóór de start** aan vraagt Nimble een reden wanneer u een werkorder op **Bezig** zet terwijl het
+project niet startklaar is. U kiest **Annuleren**, of vult een reden in en kiest **Toch starten**: de werkorder gaat op
+**Bezig** en de reden komt als notitie bij het project. Zie [Toch starten](projects.md#toch-starten).
+
 ## Een werkorder verwijderen
 
 Dat kan **alleen wanneer er geen werkbonnen onder hangen**. Zijn die er wel, dan weigert Nimble en zegt
