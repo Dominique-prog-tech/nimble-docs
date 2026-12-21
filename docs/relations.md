@@ -21,8 +21,12 @@ Klik in de zijbalk op **CRM → Relaties**.
 
 ![De relatielijst met de kolommen Naam, Btw-nummer, Gemeente, Taal, Type en Aangemaakt.](images/relaties-lijst.png)
 
-- **Zoeken en filteren** — gebruik de rasterzoekfunctie om snel een relatie te vinden.
-- **Exporteren** — exporteer de lijst naar Excel of CSV.
+- **Zoeken** — typ in de zoekbalk. Nimble zoekt op naam, btw-nummer, gemeente, taal en type; typt u meer woorden, dan
+  moet elk woord ergens in de rij staan (*gent bv* vindt de bv's in Gent). Een btw-nummer vindt u ook in een andere schrijfwijze:
+  *8745.519.010* vindt *BE8745519010*. Het zoeken gebeurt in de databank, dus het blijft even snel met duizenden relaties.
+- **Sorteren** — klik op de titel van een kolom.
+- **Exporteren** — exporteer de lijst naar Excel of CSV, met de zoekterm en de sortering die u koos. Eén export bevat
+  hoogstens 5.000 relaties; zijn het er meer, dan zegt Nimble dat het bestand niet alles bevat. Verfijn dan uw zoekterm.
 - **Nieuw** — klik op **Nieuwe relatie**.
 - **Inlezen** leest een lijst relaties in uit Excel of CSV. U ziet de knop als de functie [Gegevens inlezen](administration/data-import.md)
   aan staat en u relaties mag wijzigen.

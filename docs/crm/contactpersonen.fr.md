@@ -26,14 +26,18 @@ Cliquez sur **CRM → Personnes de contact** dans la barre latérale.
 
 ![La liste des contacts avec la colonne Relations remplie.](../images/contactpersonen-lijst-fr.png)
 
-La recherche porte sur toutes les colonnes, y compris **Relations** : tapez un nom pour voir qui y travaille. Une personne liée à aucune relation affiche le message *liée à aucune relation* ; vous la retrouvez donc également ici.
+La recherche porte sur toutes les colonnes, y compris **Relations** : tapez un nom pour voir qui y travaille. Si vous tapez
+plusieurs mots, chaque mot doit figurer quelque part dans la ligne (*gérant peeters*). Un numéro de téléphone ou de GSM se trouve
+aussi dans une autre notation : *0477 73 09 28* trouve *+32 477/73.09.28*. La recherche et le tri se font dans la base de données,
+ils restent donc aussi rapides avec des milliers de personnes. Le tri sur **Relations** se fait sur la première relation de la ligne. Une personne liée à aucune relation affiche le message *liée à aucune relation* ; vous la retrouvez donc également ici.
 
 - **Nouveau** — cliquez sur **Nouvelle personne de contact**. Ce bouton n'apparaît que si vous pouvez modifier les relations.
 - **Importer** importe une liste de personnes de contact depuis Excel ou CSV. Vous voyez le bouton si
   la fonction [Importer des données](../administration/data-import.md) est activée et que vous pouvez modifier les relations.
 - **Modifier** — **double-cliquez** une ligne.
 - **Aller au client** — cliquez un nom dans la colonne **Relations** ; la fiche client s'ouvre directement.
-- **Exporter** — la liste vers Excel ou CSV.
+- **Exporter** — la liste vers Excel ou CSV, avec la recherche et le tri choisis ; au plus 5.000 personnes par exportation.
+  S'il y en a plus, Nimble indique que le fichier n'est pas complet.
 - **Journal** — cliquez à droite sur le rail **Journal** pour le côté de la personne sélectionnée :
     - **Tâches** — ce qui doit encore être fait pour cette personne.
     - **Notes** — ce que vous notez vous-même sur cette personne. Voir [Notes](../notities.fr.md).
