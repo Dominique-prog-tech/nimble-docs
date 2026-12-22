@@ -162,6 +162,8 @@ Avec la fonction **Décision attendue sur les devis** activée, le vendeur note 
 [Devis](quotes.md)). Le bloc **Décisions attendues**, au-dessus des devis en cours, compte alors les devis sans décision, en cours ou
 échus, par mois où le client devrait décider : le nombre et le montant hors TVA, pour les variantes la plus chère.
 
+![Le bloc Décisions attendues : en haut Dépassée en rouge, en dessous trois mois et en bas Sans date, chacun avec le nombre de devis et le montant.](../images/statistieken-verwachte-beslissingen-fr.png)
+
 - **Dépassée** (en rouge) figure en haut : les devis dont la décision attendue est déjà passée. Le moment d'appeler le client.
 - Ensuite les mois, le plus proche d'abord. Une date d'aujourd'hui compte dans ce mois.
 - **Sans date** figure en bas : les devis sur lesquels personne n'a noté de date.
