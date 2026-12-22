@@ -143,6 +143,18 @@ Een streepje betekent dat er niets te meten is, bijvoorbeeld geen enkele besliss
 - **Slaagpercentage per leadbron** toont per bron hoeveel van de besliste offertes goedgekeurd werden. De bron komt van de lead
   waaruit de offerte gemaakt is. Dit blok ziet u enkel met het recht om leads te bekijken.
 
+### Per maand
+
+De tabel **Per maand** zet voor elke maand van de periode op één regel wat er verkocht is, hoeveel offertes goedgekeurd en niet
+goedgekeurd werden, en het slaagpercentage van die maand. Alles telt op de dag dat de klant besliste. Zonder beslissing in die maand
+staat er een streepje bij het slaagpercentage.
+
+Met de functie **Verwachte beslissing op offertes** aan staan er ook de **verwachte beslissingen**: hoeveel offertes de klant in die
+maand nog zou beslissen, en voor welk bedrag. De tabel loopt dan door in de komende maanden. Een offerte waarvan de verwachte datum
+voorbij is, staat niet in de tabel maar bij **Voorbij** in het blok [Verwachte beslissingen](#verwachte-beslissingen).
+
+Klik op een onderstreept getal om die offertes in de offertelijst te zien.
+
 ### Lopende offertes
 
 Onderaan staan de lopende offertes van de gekozen verkoper, de oudste bovenaan. De verlopen offertes staan er niet in: het nummer, de klant, de offertedatum, het bedrag

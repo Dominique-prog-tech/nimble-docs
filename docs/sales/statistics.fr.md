@@ -148,6 +148,18 @@ Un tiret signifie qu'il n'y a rien à mesurer, par exemple aucune décision sur 
 - **Taux de réussite par source de lead** montre par source combien de devis décidés ont été acceptés. La source vient du lead à
   partir duquel le devis a été créé. Ce bloc n'apparaît qu'avec le droit de consulter les leads.
 
+### Par mois
+
+Le tableau **Par mois** indique sur une ligne, pour chaque mois de la période, ce qui a été vendu, combien de devis ont été acceptés et
+non acceptés, et le taux de réussite de ce mois. Tout est compté le jour où le client a décidé. Sans décision ce mois-là, le taux de
+réussite affiche un tiret.
+
+Avec la fonction **Décision attendue sur les devis** activée, les **décisions attendues** y figurent aussi : combien de devis le client
+devrait encore décider ce mois-là, et pour quel montant. Le tableau se prolonge alors dans les mois à venir. Un devis dont la date
+attendue est dépassée ne figure pas dans le tableau mais sous **Dépassée** dans le bloc [Décisions attendues](#decisions-attendues).
+
+Cliquez sur un nombre souligné pour voir ces devis dans la liste des devis.
+
 ### Devis en cours
 
 En bas figurent les devis en cours du vendeur choisi, les plus anciens en haut. Les devis échus n'y figurent pas : le numéro, le client, la date du devis, le montant
