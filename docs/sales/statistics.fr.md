@@ -107,7 +107,7 @@ Les devis sans vendeur se choisissent avec **Sans vendeur**.
 Avec la fonction [Un vendeur ne voit que ses propres ventes](../administration/roles.md#uniquement-ses-propres-ventes) activée, un
 vendeur sans le droit **Voir toutes les ventes** ne voit que ses propres chiffres, sans le choix **Vendeur**.
 
-![L'onglet Aperçu des ventes avec le choix Vendeur, les cinq chiffres Vendu, Taux de réussite, Valeur moyenne d'une commande, Devis en cours et Échus sans décision, le graphique Vendu par mois, l'anneau du taux de réussite en vert et rouge avec en dessous accepté et non accepté, et en bas le début du taux de réussite par source de lead.](../images/statistieken-verkoopoverzicht-fr.png)
+![L'onglet Aperçu des ventes avec le choix Vendeur, les cinq chiffres Vendu, Taux de réussite, Valeur moyenne d'une commande, Devis en cours et Échus sans décision, le graphique Vendu par mois, l'anneau du taux de réussite en vert et rouge avec en dessous accepté et non accepté, et en bas le début du tableau Par mois.](../images/statistieken-verkoopoverzicht-fr.png)
 
 ### Comment on compte
 
@@ -157,6 +157,8 @@ réussite affiche un tiret.
 Avec la fonction **Décision attendue sur les devis** activée, les **décisions attendues** y figurent aussi : combien de devis le client
 devrait encore décider ce mois-là, et pour quel montant. Le tableau se prolonge alors dans les mois à venir. Un devis dont la date
 attendue est dépassée ne figure pas dans le tableau mais sous **Dépassée** dans le bloc [Décisions attendues](#decisions-attendues).
+
+![Le tableau Par mois : une ligne par mois avec le montant vendu, accepté, non accepté, le taux de réussite, les décisions attendues et le montant attendu. Les derniers mois sont encore à venir et n'affichent que les décisions attendues.](../images/statistieken-per-maand-fr.png)
 
 Cliquez sur un nombre souligné pour voir ces devis dans la liste des devis.
 

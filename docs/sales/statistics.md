@@ -103,7 +103,7 @@ verkoper kiest u met **Zonder verkoper**.
 Met de functie [Een verkoper ziet enkel zijn eigen verkoop](../administration/roles.md#enkel-de-eigen-verkoop) aan ziet een verkoper
 zonder het recht **Alle verkoop zien** enkel zijn eigen cijfers, zonder de keuze **Verkoper**.
 
-![Het tabblad Verkoopoverzicht met de keuze Verkoper, de vijf cijfers Verkocht, Slaagpercentage, Gemiddelde orderwaarde, Lopende offertes en Verlopen zonder beslissing, de grafiek Verkocht per maand, de donut met het slaagpercentage in groen en rood met daaronder goedgekeurd en niet goedgekeurd, en onderaan het begin van het slaagpercentage per leadbron.](../images/statistieken-verkoopoverzicht.png)
+![Het tabblad Verkoopoverzicht met de keuze Verkoper, de vijf cijfers Verkocht, Slaagpercentage, Gemiddelde orderwaarde, Lopende offertes en Verlopen zonder beslissing, de grafiek Verkocht per maand, de donut met het slaagpercentage in groen en rood met daaronder goedgekeurd en niet goedgekeurd, en onderaan het begin van de tabel Per maand.](../images/statistieken-verkoopoverzicht.png)
 
 ### Hoe er geteld wordt
 
@@ -152,6 +152,8 @@ staat er een streepje bij het slaagpercentage.
 Met de functie **Verwachte beslissing op offertes** aan staan er ook de **verwachte beslissingen**: hoeveel offertes de klant in die
 maand nog zou beslissen, en voor welk bedrag. De tabel loopt dan door in de komende maanden. Een offerte waarvan de verwachte datum
 voorbij is, staat niet in de tabel maar bij **Voorbij** in het blok [Verwachte beslissingen](#verwachte-beslissingen).
+
+![De tabel Per maand: een rij per maand met het verkochte bedrag, goedgekeurd, niet goedgekeurd, slaagpercentage, verwachte beslissingen en verwacht bedrag. De onderste maanden moeten nog komen en tonen enkel de verwachte beslissingen.](../images/statistieken-per-maand.png)
 
 Klik op een onderstreept getal om die offertes in de offertelijst te zien.
 
