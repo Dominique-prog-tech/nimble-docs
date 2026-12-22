@@ -14,7 +14,7 @@ vous rouvrez l'écran plus tard, il se présente dans la vue que vous avez utili
 
 ### Liste
 
-![La liste des devis avec les colonnes Numéro, Client, Date, Valable jusqu'au, Montant et Statut. Deux devis
+![La liste des devis avec les colonnes Numéro, Client, Date, Valable jusqu'au, Montant, Statut et Vendeur. Deux devis
 envoyés ont dépassé leur date de validité : la colonne Valable jusqu'au indique Échu en rouge.](../images/offertes-lijst-fr.png)
 
 | Colonne | Ce que vous voyez |

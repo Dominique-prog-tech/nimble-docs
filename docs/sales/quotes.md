@@ -14,7 +14,7 @@ scherm later opnieuw, dan staat het op de weergave die u het laatst gebruikte.
 
 ### Lijst
 
-![De offertelijst met de kolommen Nummer, Klant, Datum, Geldig tot, Bedrag en Status. Twee verstuurde
+![De offertelijst met de kolommen Nummer, Klant, Datum, Geldig tot, Bedrag, Status en Verkoper. Twee verstuurde
 offertes zijn over hun geldigheidsdatum: de kolom Geldig tot toont in het rood Verlopen.](../images/offertes-lijst.png)
 
 | Kolom | Wat u ziet |
