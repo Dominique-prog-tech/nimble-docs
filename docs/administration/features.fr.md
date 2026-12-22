@@ -49,9 +49,9 @@ consulter la fiche d'entreprise voit l'état de chaque fonction, avec en haut *V
 pas les activer ou les désactiver. Il faut pour cela le droit de modifier la fiche d'entreprise.* Vous attribuez les
 droits dans [Rôles](roles.md).
 
-Deux fonctions déterminent elles-mêmes ce que les rôles peuvent faire : **Droits par action** et **Masquer les rendez-vous des
-autres**. Si vous en désactivez une, un rôle peut plus qu'avant, sans que personne ne touche aux rôles. Seul qui peut aussi gérer
-les **rôles** peut donc les activer ou les désactiver. Celui qui peut seulement modifier la fiche d'entreprise voit leur
+Trois fonctions déterminent elles-mêmes ce que les rôles peuvent faire : **Droits par action**, **Masquer les rendez-vous des
+autres** et **Un vendeur ne voit que ses propres ventes**. Si vous en désactivez une, un rôle peut plus qu'avant, sans que personne ne
+touche aux rôles. Seul qui peut aussi gérer les **rôles** peut donc les activer ou les désactiver. Celui qui peut seulement modifier la fiche d'entreprise voit leur
 interrupteur figé, avec en dessous *Cette fonction détermine ce que les rôles peuvent faire : seul qui gère les rôles peut
 l'activer ou la désactiver.*
 
@@ -89,6 +89,9 @@ l'activer ou la désactiver.*
 | **Projet et chantier sur la facture** | Vente | Si une facture est liée à un projet, le projet et l'adresse du chantier figurent sur le document, sous les dates | [TVA, projet et chantier sur le document](../sales/invoices.md#tva-projet-et-chantier-sur-le-document) |
 | **Confirmer à 0 % de TVA sans mention** | Vente | Si un code TVA applique 0 % sans mention légale, comme un taux zéro, Finaliser demande d'abord une confirmation, avec le conseil de choisir le code d'autoliquidation en cas de TVA autoliquidée | [Finaliser](../sales/invoices.md#finaliser) |
 | **Aperçu des ventes par vendeur** | Vente | Un onglet Aperçu des ventes dans Statistiques : par vendeur, ce qu'il a vendu par mois, ses devis en cours, la part de ses devis décidés qui ont été acceptés (aussi par source de lead) et la valeur moyenne de ses commandes. Chaque chiffre ouvre les devis qui le composent | [Aperçu des ventes](../sales/statistics.md#apercu-des-ventes) |
+| **Un vendeur ne voit que ses propres ventes** | Vente | Sans le droit Voir toutes les ventes, un utilisateur ne voit que les leads, devis et projets dont il est le vendeur, ainsi que les leads sans vendeur. L'aperçu des ventes ne montre alors que lui-même, et les chiffres de toute l'entreprise disparaissent | [Uniquement ses propres ventes](roles.md#uniquement-ses-propres-ventes) |
+| **Décision attendue sur les devis** | Vente | Sur un devis, le vendeur note quand le client devrait décider. L'aperçu des ventes montre par mois combien de devis attendent une décision et pour quel montant, avec à part ce qui est déjà dépassé | [Décisions attendues](../sales/statistics.md#decisions-attendues) |
+| **Le lead suit le devis** | Vente | Un lead passe de lui-même à une phase suivante quand un devis est créé à partir de lui, et passe à Perdu quand tous ses devis sont refusés. Vous choisissez la phase dans Suivi | [La phase du lead suit](lead-follow-up.md#la-phase-du-lead-suit) |
 | **Demandes de prix** | Achats | Demande les mêmes postes d'un devis ou d'un projet à plusieurs fournisseurs ou sous-traitants, chacun dans son propre e-mail. Vous enregistrez la réponse de chacun, comparez les prix et reprenez le prix choisi dans le devis ou dans une commande | [Demandes de prix](../purchasing/price-requests.md) |
 | **Suivi des achats** | Achats | Montre quelles livraisons ont dépassé leur date prévue, avec une carte sur le tableau de bord. La tournée du matin crée une tâche pour une livraison en retard, et une tâche pour commander le matériel quand un chantier qui démarre bientôt n'a pas encore tout commandé | [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
 | **Fichier de paiement (SEPA)** | Achats | Choisissez les factures d'achat approuvées que vous payez et créez-en un seul fichier SEPA, à charger dans votre banque. Nimble retient quelles factures se trouvent dans le fichier jusqu'à leur paiement ; le fournisseur reçoit son compte sur la fiche relation | [Payer](../purchasing/payments.md) |
@@ -234,6 +237,12 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   corrections réapparaissent quand vous réactivez la fonction.
 - **Aperçu des ventes par vendeur** : l'onglet **Aperçu des ventes** disparaît des Statistiques, et la liste des devis perd la colonne
   **Vendeur**. Un lien vers un clic sur un chiffre affiche alors simplement toute la liste. Rien n'est enregistré, rien ne se perd donc.
+- **Un vendeur ne voit que ses propres ventes** : chacun voit de nouveau tous les leads, devis et projets et les chiffres de toute
+  l'entreprise. Le droit **Voir toutes les ventes** reste sur les rôles et compte de nouveau quand vous activez la fonction.
+- **Décision attendue sur les devis** : le champ sur le devis, la colonne dans la liste des devis et le bloc dans l'aperçu des ventes
+  disparaissent. Les dates restent enregistrées sur les devis et reviennent quand vous réactivez la fonction.
+- **Le lead suit le devis** : un devis nouveau ou refusé ne déplace plus le lead, et les deux choix disparaissent de Suivi. Ils restent
+  enregistrés. Le choix après un devis envoyé existait avant cette fonction et continue de fonctionner.
 
 ## Voir aussi
 

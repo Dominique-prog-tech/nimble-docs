@@ -262,8 +262,16 @@ Un lead peut passer automatiquement à une phase suivante :
 - **Après un rendez-vous vers** : la phase pour un lead qui a un rendez-vous dans l'agenda.
 - **Après un devis envoyé vers** : la phase pour un lead dont un devis a été envoyé.
 
+Avec la fonction **Le lead suit le devis** activée sur la page [Fonctions](features.md), deux choix s'ajoutent :
+
+- **Après un nouveau devis vers** : la phase pour un lead à partir duquel un devis a été créé.
+- **Lead perdu quand tous ses devis sont refusés** : dès que le dernier devis d'un lead ouvert est refusé, à la main ou en ligne par
+  le client, le lead passe à la phase Perdu. S'il reste un devis en brouillon, envoyé ou accepté, il ne bouge pas. La raison de la
+  perte devient *Devis refusé* avec le numéro du devis ; vous pouvez la modifier ensuite.
+
 Choisissez **pas automatiquement** pour changer la phase vous-même. Un lead ne fait qu'avancer : s'il est déjà plus loin, ou s'il
-est gagné, perdu ou en pause, il ne bouge pas. Le changement figure dans l'historique du lead. Voir aussi
+est gagné, perdu ou en pause, il ne bouge pas. Un devis accepté fait toujours passer le lead à Gagné, même sans ces choix. Le
+changement figure dans l'historique du lead. Voir aussi
 [La phase suit le rendez-vous et le devis](../crm/leads.md#la-phase-suit-le-rendez-vous-et-le-devis).
 
 ## La phase du projet suit

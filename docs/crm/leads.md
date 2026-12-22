@@ -152,7 +152,8 @@ notities aan te hangen. Bewaar ze eerst.
 ## De fase volgt de afspraak en de offerte
 
 Op **Platformbeheer → Opvolging** kan uw bedrijf instellen dat een lead vanzelf naar een volgende fase gaat na een afspraak of een
-verstuurde offerte (zie [Opvolging](../administration/lead-follow-up.md)). Een lead gaat enkel vooruit: staat hij al verder, of is hij
+verstuurde offerte (zie [Opvolging](../administration/lead-follow-up.md)). Met de functie **De lead volgt de offerte** aan ook na een
+nieuwe offerte, en gaat hij op Verloren wanneer al zijn offertes geweigerd zijn. Een lead gaat enkel vooruit: staat hij al verder, of is hij
 gewonnen, verloren of gepauzeerd, dan blijft hij staan. Lukt de wissel niet omdat de nieuwe fase een veld vraagt dat nog leeg is, dan
 staat er een notitie op de lead met de reden.
 

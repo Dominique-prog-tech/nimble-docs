@@ -156,7 +156,8 @@ rattacher des tâches ou des notes. Enregistrez-le d'abord.
 ## La phase suit le rendez-vous et le devis
 
 Sur **Administration → Suivi**, votre entreprise peut régler qu'un lead passe automatiquement à une phase suivante après un
-rendez-vous ou un devis envoyé (voir [Suivi](../administration/lead-follow-up.md)). Un lead ne fait qu'avancer : s'il est déjà plus
+rendez-vous ou un devis envoyé (voir [Suivi](../administration/lead-follow-up.md)). Avec la fonction **Le lead suit le devis** activée,
+aussi après un nouveau devis, et il passe à Perdu quand tous ses devis sont refusés. Un lead ne fait qu'avancer : s'il est déjà plus
 loin, ou s'il est gagné, perdu ou en pause, il ne bouge pas. Si le changement échoue parce que la nouvelle phase demande un champ
 encore vide, une note avec la raison figure sur le lead.
 

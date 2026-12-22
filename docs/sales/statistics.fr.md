@@ -104,6 +104,9 @@ L'onglet **Aperçu des ventes** suit par vendeur ce qu'il a vendu et ce qui est 
 qui vous voulez voir ; par défaut, **Tous les vendeurs** sont regroupés. Qui n'est vendeur d'aucun devis n'est pas dans la liste.
 Les devis sans vendeur se choisissent avec **Sans vendeur**.
 
+Avec la fonction [Un vendeur ne voit que ses propres ventes](../administration/roles.md#uniquement-ses-propres-ventes) activée, un
+vendeur sans le droit **Voir toutes les ventes** ne voit que ses propres chiffres, sans le choix **Vendeur**.
+
 ![L'onglet Aperçu des ventes avec le choix Vendeur, les cinq chiffres Vendu, Taux de réussite, Valeur moyenne d'une commande, Devis en cours et Échus sans décision, le graphique Vendu par mois, l'anneau du taux de réussite en vert et rouge avec en dessous accepté et non accepté, le taux de réussite par source de lead et la liste des devis en cours.](../images/statistieken-verkoopoverzicht-fr.png)
 
 ### Comment on compte
@@ -152,6 +155,19 @@ hors TVA, le **dernier contact** et **valable jusqu'au**. Le dernier contact est
 moment de suivi y a été noté. Avec la fonction **Moments de suivi sur les devis** activée, la **prochaine étape** du dernier moment de
 suivi s'affiche aussi (voir [Noter un moment de suivi](quotes.md#noter-un-moment-de-suivi)). **Double-cliquez** une ligne pour ouvrir
 le devis.
+
+### Décisions attendues
+
+Avec la fonction **Décision attendue sur les devis** activée, le vendeur note sur un devis quand le client devrait décider (voir
+[Devis](quotes.md)). Le bloc **Décisions attendues**, au-dessus des devis en cours, compte alors les devis sans décision, en cours ou
+échus, par mois où le client devrait décider : le nombre et le montant hors TVA, pour les variantes la plus chère.
+
+- **Dépassée** (en rouge) figure en haut : les devis dont la décision attendue est déjà passée. Le moment d'appeler le client.
+- Ensuite les mois, le plus proche d'abord. Une date d'aujourd'hui compte dans ce mois.
+- **Sans date** figure en bas : les devis sur lesquels personne n'a noté de date.
+
+Si une nouvelle version n'a pas de date, la date de la version précédente compte. Cliquez sur une ligne pour voir ces devis dans la
+liste des devis.
 
 ### Cliquer sur un chiffre
 

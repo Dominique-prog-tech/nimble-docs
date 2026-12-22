@@ -86,6 +86,24 @@ Zet u de functie **voor het eerst** aan, dan krijgt elke rol die op dat moment k
 gebruikers verandert er dus niets: daarna vinkt u bij de rollen uit wat niet mag. Zet u de functie later uit en weer aan, dan blijven uw
 keuzes staan. Met de functie uit tellen de twee rechten niet, en volstaat het bewerkrecht van het gebied.
 
+## Enkel de eigen verkoop
+
+Met de functie **Een verkoper ziet enkel zijn eigen verkoop** aan op de pagina [Functies](features.md) ziet een gebruiker zonder het
+recht **Alle verkoop zien (leads, offertes, projecten van iedereen)**, in de groep **Verkoop**, enkel:
+
+- de leads waarop hij de verkoper is, en de leads zonder verkoper;
+- de offertes waarop hij de verkoper is. Een offerte met versies of varianten blijft één geheel;
+- de projecten waarop hij de verkoper is, ook in de planning, de werkorders en de werkbonnen.
+
+Het zoekveld vindt enkel die. Opent hij via een link toch een fiche van een collega, dan staat er *Geen toegang: dit staat op naam van
+een andere verkoper.* Op **Statistieken** blijft enkel het tabblad **Verkoopoverzicht**, met zijn eigen cijfers, en op het dashboard
+verdwijnen de cijfers van het hele bedrijf.
+
+Wie leads, offertes en projecten niet mag bekijken, zoals een veldmedewerker of een bouwheer, merkt er niets van.
+
+Zet u de functie voor het eerst aan, dan krijgt elke eigen rol die leads, offertes of projecten mag bekijken het recht **Alle verkoop
+zien** erbij. Zo verandert er niets tot u het recht bij een rol weghaalt. Geef een nieuwe verkoper dus een rol zonder dat recht.
+
 ## Gebruikers toewijzen
 
 Rechts, onder **Gebruikers met deze rol**, staan alle gebruikers van uw omgeving met een vinkje ervoor. Achter

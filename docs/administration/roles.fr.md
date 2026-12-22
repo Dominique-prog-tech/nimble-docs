@@ -87,6 +87,26 @@ Lorsque vous activez la fonction **pour la première fois**, chaque rôle qui pe
 change donc pour vos utilisateurs : vous décochez ensuite dans les rôles ce qui n'est pas permis. Si vous désactivez puis réactivez la
 fonction plus tard, vos choix restent. Fonction désactivée, les deux droits ne comptent pas, et le droit de modification du domaine suffit.
 
+## Uniquement ses propres ventes
+
+Avec la fonction **Un vendeur ne voit que ses propres ventes** activée sur la page [Fonctions](features.md), un utilisateur sans le droit
+**Voir toutes les ventes (leads, devis, projets de tous)**, dans le groupe **Ventes**, ne voit que :
+
+- les leads dont il est le vendeur, et les leads sans vendeur ;
+- les devis dont il est le vendeur. Un devis avec des versions ou des variantes reste un tout ;
+- les projets dont il est le vendeur, aussi dans le planning, les ordres de travail et les bons de travail.
+
+La recherche ne trouve que ceux-là. S'il ouvre malgré tout la fiche d'un collègue par un lien, il lit *Pas d'accès : ceci est au nom
+d'un autre vendeur.* Dans **Statistiques** ne reste que l'onglet **Aperçu des ventes**, avec ses propres chiffres, et sur le tableau de
+bord les chiffres de toute l'entreprise disparaissent.
+
+Qui ne peut pas consulter les leads, les devis et les projets, comme un collaborateur de terrain ou un maître d'ouvrage, ne remarque
+rien.
+
+Quand vous activez la fonction pour la première fois, chaque rôle propre qui peut consulter les leads, les devis ou les projets reçoit
+le droit **Voir toutes les ventes**. Ainsi rien ne change tant que vous ne retirez pas le droit d'un rôle. Donnez donc à un nouveau
+vendeur un rôle sans ce droit.
+
 ## Attribuer des utilisateurs
 
 À droite, sous **Utilisateurs avec ce rôle**, figurent tous les utilisateurs de votre environnement avec une

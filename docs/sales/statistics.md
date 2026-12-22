@@ -100,6 +100,9 @@ Het tabblad **Verkoopoverzicht** volgt per verkoper wat hij verkocht en wat er n
 zien; standaard staan **Alle verkopers** samen. Wie op geen enkele offerte verkoper is, staat niet in de lijst. Offertes zonder
 verkoper kiest u met **Zonder verkoper**.
 
+Met de functie [Een verkoper ziet enkel zijn eigen verkoop](../administration/roles.md#enkel-de-eigen-verkoop) aan ziet een verkoper
+zonder het recht **Alle verkoop zien** enkel zijn eigen cijfers, zonder de keuze **Verkoper**.
+
 ![Het tabblad Verkoopoverzicht met de keuze Verkoper, de vijf cijfers Verkocht, Slaagpercentage, Gemiddelde orderwaarde, Lopende offertes en Verlopen zonder beslissing, de grafiek Verkocht per maand, de donut met het slaagpercentage in groen en rood met daaronder goedgekeurd en niet goedgekeurd, het slaagpercentage per leadbron en de lijst van lopende offertes.](../images/statistieken-verkoopoverzicht.png)
 
 ### Hoe er geteld wordt
@@ -147,6 +150,18 @@ excl. btw, het **laatste contact** en **geldig tot**. Het laatste contact is het
 er een opvolgmoment op genoteerd is. Met de functie **Opvolgmomenten op offertes** aan staat er ook de **volgende stap** uit het
 laatste opvolgmoment (zie [Een opvolgmoment noteren](quotes.md#een-opvolgmoment-noteren)). **Dubbelklik** een rij om de offerte te
 openen.
+
+### Verwachte beslissingen
+
+Met de functie **Verwachte beslissing op offertes** aan noteert de verkoper op een offerte wanneer de klant zou beslissen (zie
+[Offertes](quotes.md)). Het blok **Verwachte beslissingen**, boven de lopende offertes, telt dan de offertes zonder beslissing, lopend
+of verlopen, per maand waarin de klant zou beslissen: het aantal en het bedrag excl. btw, bij varianten de duurste.
+
+- **Voorbij** (rood) staat bovenaan: offertes waarvan de verwachte beslissing al voorbij is. Tijd om de klant te bellen.
+- Daarna de maanden, de vroegste eerst. Een datum van vandaag telt in deze maand.
+- **Zonder datum** staat onderaan: offertes waarop niemand een datum noteerde.
+
+Heeft een nieuwe versie geen datum, dan telt de datum van de vorige versie. Klik op een regel om die offertes in de offertelijst te zien.
 
 ### Doorklikken
 

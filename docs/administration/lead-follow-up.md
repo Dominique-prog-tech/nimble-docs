@@ -255,8 +255,16 @@ Een lead kan vanzelf naar een volgende fase gaan:
 - **Na een afspraak naar**: de fase voor een lead met een afspraak in de agenda.
 - **Na een verstuurde offerte naar**: de fase voor een lead waarvan een offerte verstuurd is.
 
+Met de functie **De lead volgt de offerte** aan op de pagina [Functies](features.md) komen er twee keuzes bij:
+
+- **Na een nieuwe offerte naar**: de fase voor een lead waaruit een offerte gemaakt is.
+- **Lead op Verloren als al zijn offertes geweigerd zijn**: zodra de laatste offerte van een open lead geweigerd is, met de hand of
+  online door de klant, gaat de lead naar de fase Verloren. Staat er nog een offerte in klad, verstuurd of aanvaard, dan blijft hij
+  staan. De verliesreden wordt *Offerte geweigerd* met het nummer van de offerte; u kunt ze daarna aanpassen.
+
 Kies **niet automatisch** om de fase met de hand te laten. Een lead gaat enkel vooruit: staat hij al verder, of is hij
-gewonnen, verloren of gepauzeerd, dan blijft hij staan. De wijziging staat in het logboek van de lead. Zie ook
+gewonnen, verloren of gepauzeerd, dan blijft hij staan. Een aanvaarde offerte zet de lead altijd op Gewonnen, ook zonder deze keuzes.
+De wijziging staat in het logboek van de lead. Zie ook
 [De fase volgt de afspraak en de offerte](../crm/leads.md#de-fase-volgt-de-afspraak-en-de-offerte).
 
 ## De projectfase volgt
