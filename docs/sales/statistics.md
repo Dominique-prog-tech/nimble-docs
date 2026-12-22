@@ -100,7 +100,7 @@ Het tabblad **Verkoopoverzicht** volgt per verkoper wat hij verkocht en wat er n
 zien; standaard staan **Alle verkopers** samen. Wie op geen enkele offerte verkoper is, staat niet in de lijst. Offertes zonder
 verkoper kiest u met **Zonder verkoper**.
 
-![Het tabblad Verkoopoverzicht met de keuze Verkoper, de vier cijfers Verkocht, Slaagpercentage, Gemiddelde orderwaarde en Lopende offertes, de grafiek Verkocht per maand, de donut met het slaagpercentage in groen en rood met daaronder goedgekeurd en niet goedgekeurd, het slaagpercentage per leadbron en de lijst van lopende offertes.](../images/statistieken-verkoopoverzicht.png)
+![Het tabblad Verkoopoverzicht met de keuze Verkoper, de vijf cijfers Verkocht, Slaagpercentage, Gemiddelde orderwaarde, Lopende offertes en Verlopen zonder beslissing, de grafiek Verkocht per maand, de donut met het slaagpercentage in groen en rood met daaronder goedgekeurd en niet goedgekeurd, het slaagpercentage per leadbron en de lijst van lopende offertes.](../images/statistieken-verkoopoverzicht.png)
 
 ### Hoe er geteld wordt
 
@@ -111,19 +111,24 @@ verkoper kiest u met **Zonder verkoper**.
 - **Het slaagpercentage telt enkel besliste offertes**: goedgekeurd tegenover goedgekeurd plus geweigerd. Een offerte waarop de
   klant nog niet besliste, telt niet mee, en een offerte in klad ook niet. Zo daalt het percentage niet omdat een verkoper veel
   offertes uitstuurt die nog lopen.
-- **Lopend** is elke verstuurde offerte zonder beslissing, nu, los van de periode. Is een oude versie ingehaald door een nieuwere die
-  verstuurd is, dan telt enkel die nieuwe.
+- **Lopend** is elke verstuurde offerte zonder beslissing die nog geldig is, nu, los van de periode. Is een oude versie ingehaald
+  door een nieuwere die verstuurd is, dan telt enkel die nieuwe.
+- **Verlopen zonder beslissing** is een verstuurde offerte zonder beslissing waarvan de geldigheid voorbij is, ook los van de periode.
+  Ze wacht niet meer op de klant maar op iemand die ze afsluit, en telt daarom apart. Is één versie of variant nog geldig, dan is de
+  offerte lopend.
 - **De verkoper** is de verkoper op de offerte (zie [Offertes](quotes.md)). Hij wordt nooit afgeleid uit de verantwoordelijke.
 
-Een offerte die uit uw vorige pakket overgenomen is, kent haar beslisdatum niet. Ze telt dan in geen enkele periode, en een melding
-boven de grafieken zegt hoeveel dat er zijn. Nimble verzint geen datum.
+Een aanvaarde of geweigerde offerte zonder beslisdatum telt in geen enkele periode. Een melding boven de grafieken zegt hoeveel dat er
+zijn. Nimble verzint geen datum.
 
 ### De cijfers
 
 - **Verkocht, excl. btw**: wat de klant in de periode aanvaardde, met het aantal aanvaarde offertes.
 - **Slaagpercentage**: hoeveel van de besliste offertes goedgekeurd werden, bijvoorbeeld *5 van 8 besliste offertes goedgekeurd*.
 - **Gemiddelde orderwaarde, excl. btw**: wat een aanvaarde offerte gemiddeld opbracht.
-- **Lopende offertes**: hoeveel offertes er bij de klant liggen, en voor welk bedrag. Bij varianten telt de duurste.
+- **Lopende offertes**: hoeveel offertes er nog geldig bij de klant liggen, en voor welk bedrag. Bij varianten telt de duurste.
+- **Verlopen zonder beslissing** (rood): hoeveel verstuurde offertes over hun geldigheid zijn zonder dat de klant besliste, en voor
+  welk bedrag. Klik erop om ze in de offertelijst te zien en ze op aanvaard of geweigerd te zetten.
 
 Een streepje betekent dat er niets te meten is, bijvoorbeeld geen enkele beslissing in de periode. Nimble toont dan geen 0 %.
 
@@ -137,7 +142,7 @@ Een streepje betekent dat er niets te meten is, bijvoorbeeld geen enkele besliss
 
 ### Lopende offertes
 
-Onderaan staan de lopende offertes van de gekozen verkoper, de oudste bovenaan: het nummer, de klant, de offertedatum, het bedrag
+Onderaan staan de lopende offertes van de gekozen verkoper, de oudste bovenaan. De verlopen offertes staan er niet in: het nummer, de klant, de offertedatum, het bedrag
 excl. btw, het **laatste contact** en **geldig tot**. Het laatste contact is het laatste moment dat de offerte verstuurd werd of dat
 er een opvolgmoment op genoteerd is. Met de functie **Opvolgmomenten op offertes** aan staat er ook de **volgende stap** uit het
 laatste opvolgmoment (zie [Een opvolgmoment noteren](quotes.md#een-opvolgmoment-noteren)). **Dubbelklik** een rij om de offerte te
@@ -145,7 +150,7 @@ openen.
 
 ### Doorklikken
 
-Klik op **Verkocht**, **Gemiddelde orderwaarde** of **Lopende offertes**, op **Goedgekeurd** of **Niet goedgekeurd** onder de donut
+Klik op **Verkocht**, **Gemiddelde orderwaarde**, **Lopende offertes** of **Verlopen zonder beslissing**, op **Goedgekeurd** of **Niet goedgekeurd** onder de donut
 of op een regel bij een leadbron, en de
 [offertelijst](quotes.md#lijst) opent met precies die offertes. Een balk bovenaan zegt wat u ziet, bijvoorbeeld *de lopende
 offertes van Sofie Maes*. **Filter wissen** toont weer de hele lijst.

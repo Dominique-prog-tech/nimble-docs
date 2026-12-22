@@ -104,7 +104,7 @@ L'onglet **Aperçu des ventes** suit par vendeur ce qu'il a vendu et ce qui est 
 qui vous voulez voir ; par défaut, **Tous les vendeurs** sont regroupés. Qui n'est vendeur d'aucun devis n'est pas dans la liste.
 Les devis sans vendeur se choisissent avec **Sans vendeur**.
 
-![L'onglet Aperçu des ventes avec le choix Vendeur, les quatre chiffres Vendu, Taux de réussite, Valeur moyenne d'une commande et Devis en cours, le graphique Vendu par mois, l'anneau du taux de réussite en vert et rouge avec en dessous accepté et non accepté, le taux de réussite par source de lead et la liste des devis en cours.](../images/statistieken-verkoopoverzicht-fr.png)
+![L'onglet Aperçu des ventes avec le choix Vendeur, les cinq chiffres Vendu, Taux de réussite, Valeur moyenne d'une commande, Devis en cours et Échus sans décision, le graphique Vendu par mois, l'anneau du taux de réussite en vert et rouge avec en dessous accepté et non accepté, le taux de réussite par source de lead et la liste des devis en cours.](../images/statistieken-verkoopoverzicht-fr.png)
 
 ### Comment on compte
 
@@ -115,19 +115,25 @@ Les devis sans vendeur se choisissent avec **Sans vendeur**.
 - **Le taux de réussite ne compte que les devis décidés** : acceptés par rapport aux acceptés plus les refusés. Un devis sur lequel
   le client n'a pas encore décidé ne compte pas, un brouillon non plus. Ainsi, le taux ne baisse pas parce qu'un vendeur envoie
   beaucoup de devis encore en cours.
-- **En cours**, c'est chaque devis envoyé sans décision, maintenant, indépendamment de la période. Si une ancienne version est
-  dépassée par une nouvelle version envoyée, seule la nouvelle compte.
+- **En cours**, c'est chaque devis envoyé sans décision et encore valable, maintenant, indépendamment de la période. Si une ancienne
+  version est dépassée par une nouvelle version envoyée, seule la nouvelle compte.
+- **Échu sans décision**, c'est un devis envoyé sans décision dont la validité est dépassée, lui aussi indépendamment de la période.
+  Il n'attend plus le client mais quelqu'un qui le clôture, et compte donc à part. Si une version ou une variante est encore valable,
+  le devis est en cours.
 - **Le vendeur** est le vendeur sur le devis (voir [Devis](quotes.md)). Il n'est jamais déduit du responsable.
 
-Un devis repris de votre ancien logiciel ne connaît pas sa date de décision. Il ne compte alors dans aucune période, et un message
-au-dessus des graphiques indique combien il y en a. Nimble n'invente pas de date.
+Un devis accepté ou refusé sans date de décision ne compte dans aucune période. Un message au-dessus des graphiques indique combien il
+y en a. Nimble n'invente pas de date.
 
 ### Les chiffres
 
 - **Vendu, hors TVA** : ce que le client a accepté sur la période, avec le nombre de devis acceptés.
 - **Taux de réussite** : combien de devis décidés ont été acceptés, par exemple *5 sur 8 devis décidés acceptés*.
 - **Valeur moyenne d'une commande, hors TVA** : ce qu'un devis accepté a rapporté en moyenne.
-- **Devis en cours** : combien de devis sont chez le client, et pour quel montant. Pour des variantes, la plus chère compte.
+- **Devis en cours** : combien de devis encore valables sont chez le client, et pour quel montant. Pour des variantes, la plus chère
+  compte.
+- **Échus sans décision** (en rouge) : combien de devis envoyés ont dépassé leur validité sans décision du client, et pour quel
+  montant. Cliquez dessus pour les voir dans la liste des devis et les passer en accepté ou refusé.
 
 Un tiret signifie qu'il n'y a rien à mesurer, par exemple aucune décision sur la période. Nimble n'affiche alors pas 0 %.
 
@@ -141,7 +147,7 @@ Un tiret signifie qu'il n'y a rien à mesurer, par exemple aucune décision sur 
 
 ### Devis en cours
 
-En bas figurent les devis en cours du vendeur choisi, les plus anciens en haut : le numéro, le client, la date du devis, le montant
+En bas figurent les devis en cours du vendeur choisi, les plus anciens en haut. Les devis échus n'y figurent pas : le numéro, le client, la date du devis, le montant
 hors TVA, le **dernier contact** et **valable jusqu'au**. Le dernier contact est le dernier moment où le devis a été envoyé ou où un
 moment de suivi y a été noté. Avec la fonction **Moments de suivi sur les devis** activée, la **prochaine étape** du dernier moment de
 suivi s'affiche aussi (voir [Noter un moment de suivi](quotes.md#noter-un-moment-de-suivi)). **Double-cliquez** une ligne pour ouvrir
@@ -149,7 +155,7 @@ le devis.
 
 ### Cliquer sur un chiffre
 
-Cliquez sur **Vendu**, **Valeur moyenne d'une commande** ou **Devis en cours**, sur **Accepté** ou **Non accepté** sous l'anneau ou
+Cliquez sur **Vendu**, **Valeur moyenne d'une commande**, **Devis en cours** ou **Échus sans décision**, sur **Accepté** ou **Non accepté** sous l'anneau ou
 sur une ligne d'une source de lead, et la
 [liste des devis](quotes.md#liste) s'ouvre avec exactement ces devis. Une barre en haut indique ce que vous voyez, par exemple *les devis
 en cours de Sofie Maes*. **Effacer le filtre** affiche à nouveau toute la liste.
