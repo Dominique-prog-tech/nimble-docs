@@ -11,7 +11,7 @@ ainsi clair pour ceux qui n'ont pas besoin d'une fonction.
 
 Vous voyez la page si vous pouvez consulter la fiche d'entreprise.
 
-![La page Fonctions sur l'onglet Général. En haut, les onglets Général 7/7, CRM 6/6, Vente 17/17, Achats 5/5, Travail 16/16 et Stock 4/4 : le nombre indique combien de fonctions de ce thème sont activées. Sur l'onglet Général figurent Type de pièce jointe, Prévenir le responsable hiérarchique, Importer des données, Droits par action, Tableau de bord personnalisable, Assistants IA et E-mails depuis Outlook, chacune avec un interrupteur, ici toutes activées, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
+![La page Fonctions sur l'onglet Général. En haut, les onglets Général 7/7, CRM 6/6, Vente 20/20, Achats 5/5, Travail 16/16 et Stock 4/4 : le nombre indique combien de fonctions de ce thème sont activées. Sur l'onglet Général figurent Type de pièce jointe, Prévenir le responsable hiérarchique, Importer des données, Droits par action, Tableau de bord personnalisable, Assistants IA et E-mails depuis Outlook, chacune avec un interrupteur, ici toutes activées, avec son nom en gras et une phrase d'explication en dessous.](../images/functies-fr.png)
 
 ## Activer ou désactiver une fonction
 

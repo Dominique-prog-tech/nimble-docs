@@ -14,7 +14,7 @@ scherm later opnieuw, dan staat het op de weergave die u het laatst gebruikte.
 
 ### Lijst
 
-![De offertelijst met de kolommen Nummer, Klant, Datum, Geldig tot, Bedrag, Status en Verkoper. Twee verstuurde
+![De offertelijst met de kolommen Nummer, Klant, Datum, Geldig tot, Bedrag, Status en Verkoper, en rechts het begin van Verwachte beslissing. Twee verstuurde
 offertes zijn over hun geldigheidsdatum: de kolom Geldig tot toont in het rood Verlopen.](../images/offertes-lijst.png)
 
 | Kolom | Wat u ziet |
@@ -98,7 +98,7 @@ Bovenaan staan het nummer, de klant, de datum en de status van de offerte. Recht
 dat blijft staan wanneer u naar beneden scrolt. Een factuur en een vorderingsstaat hebben dezelfde kop.
 
 ![De fiche van offerte OFF-2026-0002-v3 voor Familie Peeters-Claes: bovenaan het nummer, de klant, de datum en rechts het
-Totaal incl. btw van € 3.298,72; daaronder de Offertegegevens met nummer, datum, klant, geldig tot, verkoper, prijzen
+Totaal incl. btw van € 3.298,72; daaronder de Offertegegevens met nummer, datum, klant, geldig tot, verwachte beslissing, verkoper, prijzen
 op het blad, facturatieschema, project en uw referentie, de balk Versies met v1, v2 en v3, het vinkje Marges tonen en het
 eerste blok met de regels. Onderaan de knoppen Bewaren,
 Afdrukvoorbeeld, Mailen, Markeren als aanvaard, Weigeren, Meer…, Annuleren en Verwijderen.](../images/offerte-fiche.png)

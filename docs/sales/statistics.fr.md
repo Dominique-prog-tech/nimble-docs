@@ -107,7 +107,7 @@ Les devis sans vendeur se choisissent avec **Sans vendeur**.
 Avec la fonction [Un vendeur ne voit que ses propres ventes](../administration/roles.md#uniquement-ses-propres-ventes) activée, un
 vendeur sans le droit **Voir toutes les ventes** ne voit que ses propres chiffres, sans le choix **Vendeur**.
 
-![L'onglet Aperçu des ventes avec le choix Vendeur, les cinq chiffres Vendu, Taux de réussite, Valeur moyenne d'une commande, Devis en cours et Échus sans décision, le graphique Vendu par mois, l'anneau du taux de réussite en vert et rouge avec en dessous accepté et non accepté, le taux de réussite par source de lead et la liste des devis en cours.](../images/statistieken-verkoopoverzicht-fr.png)
+![L'onglet Aperçu des ventes avec le choix Vendeur, les cinq chiffres Vendu, Taux de réussite, Valeur moyenne d'une commande, Devis en cours et Échus sans décision, le graphique Vendu par mois, l'anneau du taux de réussite en vert et rouge avec en dessous accepté et non accepté, et en bas le début du taux de réussite par source de lead.](../images/statistieken-verkoopoverzicht-fr.png)
 
 ### Comment on compte
 

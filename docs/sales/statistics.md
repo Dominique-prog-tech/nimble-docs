@@ -103,7 +103,7 @@ verkoper kiest u met **Zonder verkoper**.
 Met de functie [Een verkoper ziet enkel zijn eigen verkoop](../administration/roles.md#enkel-de-eigen-verkoop) aan ziet een verkoper
 zonder het recht **Alle verkoop zien** enkel zijn eigen cijfers, zonder de keuze **Verkoper**.
 
-![Het tabblad Verkoopoverzicht met de keuze Verkoper, de vijf cijfers Verkocht, Slaagpercentage, Gemiddelde orderwaarde, Lopende offertes en Verlopen zonder beslissing, de grafiek Verkocht per maand, de donut met het slaagpercentage in groen en rood met daaronder goedgekeurd en niet goedgekeurd, het slaagpercentage per leadbron en de lijst van lopende offertes.](../images/statistieken-verkoopoverzicht.png)
+![Het tabblad Verkoopoverzicht met de keuze Verkoper, de vijf cijfers Verkocht, Slaagpercentage, Gemiddelde orderwaarde, Lopende offertes en Verlopen zonder beslissing, de grafiek Verkocht per maand, de donut met het slaagpercentage in groen en rood met daaronder goedgekeurd en niet goedgekeurd, en onderaan het begin van het slaagpercentage per leadbron.](../images/statistieken-verkoopoverzicht.png)
 
 ### Hoe er geteld wordt
 

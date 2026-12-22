@@ -14,7 +14,7 @@ vous rouvrez l'écran plus tard, il se présente dans la vue que vous avez utili
 
 ### Liste
 
-![La liste des devis avec les colonnes Numéro, Client, Date, Valable jusqu'au, Montant, Statut et Vendeur. Deux devis
+![La liste des devis avec les colonnes Numéro, Client, Date, Valable jusqu'au, Montant, Statut et Vendeur, et à droite le début de Décision attendue. Deux devis
 envoyés ont dépassé leur date de validité : la colonne Valable jusqu'au indique Échu en rouge.](../images/offertes-lijst-fr.png)
 
 | Colonne | Ce que vous voyez |
@@ -99,7 +99,7 @@ En haut figurent le numéro, le client, la date et le statut du devis. En haut �
 il reste visible lorsque vous faites défiler la page. Une facture et un état d'avancement ont le même en-tête.
 
 ![La fiche du devis OFF-2026-0002-v3 pour Famille Piret-Claude : en haut le numéro, le client, la date et à droite le
-Total TVAC de 3 298,72 € ; en dessous les Données du devis avec le numéro, la date, le client, la validité, le vendeur,
+Total TVAC de 3 298,72 € ; en dessous les Données du devis avec le numéro, la date, le client, la validité, la décision attendue, le vendeur,
 les prix sur le document, l'échéancier de facturation, le projet et votre référence, la barre Versions avec v1, v2 et v3,
 la case Afficher les marges et le premier bloc avec ses lignes. En bas les boutons
 Enregistrer, Aperçu avant impression, Envoyer par e-mail, Marquer comme accepté, Refuser, Plus…, Annuler et
