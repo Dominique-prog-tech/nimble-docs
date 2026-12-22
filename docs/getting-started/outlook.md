@@ -120,6 +120,8 @@ toe bij [Rollen](../administration/roles.md). Het [actielogboek](../administrati
 !!! warning "Niets gevonden, ook niet op een projectnummer dat bestaat"
     Staat de functie **Mails uit Outlook** aan op de pagina [Functies](../administration/features.md)? En mag u projecten en
     relaties bekijken?
+    Ziet u [enkel uw eigen verkoop](../administration/roles.md#enkel-de-eigen-verkoop), dan vindt u ook hier enkel de projecten
+    waarop u de verkoper bent.
 
 !!! warning "Aanmelden lukte niet, met het juiste wachtwoord"
     Een account met enkel de mobiele app of een account van het klantenportaal kan niet aanmelden in Outlook. Een gedeactiveerd

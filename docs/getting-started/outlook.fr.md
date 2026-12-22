@@ -123,6 +123,8 @@ liaison.
 !!! warning "Aucun résultat, même pour un numéro de projet qui existe"
     La fonction **E-mails depuis Outlook** est-elle activée sur la page [Fonctions](../administration/features.md) ? Et pouvez-vous
     voir les projets et les relations ?
+    Si vous ne voyez que [vos propres ventes](../administration/roles.md#uniquement-ses-propres-ventes), vous ne trouvez ici aussi
+    que les projets dont vous êtes le vendeur.
 
 !!! warning "La connexion a échoué, avec le bon mot de passe"
     Un compte qui n'a que l'application mobile ou un compte du portail client ne peut pas se connecter dans Outlook. Un compte

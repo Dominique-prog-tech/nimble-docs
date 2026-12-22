@@ -95,7 +95,7 @@ recht **Alle verkoop zien (leads, offertes, projecten van iedereen)**, in de gro
 - de offertes waarop hij de verkoper is. Een offerte met versies of varianten blijft één geheel;
 - de projecten waarop hij de verkoper is, ook in de planning, de werkorders en de werkbonnen.
 
-Het zoekveld vindt enkel die. Opent hij via een link toch een fiche van een collega, dan staat er *Geen toegang: dit staat op naam van
+Het zoekveld vindt enkel die. Ook in de mobiele app en in [Outlook](../getting-started/outlook.md) ziet hij enkel die. Opent hij via een link toch een fiche van een collega, dan staat er *Geen toegang: dit staat op naam van
 een andere verkoper.* Op **Statistieken** blijft enkel het tabblad **Verkoopoverzicht**, met zijn eigen cijfers, en op het dashboard
 verdwijnen de cijfers van het hele bedrijf.
 

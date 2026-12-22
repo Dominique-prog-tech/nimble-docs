@@ -96,7 +96,7 @@ Avec la fonction **Un vendeur ne voit que ses propres ventes** activée sur la p
 - les devis dont il est le vendeur. Un devis avec des versions ou des variantes reste un tout ;
 - les projets dont il est le vendeur, aussi dans le planning, les ordres de travail et les bons de travail.
 
-La recherche ne trouve que ceux-là. S'il ouvre malgré tout la fiche d'un collègue par un lien, il lit *Pas d'accès : ceci est au nom
+La recherche ne trouve que ceux-là. Dans l'application mobile et dans [Outlook](../getting-started/outlook.md) aussi, il ne voit que ceux-là. S'il ouvre malgré tout la fiche d'un collègue par un lien, il lit *Pas d'accès : ceci est au nom
 d'un autre vendeur.* Dans **Statistiques** ne reste que l'onglet **Aperçu des ventes**, avec ses propres chiffres, et sur le tableau de
 bord les chiffres de toute l'entreprise disparaissent.
 
