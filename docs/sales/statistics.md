@@ -1,13 +1,15 @@
 # Statistieken
 
 De **statistieken** tonen uw omzet per klant en per artikel, uw aankopen per leverancier, uw brutowinst per maand, de omzet en marge
-per verkoper en wat uw leadbronnen opleveren, over een periode die u kiest.
+per verkoper en wat uw leadbronnen opleveren, over een periode die u kiest. Met de functie **Verkoopoverzicht per verkoper** aan
+volgt u er ook per verkoper de verkoop, het slaagpercentage en de lopende offertes.
 
 ## Het scherm openen
 
 Klik in de zijbalk op **Verkoop → Statistieken**. U hebt het recht nodig om facturen te bekijken. Het tabblad **Aankoop** ziet u
 enkel met het recht om de inkoop te bekijken, de tabbladen **Winst** en **Verkopers** enkel met het recht om marges en kostprijzen te
-bekijken, en het tabblad **Conversie** enkel met het recht om leads te bekijken.
+bekijken, en het tabblad **Conversie** enkel met het recht om leads te bekijken. Het tabblad **Verkoopoverzicht** staat er enkel met de
+functie [Verkoopoverzicht per verkoper](../administration/features.md) aan, en met het recht om offertes te bekijken.
 
 ![De statistieken op het tabblad Verkoop met de periode Van en Tot en met, de zin met de omzet excl. btw van de periode, en naast elkaar Omzet per klant (klant, facturen, omzet) en Omzet per artikel (artikel, aantal, omzet), elk met Exporteren.](../images/statistieken.png)
 
@@ -91,6 +93,64 @@ telt als offerte van die lead. Een geweigerde offerte telt op haar offertedatum.
 Opent u dit tabblad met **Alles bekijken** vanop het [dashboard](../getting-started/dashboard.md#het-dashboard-zelf-indelen)
 met een verantwoordelijke gekozen, dan staat er bovenaan *Enkel de leads en offertes van* die persoon. **Iedereen tonen** haalt
 die filter weg.
+
+## Verkoopoverzicht
+
+Het tabblad **Verkoopoverzicht** volgt per verkoper wat hij verkocht en wat er nog loopt. Kies bovenaan bij **Verkoper** wie u wil
+zien; standaard staan **Alle verkopers** samen. Wie op geen enkele offerte verkoper is, staat niet in de lijst. Offertes zonder
+verkoper kiest u met **Zonder verkoper**.
+
+![Het tabblad Verkoopoverzicht met de keuze Verkoper, de vier cijfers Verkocht, Slaagpercentage, Gemiddelde orderwaarde en Lopende offertes, de grafiek Verkocht per maand, de donut met het slaagpercentage in groen en rood met daaronder goedgekeurd en niet goedgekeurd, het slaagpercentage per leadbron en de lijst van lopende offertes.](../images/statistieken-verkoopoverzicht.png)
+
+### Hoe er geteld wordt
+
+- **Een offerte telt één keer.** Een offerte met meerdere versies of varianten is één aanbod aan de klant. Aanvaardt de klant twee
+  varianten, dan tellen hun bedragen samen.
+- **Verkocht is wat de klant aanvaardde**, excl. btw, op de dag dat hij besliste. Niet de dag van de offerte: een offerte van
+  november die in januari aanvaard wordt, telt in januari.
+- **Het slaagpercentage telt enkel besliste offertes**: goedgekeurd tegenover goedgekeurd plus geweigerd. Een offerte waarop de
+  klant nog niet besliste, telt niet mee, en een offerte in klad ook niet. Zo daalt het percentage niet omdat een verkoper veel
+  offertes uitstuurt die nog lopen.
+- **Lopend** is elke verstuurde offerte zonder beslissing, nu, los van de periode. Is een oude versie ingehaald door een nieuwere die
+  verstuurd is, dan telt enkel die nieuwe.
+- **De verkoper** is de verkoper op de offerte (zie [Offertes](quotes.md)). Hij wordt nooit afgeleid uit de verantwoordelijke.
+
+Een offerte die uit uw vorige pakket overgenomen is, kent haar beslisdatum niet. Ze telt dan in geen enkele periode, en een melding
+boven de grafieken zegt hoeveel dat er zijn. Nimble verzint geen datum.
+
+### De cijfers
+
+- **Verkocht, excl. btw**: wat de klant in de periode aanvaardde, met het aantal aanvaarde offertes.
+- **Slaagpercentage**: hoeveel van de besliste offertes goedgekeurd werden, bijvoorbeeld *5 van 8 besliste offertes goedgekeurd*.
+- **Gemiddelde orderwaarde, excl. btw**: wat een aanvaarde offerte gemiddeld opbracht.
+- **Lopende offertes**: hoeveel offertes er bij de klant liggen, en voor welk bedrag. Bij varianten telt de duurste.
+
+Een streepje betekent dat er niets te meten is, bijvoorbeeld geen enkele beslissing in de periode. Nimble toont dan geen 0 %.
+
+### De grafieken
+
+- **Verkocht per maand** toont elke maand van de periode, ook een maand zonder verkoop.
+- **Slaagpercentage** zet goedgekeurd (groen) tegenover niet goedgekeurd (rood). Daaronder staan het aantal en het bedrag van elk,
+  en het slaagpercentage op bedrag.
+- **Slaagpercentage per leadbron** toont per bron hoeveel van de besliste offertes goedgekeurd werden. De bron komt van de lead
+  waaruit de offerte gemaakt is. Dit blok ziet u enkel met het recht om leads te bekijken.
+
+### Lopende offertes
+
+Onderaan staan de lopende offertes van de gekozen verkoper, de oudste bovenaan: het nummer, de klant, de offertedatum, het bedrag
+excl. btw, het **laatste contact** en **geldig tot**. Het laatste contact is het laatste moment dat de offerte verstuurd werd of dat
+er een opvolgmoment op genoteerd is. Met de functie **Opvolgmomenten op offertes** aan staat er ook de **volgende stap** uit het
+laatste opvolgmoment (zie [Een opvolgmoment noteren](quotes.md#een-opvolgmoment-noteren)). **Dubbelklik** een rij om de offerte te
+openen.
+
+### Doorklikken
+
+Klik op **Verkocht**, **Gemiddelde orderwaarde** of **Lopende offertes**, op **Goedgekeurd** of **Niet goedgekeurd** onder de donut
+of op een regel bij een leadbron, en de
+[offertelijst](quotes.md#lijst) opent met precies die offertes. Een balk bovenaan zegt wat u ziet, bijvoorbeeld *de lopende
+offertes van Sofie Maes*. **Filter wissen** toont weer de hele lijst.
+
+![De offertelijst na een doorklik: bovenaan de balk Uit het verkoopoverzicht met Filter wissen, en de lijst met de lopende offertes en de kolom Verkoper.](../images/offertes-doorklik.png)
 
 ## Exporteren
 

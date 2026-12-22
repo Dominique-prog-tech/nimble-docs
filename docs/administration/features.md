@@ -84,6 +84,7 @@ mogen: enkel wie de rollen beheert, kan ze schakelen.*
 | **Btw per regel op het blad** | Verkoop | Factuur, creditnota en vorderingsstaat krijgen een kolom Btw met de btw-code van elke regel, zoals 21%, 6% of MC. Zo ziet de klant en zijn boekhouder per regel welke btw u rekent | [Btw, project en werf op het blad](../sales/invoices.md#btw-project-en-werf-op-het-blad) |
 | **Project en werf op de factuur** | Verkoop | Hangt een factuur aan een project, dan staan het project en het werfadres op het blad, onder de datums | [Btw, project en werf op het blad](../sales/invoices.md#btw-project-en-werf-op-het-blad) |
 | **Bevestigen bij 0 % btw zonder vermelding** | Verkoop | Rekent een btw-code 0 % zonder wettelijke vermelding, zoals een nultarief, dan vraagt Definitief maken eerst om bevestiging, met de raad om bij verlegde btw de code voor verlegging te kiezen | [Definitief maken](../sales/invoices.md#definitief-maken) |
+| **Verkoopoverzicht per verkoper** | Verkoop | Een tabblad Verkoopoverzicht bij Statistieken: per verkoper wat hij per maand verkocht, zijn lopende offertes, hoeveel van zijn besliste offertes goedgekeurd werden (ook per leadbron) en zijn gemiddelde orderwaarde. Elk cijfer opent de offertes erachter | [Verkoopoverzicht](../sales/statistics.md#verkoopoverzicht) |
 | **Prijsaanvragen** | Inkoop | Vraagt dezelfde posten van een offerte of een project aan meerdere leveranciers of onderaannemers, elk in een eigen mail. U legt per partij haar antwoord vast, vergelijkt de prijzen en neemt de gekozen prijs over in de offerte of in een bestelling | [Prijsaanvragen](../purchasing/price-requests.md) |
 | **Inkoopopvolging** | Inkoop | Toont welke leveringen hun verwachte datum voorbij zijn, met een kaart op het dashboard. De ochtendronde maakt een taak bij een levering die te laat is, en een taak om materiaal te bestellen wanneer een werf die binnenkort start nog niet alles besteld heeft | [Leveringen te laat](../purchasing/purchase-orders.md#leveringen-te-laat) |
 | **Betaalbestand (SEPA)** | Inkoop | Kies de goedgekeurde aankoopfacturen die u betaalt en maak er één SEPA-bestand van, om op te laden in uw bank. Nimble onthoudt welke facturen in het bestand zitten tot ze betaald zijn; de leverancier krijgt zijn rekening op de relatiefiche | [Betalen](../purchasing/payments.md) |
@@ -221,6 +222,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Werkbonmateriaal corrigeren**: het potlood, de lijst **Correcties** en het toevoegen op een bewaarde werkbon verdwijnen, en de
   werkbon zegt weer dat het materiaal niet meer wijzigt. Wat al gecorrigeerd werd, blijft in de voorraad en op de werkbon, en de
   correcties staan er terug wanneer u de functie weer aanzet.
+- **Verkoopoverzicht per verkoper**: het tabblad **Verkoopoverzicht** verdwijnt van Statistieken, en de offertelijst verliest de kolom
+  **Verkoper**. Een link naar een doorklik toont dan gewoon de hele lijst. Er wordt niets bewaard, dus er gaat niets verloren.
 
 ## Zie ook
 

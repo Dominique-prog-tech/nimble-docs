@@ -88,6 +88,7 @@ l'activer ou la désactiver.*
 | **TVA par ligne sur le document** | Vente | La facture, la note de crédit et l'état d'avancement reçoivent une colonne TVA avec le code TVA de chaque ligne, comme 21%, 6% ou MC. Le client et son comptable voient ainsi par ligne quelle TVA vous appliquez | [TVA, projet et chantier sur le document](../sales/invoices.md#tva-projet-et-chantier-sur-le-document) |
 | **Projet et chantier sur la facture** | Vente | Si une facture est liée à un projet, le projet et l'adresse du chantier figurent sur le document, sous les dates | [TVA, projet et chantier sur le document](../sales/invoices.md#tva-projet-et-chantier-sur-le-document) |
 | **Confirmer à 0 % de TVA sans mention** | Vente | Si un code TVA applique 0 % sans mention légale, comme un taux zéro, Finaliser demande d'abord une confirmation, avec le conseil de choisir le code d'autoliquidation en cas de TVA autoliquidée | [Finaliser](../sales/invoices.md#finaliser) |
+| **Aperçu des ventes par vendeur** | Vente | Un onglet Aperçu des ventes dans Statistiques : par vendeur, ce qu'il a vendu par mois, ses devis en cours, la part de ses devis décidés qui ont été acceptés (aussi par source de lead) et la valeur moyenne de ses commandes. Chaque chiffre ouvre les devis qui le composent | [Aperçu des ventes](../sales/statistics.md#apercu-des-ventes) |
 | **Demandes de prix** | Achats | Demande les mêmes postes d'un devis ou d'un projet à plusieurs fournisseurs ou sous-traitants, chacun dans son propre e-mail. Vous enregistrez la réponse de chacun, comparez les prix et reprenez le prix choisi dans le devis ou dans une commande | [Demandes de prix](../purchasing/price-requests.md) |
 | **Suivi des achats** | Achats | Montre quelles livraisons ont dépassé leur date prévue, avec une carte sur le tableau de bord. La tournée du matin crée une tâche pour une livraison en retard, et une tâche pour commander le matériel quand un chantier qui démarre bientôt n'a pas encore tout commandé | [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
 | **Fichier de paiement (SEPA)** | Achats | Choisissez les factures d'achat approuvées que vous payez et créez-en un seul fichier SEPA, à charger dans votre banque. Nimble retient quelles factures se trouvent dans le fichier jusqu'à leur paiement ; le fournisseur reçoit son compte sur la fiche relation | [Payer](../purchasing/payments.md) |
@@ -231,6 +232,8 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Corriger le matériel des bons de travail** : le crayon, la liste **Corrections** et l'ajout sur un bon enregistré disparaissent, et
   le bon indique à nouveau que le matériel ne se modifie plus. Ce qui a déjà été corrigé reste dans le stock et sur le bon, et les
   corrections réapparaissent quand vous réactivez la fonction.
+- **Aperçu des ventes par vendeur** : l'onglet **Aperçu des ventes** disparaît des Statistiques, et la liste des devis perd la colonne
+  **Vendeur**. Un lien vers un clic sur un chiffre affiche alors simplement toute la liste. Rien n'est enregistré, rien ne se perd donc.
 
 ## Voir aussi
 

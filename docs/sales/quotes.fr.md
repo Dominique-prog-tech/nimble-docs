@@ -25,12 +25,16 @@ envoyés ont dépassé leur date de validité : la colonne Valable jusqu'au indi
 | **Valable jusqu'au** | Jusqu'à quand le prix s'applique. Si un devis envoyé a dépassé cette date, **Échu** s'affiche en rouge. En pointant dessus, vous voyez depuis quand, par exemple *Échu depuis 10 jours* |
 | **Montant** | Le total TVA comprise |
 | **Statut** | Brouillon, Envoyé, Accepté, Refusé ou Remplacé |
+| **Vendeur** | Au nom de qui est le devis. Uniquement avec la fonction **Aperçu des ventes par vendeur** activée |
 
 À côté des boutons de vue, une liste déroulante permet de restreindre rapidement l'affichage : **Brouillon**,
 **Envoyé**, **Accepté**, **Refusé**, **Remplacé**, **Anciennes versions** ou **Échus**, chaque fois suivi du nombre. Un choix qui ne concerne aucun
 devis n'apparaît pas. À droite figurent **Nouveau devis**, **Exporter** et le champ de recherche.
 
 **Double-cliquez** une ligne pour ouvrir le devis.
+
+Si vous arrivez ici depuis un chiffre de l'[aperçu des ventes](statistics.md#apercu-des-ventes), la liste ne montre que les devis
+derrière ce chiffre, avec en haut une barre qui indique ce que vous voyez. **Effacer le filtre** affiche à nouveau toute la liste.
 
 À droite de la liste se trouve la barre étroite **Journal**. Dépliez-la pour voir les tâches, notes, pièces
 jointes, e-mails et l'historique du devis sélectionné dans la liste, sans l'ouvrir.

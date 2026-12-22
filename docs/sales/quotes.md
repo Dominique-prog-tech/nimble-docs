@@ -25,12 +25,16 @@ offertes zijn over hun geldigheidsdatum: de kolom Geldig tot toont in het rood V
 | **Geldig tot** | Tot wanneer de prijs geldt. Is een verstuurde offerte over die datum, dan staat er in het rood **Verlopen**. Wijst u ernaar, dan ziet u hoelang al, bijvoorbeeld *Verlopen sinds 10 dagen* |
 | **Bedrag** | Het totaal inclusief btw |
 | **Status** | Klad, Verstuurd, Aanvaard, Geweigerd of Vervangen |
+| **Verkoper** | Op wiens naam de offerte staat. Enkel met de functie **Verkoopoverzicht per verkoper** aan |
 
 Naast de weergaveknoppen staat een keuzelijst om snel af te bakenen: **Klad**, **Verstuurd**, **Aanvaard**,
 **Geweigerd**, **Vervangen**, **Oude versies** of **Verlopen**, telkens met het aantal erachter. Een keuze die nergens voorkomt, staat er
 niet bij. Rechts staan **Nieuwe offerte**, **Exporteren** en het zoekveld.
 
 **Dubbelklik** een rij om de offerte te openen.
+
+Komt u hier via een cijfer op het [verkoopoverzicht](statistics.md#verkoopoverzicht), dan toont de lijst enkel de offertes achter dat
+cijfer, met bovenaan een balk die zegt wat u ziet. **Filter wissen** toont weer de hele lijst.
 
 Rechts van de lijst staat de smalle balk **Journaal**. Klapt u die open, dan ziet u de taken, notities,
 bijlagen, mails en het logboek van de offerte die u in de lijst aangeklikt hebt, zonder ze te openen.
