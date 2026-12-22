@@ -82,7 +82,8 @@ export const openRij = async (p, tekst) => {
 
 // Zoeken in de lijst, letter per letter — de kijker ziet de lijst krimpen.
 export const zoek = async (p, tekst) => {
-  const z = p.locator('input[type="search"]:visible, input[placeholder*="oek" i]:visible, input[placeholder*="echerch" i]:visible').first();
+  // Binnen de pagina, niet in de kopbalk: daar staat sinds 0.5.187 ook een zoekveld, en dat kwam eerst (22/12/2026).
+  const z = p.locator('main').locator('input[type="search"]:visible, input[placeholder*="oek" i]:visible, input[placeholder*="echerch" i]:visible').first();
   await klik(p, z);
   await z.fill('');
   await z.type(tekst, { delay: 90 });

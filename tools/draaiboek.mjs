@@ -18,6 +18,7 @@ import { taalUitCookie, naamIn, DEMO_FR, RONDLEIDING_LINK, KAARTEN, toonKaart, t
 // De badkamerfilm is vertrouwelijk (12/12/2026): draaiboek-badkamer.mjs staat enkel lokaal (.gitignore). Is het er niet, dan
 // kent dit draaiboek die film gewoon niet.
 const BADKAMERFILM = await import('./draaiboek-badkamer.mjs').then(m => m.BADKAMERFILM, () => null);
+import { KETENFILMS } from './draaiboek-ketens.mjs';
 import { INSTALLATEURSFILM } from './draaiboek-installateur.mjs';
 import { DAKFILM } from './draaiboek-dak.mjs';
 import { INTERIEURFILM } from './draaiboek-interieur.mjs';
@@ -76,14 +77,14 @@ export const FILMS = [
       { naam: 'dashboard', kop: { nl: 'Het dashboard', fr: 'Le tableau de bord', en: 'The dashboard' },
         website: { nl: 'Uw kerncijfers zodra u Nimble opent.', fr: 'Vos chiffres clés dès l’ouverture de Nimble.', en: 'Your key figures the moment you open Nimble.' },
         doe: async (p) => { await p.goto(`${BASIS}/dashboard`); await p.waitForLoadState('networkidle'); },
-        merk: /WO-2026-004/,
+        merk: /P2026-005/,
         nl: 'Na het aanmelden opent Nimble op het dashboard. Bovenaan staan uw kerncijfers: het orderboek, het onderhanden werk, en wat er bij klanten openstaat.',
         fr: "Après la connexion, Nimble s'ouvre sur le tableau de bord. En haut figurent vos chiffres clés : le carnet de commandes, les travaux en cours, et l'encours clients." },
 
       { naam: 'aandacht', kop: { nl: 'Wat aandacht vraagt', fr: 'Ce qui demande attention', en: 'What needs attention' },
         website: { nl: 'Wat vandaag aandacht vraagt, staat er meteen onder.', fr: 'Ce qui demande votre attention aujourd’hui, juste en dessous.', en: 'What needs attention today, right below.' },
-        doe: async (p) => { await beweegNaar(p, p.getByText('F-2026-0011').first()); },
-        merk: /F-2026-0011/,
+        doe: async (p) => { await beweegNaar(p, p.getByText('F-2026-0001').first()); },
+        merk: /F-2026-0001/,
         nl: 'Daaronder ziet u wat vandaag aandacht vraagt: werven die nog niet startklaar zijn, vervallen facturen, en artikelen onder hun minimumvoorraad.',
         fr: "En dessous, vous voyez ce qui demande attention aujourd'hui : les chantiers pas encore prêts, les factures échues, et les articles sous leur stock minimum." },
 
@@ -95,7 +96,7 @@ export const FILMS = [
           // Op het dashboard zijn alle groepen dicht: CRM openklappen, zodat de volgende scène Relaties kan kiezen.
           await klik(p, p.locator('.sidebar').getByText(/^CRM$/i).first());
           await p.locator('.sidebar').getByRole('link', { name: /^(Relaties|Relations)$/ }).first().waitFor({ state: 'visible', timeout: 10000 }); },
-        merk: /F-2026-0012/,
+        merk: /P2026-005/,
         nl: 'Links staat het menu, gegroepeerd zoals u werkt: CRM, verkoop, werk, inkoop en voorraad. Een getal naast een groep zegt wat er op u wacht.',
         fr: "À gauche se trouve le menu, regroupé comme vous travaillez : CRM, ventes, travail, achats et stock. Un chiffre à côté d'un groupe indique ce qui vous attend." },
 
@@ -114,14 +115,18 @@ export const FILMS = [
         fr: 'Toutes les listes fonctionnent de la même façon. Le curseur est déjà dans le champ de recherche : vous tapez, et la liste se réduit au fur et à mesure.' },
 
       { naam: 'werkbalk', kop: { nl: 'Filteren en exporteren', fr: 'Filtrer et exporter' },
+        // Op Facturen: de lijst Relaties heeft geen knop Uitgebreid filteren (gemeten 22/12/2026), en de zin belooft hem.
         doe: async (p) => {
+          await klik(p, p.locator('.sidebar').getByText(/^(Verkoop|Ventes)$/i).first());
+          await klik(p, p.locator('.sidebar').getByRole('link', { name: /^\s*(Facturen|Factures)\s*$/ }).first());
+          await p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'F-2026-0004' }).first().waitFor({ state: 'visible', timeout: 15000 });
           await beweegNaar(p, p.getByTitle(/Uitgebreid filteren|Filtres avancés/).first());
           await p.waitForTimeout(900);
           await beweegNaar(p, p.getByTitle(/Kolommen kiezen|Choisir les colonnes/).first());
           await p.waitForTimeout(900);
           await beweegNaar(p, p.getByText(/^(Exporteren|Exporter)$/).first());
         },
-        merk: /Vandersteen Bouwprojecten/,
+        merk: /F-2026-0004/,
         nl: 'Bovenaan de lijst filtert u op elke kolom, kiest u welke kolommen u ziet, en neemt u de lijst mee naar Excel.',
         fr: 'En haut de la liste, vous filtrez sur chaque colonne, choisissez les colonnes affichées, et emportez la liste dans Excel.' },
 
@@ -129,6 +134,11 @@ export const FILMS = [
         website: { nl: 'Alles over een klant op één fiche.', fr: 'Tout sur un client dans une seule fiche.', en: 'Everything about a customer on one record.' },
         doe: async (p) => {
           const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'Vandersteen Bouwprojecten' }).first();
+          // Na de scène werkbalk staat de film op Facturen; de websiteversie (zonder werkbalk) staat al op Relaties.
+          if (!new URL(p.url()).pathname.startsWith('/relaties')) {
+            await klik(p, p.locator('.sidebar').getByRole('link', { name: /^(Relaties|Relations)$/ }).first());
+            await rij.waitFor({ state: 'visible', timeout: 15000 });
+          }
           await beweegNaar(p, rij); await rij.dblclick();
           await p.waitForSelector('.adm-fiche', { timeout: 15000 });
           await p.waitForTimeout(1200);
@@ -139,14 +149,17 @@ export const FILMS = [
 
       { naam: 'journaal', kop: { nl: 'Het journaal', fr: 'Le journal', en: 'The journal' },
         website: { nl: 'Taken, notities, mails en historiek: iedereen weet hetzelfde.', fr: 'Tâches, notes, e-mails et historique : chacun en sait autant.', en: 'Tasks, notes, emails and history: everyone stays informed.' },
-        doe: async (p) => { await klik(p, tabblad(p, /^(Notities|Notes)/)); await p.waitForTimeout(1500); },
-        merk: /Offerte besproken/,
+        doe: async (p) => {
+          await klik(p, tabblad(p, /^\s*Journa(a)?l/)); await p.waitForTimeout(900);
+          await klik(p, tabblad(p, /^\s*(Notities|Notes)/)); await p.waitForTimeout(1500);
+        },
+        merk: /Facturen enkel per post/,
         nl: 'In het journaal staan de taken, de notities, de bijlagen, de mails en de historiek van wie wat wijzigde. Zo weet iedereen hetzelfde over de klant.',
         fr: "Le journal regroupe les tâches, les notes, les pièces jointes, les e-mails et l'historique de qui a modifié quoi. Ainsi, chacun en sait autant sur le client." },
 
       { naam: 'bewaren', kop: { nl: 'Bewaren', fr: 'Enregistrer' },
         doe: async (p) => {
-          await klik(p, p.getByRole('tab', { name: 'Fiche', exact: true }).first());
+          await klik(p, tabblad(p, /^\s*(Algemeen|Général)/));
           await p.waitForTimeout(800);
           // Een wijziging zonder te bewaren — enkel om de vraag te tonen. Er wordt NIETS bewaard.
           const naam = p.locator('.adm-fiche input:visible').first();
@@ -291,7 +304,7 @@ export const FILMS = [
   // ── INKOOP EN VOORRAAD (19/10/2026, op vraag van Dominique: "Akkoord, schrijf het draaiboek voor Inkoop en voorraad") ──
   // Bestelling → ontvangst → aankoopfactuur goedkeuren → voorraadstand → stockbewegingen van één artikel. Er wordt
   // NIETS bewaard: Receptioneren en Deellevering boeken worden enkel aangewezen (Receptioneren boekt alles in één keer),
-  // en Goedkeuren ook. De bestelling is B2026-0011 (de enige die nog Besteld is), het artikel DIV-8001 (het enige onder
+  // en Goedkeuren ook. De bestelling is B2026-0004 (deels geleverd: iets binnen, iets nog te komen), het artikel SAN-1040 (onder
   // zijn minimum). Bewust NIET: Binnengekomen documenten — die lijst is leeg in demo.
   ['inkoop-en-voorraad', {
     pagina: 'purchasing/purchase-orders',
@@ -312,20 +325,20 @@ export const FILMS = [
       { naam: 'bestellingen', kop: { nl: 'Bestellingen', fr: 'Les commandes' },
         doe: async (p) => {
           await p.goto(`${BASIS}/inkoop/bestellingen`); await p.waitForLoadState('networkidle');
-          const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'B2026-0011' }).first();
+          const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'B2026-0004' }).first();
           await rij.waitFor({ state: 'visible', timeout: 15000 });
           await beweegNaar(p, rij);
         },
-        merk: /B2026-0011/,
+        merk: /B2026-0004/,
         nl: 'Bij Inkoop bestelt u bij uw leveranciers. De lijst toont per bestelling wat ze kost en hoe ver ze staat.',
         fr: 'Dans Achats, vous commandez chez vos fournisseurs. La liste montre pour chaque commande son montant et où elle en est.' },
 
       { naam: 'bestelling', kop: { nl: 'Een bestelling', fr: 'Une commande' },
         doe: async (p) => {
-          await openRij(p, 'B2026-0011');
+          await openRij(p, 'B2026-0004');
           await beweegNaar(p, p.getByText(/^(Nog te komen|Encore attendu)$/).first());
         },
-        merk: /VEN-3003/,
+        merk: /ELE-4002/,
         nl: 'Op de bestelling ziet u per artikel wat er besteld is, wat al binnen is, en wat er nog moet komen.',
         fr: 'Sur la commande, vous voyez pour chaque article ce qui est commandé, ce qui est déjà reçu, et ce qui reste attendu.' },
 
@@ -355,11 +368,11 @@ export const FILMS = [
       { naam: 'voorraadstand', kop: { nl: 'De voorraadstand', fr: 'L’état du stock' },
         doe: async (p) => {
           await p.goto(`${BASIS}/voorraad/stand`); await p.waitForLoadState('networkidle');
-          const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'DIV-8001' }).first();
+          const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'SAN-1040' }).first();
           await rij.waitFor({ state: 'visible', timeout: 15000 });
           await beweegNaar(p, rij);
         },
-        merk: /DIV-8001/,
+        merk: /SAN-1040/,
         nl: 'De voorraadstand toont wat er op stock ligt. Zakt een artikel onder zijn minimum, dan zegt Nimble hoeveel u moet bijbestellen. Wat al onderweg is, telt mee.',
         fr: 'L’état du stock montre ce qui est en stock. Quand un article passe sous son minimum, Nimble indique combien recommander. Ce qui est déjà en route est pris en compte.' },
 
@@ -367,14 +380,14 @@ export const FILMS = [
         doe: async (p) => {
           // Vanuit de voorraadstand van de vorige scène: een dubbelklik opent het artikel (OnRowOpen). Via Artikelen +
           // zoeken stond de film 10 s stil vóór de zin (opname 19/10/2026).
-          await openRij(p, 'DIV-8001');
-          await klik(p, tabblad(p, /^\s*Stock/));
+          await openRij(p, 'SAN-1040');
+          await klik(p, tabblad(p, /^\s*(Voorraad|Stock)/));   // het tabblad heet in het Nederlands sinds 11/2026 Voorraad
           await p.waitForTimeout(1200);
           await beweegNaar(p, p.getByText(/^(Verbruik|Consommation)$/).first());
         },
-        // De tijd van de jongste beweging staat er als tekst; de notitie eronder is data in de taal van wie ze schreef.
-        merk: /11\/09\/2026 14:41/,
-        nl: 'Op het tabblad Stock van een artikel staat elke beweging: wat er binnenkwam van een leverancier, en wat er op een werf verbruikt werd.',
+        // De ontvangst van een bestelling: het nummer blijft gelijk bij elke opbouw van demo, een datum schuift mee.
+        merk: /B2026-0007/,
+        nl: 'Op het tabblad Voorraad van een artikel staat elke beweging: wat er binnenkwam van een leverancier, en wat er op een werf verbruikt werd.',
         fr: 'Dans l’onglet Stock d’un article figure chaque mouvement : ce qui est arrivé d’un fournisseur, et ce qui a été consommé sur un chantier.' },
     ],
   }],
@@ -404,7 +417,7 @@ export const FILMS = [
       { naam: 'staat', kop: { nl: 'Een vorderingsstaat', fr: 'Un état d’avancement' },
         doe: async (p) => {
           await p.goto(`${BASIS}/verkoop/vorderingsstaten`); await p.waitForLoadState('networkidle');
-          await openRij(p, '26/09/2026');   // de lijst toont geen omschrijving; de datum is uniek
+          await openRij(p, /990,20/);   // op het bedrag: de datums van demo schuiven mee, het bedrag niet (NL en FR)
           await beweegNaar(p, p.getByText(/^(Deze staat|Cet état)$/).first());
         },
         merk: /Wastafel keramiek 60 cm/,
@@ -414,32 +427,32 @@ export const FILMS = [
       { naam: 'factureren', kop: { nl: 'Een staat factureren', fr: 'Facturer un état' },
         doe: async (p) => {
           await p.goto(`${BASIS}/verkoop/vorderingsstaten`); await p.waitForLoadState('networkidle');
-          await openRij(p, '25/08/2026');
+          await openRij(p, /1.540,20/);
           // Enkel aanwijzen: een klik maakt een kladfactuur.
           await beweegNaar(p, p.getByRole('button', { name: /^(Factureren|Facturer)$/ }).first());
         },
         // De datum van een goedgekeurde staat staat er als tekst (geen invulveld meer).
-        merk: /25\/08\/2026/,
+        merk: /1.540,20/,
         nl: 'Keurt de klant de staat goed, dan ligt ze vast. Met Factureren maakt u er de factuur van.',
         fr: 'Quand le client approuve l’état, celui-ci est figé. Avec Facturer, vous en faites la facture.' },
 
       { naam: 'facturen', kop: { nl: 'Wat er openstaat', fr: 'Ce qui reste dû' },
         doe: async (p) => {
           await p.goto(`${BASIS}/verkoop/facturen`); await p.waitForLoadState('networkidle');
-          const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'F-2026-0012' }).first();
+          const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'F-2026-0004' }).first();
           await rij.waitFor({ state: 'visible', timeout: 15000 });
           await beweegNaar(p, rij);
         },
-        merk: /F-2026-0012/,
+        merk: /F-2026-0004/,
         nl: 'In de lijst van uw facturen ziet u per factuur wat er nog openstaat. Een vervallen factuur valt meteen op.',
         fr: 'Dans la liste de vos factures, vous voyez pour chacune ce qui reste dû. Une facture échue saute aux yeux.' },
 
       { naam: 'factuur', kop: { nl: 'Een factuur', fr: 'Une facture' },
         doe: async (p) => {
-          await openRij(p, 'F-2026-0011');
+          await openRij(p, 'F-2026-0001');
           await beweegNaar(p, p.locator('.adm-card', { hasText: /^(Betaling en verzending|Paiement et envoi)/ }).first());
         },
-        merk: /01717/,
+        merk: /00101/,
         nl: 'Op de factuur staat wat er al betaald is, wat er nog openstaat, en de gestructureerde mededeling waarmee de klant betaalt.',
         fr: 'Sur la facture figurent ce qui est déjà payé, ce qui reste dû, et la communication structurée avec laquelle le client paie.' },
 
@@ -454,9 +467,9 @@ export const FILMS = [
         doe: async (p) => {
           await p.goto(`${BASIS}/verkoop/rappels`); await p.waitForLoadState('networkidle');
           await p.waitForTimeout(1200);
-          await beweegNaar(p, p.getByRole('link', { name: 'F-2026-0011' }).first());
+          await beweegNaar(p, p.getByRole('link', { name: 'F-2026-0001' }).first());
         },
-        merk: /F-2026-0011/,
+        merk: /F-2026-0001/,
         nl: 'Is een factuur vervallen, dan zet Nimble een aanmaning klaar. Er vertrekt niets vanzelf: u kijkt ze na en verstuurt ze zelf.',
         fr: 'Quand une facture est échue, Nimble prépare un rappel. Rien ne part tout seul : vous le vérifiez et l’envoyez vous-même.' },
 
@@ -464,9 +477,9 @@ export const FILMS = [
         doe: async (p) => {
           await p.goto(`${BASIS}/financieel/bank`); await p.waitForLoadState('networkidle');
           await p.waitForTimeout(1200);
-          await beweegNaar(p, p.getByText('000000001717').first());
+          await beweegNaar(p, p.getByText(/00101/).first());
         },
-        merk: /000000001717/,
+        merk: /00101/,
         nl: 'Uw bankverrichtingen komen rechtstreeks binnen in Nimble: wat er binnenkwam en wat er buitenging.',
         fr: 'Vos opérations bancaires arrivent directement dans Nimble : ce qui est entré et ce qui est sorti.' },
 
@@ -475,9 +488,9 @@ export const FILMS = [
           await p.goto(`${BASIS}/financieel/afpunten`); await p.waitForLoadState('networkidle');
           await p.waitForTimeout(1200);
           // Enkel aanwijzen: Boeken registreert de betaling.
-          await beweegNaar(p, p.getByRole('link', { name: 'F-2026-0011' }).first());
+          await beweegNaar(p, p.getByRole('link', { name: 'F-2026-0001' }).first());
         },
-        merk: /F-2026-0011/,
+        merk: /F-2026-0001/,
         nl: 'Bij het afpunten stelt Nimble voor bij welke factuur een betaling hoort, hier dankzij de gestructureerde mededeling. Er wordt niets geboekt zonder uw bevestiging.',
         fr: 'Au lettrage, Nimble propose la facture à laquelle correspond un paiement, ici grâce à la communication structurée. Rien n’est enregistré sans votre confirmation.' },
     ],
@@ -554,7 +567,7 @@ export const FILMS = [
 
       { naam: 'voorbereiding', kop: { nl: 'De werfvoorbereiding', fr: 'La préparation du chantier' },
         doe: async (p) => { await klik(p, tabblad(p, /^\s*(Voorbereiding|Préparation)/)); await p.waitForTimeout(1200); },
-        merk: /24\/09\/2026/,
+        merk: /Technisch: dossier gelezen/,
         nl: 'Bij Voorbereiding staat wat klaar moet zijn vóór de werf start, en wie ervoor zorgt. Pas als alle verplichte punten afgevinkt zijn, is het project startklaar.',
         fr: 'Dans Préparation figure ce qui doit être prêt avant le début du chantier, et qui s’en charge. Le projet n’est prêt à démarrer que lorsque tous les points obligatoires sont cochés.' },
 
@@ -572,17 +585,17 @@ export const FILMS = [
         doe: async (p) => {
           await p.goto(`${BASIS}/werk/planning`); await p.waitForLoadState('networkidle');
           await p.waitForTimeout(1500);
-          await beweegNaar(p, p.getByRole('link', { name: /^WO-2026-00\d$/ }).first());
+          await beweegNaar(p, p.getByText(/Indienststelling warmtepomp/).first());
         },
-        merk: /WO-2026-00[34]/,
+        merk: /Indienststelling warmtepomp/,
         nl: 'Op het planbord ziet u per ploeg wie wanneer waar staat. U sleept een werf naar een dag. Bovenaan waarschuwt Nimble voor werven die binnenkort starten maar nog niet startklaar zijn.',
         fr: 'La planification montre, par équipe, qui est où et quand. Vous glissez un chantier vers un jour. En haut, Nimble signale les chantiers qui démarrent bientôt mais ne sont pas encore prêts.' },
 
       { naam: 'werkbon', kop: { nl: 'Een werkbon', fr: 'Un bon de travail' },
         doe: async (p) => {
           await p.goto(`${BASIS}/werk/werkbonnen`); await p.waitForLoadState('networkidle');
-          const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: '28/09/2026' })
-            .filter({ hasText: 'WO-2026-002' }).first();
+          const rij = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'WO-2026-002' })
+            .filter({ hasText: /Appartement 3 gedaan/ }).first();
           await rij.waitFor({ state: 'visible', timeout: 15000 });
           await beweegNaar(p, rij); await rij.dblclick();
           await p.waitForSelector('.adm-fiche', { timeout: 15000 });
@@ -590,7 +603,7 @@ export const FILMS = [
           await beweegNaar(p, p.locator('.adm-card', { hasText: /^(Voortgang en meerwerk|Avancement et travaux)/ }).first());
         },
         // De vervolgactie staat in een invulveld; de kop van de werkbon is tekst.
-        merk: /WO-2026-002 — 28\/09\/2026/,
+        merk: /WO-2026-002 — \d\d\/\d\d\/\d{4}/,
         nl: 'Elke werkdag krijgt een werkbon: de uren per medewerker, een dagrapport, en hoe de dag eindigde. Stelt de ploeg werk vast dat niet in de offerte stond, dan noteert ze het als meerwerk.',
         fr: 'Chaque journée de travail a son bon de travail : les heures par collaborateur, un rapport journalier, et la fin de journée. Si l’équipe constate un travail absent du devis, elle le note comme travail supplémentaire.' },
 
@@ -1091,6 +1104,8 @@ export const FILMS = [
         } },
     ],
   }],
+  // ── DRIE KETENFILMS (22/12/2026): voorstel, nog niet gepubliceerd — zie draaiboek-ketens.mjs ──
+  ...KETENFILMS,
   // ── DE BADKAMERFILM (10/12/2026), enkel als het lokale draaiboek-badkamer.mjs er is ──
   ...(BADKAMERFILM ? [BADKAMERFILM] : []),
   // ── DE INSTALLATEURSFILM (11/12/2026): de eerste segmentfilm, in demo-installateur — zie draaiboek-installateur.mjs ──
