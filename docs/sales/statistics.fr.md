@@ -82,11 +82,13 @@ dans la marge estimée, et pour les heures et le matériel sans prix, les mêmes
 
 ## Conversion
 
-L'onglet **Conversion** montre ce que rapportent vos sources de leads, et pourquoi vous perdez.
+L'onglet **Conversion** montre ce que rapportent vos sources de leads et vos catégories de clients, et pourquoi vous perdez.
 
 - **Par source de lead** : les leads arrivés pendant la période, par source. Par source, le nombre de **leads**, combien ont reçu un
   devis (**Avec devis**), combien ont un devis accepté (**Accepté**), la **Conversion** (les acceptés par rapport au nombre de leads)
   et le **Montant accepté** HTVA.
+- **Par catégorie de client** : cliquez dessus au-dessus de la liste pour les mêmes chiffres par catégorie, comme particulier ou PME. La
+  catégorie est celle du lead ; les leads sans catégorie figurent sous **(pas de catégorie)**.
 - **Motifs de perte** : par motif, le nombre de leads perdus et de devis refusés. Les motifs proviennent de la liste
   [Motifs de perte](../administration/loss-reasons.md).
 

@@ -116,6 +116,7 @@ mogen: enkel wie de rollen beheert, kan ze schakelen.*
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
 | **Leverbon na de eerste werkdag** | Voorraad | De ochtend na de eerste werkdag van een project staat er een leverbon klaar met de voorraadartikelen die nog niet naar de werf gingen, met een taak voor de verantwoordelijke. De voorraad zakt pas bij **Leveren**. **Leverbon maken** stelt dan enkel nog voor wat niet geleverd of verbruikt is | [De leverbon na de eerste werkdag](../inventory/delivery-notes.md#de-leverbon-na-de-eerste-werkdag) |
 | **Voorraadlocaties** | Voorraad | Houdt de voorraad bij per magazijn en per bestelwagen. U boekt materiaal over van de ene plaats naar de andere en ziet per artikel wat waar ligt. Een werkbon neemt het materiaal uit de bestelwagen van de monteur, anders uit het magazijn | [Voorraadlocaties](../inventory/stock-locations.md) |
+| **Bestelvoorstel uit de voorraad** | Voorraad | Zet de artikelen die onder hun minimum zakken op het scherm Te bestellen, per voorkeursleverancier. **Bestelling maken** vult een nieuwe bestelling in die u nakijkt en bewaart. Wat al onderweg is of in een klad staat, telt mee | [Bestellen voor de voorraad](../purchasing/to-order.md#bestellen-voor-de-voorraad) |
 | **Retour van de werf** | Voorraad | Boek materiaal dat ongebruikt van een werf terugkomt opnieuw in de voorraad, op het tabblad Materiaal van het project of in de app. Het verbruik van het project zakt mee, dus de nacalculatie en het dashboard rekenen enkel wat echt op de werf bleef | [Projecten](../work/projects.md#retour-van-de-werf) |
 
 Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
@@ -229,6 +230,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Werkbonmateriaal corrigeren**: het potlood, de lijst **Correcties** en het toevoegen op een bewaarde werkbon verdwijnen, en de
   werkbon zegt weer dat het materiaal niet meer wijzigt. Wat al gecorrigeerd werd, blijft in de voorraad en op de werkbon, en de
   correcties staan er terug wanneer u de functie weer aanzet.
+- **Bestelvoorstel uit de voorraad**: het deel **Voor de voorraad** verdwijnt van Te bestellen, en de tegel **Bij te bestellen** opent
+  weer de lijst Bestellingen. Bestellingen die u ermee maakte, blijven staan.
 - **Meerwerk factureren**: de knoppen op het project en op de factuur verdwijnen, en de lijst Meerwerken verliest de kolom **Staat op**.
   Meerwerk dat al op een factuur staat, blijft eraan hangen en houdt zijn stand.
 - **Kortingen**: de kolom **Korting** en het veld **Korting op het geheel** verdwijnen. Een offerte of factuur waar al een korting op

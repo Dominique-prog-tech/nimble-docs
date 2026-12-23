@@ -120,6 +120,7 @@ l'activer ou la désactiver.*
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
 | **Bon de livraison après le premier jour de travail** | Stock | Le matin après le premier jour de travail d'un projet, un bon de livraison est prêt avec les articles en stock qui ne sont pas encore partis sur le chantier, avec une tâche pour le responsable. Le stock ne diminue qu'avec **Livrer**. **Créer un bon de livraison** ne propose alors plus que ce qui n'a pas été livré ou consommé | [Le bon de livraison après le premier jour de travail](../inventory/delivery-notes.md#le-bon-de-livraison-apres-le-premier-jour-de-travail) |
 | **Emplacements de stock** | Stock | Suit le stock par entrepôt et par camionnette. Vous transférez du matériel d'un endroit à l'autre et voyez par article ce qui se trouve où. Un bon de travail prend le matériel dans la camionnette du technicien, sinon dans l'entrepôt | [Emplacements de stock](../inventory/stock-locations.md) |
+| **Proposition de commande depuis le stock** | Stock | Place les articles qui passent sous leur minimum sur l'écran À commander, par fournisseur préféré. **Créer la commande** remplit une nouvelle commande que vous vérifiez et enregistrez. Ce qui est en route ou dans un brouillon est pris en compte | [Commander pour le stock](../purchasing/to-order.md#commander-pour-le-stock) |
 | **Retour de chantier** | Stock | Remettez en stock le matériel qui revient inutilisé d'un chantier, depuis l'onglet Matériel du projet ou dans l'app. La consommation du projet diminue d'autant : le post-calcul et le tableau de bord ne comptent que ce qui est vraiment resté sur le chantier | [Projets](../work/projects.md#retour-de-chantier) |
 
 Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
@@ -146,6 +147,8 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
 - **Emplacements de stock** : l'écran disparaît de la barre latérale, et les champs sur le bon de travail, le bon de livraison et
   la commande ainsi que les emplacements sur l'onglet **Stock** d'un article disparaissent. Le stock total reste le même. Les
   emplacements et les mouvements sont conservés et reviennent quand vous réactivez la fonction.
+- **Proposition de commande depuis le stock** : la partie **Pour le stock** disparaît de À commander, et la tuile **À recommander** ouvre
+  à nouveau la liste Commandes. Les commandes créées ainsi restent.
 - **Retour de chantier** : la ligne et la fenêtre sur l'onglet **Matériel** d'un projet disparaissent, tout comme la section **Retour de matériel** dans l'app. Les retours enregistrés
   restent en stock et continuent de réduire la consommation de leur projet.
 - **Demandes de prix** : la liste disparaît de la barre latérale, l'onglet du journal du devis et du projet, et la tournée du

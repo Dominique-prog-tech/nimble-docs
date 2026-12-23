@@ -29,7 +29,7 @@ artikelfiche verwijst. Zonder drempel kan dit scherm niet zeggen of er iets teko
 | Tegel | Telt | Klik brengt u naar |
 |---|---|---|
 | **Opgevolgd** | artikelen met een minimum | **Artikelen** |
-| **Bij te bestellen** | regels waar u werkelijk moet bestellen — wat onderweg is, telt mee | **Bestellingen** |
+| **Bij te bestellen** | regels waar u werkelijk moet bestellen — wat onderweg is, telt mee | **Bestellingen**, of **Te bestellen** met de functie **Bestelvoorstel uit de voorraad** |
 | **Nu al tekort** | regels waar het materiaal er vandaag niet ligt — ook als er genoeg onderweg is | — |
 | **Zonder drempel** | materiaal zonder minimum, dat niet opgevolgd wordt | — |
 
@@ -108,6 +108,10 @@ Dubbelklik een rij: de [artikelfiche](articles.md) toont bij de voorraad welke p
 
 De lijst zegt wat er moet gebeuren; het bestellen zelf doet u onder **Inkoop → Bestellingen**. De tegel
 **Bij te bestellen** brengt u daar rechtstreeks naartoe.
+
+Met de [functie](../administration/features.md) **Bestelvoorstel uit de voorraad** aan opent die tegel **Inkoop → Te bestellen**. Daar
+staan deze artikelen klaar per leverancier, en maakt u er met één klik een bestelling van. Zie
+[Bestellen voor de voorraad](../purchasing/to-order.md#bestellen-voor-de-voorraad).
 
 ## Zie ook
 

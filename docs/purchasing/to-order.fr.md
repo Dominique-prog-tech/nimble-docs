@@ -35,6 +35,25 @@ fournisseur dans l'onglet Matériel de leur projet. Les lignes de matériel libr
 Ce n'est qu'après l'enregistrement que les articles passent à commandé et disparaissent de cette liste. Si vous quittez sans
 enregistrer, ils restent. Si vous n'en avez commandé qu'une partie, le reste reste.
 
+## Commander pour le stock
+
+Si votre entreprise active la [fonction](../administration/features.md) **Proposition de commande depuis le stock**, une deuxième partie
+figure sous les projets : **Pour le stock**. Il vous faut aussi le droit de consulter le stock.
+
+Elle montre les articles à recommander selon l'[état du stock](../inventory/stock-level.md), par fournisseur préféré, avec la quantité
+nécessaire pour revenir à niveau. Ce qui est déjà en route est déduit. Ce qui figure sur une commande en brouillon aussi : vous lisez
+alors par exemple *60 déjà en brouillon*.
+
+1. Cochez par fournisseur ce que vous voulez commander. Par défaut, tout est coché.
+2. Cliquez sur **Créer la commande**. Une nouvelle [commande](purchase-orders.md) s'ouvre, avec livraison à votre entrepôt et les prix de
+   ce fournisseur.
+3. Vérifiez les quantités et cliquez sur **Enregistrer**.
+4. Une fois la commande envoyée, passez-la à **Commandé**. Ce n'est qu'alors qu'elle compte comme en route dans l'état du stock.
+
+Un article qui figure déjà entièrement sur une commande en brouillon n'est plus dans la liste. En bas, vous lisez combien d'articles sont
+dans ce cas, avec un lien vers les commandes. Les articles sans fournisseur préféré figurent sous **Sans fournisseur** : choisissez-en un
+sur la [fiche article](../inventory/articles.md).
+
 ## Erreurs fréquentes
 
 !!! warning
@@ -46,4 +65,5 @@ enregistrer, ils restent. Si vous n'en avez commandé qu'une partie, le reste re
 ## Voir aussi
 
 - [Commandes](purchase-orders.md)
+- [État du stock](../inventory/stock-level.md)
 - [Projets](../work/projects.md)

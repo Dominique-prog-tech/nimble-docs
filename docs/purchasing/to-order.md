@@ -35,6 +35,25 @@ leverancier op het tabblad Materiaal van hun project. Losse materiaalregels zond
 Pas na het bewaren gaan de artikelen op besteld en verdwijnen ze van deze lijst. Bestelde u maar een deel, dan blijft de rest
 staan. Klikt u weg zonder te bewaren, dan blijven ze staan.
 
+## Bestellen voor de voorraad
+
+Zet uw bedrijf de [functie](../administration/features.md) **Bestelvoorstel uit de voorraad** aan, dan staat onder de projecten een
+tweede deel: **Voor de voorraad**. U hebt daarvoor ook het recht nodig om de voorraad te bekijken.
+
+Het toont de artikelen die volgens de [voorraadstand](../inventory/stock-level.md) bijbesteld moeten worden, per voorkeursleverancier,
+met het aantal om weer op peil te komen. Wat al onderweg is, is afgetrokken. Wat op een bestelling in klad staat ook: eronder leest u
+bijvoorbeeld *60 al in klad*.
+
+1. Vink per leverancier aan wat u wilt bestellen. Standaard staat alles aangevinkt.
+2. Klik **Bestelling maken**. Een nieuwe [bestelling](purchase-orders.md) opent, met levering in uw magazijn en de prijzen van die
+   leverancier.
+3. Kijk de aantallen na en klik **Bewaren**.
+4. Is de bestelling vertrokken, zet haar dan op **Besteld**. Pas dan telt ze op de voorraadstand als onderweg.
+
+Staat een artikel al volledig op een bestelling in klad, dan staat het niet meer in de lijst. Onderaan leest u hoeveel artikelen dat zijn,
+met een link naar de bestellingen. Artikelen zonder voorkeursleverancier staan bij **Zonder leverancier**: kies er een op de
+[artikelfiche](../inventory/articles.md).
+
 ## Veelgemaakte fouten
 
 !!! warning
@@ -45,4 +64,5 @@ staan. Klikt u weg zonder te bewaren, dan blijven ze staan.
 ## Zie ook
 
 - [Bestellingen](purchase-orders.md)
+- [Voorraadstand](../inventory/stock-level.md)
 - [Projecten](../work/projects.md)

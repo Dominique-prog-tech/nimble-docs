@@ -78,11 +78,13 @@ de geraamde marge, en voor uren en materiaal zonder prijs gelden dezelfde meldin
 
 ## Conversie
 
-Het tabblad **Conversie** toont wat uw leadbronnen opleveren, en waarom u verliest.
+Het tabblad **Conversie** toont wat uw leadbronnen en klantcategorieën opleveren, en waarom u verliest.
 
 - **Per leadbron**: de leads die in de periode binnenkwamen, per bron. Per bron het aantal **leads**, hoeveel er een offerte kregen
   (**Met offerte**), hoeveel er een aanvaarde offerte hebben (**Aanvaard**), de **Conversie** (aanvaard tegenover het aantal leads) en
   het **Aanvaard bedrag** excl. btw.
+- **Per klantcategorie**: klik erop boven de lijst voor dezelfde cijfers per categorie, zoals particulier of kmo. De categorie is die op
+  de lead; leads zonder staan bij **(geen categorie)**.
 - **Verliesredenen**: per reden het aantal verloren leads en geweigerde offertes. De redenen komen uit de keuzelijst
   [Verliesredenen](../administration/loss-reasons.md).
 

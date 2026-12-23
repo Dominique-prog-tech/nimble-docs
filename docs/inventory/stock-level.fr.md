@@ -29,7 +29,7 @@ fiche article. Sans seuil, cet écran ne peut pas dire s'il manque quelque chose
 | Tuile | Compte | Un clic vous mène à |
 |---|---|---|
 | **Suivis** | les articles avec un minimum | **Articles** |
-| **À recommander** | les lignes où vous devez réellement commander — ce qui est en route est compté | **Commandes** |
+| **À recommander** | les lignes où vous devez réellement commander — ce qui est en route est compté | **Commandes**, ou **À commander** avec la fonction **Proposition de commande depuis le stock** |
 | **Déjà en rupture** | les lignes où le matériel n'est pas là aujourd'hui — même s'il y en a assez en route | — |
 | **Sans seuil** | le matériel sans minimum, qui n'est pas suivi | — |
 
@@ -111,6 +111,10 @@ Double-cliquez une ligne : la [fiche article](articles.md) montre, avec le stock
 
 La liste indique ce qui doit se passer ; la commande elle-même se fait sous **Achats → Commandes**. La tuile
 **À recommander** vous y mène directement.
+
+Avec la [fonction](../administration/features.md) **Proposition de commande depuis le stock** activée, cette tuile ouvre **Achats → À
+commander**. Ces articles y sont prêts par fournisseur, et vous en faites une commande en un clic. Voir
+[Commander pour le stock](../purchasing/to-order.md#commander-pour-le-stock).
 
 ## Voir aussi
 
