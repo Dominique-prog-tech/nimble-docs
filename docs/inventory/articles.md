@@ -167,6 +167,37 @@ de keuze meteen. Met **Geen foto** haalt u ze weg.
   [De offerte afdrukken](../sales/quotes.md#de-offerte-afdrukken).
 - Een beeld groter dan 2 MB komt niet op de offerte: een pdf met grote foto's mailt slecht.
 
+## Een technische fiche bij een artikel
+
+Een technische fiche is de pdf van de fabrikant. Met de functie **Technische fiches bij de offerte** aan stuurt u ze mee met uw
+offerte. Een beheerder zet de functie aan onder [Functies](../administration/features.md).
+
+1. Open het artikel en ga naar **Journaal** › **Bijlagen**.
+2. Voeg de pdf toe met **+ Bijlage**, als ze er nog niet staat.
+3. Zet het vinkje in de kolom **Technische fiche**. Nimble bewaart het meteen.
+
+![Het tabblad Bijlagen van een artikel met een pdf die als technische fiche aangevinkt is, en daarnaast de link Ook voor 1 ander artikel.](../images/artikel-technische-fiche.png)
+
+Bij een foto of een Word-bestand staat er geen vinkje: enkel een pdf kan een technische fiche zijn. Een artikel mag er meer dan
+één hebben.
+
+### Eén fiche voor meerdere artikelen
+
+Geldt dezelfde fiche voor een heel gamma, dan laadt u ze maar één keer op. Klik naast het vinkje op **Geldt ook voor…**, kies de
+**Andere artikelen** en klik op **Bewaren**. Bij die artikelen staat de fiche bovenaan het tabblad Bijlagen, met het artikel
+waar het bestand bij hoort.
+
+Haalt u het vinkje weg bij een fiche die ook voor andere artikelen geldt, dan vraagt Nimble eerst of dat de bedoeling is: ook die
+artikelen verliezen ze.
+
+### Een fiche vervangen
+
+Brengt de fabrikant een nieuwe fiche uit, voeg ze dan toe bij het artikel waar de oude staat en vink ze aan. Klik op **Geldt ook
+voor…** en kies de oude bij **Vervangt een eerdere fiche**. De nieuwe neemt al haar artikelen over. Het oude bestand blijft als
+gewone bijlage staan.
+
+Hoe de fiches bij uw klant raken, leest u bij [De offerte mailen](../sales/quotes.md#technische-fiches-meesturen).
+
 ## De soort van een artikel
 
 Elk artikel heeft een **Soort**. Ze bepaalt waar u het artikel kunt gebruiken.

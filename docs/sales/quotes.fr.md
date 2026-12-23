@@ -541,6 +541,22 @@ Après l'envoi, quatre choses se produisent :
     Au-delà de 10 Mo, Nimble refuse d'envoyer. Au-dessus, l'e-mail partirait sans le devis. Mieux vaut un
     devis qui ne part pas qu'un devis qui arrive vide.
 
+### Joindre des fiches techniques
+
+Avec la fonction **Fiches techniques avec le devis** activée, la fenêtre **Envoyer le devis par e-mail** affiche les fiches techniques des
+articles du devis. Pour un article de devis avec une composition, ce sont aussi les fiches de ses composants. Chaque fiche n'y
+figure qu'une fois. Pour indiquer qu'un PDF est une fiche, voir [Une fiche technique pour un
+article](../inventory/articles.md#une-fiche-technique-pour-un-article).
+
+![La fenêtre Envoyer le devis par e-mail avec, sous l'objet, les fiches techniques des articles du devis, chacune avec une case et sa taille.](../images/offerte-mail-fiches-fr.png)
+
+- Les fiches sont **cochées**. Décochez celles qui ne doivent pas partir.
+- Une fiche de plus de **10 Mo** ne peut pas partir par e-mail. Avec le devis, le maximum est de **22 Mo**. Ce qui ne passe pas
+  est décoché, avec la raison.
+- Dans les **Pièces jointes** du devis, la copie enregistrée indique quelles fiches sont parties.
+
+Les fiches partent avec l'e-mail. Elles ne figurent pas sur le devis en ligne.
+
 ## Proposer le devis en ligne
 
 Avec **Plus…** → **Proposer en ligne**, Nimble publie le devis sur une page à part. Le client peut l'y consulter et

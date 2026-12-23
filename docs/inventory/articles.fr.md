@@ -170,6 +170,37 @@ enregistre le choix tout de suite. Avec **Pas de photo**, vous la retirez.
   [Imprimer le devis](../sales/quotes.md#imprimer-le-devis).
 - Une image de plus de 2 Mo ne figure pas sur le devis : un PDF avec de grandes photos s'envoie mal.
 
+## Une fiche technique pour un article
+
+Une fiche technique est le PDF du fabricant. Avec la fonction **Fiches techniques avec le devis** activée, vous la joignez à votre
+devis. Un administrateur active la fonction sous [Fonctions](../administration/features.md).
+
+1. Ouvrez l'article et allez à **Journal** › **Pièces jointes**.
+2. Ajoutez le PDF avec **+ Pièce jointe**, s'il n'y figure pas encore.
+3. Cochez la case dans la colonne **Fiche technique**. Nimble l'enregistre tout de suite.
+
+![L'onglet Pièces jointes d'un article avec un PDF coché comme fiche technique, et à côté le lien Aussi pour 1 autre article.](../images/artikel-technische-fiche-fr.png)
+
+Une photo ou un fichier Word n'a pas de case : seul un PDF peut être une fiche technique. Un article peut en avoir plusieurs.
+
+### Une fiche pour plusieurs articles
+
+Si la même fiche vaut pour toute une gamme, vous ne l'ajoutez qu'une seule fois. Cliquez à côté de la case sur **Vaut aussi
+pour…**, choisissez les **Autres articles** et cliquez sur **Enregistrer**. Chez ces articles, la fiche figure en haut de l'onglet
+Pièces jointes, avec l'article auquel le fichier appartient.
+
+Si vous décochez une fiche qui vaut aussi pour d'autres articles, Nimble demande d'abord confirmation : ces articles la perdent
+également.
+
+### Remplacer une fiche
+
+Si le fabricant publie une nouvelle fiche, ajoutez-la à l'article où se trouve l'ancienne et cochez-la. Cliquez sur **Vaut aussi
+pour…** et choisissez l'ancienne sous **Remplace une fiche antérieure**. La nouvelle reprend tous ses articles. L'ancien fichier
+reste comme simple pièce jointe.
+
+Pour savoir comment les fiches parviennent à votre client, voir [Envoyer le devis par
+e-mail](../sales/quotes.md#joindre-des-fiches-techniques).
+
 ## Le type d'un article
 
 Chaque article a un **Type**. Il détermine où vous pouvez utiliser l'article.

@@ -533,6 +533,22 @@ Na het versturen gebeuren er vier dingen:
     Boven 10 MB weigert Nimble te versturen. Daarboven zou de mail vertrekken zónder offerte. Liever een
     offerte die niet vertrekt dan een die leeg aankomt.
 
+### Technische fiches meesturen
+
+Met de functie **Technische fiches bij de offerte** aan toont het venster **Offerte mailen** de technische fiches van de artikelen op
+de offerte. Van een offerteartikel met een samenstelling zijn dat ook de fiches van de onderdelen. Elke fiche staat er één keer.
+Hoe u een pdf aanduidt als fiche, leest u bij [Een technische fiche bij een
+artikel](../inventory/articles.md#een-technische-fiche-bij-een-artikel).
+
+![Het venster Offerte mailen met onder het onderwerp de technische fiches van de artikelen op de offerte, elk met een vinkje en de grootte.](../images/offerte-mail-fiches.png)
+
+- De fiches staan **aangevinkt**. Vink uit wat niet mee moet.
+- Een fiche groter dan **10 MB** kan niet mee in een mail. Samen met de offerte is **22 MB** het maximum. Wat niet past, staat
+  uit, met de reden erbij.
+- Bij de **Bijlagen** van de offerte staat bij de bewaarde kopie welke fiches meegingen.
+
+De fiches gaan mee met de mail. Op de [online offerte](#de-offerte-online-voorleggen) staan ze niet.
+
 ## De offerte online voorleggen
 
 Met **Meer…** → **Online voorleggen** zet Nimble de offerte op een eigen pagina. De klant kan ze daar bekijken en
