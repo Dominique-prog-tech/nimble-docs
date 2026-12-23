@@ -272,7 +272,8 @@ Si vous faites souvent un devis semblable, enregistrez les blocs et les lignes c
 | **Unité** | Pièces, heures, mètres — reprise de l'article |
 | **TVA** | Le [code TVA](../administration/vat-codes.md) de cette ligne. La liste ouverte indique ce que signifie chaque code |
 | **Prix** | Le prix unitaire |
-| **Net** | Quantité × prix, calculé |
+| **Remise** | En pour cent, uniquement avec la fonction **Remises** (voir [Accorder une remise](#accorder-une-remise)) |
+| **Net** | Quantité × prix, moins la remise, calculé |
 
 Les flèches ↑ et ↓ déplacent une ligne dans son bloc. Le ✕ rouge la supprime. Une ligne *— ligne vide —*
 n'est qu'un espace sur le document ; vous pouvez aussi la déplacer ou la supprimer. Un **sous-titre** dans un bloc
@@ -324,6 +325,40 @@ choses à savoir sur ce montant :
   vous [proposez le devis en ligne](#les-options-sur-le-devis-en-ligne), le client y coche lui-même les options.
 - Il est **TVA comprise**, alors que la ligne en option affiche son montant hors TVA — comme toute autre
   ligne. Les deux chiffres diffèrent donc, et c'est normal.
+
+### Accorder une remise
+
+Avec la fonction **Remises** (voir [Fonctions](../administration/features.md)), vous accordez une remise sur une ligne,
+sur l'ensemble, ou sur les deux :
+
+- **Sur une ligne** : saisissez un pourcentage dans la colonne **Remise**. **Net** affiche le montant après remise.
+- **Sur l'ensemble** : remplissez **Remise globale** sous les lignes et choisissez **%** ou **€**. Un montant en euros
+  s'entend hors TVA. Si vous passez de % à €, saisissez à nouveau le chiffre.
+
+La remise globale s'applique au **Sous-total** : l'ensemble des lignes, après leur propre remise. Les options ne comptent
+pas. Nimble n'enregistre pas un montant supérieur au sous-total.
+
+Un exemple :
+
+| | Montant |
+|---|---|
+| Carrelage : 40 m² × 50,00 € avec 10 % de remise, TVA 21% | 1 800,00 € |
+| Pose : 1 000,00 €, TVA 6% | 1 000,00 € |
+| **Sous-total** | 2 800,00 € |
+| **Remise 5 %** | -140,00 € |
+| **Total HTVA** | 2 660,00 € |
+
+Si le devis comporte plusieurs taux de TVA, Nimble répartit la remise proportionnellement entre ces taux. Ici, 90,00 €
+sont déduits des lignes à 21% et 50,00 € des lignes à 6%. La TVA par taux est ainsi correcte, aussi sur la facture.
+
+Le document reçoit une colonne **Remise** dès qu'au moins une ligne a une remise. La remise globale figure en bas, entre le sous-total
+et le total. Sans remise, le document reste comme avant.
+
+- Si le client choisit une option, un pourcentage global s'applique aussi à celle-ci. Sur le
+  [devis en ligne](#les-options-sur-le-devis-en-ligne), le montant de l'option tient déjà compte de cette remise. Un
+  montant fixe ne change pas.
+- La remise suit vers la facture, un acompte, un état d'avancement, une nouvelle version et une variante.
+- La [marge](#marges) se calcule sur les montants après remise.
 
 ## Marges
 

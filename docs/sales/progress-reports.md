@@ -102,7 +102,7 @@ de staat zodra u op **Bewaren** klikt.
 Klik op het potlood naast de omschrijving van een post. Het venster **Post aanpassen** opent.
 
 - De **omschrijving**, de **eenheid** en de **hoeveelheid** kunt u altijd wijzigen.
-- De **eenheidsprijs** en de **btw** wijzigt u zolang er op die post nog niets gevorderd is. Daarna liggen ze vast,
+- De **eenheidsprijs**, de **korting** (met de functie **Kortingen**) en de **btw** wijzigt u zolang er op die post nog niets gevorderd is. Daarna liggen ze vast,
   want de vorige staten rekenden met die prijs. Voor een verschil voegt u een bijkomende post toe.
 - Bij een titel wijzigt u enkel de tekst.
 
@@ -111,6 +111,11 @@ Klik op **Toepassen** en daarna op **Bewaren**.
 Een post waarop nog niets gevorderd is en waarvan het cumulatief op 0 staat, heeft naast het potlood ook een rood
 kruisje: daarmee verwijdert u hem. Een meerwerk verwijdert u niet op de staat: zet het op **Geweigerd** (zie [Meerwerken](../work/extra-work.md)),
 anders neemt de volgende staat het opnieuw op.
+
+!!! note "Een offerte met korting"
+    De korting op een regel gaat mee naar de post: elk bedrag op de staat is na korting. Een korting op het geheel staat
+    op de staat als een eigen post met een negatief bedrag, één per btw-tarief. Vorder die post mee met het werk,
+    bijvoorbeeld 50 % wanneer de helft van het werk gedaan is.
 
 ### Een post toevoegen
 

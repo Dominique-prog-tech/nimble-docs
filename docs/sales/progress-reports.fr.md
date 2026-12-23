@@ -108,7 +108,7 @@ fenêtre figure sur l'état dès que vous cliquez sur **Enregistrer**.
 Cliquez sur le crayon à côté de la description d'un poste. La fenêtre **Modifier le poste** s'ouvre.
 
 - La **description**, l'**unité** et la **quantité** se modifient toujours.
-- Le **prix unitaire** et la **TVA** se modifient tant que rien n'a encore été facturé sur ce poste. Ensuite, ils sont
+- Le **prix unitaire**, la **remise** (avec la fonction **Remises**) et la **TVA** se modifient tant que rien n'a encore été facturé sur ce poste. Ensuite, ils sont
   figés, car les états précédents ont calculé avec ce prix. Pour une différence, ajoutez un poste supplémentaire.
 - Pour un titre, vous modifiez uniquement le texte.
 
@@ -117,6 +117,11 @@ Cliquez sur **Appliquer**, puis sur **Enregistrer**.
 Un poste sur lequel rien n'a encore été facturé et dont le cumulé est à 0 a, à côté du crayon, une croix rouge : elle
 le supprime. Des travaux supplémentaires ne se suppriment pas sur l'état : passez-les à **Refusé** (voir
 [Travaux supplémentaires](../work/extra-work.md)), sinon l'état suivant les reprend.
+
+!!! note "Un devis avec une remise"
+    La remise d'une ligne suit vers le poste : chaque montant de l'état est après remise. Une remise globale figure sur
+    l'état comme un poste propre avec un montant négatif, un par taux de TVA. Faites avancer ce poste avec les travaux,
+    par exemple à 50 % lorsque la moitié du travail est faite.
 
 ### Ajouter un poste
 

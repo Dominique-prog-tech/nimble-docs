@@ -267,7 +267,8 @@ Maakt u vaak een gelijkaardige offerte, bewaar dan de blokken en regels als **sj
 | **Eenh.** | Stuks, uren, meter — komt mee met het artikel |
 | **Btw** | De [btw-code](../administration/vat-codes.md) van deze regel. De open lijst toont wat elke code betekent |
 | **Prijs** | De eenheidsprijs |
-| **Netto** | Aantal × prijs, berekend |
+| **Korting** | In procent, enkel met de functie **Kortingen** (zie [Korting geven](#korting-geven)) |
+| **Netto** | Aantal × prijs, min de korting, berekend |
 
 Met de pijltjes ↑ en ↓ verplaatst u een regel binnen zijn blok. Het rode ✕ verwijdert ze. Een regel
 *— witregel —* is enkel witruimte op het document; ook die kunt u verplaatsen of verwijderen. Een **tussentitel**
@@ -320,6 +321,40 @@ dingen om te weten bij dat bedrag:
   de offerte [online voor](#opties-op-de-online-offerte), dan vinkt de klant de opties daar zelf aan.
 - Het is **inclusief btw**, terwijl de optieregel zelf haar bedrag exclusief btw toont — net als elke
   andere regel. De twee getallen horen dus te verschillen.
+
+### Korting geven
+
+Met de functie **Kortingen** (zie [Functies](../administration/features.md)) geeft u korting op een regel, op het
+geheel, of op allebei:
+
+- **Op een regel**: vul in de kolom **Korting** een percentage in. **Netto** toont het bedrag na korting.
+- **Op het geheel**: vul onder de regels **Korting op het geheel** in en kies **%** of **€**. Een bedrag in euro is
+  exclusief btw. Wisselt u van % naar €, dan vult u het getal opnieuw in.
+
+De korting op het geheel geldt op het **Subtotaal**: de regels samen, na hun eigen korting. Opties tellen niet mee. Een
+bedrag dat groter is dan het subtotaal, bewaart Nimble niet.
+
+Een voorbeeld:
+
+| | Bedrag |
+|---|---|
+| Tegels: 40 m² × € 50,00 met 10 % korting, btw 21% | € 1.800,00 |
+| Plaatsing: € 1.000,00, btw 6% | € 1.000,00 |
+| **Subtotaal** | € 2.800,00 |
+| **Korting 5 %** | € -140,00 |
+| **Totaal excl. btw** | € 2.660,00 |
+
+Staan er verschillende btw-tarieven op de offerte, dan verdeelt Nimble de korting naar verhouding over die tarieven.
+Hier gaat € 90,00 van de regels aan 21% en € 50,00 van de regels aan 6%. Zo klopt de btw per tarief, ook op de factuur.
+
+Op het document staat een kolom **Korting** zodra minstens één regel korting heeft. De korting op het geheel staat onderaan, tussen het
+subtotaal en het totaal. Zonder korting ziet het document eruit zoals altijd.
+
+- Kiest de klant een optie, dan geldt een percentage op het geheel ook daarvoor. Op de
+  [online offerte](#opties-op-de-online-offerte) staat het bedrag van de optie al na die korting. Een vast bedrag
+  verandert niet mee.
+- De korting gaat mee naar de factuur, een voorschot, een vorderingsstaat, een nieuwe versie en een variant.
+- De [marge](#marges) rekent met de bedragen na korting.
 
 ## Marges
 

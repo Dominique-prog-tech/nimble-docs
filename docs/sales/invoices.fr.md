@@ -194,6 +194,21 @@ Lors de l'ajout :
 
 Si un code TVA applique 0 % sans mention légale, un avertissement s'affiche sous les totaux.
 
+#### Une remise sur la facture
+
+Avec la fonction **Remises**, vous accordez aussi une remise sur une facture en brouillon : par ligne, dans la colonne
+**Remise**, et sur l'ensemble, sous les lignes. Cela fonctionne comme [sur le devis](quotes.md#accorder-une-remise), et
+une facture établie à partir d'un devis reprend les remises.
+
+- Un pourcentage global s'applique à **toutes** les lignes de la facture, aussi à celles que vous ajoutez plus tard, comme
+  un bon de livraison ou des travaux supplémentaires. Si elles ne doivent pas en bénéficier, accordez la remise par ligne
+  ou en montant fixe.
+- Un acompte déduit ne reçoit pas de remise : elle était déjà comprise dans l'acompte.
+- Le client voit les remises sur la facture et dans la facture électronique. Une note de crédit les reprend.
+
+Ce n'est pas l'[escompte pour paiement comptant](#escompte-pour-paiement-comptant). Vous n'enregistrez celui-ci qu'au
+moment du paiement, et il ne modifie pas la facture.
+
 ### Le bloc Paiements
 
 Dès qu'un paiement est enregistré, le bloc **Paiements** apparaît en bas : date, mode de paiement, note et

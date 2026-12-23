@@ -189,6 +189,20 @@ Bij het toevoegen geldt:
 
 Rekent een btw-code 0 % zonder wettelijke vermelding, dan staat er een waarschuwing onder de totalen.
 
+#### Korting op de factuur
+
+Met de functie **Kortingen** geeft u ook op een factuur in klad korting per regel, in de kolom **Korting**, en op het
+geheel, onder de regels. Het werkt zoals [op de offerte](quotes.md#korting-geven), en een factuur uit een offerte neemt
+de kortingen over.
+
+- Een percentage op het geheel geldt voor **alle** regels van de factuur, ook voor regels die u er later bij zet, zoals
+  een leverbon of meerwerk. Moet daar geen korting op, geef de korting dan per regel of als een vast bedrag.
+- Een verrekend voorschot krijgt geen korting: die zat al in het voorschot.
+- De klant ziet de kortingen op de factuur en in de e-factuur. Een creditnota neemt ze over.
+
+Dit is niet de [korting voor contante betaling](#korting-voor-contante-betaling). Die boekt u pas bij de betaling, en ze
+verandert de factuur niet.
+
 ### Het blok Betalingen
 
 Zodra er een betaling geregistreerd is, staat onderaan het blok **Betalingen**: datum, betaalwijze, notitie
