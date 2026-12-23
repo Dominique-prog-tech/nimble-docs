@@ -1023,7 +1023,7 @@ Met de functie **Offerteversies vergelijken** aan ziet u wat er tussen twee vers
 
 1. Open de offerte en kies **Meer…** → **Versies vergelijken**.
 2. Kies bij **Van** de oudere versie en bij **Naar** de nieuwere. **Omwisselen** draait ze om.
-3. Vink **Enkel de verschillen** aan om de regels die gelijk bleven te verbergen.
+3. Regels die gelijk bleven, ziet u eerst niet. Haal het vinkje bij **Enkel de verschillen** weg om ze ook te tonen.
 
 ![Twee versies van een offerte naast elkaar: bovenaan het verschil in totaal, daaronder per regel of ze nieuw, weg of gewijzigd is, met het aantal, de prijs en het bedrag van beide versies.](../images/offerte-vergelijken.png)
 

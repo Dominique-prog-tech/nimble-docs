@@ -1045,7 +1045,7 @@ Avec la fonction **Comparer les versions d'un devis** activée, vous voyez ce qu
 
 1. Ouvrez le devis et choisissez **Plus…** → **Comparer les versions**.
 2. Choisissez sous **De** la version la plus ancienne et sous **Vers** la plus récente. **Inverser** les échange.
-3. Cochez **Uniquement les différences** pour masquer les lignes restées identiques.
+3. Les lignes restées identiques sont d'abord masquées. Décochez **Uniquement les différences** pour les afficher aussi.
 
 ![Deux versions d'un devis côte à côte : en haut l'écart sur le total, en dessous par ligne si elle est nouvelle, supprimée ou modifiée, avec la quantité, le prix et le montant des deux versions.](../images/offerte-vergelijken-fr.png)
 
