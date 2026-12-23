@@ -400,7 +400,8 @@ est trop basse ne part pas chez le client avant qu'une personne autorisée l'ait
 deux sont vides, Nimble ne demande pas d'approbation.
 
 Si la marge passe sous la limite, un bloc apparaît en haut du devis. Tant que le devis n'est pas approuvé, vous ne pouvez pas l'envoyer par
-e-mail, le proposer en ligne, le faire signer ni le marquer comme envoyé. Consulter le PDF reste possible.
+e-mail, le proposer en ligne, le faire signer ni le marquer comme envoyé. Vous ne pouvez pas non plus faire passer un brouillon directement
+à accepté, par exemple sur le tableau. Consulter le PDF et refuser le devis restent possibles.
 
 ![Un devis avec en haut le bloc sur l'approbation : la marge, la limite et les boutons Approuver et Refuser.](../images/offerte-goedkeuring-fr.png)
 
@@ -417,6 +418,7 @@ Bon à savoir :
 - Les lignes sans prix de revient ne comptent pas. Le bloc indique leur nombre ; complétez leur prix de revient pour obtenir une marge juste.
 - Une personne qui ne peut pas voir les marges voit seulement qu'une approbation est nécessaire, sans les chiffres.
 - Le rappel automatique au client ne part pas tant que l'approbation manque.
+- Un devis déjà envoyé peut toujours être accepté par le client, même si vous avez activé la fonction après l'envoi.
 
 ## Heures par type de travail
 

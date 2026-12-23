@@ -394,7 +394,8 @@ te lage marge niet naar de klant voordat iemand met het recht ze goedkeurde. De 
 dan vraagt Nimble geen goedkeuring.
 
 Zakt de marge onder de grens, dan staat er bovenaan de offerte een blok. Zolang de offerte niet goedgekeurd is, kunt u ze niet mailen, online
-voorleggen, laten ondertekenen of als verstuurd markeren. De pdf bekijken kan wel.
+voorleggen, laten ondertekenen of als verstuurd markeren. Een klad meteen op aanvaard zetten, zoals op het bord, kan dan ook niet. De pdf
+bekijken en de offerte weigeren kan wel.
 
 ![Een offerte met bovenaan het blok over de goedkeuring: de marge, de grens en de knoppen Goedkeuren en Weigeren.](../images/offerte-goedkeuring.png)
 
@@ -411,6 +412,7 @@ Goed om te weten:
 - Regels zonder kostprijs tellen niet mee. Het blok zegt hoeveel het er zijn; vul hun kostprijs aan voor een juiste marge.
 - Wie geen marges mag zien, ziet enkel dat er een goedkeuring nodig is, zonder de cijfers.
 - De automatische herinnering aan de klant vertrekt niet zolang de goedkeuring ontbreekt.
+- Een offerte die al bij de klant is, kan hij altijd aanvaarden, ook als u de functie pas daarna aanzette.
 
 ## Uren per werksoort
 
