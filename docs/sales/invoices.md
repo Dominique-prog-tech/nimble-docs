@@ -97,6 +97,11 @@ welke geleverde leverbonnen van dezelfde klant samen op de factuur komen. Nimble
 titelregel en zijn regels, met de prijzen uit een prijsafspraak, de verkoopstaffel of de verkoopprijs van het artikel. Zie
 [Een factuur maken](../inventory/delivery-notes.md#een-factuur-maken).
 
+## Meerwerk op een factuur
+
+Met de functie **Meerwerk factureren** aan zet u goedgekeurd meerwerk op een nieuwe factuur vanaf het project, of haalt u het op
+in een factuur die nog in klad staat. Zie [Meerwerk factureren](../work/extra-work.md#meerwerk-factureren).
+
 ## De factuurfiche
 
 ![De fiche van F-2026-0003: status Uitgereikt en op slot, met de blokken Factuurgegevens, Betaling en verzending en Regels.](../images/factuur-fiche.png)

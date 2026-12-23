@@ -99,6 +99,12 @@ facture**. Vous choisissez les bons livrés du même client qui figurent ensembl
 facture avec, pour chaque bon, une ligne de titre et ses lignes, aux prix d'un accord de prix, des prix de vente dégressifs
 ou du prix de vente de l'article. Voir [Créer une facture](../inventory/delivery-notes.md#creer-une-facture).
 
+## Des travaux supplémentaires sur une facture
+
+Avec la fonction **Facturer les travaux supplémentaires** activée, vous portez les travaux approuvés sur une nouvelle facture depuis
+le projet, ou vous les ajoutez à une facture encore en brouillon. Voir
+[Facturer les travaux supplémentaires](../work/extra-work.md#facturer-les-travaux-supplementaires).
+
 ## La fiche de facture
 
 ![La fiche de F-2026-0003 : statut Émise et verrouillée, avec les blocs Données de la facture, Paiement et envoi et Lignes.](../images/factuur-fiche-fr.png)

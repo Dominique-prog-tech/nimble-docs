@@ -67,6 +67,45 @@ staat het aantal dagen in het rood.
     Het bedrag in deze lijst is een inschatting van de werf. Wat u werkelijk aanrekent, bepaalt u bij het
     opmaken van de factuur. De twee kunnen verschillen, en dat is normaal.
 
+## Meerwerk factureren
+
+Staat de functie **Meerwerk factureren** aan op de pagina [Functies](../administration/features.md), dan zet u goedgekeurd
+meerwerk rechtstreeks op een factuur. Dat kan op twee manieren.
+
+**Een nieuwe factuur vanaf het project**
+
+1. Open het project en klik onderaan op **Meerwerk factureren**.
+2. Het venster toont het goedgekeurde meerwerk van dit project dat nog nergens aangerekend is. Alles staat aangevinkt; vink af
+   wat u nog niet wilt factureren.
+3. Klik op **Klad-factuur maken**. U komt op een klad-factuur met één regel per meerwerk, aan het geschatte bedrag. Pas de
+   tekst, de prijs en de btw aan waar nodig.
+
+**Op een factuur die nog in klad staat**
+
+1. Open de factuur. Er moet een project op gekozen zijn.
+2. Klik onder de regels op **Meerwerk ophalen**, vink aan wat erbij moet en klik op **Toevoegen**.
+3. Bewaar de factuur.
+
+U hebt het recht nodig om facturen te bewerken. Goedgekeurd meerwerk **zonder bedrag** staat apart in het venster, met een link
+naar de werkbon: vul daar eerst het bedrag in.
+
+De stand volgt de factuur vanzelf:
+
+| Wat er gebeurt | Wat u ziet |
+|---|---|
+| Het meerwerk staat op een klad-factuur | De stand blijft **Goedgekeurd**, en het meerwerk is nergens anders meer te kiezen |
+| De factuur wordt definitief gemaakt | De stand wordt **Gefactureerd** |
+| Alles op de [vorderingsstaten](../sales/progress-reports.md) is definitief gefactureerd | De stand wordt **Gefactureerd** |
+| De klad wordt verwijderd, of de factuur wordt volledig gecrediteerd | Het meerwerk is weer **Goedgekeurd** en opnieuw te factureren |
+
+De kolom **Staat op** in de lijst toont op welke factuur of vorderingsstaat een meerwerk staat. Op de werkbon liggen de stand en
+het bedrag vast zolang het op een factuur staat, en de werkbon is dan niet te verwijderen.
+
+!!! warning "Factureert u ook in regie?"
+    [Factureren in regie](projects.md#factureren-in-regie) neemt de gewerkte uren van een werkbon, ook van een werkbon met
+    meerwerk. Zitten die uren al in het bedrag van het meerwerk, vink ze dan af in het regievenster. Anders rekent u ze twee
+    keer aan.
+
 ## Beslissen doet u op de werkbon
 
 Dit scherm is een **overzicht**: het toont wat er wacht en hoelang al. Dubbelklik op een rij om de werkbon

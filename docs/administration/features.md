@@ -82,6 +82,7 @@ mogen: enkel wie de rollen beheert, kan ze schakelen.*
 | **Varianten van een offerte** | Verkoop | Maak van een offerte een variant die ernaast staat, zoals een uitvoering in EPDM naast een in bitumen. Elke variant krijgt een eigen naam en code, de klant kiest er één, en u hernoemt een variant zolang ze niet verstuurd is. | [Een variant maken](../sales/quotes.md#een-variant-maken) |
 | **Bijlagen met de e-factuur** | Verkoop | In het venster van de e-factuur vinkt u aan welke bijlagen van de factuur meegaan, zoals een vorderingsstaat, een meetstaat of foto's. Ze vertrekken mee via Peppol, naar het boekhoudadres en in de mail aan de klant. | [Bijlagen meesturen](../sales/invoices.md#bijlagen-meesturen) |
 | **Btw per regel op het blad** | Verkoop | Factuur, creditnota en vorderingsstaat krijgen een kolom Btw met de btw-code van elke regel, zoals 21%, 6% of MC. Zo ziet de klant en zijn boekhouder per regel welke btw u rekent | [Btw, project en werf op het blad](../sales/invoices.md#btw-project-en-werf-op-het-blad) |
+| **Meerwerk factureren** | Verkoop | Zet goedgekeurd meerwerk vanaf het project op een nieuwe factuur, of haal het op in een factuur die nog in klad staat. Nimble zet het meerwerk op Gefactureerd zodra de factuur definitief is, ook via een vorderingsstaat. | [Meerwerk factureren](../work/extra-work.md#meerwerk-factureren) |
 | **Project en werf op de factuur** | Verkoop | Hangt een factuur aan een project, dan staan het project en het werfadres op het blad, onder de datums | [Btw, project en werf op het blad](../sales/invoices.md#btw-project-en-werf-op-het-blad) |
 | **Bevestigen bij 0 % btw zonder vermelding** | Verkoop | Rekent een btw-code 0 % zonder wettelijke vermelding, zoals een nultarief, dan vraagt Definitief maken eerst om bevestiging, met de raad om bij verlegde btw de code voor verlegging te kiezen | [Definitief maken](../sales/invoices.md#definitief-maken) |
 | **Verkoopoverzicht per verkoper** | Verkoop | Een tabblad Verkoopoverzicht bij Statistieken: per verkoper wat hij per maand verkocht, zijn lopende offertes, hoeveel van zijn besliste offertes goedgekeurd werden (ook per leadbron) en zijn gemiddelde orderwaarde. Elk cijfer opent de offertes erachter | [Verkoopoverzicht](../sales/statistics.md#verkoopoverzicht) |
@@ -225,6 +226,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
 - **Werkbonmateriaal corrigeren**: het potlood, de lijst **Correcties** en het toevoegen op een bewaarde werkbon verdwijnen, en de
   werkbon zegt weer dat het materiaal niet meer wijzigt. Wat al gecorrigeerd werd, blijft in de voorraad en op de werkbon, en de
   correcties staan er terug wanneer u de functie weer aanzet.
+- **Meerwerk factureren**: de knoppen op het project en op de factuur verdwijnen, en de lijst Meerwerken verliest de kolom **Staat op**.
+  Meerwerk dat al op een factuur staat, blijft eraan hangen en houdt zijn stand.
 - **Verkoopoverzicht per verkoper**: het tabblad **Verkoopoverzicht** verdwijnt van Statistieken, en de offertelijst verliest de kolom
   **Verkoper**. Een link naar een doorklik toont dan gewoon de hele lijst. Er wordt niets bewaard, dus er gaat niets verloren.
 - **Een verkoper ziet enkel zijn eigen verkoop**: iedereen ziet weer alle leads, offertes en projecten en de cijfers van het hele

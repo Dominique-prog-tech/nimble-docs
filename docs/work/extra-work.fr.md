@@ -68,6 +68,45 @@ s'affiche en rouge.
     Le montant dans cette liste est une estimation du chantier. Ce que vous facturez réellement, vous le
     déterminez lors de l'établissement de la facture. Les deux peuvent différer, et c'est normal.
 
+## Facturer les travaux supplémentaires
+
+Si la fonction **Facturer les travaux supplémentaires** est activée sur la page [Fonctions](../administration/features.md), vous
+portez les travaux approuvés directement sur une facture. Il y a deux façons de faire.
+
+**Une nouvelle facture depuis le projet**
+
+1. Ouvrez le projet et cliquez en bas sur **Facturer les travaux supplémentaires**.
+2. La fenêtre montre les travaux approuvés de ce projet qui ne sont encore facturés nulle part. Tout est coché ; décochez ce que
+   vous ne voulez pas encore facturer.
+3. Cliquez sur **Créer un brouillon de facture**. Vous arrivez sur un brouillon avec une ligne par travail supplémentaire, au
+   montant estimé. Adaptez le texte, le prix et la TVA si nécessaire.
+
+**Sur une facture encore en brouillon**
+
+1. Ouvrez la facture. Un projet doit y être choisi.
+2. Cliquez sous les lignes sur **Ajouter des travaux supplémentaires**, cochez ce qui doit s'y ajouter et cliquez sur **Ajouter**.
+3. Enregistrez la facture.
+
+Il vous faut le droit de modifier les factures. Les travaux approuvés **sans montant** figurent à part dans la fenêtre, avec un
+lien vers le bon de travail : indiquez-y d'abord le montant.
+
+L'état suit la facture automatiquement :
+
+| Ce qui se passe | Ce que vous voyez |
+|---|---|
+| Le travail figure sur un brouillon de facture | L'état reste **Approuvé**, et le travail ne peut plus être choisi ailleurs |
+| La facture est rendue définitive | L'état devient **Facturé** |
+| Tout ce qui figure sur les [états d'avancement](../sales/progress-reports.md) est facturé définitivement | L'état devient **Facturé** |
+| Le brouillon est supprimé, ou la facture est entièrement créditée | Le travail est de nouveau **Approuvé** et peut être facturé à nouveau |
+
+La colonne **Figure sur** de la liste montre sur quelle facture ou quel état d'avancement figure un travail. Sur le bon de
+travail, l'état et le montant sont figés tant que le travail figure sur une facture, et le bon ne peut pas être supprimé.
+
+!!! warning "Vous facturez aussi en régie ?"
+    [Facturer en régie](projects.md#facturer-en-regie) reprend les heures prestées d'un bon de travail, y compris d'un bon avec
+    des travaux supplémentaires. Si ces heures sont déjà comprises dans le montant du travail supplémentaire, décochez-les dans
+    la fenêtre de régie. Sinon, vous les facturez deux fois.
+
 ## La décision se prend sur le bon de travail
 
 Cet écran est un **aperçu** : il montre ce qui attend et depuis combien de temps. Double-cliquez sur une
