@@ -187,6 +187,8 @@ Ce bloc apparaît pour un client, si votre entreprise active la fonction **TVA p
 |---|---|
 | **Code TVA de ce client** | Le code TVA par lequel commence chaque nouveau devis et chaque nouvelle facture pour ce client. Vide (*Pas de code fixe*) : le premier code de votre liste de codes TVA. |
 
+![Le bloc TVA sur les devis et factures de Dewez Intérieur SRL avec le code TVA MC, TVA reportée, cocontractant, 0 %, et l'explication que chaque nouveau devis et chaque nouvelle facture commence par ce code.](images/relatie-blok-btw-fr.png)
+
 Sur le devis ou la facture, vous pouvez encore modifier le code par ligne. Un devis ou une facture qui existe déjà ne change
 pas. Chaque modification figure dans l'**Historique** de la relation.
 

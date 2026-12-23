@@ -184,6 +184,8 @@ Dit blok staat er bij een klant, als uw bedrijf de functie **Btw per klant** aan
 |---|---|
 | **Btw-code van deze klant** | De btw-code waarmee elke nieuwe offerte en factuur voor deze klant begint. Leeg (*Geen vaste code*): de eerste code uit uw lijst met btw-codes. |
 
+![Het blok Btw op offertes en facturen van De Wilde Interieur BV met als btw-code MC, Btw verlegd, medecontractant, 0 %, en de uitleg dat elke nieuwe offerte en factuur met deze code begint.](images/relatie-blok-btw.png)
+
 Op de offerte of de factuur kunt u de code per regel nog wijzigen. Een offerte of factuur die al bestaat, verandert niet.
 Elke wijziging staat in het **Logboek** van de relatie.
 
