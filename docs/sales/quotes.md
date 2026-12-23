@@ -123,7 +123,7 @@ Een offerte is een **document**, geen boodschappenlijstje. U verdeelt het werk i
 erboven — "Voorbereidende werken", "Dakbedekking", "Afwerking" — zodat de klant leest wat hij koopt.
 
 ![Het blok Materiaal van een offerte: bovenaan de kop met het vinkje subtotaal en de links + regel en + artikel,
-daaronder drie regels met omschrijving, optie, aantal, eenheid, btw van 6%, prijs en netto — een condensatieketel,
+daaronder drie regels met omschrijving, optie, aantal, eenheid, btw van 6%, prijs, korting en netto — een condensatieketel,
 acht radiatoren en acht radiatorkranen — en onderaan het Subtotaal blok van € 3.637,00.](../images/offerte-blok-regels.png)
 
 - **+ Blok toevoegen** (onder het laatste blok) maakt een nieuw blok.
@@ -295,7 +295,7 @@ hebt, zet **Annuleren** alles terug. Op een aanvaarde of geweigerde offerte staa
 
 Onder de blokken staat de opsplitsing:
 
-![De totalen van een offerte: Totaal excl. btw € 5.434,00, Btw 6% over € 5.434,00 € 326,04, en Totaal incl. btw
+![De totalen van een offerte: bovenaan het Subtotaal en het lege veld Korting op het geheel, daaronder Totaal excl. btw € 5.434,00, Btw 6% over € 5.434,00 € 326,04, en Totaal incl. btw
 € 5.760,04.](../images/offerte-totalen.png)
 
 - **Totaal excl. btw**.
@@ -330,6 +330,8 @@ geheel, of op allebei:
 - **Op een regel**: vul in de kolom **Korting** een percentage in. **Netto** toont het bedrag na korting.
 - **Op het geheel**: vul onder de regels **Korting op het geheel** in en kies **%** of **€**. Een bedrag in euro is
   exclusief btw. Wisselt u van % naar €, dan vult u het getal opnieuw in.
+
+![Een offerte met korting: in de kolom Korting staat 10 bij de eerste regel, en onder de regels staan het Subtotaal, Korting op het geheel met 5 en de keuze %, en het totaal na korting.](../images/offerte-korting.png)
 
 De korting op het geheel geldt op het **Subtotaal**: de regels samen, na hun eigen korting. Opties tellen niet mee. Een
 bedrag dat groter is dan het subtotaal, bewaart Nimble niet.

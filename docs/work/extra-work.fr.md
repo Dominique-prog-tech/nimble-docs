@@ -10,7 +10,7 @@ Il existe pour une seule raison : **un travail supplémentaire qui traîne est e
 
 Cliquez dans la barre latérale sur **Travail → Travaux supplémentaires**.
 
-![L'écran des travaux supplémentaires avec en haut les quatre tuiles, en dessous l'avertissement sur le plus ancien travail non décidé, et la liste avec les colonnes Date, Projet, Ordre de travail, Quoi, Statut, Jours ouverts et Estimé.](../images/meerwerken-fr.png)
+![L'écran des travaux supplémentaires avec en haut les quatre tuiles, en dessous l'avertissement sur le plus ancien travail non décidé, et la liste avec les colonnes Date, Projet, Ordre de travail, Quoi, Statut, Jours ouverts, Estimé et Figure sur.](../images/meerwerken-fr.png)
 
 ## Les quatre états
 

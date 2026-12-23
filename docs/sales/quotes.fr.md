@@ -127,7 +127,7 @@ Un devis est un **document**, pas une liste de courses. Vous répartissez le tra
 — « Travaux préparatoires », « Couverture », « Finitions » — pour que le client lise ce qu'il achète.
 
 ![Le bloc Matériel d'un devis : en haut le titre avec la case sous-total et les liens + ligne et + article, en dessous
-trois lignes avec description, option, quantité, unité, TVA de 6 %, prix et net — une chaudière à condensation, huit
+trois lignes avec description, option, quantité, unité, TVA de 6 %, prix, remise et net — une chaudière à condensation, huit
 radiateurs et huit robinets de radiateur — et en bas le sous-total du bloc de 3 637,00 €.](../images/offerte-blok-regels-fr.png)
 
 - **+ Ajouter un bloc** (sous le dernier bloc) crée un nouveau bloc.
@@ -300,7 +300,7 @@ n'avez pas enregistré, **Annuler** remet tout comme avant. Sur un devis accept�
 
 Sous les blocs figure le détail :
 
-![Les totaux d'un devis : Total HTVA 5 434,00 €, TVA 6 % sur 5 434,00 € 326,04 €, et Total TVAC 5 760,04 €.](../images/offerte-totalen-fr.png)
+![Les totaux d'un devis : en haut le Sous-total et le champ vide Remise globale, en dessous Total HTVA 5 434,00 €, TVA 6 % sur 5 434,00 € 326,04 €, et Total TVAC 5 760,04 €.](../images/offerte-totalen-fr.png)
 
 - **Total HTVA**.
 - Une ligne par taux de TVA, avec la base sur laquelle cette TVA est calculée — par exemple *TVA 6% (sur
@@ -334,6 +334,8 @@ sur l'ensemble, ou sur les deux :
 - **Sur une ligne** : saisissez un pourcentage dans la colonne **Remise**. **Net** affiche le montant après remise.
 - **Sur l'ensemble** : remplissez **Remise globale** sous les lignes et choisissez **%** ou **€**. Un montant en euros
   s'entend hors TVA. Si vous passez de % à €, saisissez à nouveau le chiffre.
+
+![Un devis avec remise : la colonne Remise affiche 10 pour la première ligne, et sous les lignes figurent le Sous-total, Remise globale avec 5 et le choix %, et le total après remise.](../images/offerte-korting-fr.png)
 
 La remise globale s'applique au **Sous-total** : l'ensemble des lignes, après leur propre remise. Les options ne comptent
 pas. Nimble n'enregistre pas un montant supérieur au sous-total.

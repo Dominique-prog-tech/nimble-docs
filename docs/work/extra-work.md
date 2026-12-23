@@ -9,7 +9,7 @@ Het bestaat om één reden: **meerwerk dat blijft liggen, wordt uitgevoerd zonde
 
 Klik in de zijbalk op **Werk → Meerwerken**.
 
-![Het meerwerkenscherm met bovenaan de vier tegels, daaronder de waarschuwing over het oudste onbesliste meerwerk, en de lijst met de kolommen Datum, Project, Werkorder, Wat, Status, Dagen open en Geschat.](../images/meerwerken.png)
+![Het meerwerkenscherm met bovenaan de vier tegels, daaronder de waarschuwing over het oudste onbesliste meerwerk, en de lijst met de kolommen Datum, Project, Werkorder, Wat, Status, Dagen open, Geschat en Staat op.](../images/meerwerken.png)
 
 ## De vier standen
 
