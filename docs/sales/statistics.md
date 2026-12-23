@@ -6,7 +6,9 @@ volgt u er ook per verkoper de verkoop, het slaagpercentage en de lopende offert
 
 ## Het scherm openen
 
-Klik in de zijbalk op **Verkoop → Statistieken**. U hebt het recht nodig om facturen te bekijken. Het tabblad **Aankoop** ziet u
+Klik in de zijbalk op **Verkoop → Statistieken**. U hebt het recht nodig om facturen te bekijken. Mag u geen
+facturen bekijken maar wel offertes, en staat de functie **Verkoopoverzicht per verkoper** aan, dan opent u de pagina ook: u ziet dan
+enkel het tabblad **Verkoopoverzicht**. Het tabblad **Aankoop** ziet u
 enkel met het recht om de inkoop te bekijken, de tabbladen **Winst** en **Verkopers** enkel met het recht om marges en kostprijzen te
 bekijken, en het tabblad **Conversie** enkel met het recht om leads te bekijken. Het tabblad **Verkoopoverzicht** staat er enkel met de
 functie [Verkoopoverzicht per verkoper](../administration/features.md) aan, en met het recht om offertes te bekijken.

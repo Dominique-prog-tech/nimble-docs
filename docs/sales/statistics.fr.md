@@ -7,7 +7,9 @@ en cours.
 
 ## Ouvrir l'écran
 
-Dans la barre latérale, cliquez sur **Ventes → Statistiques**. Vous avez besoin du droit de consulter les factures. L'onglet
+Dans la barre latérale, cliquez sur **Ventes → Statistiques**. Vous avez besoin du droit de consulter les factures.
+Si vous ne pouvez pas consulter les factures mais bien les devis, et que la fonction **Aperçu des ventes par vendeur** est activée,
+vous ouvrez aussi la page : vous ne voyez alors que l'onglet **Aperçu des ventes**. L'onglet
 **Achats** n'apparaît qu'avec le droit de consulter les achats, les onglets **Bénéfice** et **Vendeurs** qu'avec le droit de voir les
 marges et les prix de revient, et l'onglet **Conversion** qu'avec le droit de consulter les leads. L'onglet **Aperçu des ventes**
 n'apparaît qu'avec la fonction [Aperçu des ventes par vendeur](../administration/features.md) activée, et avec le droit de consulter les
