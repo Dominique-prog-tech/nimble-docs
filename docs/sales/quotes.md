@@ -886,7 +886,7 @@ Een facturatieschema laat Nimble de facturen van een aanvaarde offerte op het ju
 - **Saldo bij oplevering**: de eindfactuur, die de voorschotten verrekent, op de opleverdatum van het project.
 
 Op elk moment zet Nimble de factuur **als klad** klaar, met een taak **Factuur uitreiken** voor de verantwoordelijke van het project
-(anders voor wie de offerte verstuurde). Uitreiken doet u zelf.
+(anders voor wie de offerte verstuurde). Uitreiken doet u zelf. Zodra u de factuur definitief maakt, sluit Nimble die taak vanzelf.
 
 Op de offerte kiest u bij **Facturatieschema**:
 

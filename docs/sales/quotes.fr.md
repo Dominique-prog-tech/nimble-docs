@@ -901,7 +901,8 @@ Un échéancier de facturation permet à Nimble de préparer les factures d'un d
 - **Solde à la réception** : la facture finale, qui déduit les acomptes, à la date de réception du projet.
 
 À chaque moment, Nimble prépare la facture **en brouillon**, avec une tâche **Facture à émettre** pour le responsable du projet
-(sinon pour la personne qui a envoyé le devis). Vous l'émettez vous-même.
+(sinon pour la personne qui a envoyé le devis). Vous l'émettez vous-même. Dès que vous finalisez la facture, Nimble clôture cette
+tâche automatiquement.
 
 Sur le devis, vous choisissez sous **Échéancier de facturation** :
 

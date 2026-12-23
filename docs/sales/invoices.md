@@ -65,7 +65,7 @@ ze open voor de taken, notities, bijlagen, mails en het logboek van de factuur d
 | **Klad** | Nog niet uitgereikt. De factuur heeft nog géén nummer en u kunt alles nog wijzigen |
 | **Uitgereikt** | Ze heeft een nummer gekregen en staat op slot |
 | **Betaald** | Het volledige bedrag is ontvangen |
-| **Geannuleerd** | Uitgereikt maar nooit verstuurd, en nadien geannuleerd. Zie [Een factuur annuleren](#een-factuur-annuleren) |
+| **Geannuleerd** | Vroeger geannuleerd. Een factuur met een nummer annuleren kan niet meer. Zie [Een factuur annuleren](#een-factuur-annuleren) |
 
 De tekst van de statussen stelt u zelf in onder [Factuurstatus](../administration/invoice-status.md).
 
@@ -236,7 +236,7 @@ de klant, Betaling registreren en Meer…, en het menu Meer… open met Opnieuw 
 | **Meer…** → **Btw voor alle regels…** | Klad | Zet één btw-code op alle regels. Bewaar daarna om het vast te leggen |
 | **Meer…** → **Ingehouden borg…** | Uitgereikt | Zet, wijzigt of wist de borg die de klant inhield. Zie [Een ingehouden borg](#een-ingehouden-borg) |
 | **Meer…** → **Terug naar klad** | Uitgereikt in dit jaar, nooit verstuurd, zonder betalingen, niet naar de boekhouding | Maakt er opnieuw een klad van, met hetzelfde nummer. Zie [Een factuur terug naar klad zetten](#een-factuur-terug-naar-klad-zetten) |
-| **Meer…** → **Factuur annuleren** | Uitgereikt, nooit verstuurd, zonder betalingen, niet naar de boekhouding | Annuleert de factuur. Zie [Een factuur annuleren](#een-factuur-annuleren) |
+| **Meer…** → **Factuur annuleren** | Uitgereikt, nooit verstuurd, zonder betalingen, niet naar de boekhouding | Zegt dat een genummerde factuur niet geannuleerd wordt, en brengt u naar de creditnota. Zie [Een factuur annuleren](#een-factuur-annuleren) |
 | **Meer…** → **Markeren als betaald** | Uitgereikt, totaal € 0,00, zonder betalingen | Zet de factuur op Betaald. Zie [Een factuur zonder bedrag afsluiten](#een-factuur-zonder-bedrag-afsluiten) |
 | **Terug naar openstaand** | Betaald | Zet de factuur terug op Uitgereikt |
 | **Annuleren** | Klad | Laat uw wijzigingen vallen. Op een uitgereikte of betaalde factuur staat de knop er niet: er valt niets te bewaren, en u gaat terug met **Naar de lijst** bovenaan |
@@ -360,7 +360,7 @@ Klik op **Versturen**. Daarna:
 - staat op de fiche onder **Verstuurd** de datum, *E-mail* en het adres. Mailt u de factuur later opnieuw, dan staat
   daar de laatste keer;
 - staat de mail onder **Journaal** › **Mails**, en een kopie van de pdf bij de **Bijlagen**;
-- kan de factuur niet meer terug naar klad of geannuleerd worden: ze is vertrokken. Rechtzetten gaat met een creditnota.
+- kan de factuur niet meer terug naar klad: ze is vertrokken. Rechtzetten gaat met een creditnota.
 
 Lukt het versturen niet, bijvoorbeeld door een ongeldig e-mailadres, dan zegt Nimble waarom en blijft het venster open.
 
@@ -488,12 +488,12 @@ factuur en creditnota de nacht na het uitreiken vanzelf naar uw boekhouding, met
 voor te doen.
 
 Daarna staat in het blok **Betaling en verzending** de regel **Naar de boekhouding**, met de datum en het uur, het adres
-en *terug naar klad of annuleren kan niet meer: de boekhouder heeft het stuk*. Vertrok enkel de pdf, dan staat er ook
+en *terug naar klad kan niet meer: de boekhouder heeft het stuk*. Vertrok enkel de pdf, dan staat er ook
 *enkel de pdf (de e-factuur kon niet gemaakt worden)*. Terwijl Nimble het stuk verstuurt, staat er *Wordt nu verstuurd*.
 Dat gebeurt ook als de e-factuur met haar [bijlagen](#bijlagen-meesturen) groter is dan 10 MB: zoveel draagt een mail niet.
 
-Een factuur die naar de boekhouding vertrok, kan niet meer terug naar klad en niet meer geannuleerd worden: **Meer…** →
-**Terug naar klad** en **Factuur annuleren** staan er niet meer. Rechtzetten gaat met een [creditnota](#creditnotas).
+Een factuur die naar de boekhouding vertrok, kan niet meer terug naar klad: **Terug naar klad** staat
+niet meer onder **Meer…**. Rechtzetten gaat met een [creditnota](#creditnotas).
 Tot de nacht na het uitreiken kan de factuur nog terug naar klad.
 
 ## Betalingen registreren
@@ -678,35 +678,33 @@ Klik onderaan de factuur op **Meer…** → **Terug naar klad** en bevestig.
 - De factuurdatum blijft in het jaar van haar nummer. Zet u op 31 december een factuur terug naar klad, dan reikt u ze in januari
   opnieuw uit met haar nummer en een datum van december.
 
-De knop staat er onder dezelfde voorwaarden als **Factuur annuleren** hieronder, en enkel in het jaar van de factuur: een factuur
-van vorig jaar zet u recht met een creditnota. Een creditnota die nooit vertrok, zet u op dezelfde
-manier terug met **Meer…** → **Creditnota terug naar klad**.
-
-## Een factuur annuleren
-
-Kreeg een factuur een nummer maar ging ze nooit naar de klant, bijvoorbeeld een proef of een vergissing, dan
-annuleert u ze. Een creditnota is daar niet de juiste weg: dat is een officieel stuk voor een factuur die de klant
-en uw boekhouder nooit zagen.
-
-Klik onderaan de factuur op **Meer…** → **Factuur annuleren** en bevestig.
-
-- De factuur blijft in de lijst staan, **met haar nummer** en de status **Geannuleerd**. Er komt dus geen gat
-  in de nummering.
-- Ze telt niet meer mee in wat openstaat, in de aanmaningen en in de statistieken.
-- Annuleren is definitief: een geannuleerde factuur kan niet terug.
-
 De knop staat er enkel wanneer het mag:
 
 - de factuur heeft een nummer en staat op **Uitgereikt**;
-- ze werd in Nimble gemaakt: een overgezette factuur ging destijds naar de klant, dus die corrigeert u met een creditnota;
+- het is een factuur van dit jaar: een factuur van vorig jaar zet u recht met een creditnota;
+- ze werd in Nimble gemaakt: een overgezette factuur ging destijds naar de klant;
 - ze werd nooit verstuurd: niet gemarkeerd als verstuurd en niet via Peppol;
 - er staat geen betaling op, en er hangt geen creditnota aan;
 - ze werd niet als voorschot afgetrokken op een andere factuur;
 - ze ging niet naar de boekhouding (zie [Naar de boekhouding](#naar-de-boekhouding)).
 
-Ging de factuur wél naar de klant, maak dan een [creditnota](#creditnotas). Een creditnota die nooit vertrok,
-annuleert u op dezelfde manier, met **Meer…** → **Creditnota annuleren**. Gaf ze een vorderingsstaat weer vrij, dan kan dat niet
-meer: factureer de staat dan opnieuw.
+Een creditnota die nooit vertrok, zet u op dezelfde manier terug met **Meer…** → **Creditnota terug naar klad**. Gaf ze een
+vorderingsstaat weer vrij, dan kan dat niet meer: factureer de staat dan opnieuw.
+
+## Een factuur annuleren
+
+Een factuur met een nummer annuleert u niet. De nummering moet doorlopen, en uw boekhouder zou het nummer missen. Wat u wel doet:
+
+- **Er moet nog iets veranderen, en de klant kreeg de factuur niet.** Zet ze [terug naar klad](#een-factuur-terug-naar-klad-zetten)
+  en maak ze opnieuw definitief. Ze houdt haar nummer.
+- **De factuur moet weg, of ze ging al naar de klant.** Maak een [creditnota](#creditnotas), en daarna een nieuwe factuur als dat
+  nodig is.
+- **Het is nog een klad zonder nummer.** Klik op **Verwijderen**.
+
+Kiest u **Meer…** → **Factuur annuleren**, dan legt Nimble dit uit en brengt **Creditnota maken** u meteen naar de creditnota.
+
+Facturen die u vroeger annuleerde, blijven in de lijst staan met hun nummer en de status **Geannuleerd**. Ze tellen niet mee in wat
+openstaat, in de aanmaningen en in de statistieken.
 
 ## Een factuur zonder bedrag afsluiten
 

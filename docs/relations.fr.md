@@ -51,6 +51,25 @@ Les boutons **Enregistrer**, **Annuler** et **Supprimer** se trouvent en bas et 
 
 L'onglet **Général** est divisé en blocs.
 
+### Chiffres en haut de la fiche client
+
+Ces vignettes apparaissent pour un client, si votre entreprise active la fonction **Chiffres sur la fiche client**. Voir
+[Fonctions](administration/features.fr.md).
+
+| Vignette | Ce qu'elle compte | Un clic ouvre |
+|---|---|---|
+| **Devis** | Les devis de ce client. Pour un devis en plusieurs versions, seule la plus récente compte. | Les devis de ce client |
+| **Projets** | Tous les projets de ce client, y compris les projets terminés. | Les projets de ce client |
+| **Factures** | Toutes les factures de ce client, y compris un brouillon. Les notes de crédit ne comptent pas. | Les factures de ce client |
+| **Encours** | Ce que le client doit encore payer, TVAC. Si une partie est échue, ce montant est indiqué. | Les factures ouvertes de ce client |
+
+![Les quatre vignettes en haut d'une fiche client : Devis, Projets, Factures et Encours.](images/relatie-cijfers-fr.png)
+
+Au-dessus de la liste figure alors **Filtré sur le client** avec son nom. Avec **Effacer le filtre**, vous revoyez la liste de tous
+les clients.
+
+Vous ne voyez que les vignettes auxquelles vous avez droit : sans accès aux factures, **Factures** et **Encours** n'apparaissent pas.
+
 ### Bloc Identification
 
 | Champ | Explication |

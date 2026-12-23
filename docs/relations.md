@@ -50,6 +50,24 @@ De knoppen **Bewaren**, **Annuleren** en **Verwijderen** staan onderaan en gelde
 
 Het tabblad **Algemeen** is verdeeld in blokken.
 
+### Cijfers bovenaan de klantfiche
+
+Deze tegels staan er bij een klant, als uw bedrijf de functie **Cijfers op de klantfiche** aanzet. Zie
+[Functies](administration/features.md).
+
+| Tegel | Wat ze telt | Een klik opent |
+|---|---|---|
+| **Offertes** | De offertes van deze klant. Van een offerte met meerdere versies telt enkel de nieuwste. | De offertes van deze klant |
+| **Projecten** | Alle projecten van deze klant, ook de afgewerkte. | De projecten van deze klant |
+| **Facturen** | Alle facturen van deze klant, ook een klad. Creditnota's tellen niet mee. | De facturen van deze klant |
+| **Openstaand** | Wat de klant nog moet betalen, incl. btw. Is daarvan iets vervallen, dan staat dat bedrag erbij. | De openstaande facturen van deze klant |
+
+![De vier tegels bovenaan een klantfiche: Offertes, Projecten, Facturen en Openstaand.](images/relatie-cijfers.png)
+
+Boven de lijst staat dan **Gefilterd op klant** met de naam. Met **Filter wissen** ziet u weer de lijst van alle klanten.
+
+U ziet enkel de tegels waar u recht op hebt: wie geen facturen mag bekijken, ziet **Facturen** en **Openstaand** niet.
+
 ### Blok Identificatie
 
 | Veld | Uitleg |

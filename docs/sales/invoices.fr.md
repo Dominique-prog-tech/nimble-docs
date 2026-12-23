@@ -67,7 +67,7 @@ sélectionnée dans la liste.
 | **Brouillon** | Pas encore émise. La facture n'a pas encore de numéro et vous pouvez tout modifier |
 | **Émise** | Elle a reçu un numéro et est verrouillée |
 | **Payée** | Le montant complet a été reçu |
-| **Annulée** | Émise mais jamais envoyée, puis annulée. Voir [Annuler une facture](#annuler-une-facture) |
+| **Annulée** | Annulée par le passé. Une facture qui porte un numéro ne peut plus être annulée. Voir [Annuler une facture](#annuler-une-facture) |
 
 Vous définissez vous-même le texte des statuts dans [Statuts de facture](../administration/invoice-status.md).
 
@@ -243,7 +243,7 @@ une note de crédit.](../images/factuur-knoppen-meer-fr.png)
 | **Plus…** → **TVA pour toutes les lignes…** | Brouillon | Applique un seul code TVA à toutes les lignes. Enregistrez ensuite pour le confirmer |
 | **Plus…** → **Garantie retenue…** | Émise | Définit, modifie ou supprime la garantie retenue par le client. Voir [Une garantie retenue](#une-garantie-retenue) |
 | **Plus…** → **Repasser en brouillon** | Émise cette année, jamais envoyée, sans paiements, pas partie vers la comptabilité | En refait un brouillon, avec le même numéro. Voir [Repasser une facture en brouillon](#repasser-une-facture-en-brouillon) |
-| **Plus…** → **Annuler la facture** | Émise, jamais envoyée, sans paiements, pas partie vers la comptabilité | Annule la facture. Voir [Annuler une facture](#annuler-une-facture) |
+| **Plus…** → **Annuler la facture** | Émise, jamais envoyée, sans paiements, pas partie vers la comptabilité | Indique qu'une facture numérotée ne s'annule pas et vous mène à la note de crédit. Voir [Annuler une facture](#annuler-une-facture) |
 | **Plus…** → **Marquer comme payée** | Émise, total 0,00 €, sans paiements | Passe la facture à Payée. Voir [Clôturer une facture sans montant](#cloturer-une-facture-sans-montant) |
 | **Remettre en ouverte** | Payée | Remet la facture sur Émise |
 | **Annuler** | Brouillon | Abandonne vos modifications. Sur une facture émise ou payée, le bouton n'y figure pas : il n'y a rien à enregistrer, et vous revenez avec **Vers la liste** en haut |
@@ -370,7 +370,7 @@ Cliquez sur **Envoyer**. Ensuite :
 - la fiche affiche sous **Envoyée** la date, *E-mail* et l'adresse. Si vous renvoyez la facture plus tard, c'est la
   dernière fois qui y figure ;
 - l'e-mail figure sous **Journal** › **E-mails**, et une copie du pdf dans les **Pièces jointes** ;
-- la facture ne peut plus repasser en brouillon ni être annulée : elle est partie. Pour la corriger, faites une note
+- la facture ne peut plus repasser en brouillon : elle est partie. Pour la corriger, faites une note
   de crédit.
 
 Si l'envoi échoue, par exemple à cause d'une adresse e-mail non valable, Nimble indique pourquoi et la fenêtre reste
@@ -502,13 +502,13 @@ figure sur la fiche d'entreprise, chaque facture et note de crédit émise part 
 qui suit son émission, avec le pdf et la facture électronique. Vous n'avez rien à faire.
 
 Ensuite, le bloc **Paiement et envoi** affiche la ligne **Vers la comptabilité**, avec la date et l'heure, l'adresse et
-*retour en brouillon ou annulation impossible : le comptable a le document*. Si seul le pdf est parti, vous lisez aussi
+*retour en brouillon impossible : le comptable a le document*. Si seul le pdf est parti, vous lisez aussi
 *uniquement le pdf (la facture électronique n'a pas pu être créée)*. Pendant que Nimble envoie le document, la ligne indique
 *En cours d'envoi*. C'est aussi le cas quand la facture électronique avec ses [pièces jointes](#joindre-des-documents)
 dépasse 10 Mo : un e-mail n'en porte pas davantage.
 
-Une facture partie vers la comptabilité ne peut plus repasser en brouillon ni être annulée : **Plus…** →
-**Repasser en brouillon** et **Annuler la facture** n'apparaissent plus. La correction se fait par une
+Une facture partie vers la comptabilité ne peut plus repasser en brouillon : **Repasser en brouillon** n'apparaît
+plus sous **Plus…**. La correction se fait par une
 [note de crédit](#notes-de-credit). Jusqu'à la nuit qui suit l'émission, la facture peut encore repasser en brouillon.
 
 ## Enregistrer des paiements
@@ -650,35 +650,35 @@ Cliquez en bas de la facture sur **Plus…** → **Repasser en brouillon** et co
 - La date de facture reste dans l'année de son numéro. Si vous repassez une facture en brouillon le 31 décembre, vous la
   finalisez en janvier avec son numéro et une date de décembre.
 
-Le bouton apparaît aux mêmes conditions que **Annuler la facture** ci-dessous, et uniquement dans l'année de la facture : une
-facture de l'année précédente se corrige avec une note de crédit. Une note de crédit jamais envoyée se repasse en
-brouillon de la même manière, avec **Plus…** → **Repasser la note de crédit en brouillon**.
-
-## Annuler une facture
-
-Une facture a reçu un numéro mais n'a jamais été envoyée au client, par exemple un essai ou une erreur ? Annulez-la.
-Une note de crédit n'est pas la bonne voie : c'est une pièce officielle pour une facture que le client et votre
-comptable n'ont jamais vue.
-
-Cliquez en bas de la facture sur **Plus…** → **Annuler la facture** et confirmez.
-
-- La facture reste dans la liste, **avec son numéro** et le statut **Annulée**. La numérotation ne présente donc
-  pas de trou.
-- Elle ne compte plus dans les montants ouverts, les rappels et les statistiques.
-- L'annulation est définitive : une facture annulée ne peut pas revenir en arrière.
-
 Le bouton n'apparaît que lorsque c'est permis :
 
 - la facture a un numéro et est **Émise** ;
-- elle a été créée dans Nimble : une facture transférée a été envoyée au client à l'époque, vous la corrigez donc par une note de crédit ;
+- c'est une facture de cette année : une facture de l'année précédente se corrige avec une note de crédit ;
+- elle a été créée dans Nimble : une facture transférée a été envoyée au client à l'époque ;
 - elle n'a jamais été envoyée : ni marquée comme envoyée, ni via Peppol ;
 - elle ne porte aucun paiement et aucune note de crédit ne s'y rapporte ;
 - elle n'a pas été déduite comme acompte sur une autre facture ;
 - elle n'est pas partie vers la comptabilité (voir [Vers la comptabilité](#vers-la-comptabilite)).
 
-La facture a bien été envoyée au client ? Créez alors une [note de crédit](#notes-de-credit). Une note de crédit
-jamais envoyée s'annule de la même manière, avec **Plus…** → **Annuler la note de crédit**. Si elle a libéré un état d'avancement,
-ce n'est plus possible : facturez alors cet état à nouveau.
+Une note de crédit jamais envoyée se repasse en brouillon de la même manière, avec **Plus…** → **Repasser la note de crédit en
+brouillon**. Si elle a libéré un état d'avancement, ce n'est plus possible : facturez alors cet état à nouveau.
+
+## Annuler une facture
+
+Une facture qui porte un numéro ne s'annule pas. La numérotation doit se suivre et ce numéro manquerait à votre comptable. Voici ce
+que vous faites :
+
+- **Il faut encore modifier quelque chose, et le client n'a pas reçu la facture.** Repassez-la
+  [en brouillon](#repasser-une-facture-en-brouillon) et finalisez-la de nouveau. Elle garde son numéro.
+- **La facture doit disparaître, ou elle a déjà été envoyée au client.** Créez une [note de crédit](#notes-de-credit), puis une
+  nouvelle facture si nécessaire.
+- **C'est encore un brouillon sans numéro.** Cliquez sur **Supprimer**.
+
+Si vous choisissez **Plus…** → **Annuler la facture**, Nimble l'explique et **Créer une note de crédit** vous mène directement à la
+note de crédit.
+
+Les factures annulées par le passé restent dans la liste avec leur numéro et le statut **Annulée**. Elles ne comptent pas dans les
+montants ouverts, les rappels et les statistiques.
 
 ## Clôturer une facture sans montant
 
