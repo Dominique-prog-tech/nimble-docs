@@ -11,7 +11,8 @@ Klik in de zijbalk op **Verkoop → Statistieken**. U hebt het recht nodig om fa
 facturen bekijken maar wel offertes, en staat de functie **Verkoopoverzicht per verkoper** aan, dan opent u de pagina ook: u ziet dan
 enkel het tabblad **Verkoopoverzicht**. Het tabblad **Aankoop** ziet u
 enkel met het recht om de inkoop te bekijken, de tabbladen **Winst** en **Marges** enkel met het recht om marges en kostprijzen te
-bekijken, het tabblad **Werksoorten** enkel met de functie [Werksoorten](../administration/work-types.md) aan, en het tabblad **Conversie** enkel met het recht om leads te bekijken. Het tabblad **Verkoopoverzicht** staat er enkel met de
+bekijken, het tabblad **Werksoorten** enkel met de functie [Werksoorten](../administration/work-types.md) aan, het tabblad **Oorzaken** enkel met de functie
+[Oorzaak van een margeverschil](../administration/margin-causes.md) aan en met het recht om marges en kostprijzen te bekijken, en het tabblad **Conversie** enkel met het recht om leads te bekijken. Het tabblad **Verkoopoverzicht** staat er enkel met de
 functie [Verkoopoverzicht per verkoper](../administration/features.md) aan, en met het recht om offertes te bekijken.
 
 ![De statistieken op het tabblad Verkoop met de periode Van en Tot en met, de zin met de omzet excl. btw van de periode, en naast elkaar Omzet per klant (klant, facturen, omzet) en Omzet per artikel (artikel, aantal, omzet), elk met Exporteren.](../images/statistieken.png)
@@ -108,6 +109,22 @@ projecten van de periode. Een lopende werf telt niet mee: daar is altijd minder 
 Een project telt op zijn opleverdatum. Is die er niet, dan telt de dag van de laatste werkbon. Een melding boven de lijst zegt hoeveel
 projecten geen begrote uren hebben, en hoeveel er geen van beide datums hebben: die staan in geen enkele periode. Waar de begrote uren vandaan
 komen, leest u bij [Uren per werksoort](../work/projects.md#uren-per-werksoort).
+
+## Oorzaken
+
+Waarom kosten uw projecten meer dan geraamd? Het tabblad **Oorzaken** telt de **afgewerkte** projecten waarvan de nacalculatie in de periode
+[vastgelegd](../work/projects.md#de-nacalculatie-vastleggen) werd, volgens de oorzaak die u toen koos.
+
+- **Projecten**: op hoeveel projecten deze oorzaak gekozen is.
+- **Verschil met de raming**: de werkelijke kost min de geraamde kost van die projecten samen. Een positief bedrag betekent duurder dan geraamd.
+
+Klik op een oorzaak om rechts haar projecten te zien, met de geraamde kost, de werkelijke kost, het verschil en de toelichting. Dubbelklik op een
+project om het te openen. Projecten waarbij u geen oorzaak koos, staan onderaan bij **Zonder oorzaak**.
+
+![Het tabblad Oorzaken met de uitleg en links per oorzaak het aantal projecten en het verschil met de raming, en rechts de projecten van de gekozen oorzaak met de geraamde kost, de werkelijke kost, het verschil en de toelichting.](../images/statistieken-oorzaken.png)
+
+Een project zonder geraamde kost telt wel mee als project, maar niet in het bedrag. Een melding boven de lijst zegt om hoeveel projecten het gaat. De
+geraamde kost komt van de regels op de aanvaarde offerte. Werd een nacalculatie opnieuw vastgelegd, dan telt enkel de laatste.
 
 ## Conversie
 

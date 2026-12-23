@@ -329,7 +329,8 @@ opbrengst. Enkel de onkosten staan inclusief btw, zoals op het ticket.
 | **Opbrengst** | Wat er gefactureerd is, zonder btw |
 | **Brutowinst** | Opbrengst min loonkost, materiaalkost, aankopen en onkosten |
 | **Nog niet gefactureerd** | De gemaakte kosten waar nog geen factuur tegenover staat. Dit is wat het werk gekost heeft, niet wat het waard is |
-| **Marge** | De brutowinst als percentage van de opbrengst |
+| **Marge** | De brutowinst als percentage van de opbrengst. Bij een lopend project heet deze tegel **Marge tot nu**, zonder kleur: er kunnen nog kosten komen |
+| **Verwachte marge** | Enkel bij een lopend project: de marge die overblijft als het werk loopt zoals geraamd |
 
 Maakt uw eigen atelier iets voor dit project met een [productieopdracht](production-orders.md), dan zit die kost al in
 de tegels. Onder de tegels staat dan hoeveel ervan uit eigen productie komt, bijvoorbeeld *Waarvan eigen productie:
@@ -341,9 +342,13 @@ Een paar gevallen om te kennen:
   gefactureerd*. Een lopend project leest dan niet als verlieslatend.
 - Staat er omzet maar geen enkele kost, dan tonen ze een streepje met *geen kosten geboekt*.
 - Is er meer gefactureerd dan er aan kosten geboekt is, dan heet de vijfde tegel **Vooruit gefactureerd**.
-- De **Marge** kleurt groen, oranje of rood volgens de margegrenzen op de
+- De **Verwachte marge** vergelijkt wat u afgesproken hebt, de aanvaarde offertes en het goedgekeurde meerwerk, met de geraamde kost. Is er
+  al meer kost geboekt dan geraamd, dan telt de geboekte kost, en dat staat erbij.
+- Elke offerteregel met een bedrag heeft daarvoor een kostprijs nodig: die op de regel, of anders de aankoopprijs van het artikel. Ontbreekt er
+  een, dan toont de tegel een streepje met bijvoorbeeld *2 offerteregels zonder kostprijs*.
+- De **Marge** van een afgewerkt project en de **Verwachte marge** van een lopend project kleuren groen, oranje of rood volgens de margegrenzen op de
   [Bedrijfsfiche](../settings/company-profile.md). Zonder grenzen staat er *geen margegrenzen ingesteld*, en
-  kleurt de marge enkel rood bij verlies.
+  kleurt ze enkel rood bij verlies.
 
 Staat er een aanvaarde offerte op het project, dan volgen nog drie bedragen:
 
@@ -938,6 +943,8 @@ de loonkost, de materiaalkost, de aankopen, de onkosten, de opbrengst, de marge 
 niet meer.
 
 - In het venster vult u eventueel een **Toelichting** in.
+- Met de functie [Oorzaak van een margeverschil](../administration/margin-causes.md) aan kiest u ook de **Oorzaak van het verschil**, zoals
+  *Meer uren dan voorzien*. Dat is niet verplicht. Het overzicht staat bij [Statistieken](../sales/statistics.md#oorzaken).
 - Is de nacalculatie onvolledig, omdat er een uurkost, een aankoopprijs of een kost ontbreekt, dan zegt het venster dat.
   U kunt toch vastleggen.
 - Met **Opnieuw vastleggen** legt u de cijfers later opnieuw vast, zolang het project niet afgesloten is. De vorige stand

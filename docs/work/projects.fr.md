@@ -340,7 +340,8 @@ pas un produit. Seules les dépenses figurent TVA comprise, comme sur le ticket.
 | **Produit** | Ce qui a été facturé, hors TVA |
 | **Marge brute** | Le produit moins le coût salarial, le coût matériel, les achats et les dépenses |
 | **Pas encore facturé** | Les coûts engagés qui ne sont pas encore couverts par une facture. C'est ce que le travail a coûté, pas ce qu'il vaut |
-| **Marge** | La marge brute en pourcentage du produit |
+| **Marge** | La marge brute en pourcentage du produit. Pour un projet en cours, cette tuile s'appelle **Marge à ce jour**, sans couleur : d'autres coûts peuvent encore suivre |
+| **Marge prévue** | Uniquement pour un projet en cours : la marge qui reste si le travail se déroule comme estimé |
 
 Si votre propre atelier fabrique quelque chose pour ce projet avec un [ordre de fabrication](production-orders.md), ce
 coût est déjà compris dans les tuiles. Sous les tuiles figure alors la part qui vient de la production propre, par
@@ -352,9 +353,13 @@ Quelques cas à connaître :
   Un projet en cours ne se lit alors pas comme déficitaire.
 - S'il y a du chiffre d'affaires mais aucun coût, elles affichent un tiret avec *aucun coût comptabilisé*.
 - Si l'on a facturé plus que les coûts comptabilisés, la cinquième tuile s'appelle **Facturé d'avance**.
-- La **Marge** se colore en vert, orange ou rouge selon les seuils de marge de la
+- La **Marge prévue** compare ce qui est convenu, les devis acceptés et les travaux supplémentaires approuvés, au coût estimé. Si plus de coûts
+  sont déjà comptabilisés que l'estimation, ce sont eux qui comptent, et la tuile l'indique.
+- Chaque ligne de devis avec un montant a besoin d'un prix de revient : celui de la ligne, ou à défaut le prix d'achat de l'article. S'il en manque
+  un, la tuile affiche un tiret avec par exemple *2 lignes de devis sans prix de revient*.
+- La **Marge** d'un projet terminé et la **Marge prévue** d'un projet en cours se colorent en vert, orange ou rouge selon les seuils de marge de la
   [fiche d'entreprise](../settings/company-profile.md). Sans seuils, elle indique *aucun seuil de marge
-  défini* et ne devient rouge qu'en cas de perte.
+  défini* et elle ne devient rouge qu'en cas de perte.
 
 S'il y a un devis accepté sur le projet, trois montants suivent :
 
@@ -969,6 +974,8 @@ coût de la main-d'œuvre, le coût du matériel, les achats, les dépenses, les
 bougent plus ensuite.
 
 - Dans la fenêtre, vous indiquez éventuellement une **Remarque**.
+- Avec la fonction [Cause d'un écart de marge](../administration/margin-causes.md) activée, vous choisissez aussi la **Cause de l'écart**, comme
+  *Plus d'heures que prévu*. Ce n'est pas obligatoire. L'aperçu se trouve dans les [Statistiques](../sales/statistics.md#causes).
 - Si le post-calcul est incomplet, parce qu'un coût horaire, un prix d'achat ou un coût manque, la fenêtre le signale. Vous
   pouvez quand même enregistrer.
 - Avec **Enregistrer à nouveau**, vous enregistrez les chiffres plus tard une nouvelle fois, tant que le projet n'est pas

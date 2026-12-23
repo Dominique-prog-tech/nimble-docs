@@ -14,6 +14,7 @@ Onder **Platformbeheer** beheert u ook de sorteerbare keuzelijsten die overal in
 | [Soorten materieel](equipment-types.md) | Projecten | Indeling van het register van uw materieel |
 | [Soorten bijlagen](attachment-types.md) | Projecten | De soort van een bijlage of foto, om erop te filteren |
 | [Rollen op een project](project-party-roles.md) | Projecten | De rol van een partij op een project (architect, studiebureau …) |
+| [Oorzaken van een margeverschil](margin-causes.md) | Projecten | Waarom een project meer of minder kostte dan geraamd |
 | [Klantcategorieën](account-categories.md) | Relaties | Indeling van klanten (particulier, architect …) |
 | [Contactfuncties](contact-functions.md) | Relaties | Functietitels op contactpersonen |
 | [Aansprekingen](contact-salutations.md) | Relaties | Aansprekingen op contactpersonen |

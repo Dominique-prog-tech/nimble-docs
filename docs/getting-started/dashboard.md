@@ -25,7 +25,7 @@ Bovenaan staan vier **bedragen**. Klik een tegel en u ziet precies wat ze telt: 
 | **Meerwerk te factureren** | Goedgekeurd meerwerk dat nog op een factuur moet |
 
 !!! info "Twee cijfers enkel met het recht op kostprijzen"
-    **Onderhanden werk** en de grafiek **Marge per lopend project** ziet u enkel met het recht *Marges en
+    **Onderhanden werk** en de grafiek **Verwachte marge per lopend project** ziet u enkel met het recht *Marges en
     kostprijzen bekijken*. Zonder dat recht staan er bovenaan drie kerncijfers en ontbreekt de margegrafiek.
 
 !!! info "Een project dat vóór ligt, verbergt geen ander"
@@ -91,7 +91,9 @@ project als staafdiagram met de percentages eronder, en de ingeplande mandagen p
   geen omzet. Een maand zonder omzet blijft in de reeks staan, zodat u een stille periode ziet in plaats van
   dat de grafiek inkort. Een maand kan onder nul staan: creditnota's tellen mee met hun negatieve bedrag,
   en kladfacturen tellen pas mee zodra ze een nummer hebben. In dat geval staat die uitleg onder de grafiek.
-- **Marge per lopend project** — enkel projecten waarop al gefactureerd is. Onder de grafiek staat elk
+- **Verwachte marge per lopend project**: wat er overblijft als het werk loopt zoals geraamd. Nimble vergelijkt wat u
+  afgesproken hebt met de geraamde kost van de aanvaarde offertes; is er al meer kost geboekt, dan telt die. Een lopend project
+  waarvan offerteregels geen kostprijs hebben, staat apart bij **Marge tot nu**, zonder kleur. Onder de grafiek staat elk
   project met zijn percentage. Hebt u op de [bedrijfsfiche](../settings/company-profile.md) margegrenzen
   ingesteld, dan kleurt dat percentage groen, oranje of rood. Zonder grenzen blijft het neutraal, en staat er
   een zin onder die naar de bedrijfsfiche verwijst.

@@ -14,6 +14,7 @@ Sous **Administration**, vous gérez aussi les listes de choix triables qui appa
 | [Types de matériel](equipment-types.md) | Projets | Classification du registre de votre matériel |
 | [Types de pièces jointes](attachment-types.md) | Projets | Le type d'une pièce jointe ou d'une photo, pour filtrer dessus |
 | [Rôles sur un projet](project-party-roles.md) | Projets | Le rôle d'une partie sur un projet (architecte, bureau d'études …) |
+| [Causes d'un écart de marge](margin-causes.md) | Projets | Pourquoi un projet a coûté plus ou moins que l'estimation |
 | [Catégories client](account-categories.md) | Relations | Classification des clients (particulier, architecte …) |
 | [Fonctions de contact](contact-functions.md) | Relations | Titres de fonction sur les personnes de contact |
 | [Formules d'appel](contact-salutations.md) | Relations | Formules d'appel sur les personnes de contact |

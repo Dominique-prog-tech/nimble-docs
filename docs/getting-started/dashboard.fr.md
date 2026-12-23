@@ -26,7 +26,7 @@ En haut figurent quatre **montants**. Un clic sur une tuile montre exactement ce
 | **Travaux suppl. à facturer** | Travaux supplémentaires approuvés qui doivent encore figurer sur une facture |
 
 !!! info "Deux chiffres réservés au droit sur les prix de revient"
-    **Travaux en cours** et le graphique **Marge par projet en cours** ne sont visibles qu'avec le droit *Voir
+    **Travaux en cours** et le graphique **Marge prévue par projet en cours** ne sont visibles qu'avec le droit *Voir
     les marges et prix de revient*. Sans ce droit, trois chiffres clés figurent en haut et le graphique des
     marges n'apparaît pas.
 
@@ -96,8 +96,10 @@ semaine.](../images/dashboard-grafieken-fr.png)
   voyiez une période calme au lieu d'un graphique qui se raccourcit. Un mois peut être négatif : les notes
   de crédit comptent avec leur montant négatif, et les factures en brouillon ne comptent qu'une fois
   numérotées. Cette explication figure alors sous le graphique.
-- **Marge par projet en cours** — uniquement les projets déjà facturés. Sous le graphique figure chaque
-  projet avec son pourcentage. Si vous avez défini des seuils de marge sur la
+- **Marge prévue par projet en cours** : ce qui reste si le travail se déroule comme estimé. Nimble compare ce qui est
+  convenu au coût estimé des devis acceptés ; si plus de coûts sont déjà comptabilisés, ce sont eux qui comptent. Un projet en cours
+  dont des lignes de devis n'ont pas de prix de revient figure à part, sous **Marge à ce jour**, sans couleur. Sous le graphique
+  figure chaque projet avec son pourcentage. Si vous avez défini des seuils de marge sur la
   [fiche entreprise](../settings/company-profile.md), ce pourcentage se colore en vert, orange ou rouge ;
   sans seuils, il reste neutre et une phrase en dessous renvoie à la fiche entreprise.
 - **Jours-homme planifiés par semaine** — les huit semaines à venir, à partir du lundi de cette semaine. Un

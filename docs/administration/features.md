@@ -115,6 +115,7 @@ mogen: enkel wie de rollen beheert, kan ze schakelen.*
 | **Checklist per projectfase** | Werk | Geef een punt van de werfvoorbereiding een fase waarvoor het klaar moet zijn, zoals het keuringsattest vóór de oplevering. Gaat een project naar die fase terwijl er nog verplichte punten open staan, dan vraagt Nimble waarom | [Punten voor een latere fase](../work/projects.md#punten-voor-een-latere-fase) |
 | **Partijen op een project** | Werk | Noteer op een project wie er naast de klant bij hoort, zoals de architect, het studiebureau of de veiligheidscoördinator, elk met een rol. Op de fiche van die relatie ziet u bij welke projecten ze betrokken is | [De partijen van een project](../work/projects.md#de-partijen-van-een-project) |
 | **Projecten financieel afsluiten** | Werk | Leg de nacalculatie van een project vast, zodat de marge niet meer verschuift met de aankoopprijzen. Een afgewerkt project sluit u af zodra het opgeleverd, nagecalculeerd, volledig gefactureerd en betaald is, of met een reden. De projectlijst krijgt de filter Af te sluiten | [Tabblad Afsluiten](../work/projects.md#tabblad-afsluiten) |
+| **Oorzaak van een margeverschil** | Werk | Kies bij het vastleggen van de nacalculatie waarom een project meer of minder kostte dan geraamd. Bij Statistieken ziet u per oorzaak hoeveel projecten en hoeveel euro. Werkt samen met Projecten financieel afsluiten: zet die functie ook aan | [Oorzaken van een margeverschil](margin-causes.md) |
 | **Werkbonmateriaal corrigeren** | Werk | Corrigeer het materiaal van een bewaarde werkbon op kantoor: een ander aantal, een regel weg of een vergeten artikel erbij. De voorraad beweegt mee, en de werkbon toont wie wat corrigeerde en waarom | [Materiaal corrigeren](../work/work-sheets.md#materiaal-corrigeren) |
 | **Projecten annuleren** | Werk | Gaat een project niet door, dan zet u het op Geannuleerd. Het telt dan niet meer mee in het orderboek, het onderhanden werk en de capaciteit, en het krijgt geen nieuwe werkorders meer. Niets wordt gewist. | [Een project annuleren](../work/projects.md#een-project-annuleren) |
 | **Voorraadreservatie** | Voorraad | Houdt materiaal uit het magazijn opzij voor een project. De voorraadstand en de artikelen tonen wat gereserveerd is en wat nog vrij ligt, en een werkbon die neemt wat voor een ander project opzij ligt, krijgt een waarschuwing | [Materiaal reserveren](../work/projects.md#materiaal-reserveren) |
@@ -242,6 +243,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   Wat al geboekt is, blijft kloppen: de voorraad verandert niet, en wat op vervanging wacht, blijft open op de bestelling.
 - **Partijen op een project**: de kaart **Partijen** op het project, het blok op de relatiefiche en de tegel **Rollen op een project**
   verdwijnen. De partijen en hun rollen blijven bewaard.
+- **Oorzaak van een margeverschil**: het veld bij het vastleggen, het tabblad **Oorzaken** bij Statistieken en de tegel verdwijnen. De gekozen
+  oorzaken blijven bewaard.
 - **Checklist per projectfase**: het veld **Nodig vóór fase** verdwijnt, en Nimble vraagt geen reden meer bij een fase. Elk verplicht punt
   telt weer mee om startklaar te zijn. De gekozen fasen blijven bewaard.
 - **Meerwerk factureren**: de knoppen op het project en op de factuur verdwijnen, en de lijst Meerwerken verliest de kolom **Staat op**.

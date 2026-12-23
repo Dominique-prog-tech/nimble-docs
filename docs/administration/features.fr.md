@@ -119,6 +119,7 @@ l'activer ou la désactiver.*
 | **Check-list par phase du projet** | Travail | Donnez à un point de la préparation du chantier une phase avant laquelle il doit être prêt, comme l'attestation de contrôle avant la réception. Si un projet passe à cette phase alors que des points obligatoires sont encore ouverts, Nimble demande pourquoi | [Des points pour une phase ultérieure](../work/projects.md#des-points-pour-une-phase-ulterieure) |
 | **Parties d'un projet** | Travail | Notez sur un projet qui y participe en plus du client, comme l'architecte, le bureau d'études ou le coordinateur de sécurité, chacun avec un rôle. Sur la fiche de cette relation, vous voyez à quels projets elle participe | [Les parties d'un projet](../work/projects.md#les-parties-dun-projet) |
 | **Clôturer financièrement des projets** | Travail | Enregistrez le post-calcul d'un projet, pour que la marge ne bouge plus avec les prix d'achat. Vous clôturez un projet terminé dès qu'il est réceptionné, post-calculé, entièrement facturé et payé, ou avec un motif. La liste des projets reçoit le filtre À clôturer | [Onglet Clôture](../work/projects.md#onglet-cloture) |
+| **Cause d'un écart de marge** | Travail | Choisissez, en enregistrant le post-calcul, pourquoi un projet a coûté plus ou moins que l'estimation. Dans Statistiques, vous voyez par cause le nombre de projets et le montant. Fonctionne avec Clôturer financièrement des projets : activez aussi cette fonction | [Causes d'un écart de marge](margin-causes.md) |
 | **Corriger le matériel des bons de travail** | Travail | Corrigez au bureau le matériel d'un bon de travail enregistré : une autre quantité, une ligne retirée ou un article oublié ajouté. Le stock suit, et le bon montre qui a corrigé quoi et pourquoi | [Corriger le matériel](../work/work-sheets.md#corriger-le-materiel) |
 | **Annuler des projets** | Travail | Si un projet ne se fait pas, vous le mettez sur Annulé. Il ne compte alors plus dans le carnet de commandes, les travaux en cours et la capacité, et il ne reçoit plus de nouveaux ordres de travail. Rien n'est effacé. | [Annuler un projet](../work/projects.md#annuler-un-projet) |
 | **Réservation de stock** | Stock | Met du matériel du magasin de côté pour un projet. L'état du stock et les articles montrent ce qui est réservé et ce qui reste libre, et un bon de travail qui prend ce qui est réservé pour un autre projet reçoit un avertissement | [Réserver du matériel](../work/projects.md#reserver-du-materiel) |
@@ -253,6 +254,8 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   commande.
 - **Parties d'un projet** : la carte **Parties** du projet, le bloc de la fiche de relation et la tuile **Rôles sur un projet**
   disparaissent. Les parties et leurs rôles restent enregistrés.
+- **Cause d'un écart de marge** : le champ à l'enregistrement, l'onglet **Causes** des Statistiques et la tuile disparaissent. Les causes choisies
+  restent enregistrées.
 - **Check-list par phase du projet** : le champ **Requis avant la phase** disparaît, et Nimble ne demande plus de motif pour une phase.
   Chaque point obligatoire compte de nouveau pour être prêt à démarrer. Les phases choisies restent enregistrées.
 - **Facturer les travaux supplémentaires** : les boutons sur le projet et sur la facture disparaissent, et la liste des travaux

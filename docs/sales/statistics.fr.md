@@ -12,7 +12,8 @@ Dans la barre latérale, cliquez sur **Ventes → Statistiques**. Vous avez beso
 Si vous ne pouvez pas consulter les factures mais bien les devis, et que la fonction **Aperçu des ventes par vendeur** est activée,
 vous ouvrez aussi la page : vous ne voyez alors que l'onglet **Aperçu des ventes**. L'onglet
 **Achats** n'apparaît qu'avec le droit de consulter les achats, les onglets **Bénéfice** et **Marges** qu'avec le droit de voir les
-marges et les prix de revient, l'onglet **Types de travail** qu'avec la fonction [Types de travail](../administration/work-types.md) activée, et l'onglet **Conversion** qu'avec le droit de consulter les leads. L'onglet **Aperçu des ventes**
+marges et les prix de revient, l'onglet **Types de travail** qu'avec la fonction [Types de travail](../administration/work-types.md) activée, l'onglet **Causes** qu'avec la fonction
+[Cause d'un écart de marge](../administration/margin-causes.md) activée et avec le droit de voir les marges et les prix de revient, et l'onglet **Conversion** qu'avec le droit de consulter les leads. L'onglet **Aperçu des ventes**
 n'apparaît qu'avec la fonction [Aperçu des ventes par vendeur](../administration/features.md) activée, et avec le droit de consulter les
 devis.
 
@@ -112,6 +113,22 @@ Comptez-vous assez d'heures par métier ? L'onglet **Types de travail** compare 
 Un projet compte à sa date de réception. À défaut, c'est le jour du dernier bon de travail qui compte. Un message au-dessus de la liste indique
 combien de projets n'ont pas d'heures budgétées, et combien n'ont aucune de ces deux dates : ceux-là ne figurent dans aucune période. L'origine
 des heures budgétées est expliquée sous [Heures par type de travail](../work/projects.md#heures-par-type-de-travail).
+
+## Causes
+
+Pourquoi vos projets coûtent-ils plus que l'estimation ? L'onglet **Causes** compte les projets **terminés** dont le post-calcul a été
+[enregistré](../work/projects.md#enregistrer-le-post-calcul) dans la période, selon la cause choisie à ce moment.
+
+- **Projets** : pour combien de projets cette cause a été choisie.
+- **Écart avec l'estimation** : le coût réel moins le coût estimé de ces projets ensemble. Un montant positif signifie plus cher que l'estimation.
+
+Cliquez sur une cause pour voir ses projets à droite, avec le coût estimé, le coût réel, l'écart et la remarque. Double-cliquez sur un projet pour
+l'ouvrir. Les projets sans cause figurent en bas, sous **Sans cause**.
+
+![L'onglet Causes avec l'explication et, à gauche, par cause le nombre de projets et l'écart avec l'estimation, et à droite les projets de la cause choisie avec le coût estimé, le coût réel, l'écart et la remarque.](../images/statistieken-oorzaken-fr.png)
+
+Un projet sans coût estimé compte comme projet, mais pas dans le montant. Un message au-dessus de la liste indique combien de projets sont concernés.
+Le coût estimé vient des lignes du devis accepté. Si un post-calcul a été enregistré plusieurs fois, seul le dernier compte.
 
 ## Conversion
 
