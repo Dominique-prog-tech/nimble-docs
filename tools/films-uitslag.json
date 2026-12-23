@@ -18,7 +18,7 @@
     "titel": "Van aanvraag tot offerte — lead, klant en offerte in Nimble",
     "omschrijving": "De keten van een aanvraag tot een offerte: het leadbord, een gewonnen lead die klant wordt, het offertebord, een offerte met haar blokken en regels, en een prijsafspraak met een klant die u in één klik op een nieuwe offerte zet.",
     "hash": "b40c55ae71663125",
-    "guid": "041248ac-9fcb-464f-8c07-68ccad18ad37",
+    "guid": "b49c252c-ebaa-4478-9baf-3339895d62fc",
     "hoofdstukken": [
       {
         "titel": "Het leadbord",
@@ -61,11 +61,15 @@
         "eind": 126.89
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/041248ac-9fcb-464f-8c07-68ccad18ad37/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:18:35.681",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/041248ac-9fcb-464f-8c07-68ccad18ad37",
-    "vorigeGuid": "5aa21267-6047-4913-a609-7e321d591d2a",
-    "tekst": "nl"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/b49c252c-ebaa-4478-9baf-3339895d62fc/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:39:03.894",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/b49c252c-ebaa-4478-9baf-3339895d62fc",
+    "vorigeGuid": "041248ac-9fcb-464f-8c07-68ccad18ad37",
+    "tekst": "nl",
+    "gepubliceerdeHash": "b40c55ae71663125",
+    "opTeRuimen": [
+      "5aa21267-6047-4913-a609-7e321d591d2a"
+    ]
   },
   "van-aanvraag-tot-offerte-fr": {
     "film": "van-aanvraag-tot-offerte",
@@ -86,7 +90,7 @@
     "titel": "De la demande au devis — lead, client et devis dans Nimble",
     "omschrijving": "La chaîne de la demande au devis : le tableau des leads, un lead gagné qui devient client, le tableau des devis, un devis avec ses blocs et ses lignes, et un accord de prix avec un client que vous placez en un clic dans un nouveau devis.",
     "hash": "353ea21b189e7cc9",
-    "guid": "a9c0dc50-d3d7-4add-badb-54a9ea157774",
+    "guid": "6fc26676-2fcb-44a0-bc37-a91ed74cd123",
     "hoofdstukken": [
       {
         "titel": "Le tableau des leads",
@@ -129,11 +133,15 @@
         "eind": 117.63
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/a9c0dc50-d3d7-4add-badb-54a9ea157774/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:18:48.312",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/a9c0dc50-d3d7-4add-badb-54a9ea157774",
-    "vorigeGuid": "e91afe85-15ef-4265-a728-1f75d45c81ad",
-    "tekst": "fr"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/6fc26676-2fcb-44a0-bc37-a91ed74cd123/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:39:47.645",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/6fc26676-2fcb-44a0-bc37-a91ed74cd123",
+    "vorigeGuid": "a9c0dc50-d3d7-4add-badb-54a9ea157774",
+    "tekst": "fr",
+    "gepubliceerdeHash": "353ea21b189e7cc9",
+    "opTeRuimen": [
+      "e91afe85-15ef-4265-a728-1f75d45c81ad"
+    ]
   },
   "aan-de-slag-nl": {
     "film": "aan-de-slag",
@@ -151,7 +159,7 @@
     "titel": "Aan de slag met Nimble — het scherm, de lijsten, de fiches en de hulp",
     "omschrijving": "De eerste rondleiding: het dashboard met uw kerncijfers en wat aandacht vraagt, het menu, werken in een lijst (zoeken, filteren, exporteren), een fiche met haar journaal, wat er gebeurt met niet-bewaarde wijzigingen, de hulp bij elk scherm, de assistent en uw eigen voorkeuren.",
     "hash": "fcedc8734837a2f3",
-    "guid": "d747a815-67a7-433e-9e7a-fa5f82d0a068",
+    "guid": "eeace0e9-8d1e-4398-9ff9-828c6ced3585",
     "hoofdstukken": [
       {
         "titel": "Het dashboard",
@@ -214,10 +222,12 @@
         "eind": 160.2
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/d747a815-67a7-433e-9e7a-fa5f82d0a068/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T03:34:27.347",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/d747a815-67a7-433e-9e7a-fa5f82d0a068",
-    "tekst": "nl"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/eeace0e9-8d1e-4398-9ff9-828c6ced3585/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:28:24.051",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/eeace0e9-8d1e-4398-9ff9-828c6ced3585",
+    "tekst": "nl",
+    "gepubliceerdeHash": "fcedc8734837a2f3",
+    "vorigeGuid": "d747a815-67a7-433e-9e7a-fa5f82d0a068"
   },
   "aan-de-slag-fr": {
     "film": "aan-de-slag",
@@ -235,7 +245,7 @@
     "titel": "Premiers pas avec Nimble — l’écran, les listes, les fiches et l’aide",
     "omschrijving": "La première visite guidée : le tableau de bord avec vos chiffres clés et ce qui demande attention, le menu, le travail dans une liste (rechercher, filtrer, exporter), une fiche et son journal, ce qui se passe avec des modifications non enregistrées, l’aide sur chaque écran, l’assistant et vos préférences.",
     "hash": "d95e705b59f4ae77",
-    "guid": "ec1b90cc-eb6a-4ed5-91fa-9e06c0021e85",
+    "guid": "c8d28750-0288-4639-9802-7555d9f79b95",
     "hoofdstukken": [
       {
         "titel": "Le tableau de bord",
@@ -298,10 +308,12 @@
         "eind": 153.02
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/ec1b90cc-eb6a-4ed5-91fa-9e06c0021e85/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T03:34:45.394",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/ec1b90cc-eb6a-4ed5-91fa-9e06c0021e85",
-    "tekst": "fr"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/c8d28750-0288-4639-9802-7555d9f79b95/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:29:15.471",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/c8d28750-0288-4639-9802-7555d9f79b95",
+    "tekst": "fr",
+    "gepubliceerdeHash": "d95e705b59f4ae77",
+    "vorigeGuid": "ec1b90cc-eb6a-4ed5-91fa-9e06c0021e85"
   },
   "van-offerte-tot-werf-nl": {
     "film": "van-offerte-tot-werf",
@@ -324,7 +336,7 @@
     "titel": "Van offerte tot werf — project, werkorder, planning en werkbon in Nimble",
     "omschrijving": "Wat er gebeurt na een aanvaarde offerte: het project met zijn financiële stand, de overdracht aan de projectleiding, de werfvoorbereiding tot het project startklaar is, de werkorder, het planbord per ploeg, een werkbon met uren en meerwerk, en het overzicht van alle meerwerk dat nog beslist moet worden.",
     "hash": "d6075a952f877088",
-    "guid": "b005f368-edc1-47a2-a173-f6a26f47dac5",
+    "guid": "a163971c-b813-4bc5-aca7-51cc3dc4ed8a",
     "hoofdstukken": [
       {
         "titel": "Een aanvaarde offerte",
@@ -372,11 +384,15 @@
         "eind": 133.82
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/b005f368-edc1-47a2-a173-f6a26f47dac5/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:19:35.087",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/b005f368-edc1-47a2-a173-f6a26f47dac5",
-    "vorigeGuid": "d0eeaa92-21a8-4792-82d7-9e7a1e8d526d",
-    "tekst": "nl"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/a163971c-b813-4bc5-aca7-51cc3dc4ed8a/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:35:23.717",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/a163971c-b813-4bc5-aca7-51cc3dc4ed8a",
+    "vorigeGuid": "b005f368-edc1-47a2-a173-f6a26f47dac5",
+    "tekst": "nl",
+    "gepubliceerdeHash": "d6075a952f877088",
+    "opTeRuimen": [
+      "d0eeaa92-21a8-4792-82d7-9e7a1e8d526d"
+    ]
   },
   "van-offerte-tot-werf-fr": {
     "film": "van-offerte-tot-werf",
@@ -399,7 +415,7 @@
     "titel": "Du devis au chantier — projet, ordre de travail, planning et bon de travail dans Nimble",
     "omschrijving": "Ce qui se passe après un devis accepté : le projet et sa situation financière, la transmission à la direction de projet, la préparation du chantier jusqu’à ce que le projet soit prêt à démarrer, l’ordre de travail, le planning par équipe, un bon de travail avec les heures et les travaux supplémentaires, et l’aperçu de tous les travaux supplémentaires encore à décider.",
     "hash": "065d2730e7dede37",
-    "guid": "f2f95018-a9fe-43fa-a609-8a777f2a2d9f",
+    "guid": "6df503a2-4ce0-4a43-b38e-6a2015b775e9",
     "hoofdstukken": [
       {
         "titel": "Un devis accepté",
@@ -447,11 +463,15 @@
         "eind": 127.36
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/f2f95018-a9fe-43fa-a609-8a777f2a2d9f/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:19:48.066",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/f2f95018-a9fe-43fa-a609-8a777f2a2d9f",
-    "vorigeGuid": "66a91479-1f07-4740-81ae-6e3a9184684e",
-    "tekst": "fr"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/6df503a2-4ce0-4a43-b38e-6a2015b775e9/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:36:33.725",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/6df503a2-4ce0-4a43-b38e-6a2015b775e9",
+    "vorigeGuid": "f2f95018-a9fe-43fa-a609-8a777f2a2d9f",
+    "tekst": "fr",
+    "gepubliceerdeHash": "065d2730e7dede37",
+    "opTeRuimen": [
+      "66a91479-1f07-4740-81ae-6e3a9184684e"
+    ]
   },
   "aan-de-slag-website-nl": {
     "film": "aan-de-slag",
@@ -469,7 +489,7 @@
     "titel": "Aan de slag met Nimble: het dashboard, de lijsten en de fiches",
     "omschrijving": "Een korte rondleiding door Nimble: het dashboard met uw kerncijfers en wat vandaag aandacht vraagt, het menu met CRM, verkoop, werk, inkoop en voorraad, een lijst die filtert terwijl u typt, en een klantenfiche met haar journaal van taken, notities, mails en historiek.",
     "hash": "8973af49f8a9227c",
-    "guid": "60c96e98-53da-4220-a8a9-77b5135b2457",
+    "guid": "b31b9b09-c75f-4e24-9b04-958ffee318d8",
     "hoofdstukken": [
       {
         "titel": "Het dashboard",
@@ -502,10 +522,12 @@
         "eind": 43.24
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/60c96e98-53da-4220-a8a9-77b5135b2457/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T04:44:36.788",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/60c96e98-53da-4220-a8a9-77b5135b2457",
-    "tekst": "nl"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/b31b9b09-c75f-4e24-9b04-958ffee318d8/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:30:05.933",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/b31b9b09-c75f-4e24-9b04-958ffee318d8",
+    "tekst": "nl",
+    "gepubliceerdeHash": "8973af49f8a9227c",
+    "vorigeGuid": "60c96e98-53da-4220-a8a9-77b5135b2457"
   },
   "aan-de-slag-website-fr": {
     "film": "aan-de-slag",
@@ -523,7 +545,7 @@
     "titel": "Premiers pas avec Nimble : le tableau de bord, les listes et les fiches",
     "omschrijving": "Une courte visite de Nimble : le tableau de bord avec vos chiffres clés et ce qui demande votre attention aujourd’hui, le menu avec CRM, ventes, travail, achats et stock, une liste qui se filtre au fur et à mesure que vous tapez, et une fiche client avec son journal de tâches, notes, e-mails et historique.",
     "hash": "e081dc2ecb95784f",
-    "guid": "b319d9f2-4e16-44d3-9724-3346c73609ea",
+    "guid": "cd5493d3-ff0b-4d26-b933-1a4df2bdf7b5",
     "hoofdstukken": [
       {
         "titel": "Le tableau de bord",
@@ -556,10 +578,12 @@
         "eind": 46.14
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/b319d9f2-4e16-44d3-9724-3346c73609ea/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T04:44:51.208",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/b319d9f2-4e16-44d3-9724-3346c73609ea",
-    "tekst": "fr"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/cd5493d3-ff0b-4d26-b933-1a4df2bdf7b5/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:30:37.232",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/cd5493d3-ff0b-4d26-b933-1a4df2bdf7b5",
+    "tekst": "fr",
+    "gepubliceerdeHash": "e081dc2ecb95784f",
+    "vorigeGuid": "b319d9f2-4e16-44d3-9724-3346c73609ea"
   },
   "aan-de-slag-website-en": {
     "film": "aan-de-slag",
@@ -577,7 +601,7 @@
     "titel": "Getting started with Nimble: the dashboard, lists and records",
     "omschrijving": "A short tour of Nimble: the dashboard with your key figures and what needs attention today, the menu with CRM, sales, work, purchasing and stock, a list that filters as you type, and a customer record with its journal of tasks, notes, emails and history.",
     "hash": "09c96a6e7574d0d8",
-    "guid": "7bb12553-227e-4332-9d88-c5c021f99b1e",
+    "guid": "ef57094d-f386-43c4-893e-eceb53a53357",
     "hoofdstukken": [
       {
         "titel": "The dashboard",
@@ -610,10 +634,12 @@
         "eind": 43.13
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/7bb12553-227e-4332-9d88-c5c021f99b1e/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T04:45:06.496",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/7bb12553-227e-4332-9d88-c5c021f99b1e",
-    "tekst": "en"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/ef57094d-f386-43c4-893e-eceb53a53357/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:31:08.858",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/ef57094d-f386-43c4-893e-eceb53a53357",
+    "tekst": "en",
+    "gepubliceerdeHash": "09c96a6e7574d0d8",
+    "vorigeGuid": "7bb12553-227e-4332-9d88-c5c021f99b1e"
   },
   "van-aanvraag-tot-offerte-website-nl": {
     "film": "van-aanvraag-tot-offerte",
@@ -633,7 +659,7 @@
     "titel": "Van aanvraag tot offerte — lead, klant en offerte in Nimble",
     "omschrijving": "Van aanvraag tot offerte in Nimble: het leadbord met elke aanvraag van eerste contact tot gewonnen, het offertebord met uw offertes per status, een offerte in blokken en regels waarvan Nimble de totalen rekent, en de vaste prijzen die u met een klant voor een periode afspreekt, met de afgesproken prijs, de kostprijs en de marge naast elkaar.",
     "hash": "8367449aa6471ed7",
-    "guid": "195eacde-4b7b-4cde-a137-d0f8d3fa6258",
+    "guid": "be38fab6-d510-40c7-b820-2d1929d80cea",
     "hoofdstukken": [
       {
         "titel": "Het leadbord",
@@ -661,11 +687,15 @@
         "eind": 45.18
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/195eacde-4b7b-4cde-a137-d0f8d3fa6258/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:19:00.671",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/195eacde-4b7b-4cde-a137-d0f8d3fa6258",
-    "vorigeGuid": "80e97e2c-f33a-463d-be4d-70db4a77e50a",
-    "tekst": "nl"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/be38fab6-d510-40c7-b820-2d1929d80cea/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:40:34.178",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/be38fab6-d510-40c7-b820-2d1929d80cea",
+    "vorigeGuid": "195eacde-4b7b-4cde-a137-d0f8d3fa6258",
+    "tekst": "nl",
+    "gepubliceerdeHash": "8367449aa6471ed7",
+    "opTeRuimen": [
+      "80e97e2c-f33a-463d-be4d-70db4a77e50a"
+    ]
   },
   "van-aanvraag-tot-offerte-website-fr": {
     "film": "van-aanvraag-tot-offerte",
@@ -685,7 +715,7 @@
     "titel": "De la demande au devis — lead, client et devis dans Nimble",
     "omschrijving": "De la demande au devis dans Nimble : le tableau des leads avec chaque demande, du premier contact à l’affaire conclue, le tableau des devis avec vos devis par statut, un devis en blocs et en lignes dont Nimble calcule les totaux, et les prix fixes convenus avec un client pour une période, avec le prix convenu, le prix de revient et la marge côte à côte.",
     "hash": "72eb320ba45f229d",
-    "guid": "83cd919a-76f6-4172-b5ff-bbc37eed96d3",
+    "guid": "40ae5360-05db-4669-8533-3df85e777ddd",
     "hoofdstukken": [
       {
         "titel": "Le tableau des leads",
@@ -713,11 +743,15 @@
         "eind": 46.52
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/83cd919a-76f6-4172-b5ff-bbc37eed96d3/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:19:11.98",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/83cd919a-76f6-4172-b5ff-bbc37eed96d3",
-    "vorigeGuid": "c7b9ba14-85a7-427f-9144-1289557c6b80",
-    "tekst": "fr"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/40ae5360-05db-4669-8533-3df85e777ddd/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:41:02.194",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/40ae5360-05db-4669-8533-3df85e777ddd",
+    "vorigeGuid": "83cd919a-76f6-4172-b5ff-bbc37eed96d3",
+    "tekst": "fr",
+    "gepubliceerdeHash": "72eb320ba45f229d",
+    "opTeRuimen": [
+      "c7b9ba14-85a7-427f-9144-1289557c6b80"
+    ]
   },
   "van-aanvraag-tot-offerte-website-en": {
     "film": "van-aanvraag-tot-offerte",
@@ -737,7 +771,7 @@
     "titel": "From request to quote — leads, customers and quotes in Nimble",
     "omschrijving": "From request to quote in Nimble: the lead board with every request from first contact to won, the quote board with your quotes by status, a quote in sections and lines with the totals calculated for you, and the fixed prices you agree with a customer for a set period, with the agreed price, cost price and margin side by side.",
     "hash": "da30490f1b2c6918",
-    "guid": "327a3e89-b7ee-4aa6-a705-4f318bb36c08",
+    "guid": "0c566988-aa35-4ce9-9e7a-719e459fdfa1",
     "hoofdstukken": [
       {
         "titel": "The lead board",
@@ -765,11 +799,15 @@
         "eind": 44.08
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/327a3e89-b7ee-4aa6-a705-4f318bb36c08/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:19:23.237",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/327a3e89-b7ee-4aa6-a705-4f318bb36c08",
-    "vorigeGuid": "345befa4-c9f5-4214-9a47-100ff6c51d2e",
-    "tekst": "en"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/0c566988-aa35-4ce9-9e7a-719e459fdfa1/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:41:39.07",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/0c566988-aa35-4ce9-9e7a-719e459fdfa1",
+    "vorigeGuid": "327a3e89-b7ee-4aa6-a705-4f318bb36c08",
+    "tekst": "en",
+    "gepubliceerdeHash": "da30490f1b2c6918",
+    "opTeRuimen": [
+      "345befa4-c9f5-4214-9a47-100ff6c51d2e"
+    ]
   },
   "van-werf-tot-betaling-nl": {
     "film": "van-werf-tot-betaling",
@@ -791,7 +829,7 @@
     "titel": "Van werf tot betaling — vorderingsstaat, factuur, aanmaning en afpunten in Nimble",
     "omschrijving": "Hoe het werk geld wordt: een vorderingsstaat per post, de factuur die eruit komt, wat er openstaat en vervallen is, versturen per mail of via Peppol, aanmaningen die u zelf verstuurt, de bankverrichtingen, en het afpunten van een betaling tegen haar factuur.",
     "hash": "47e7579d14c501fd",
-    "guid": "2c465157-d55d-4d68-9893-e168017d2dde",
+    "guid": "03f23196-31a3-46d0-b87e-6c32424193e2",
     "hoofdstukken": [
       {
         "titel": "Een vorderingsstaat",
@@ -834,11 +872,15 @@
         "eind": 92.24
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/2c465157-d55d-4d68-9893-e168017d2dde/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:20:01.934",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/2c465157-d55d-4d68-9893-e168017d2dde",
-    "vorigeGuid": "9351f3c7-3a7f-4112-a8ba-93ebe15b189f",
-    "tekst": "nl"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/03f23196-31a3-46d0-b87e-6c32424193e2/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:33:14.191",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/03f23196-31a3-46d0-b87e-6c32424193e2",
+    "vorigeGuid": "2c465157-d55d-4d68-9893-e168017d2dde",
+    "tekst": "nl",
+    "gepubliceerdeHash": "47e7579d14c501fd",
+    "opTeRuimen": [
+      "9351f3c7-3a7f-4112-a8ba-93ebe15b189f"
+    ]
   },
   "van-werf-tot-betaling-fr": {
     "film": "van-werf-tot-betaling",
@@ -860,7 +902,7 @@
     "titel": "Du chantier au paiement — état d’avancement, facture, rappel et lettrage dans Nimble",
     "omschrijving": "Comment le travail devient de l’argent : un état d’avancement par poste, la facture qui en découle, ce qui reste dû et ce qui est échu, l’envoi par e-mail ou via Peppol, les rappels que vous envoyez vous-même, les opérations bancaires, et le lettrage d’un paiement avec sa facture.",
     "hash": "bb267b281ac7ff0f",
-    "guid": "5b955e6d-403a-4fe9-844e-71808ad92923",
+    "guid": "fb3d245d-7139-4883-8fa8-d146789846dd",
     "hoofdstukken": [
       {
         "titel": "Un état d’avancement",
@@ -903,17 +945,21 @@
         "eind": 85.75
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/5b955e6d-403a-4fe9-844e-71808ad92923/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:20:13.748",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/5b955e6d-403a-4fe9-844e-71808ad92923",
-    "vorigeGuid": "a237ce79-9045-45ce-9398-e7a5d0384881",
-    "tekst": "fr"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/fb3d245d-7139-4883-8fa8-d146789846dd/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:34:01.54",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/fb3d245d-7139-4883-8fa8-d146789846dd",
+    "vorigeGuid": "5b955e6d-403a-4fe9-844e-71808ad92923",
+    "tekst": "fr",
+    "gepubliceerdeHash": "bb267b281ac7ff0f",
+    "opTeRuimen": [
+      "a237ce79-9045-45ce-9398-e7a5d0384881"
+    ]
   },
   "inkoop-en-voorraad-nl": {
     "film": "inkoop-en-voorraad",
     "taal": "nl-BE",
     "pagina": "purchasing/purchase-orders",
-    "lengte": 69.72,
+    "lengte": 73.48,
     "uitvoering": "handleiding",
     "routes": [
       "/inkoop/bestellingen",
@@ -921,50 +967,54 @@
       "/voorraad/stand"
     ],
     "app": {
-      "sha": "94fa5e002eadcaacfeafa24511f36fa306ea9b72",
+      "sha": "b271f7ee078458bae810f8e8de323bcb03038be2",
       "vuil": false
     },
     "titel": "Inkoop en voorraad — bestellen, ontvangen, aankoopfacturen en stock in Nimble",
     "omschrijving": "Van bestelling tot voorraad: een bestelling bij een leverancier, wat er binnen is en wat nog moet komen, een levering ontvangen, aankoopfacturen die u goedkeurt vóór ze betaald worden, de voorraadstand met wat u moet bijbestellen, en elke stockbeweging van een artikel, tot het verbruik op de werf.",
     "hash": "dcd470736032feb4",
-    "guid": "f457012d-7040-46a8-8e07-3acfcd255114",
+    "guid": "54bc3a9b-7160-4c03-b5f7-af005dd896a9",
     "hoofdstukken": [
       {
         "titel": "Bestellingen",
-        "start": 2.76,
-        "eind": 8.74
+        "start": 2.88,
+        "eind": 9.61
       },
       {
         "titel": "Een bestelling",
-        "start": 13.11,
-        "eind": 18.74
+        "start": 14.17,
+        "eind": 19.83
       },
       {
         "titel": "Een levering ontvangen",
-        "start": 23.29,
-        "eind": 31.69
+        "start": 24.35,
+        "eind": 32.91
       },
       {
         "titel": "Aankoopfacturen",
-        "start": 34.81,
-        "eind": 41.61
+        "start": 35.98,
+        "eind": 43.02
       },
       {
         "titel": "De voorraadstand",
-        "start": 44.63,
-        "eind": 53.79
+        "start": 46.09,
+        "eind": 55.9
       },
       {
         "titel": "Elke stockbeweging",
-        "start": 60.06,
-        "eind": 67.32
+        "start": 62.42,
+        "eind": 71.07
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/f457012d-7040-46a8-8e07-3acfcd255114/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:20:28.299",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/f457012d-7040-46a8-8e07-3acfcd255114",
-    "vorigeGuid": "5a63a488-3aa0-4ebb-84cc-1a7fa27fac05",
-    "tekst": "nl"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/54bc3a9b-7160-4c03-b5f7-af005dd896a9/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:37:23.49",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/54bc3a9b-7160-4c03-b5f7-af005dd896a9",
+    "vorigeGuid": "f457012d-7040-46a8-8e07-3acfcd255114",
+    "tekst": "nl",
+    "gepubliceerdeHash": "dcd470736032feb4",
+    "opTeRuimen": [
+      "5a63a488-3aa0-4ebb-84cc-1a7fa27fac05"
+    ]
   },
   "inkoop-en-voorraad-fr": {
     "film": "inkoop-en-voorraad",
@@ -984,7 +1034,7 @@
     "titel": "Achats et stock — commander, réceptionner, factures d’achat et stock dans Nimble",
     "omschrijving": "De la commande au stock : une commande chez un fournisseur, ce qui est reçu et ce qui reste attendu, la réception d’une livraison, les factures d’achat que vous approuvez avant leur paiement, l’état du stock avec ce qu’il faut recommander, et chaque mouvement de stock d’un article, jusqu’à la consommation sur chantier.",
     "hash": "be620d0100a97e8d",
-    "guid": "2d07c0f0-42e4-4ce9-acbe-f98259fed1e9",
+    "guid": "509ec1c3-2846-4a49-8883-f27f9db0995e",
     "hoofdstukken": [
       {
         "titel": "Les commandes",
@@ -1017,11 +1067,15 @@
         "eind": 67.83
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/2d07c0f0-42e4-4ce9-acbe-f98259fed1e9/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:20:40.033",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/2d07c0f0-42e4-4ce9-acbe-f98259fed1e9",
-    "vorigeGuid": "e6362830-0c85-4e23-ba6d-d7fc5b30d1f5",
-    "tekst": "fr"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/509ec1c3-2846-4a49-8883-f27f9db0995e/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:38:25.863",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/509ec1c3-2846-4a49-8883-f27f9db0995e",
+    "vorigeGuid": "2d07c0f0-42e4-4ce9-acbe-f98259fed1e9",
+    "tekst": "fr",
+    "gepubliceerdeHash": "be620d0100a97e8d",
+    "opTeRuimen": [
+      "e6362830-0c85-4e23-ba6d-d7fc5b30d1f5"
+    ]
   },
   "uw-bedrijf-instellen-nl": {
     "film": "uw-bedrijf-instellen",
@@ -1042,7 +1096,7 @@
     "titel": "Uw bedrijf instellen — bedrijfsfiche, sjablonen en keuzelijsten in Nimble",
     "omschrijving": "Wat u de eerste dag instelt: de gegevens van uw bedrijf, uw financiële instellingen en margegrenzen, de nummering van uw projecten en uw logo, het briefhoofd en de voorwaarden op uw documenten, uw mailsjablonen in twee talen, en de keuzelijsten die u zelf benoemt.",
     "hash": "6603d8896ef2af64",
-    "guid": "a48135d0-cd4d-4fe2-b865-352e2269c594",
+    "guid": "f89c0b29-34e0-48a5-b3df-fd638ceaa39e",
     "hoofdstukken": [
       {
         "titel": "De bedrijfsfiche",
@@ -1075,11 +1129,15 @@
         "eind": 80.88
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/a48135d0-cd4d-4fe2-b865-352e2269c594/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:20:51.998",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/a48135d0-cd4d-4fe2-b865-352e2269c594",
-    "vorigeGuid": "e9cd50ca-053c-47be-a4f2-49476017aba5",
-    "tekst": "nl"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/f89c0b29-34e0-48a5-b3df-fd638ceaa39e/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:31:46.671",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/f89c0b29-34e0-48a5-b3df-fd638ceaa39e",
+    "vorigeGuid": "a48135d0-cd4d-4fe2-b865-352e2269c594",
+    "tekst": "nl",
+    "gepubliceerdeHash": "6603d8896ef2af64",
+    "opTeRuimen": [
+      "e9cd50ca-053c-47be-a4f2-49476017aba5"
+    ]
   },
   "uw-bedrijf-instellen-fr": {
     "film": "uw-bedrijf-instellen",
@@ -1100,7 +1158,7 @@
     "titel": "Paramétrer votre entreprise — fiche d’entreprise, modèles et listes de choix dans Nimble",
     "omschrijving": "Ce que vous paramétrez le premier jour : les données de votre entreprise, vos paramètres financiers et seuils de marge, la numérotation de vos projets et votre logo, l’en-tête et les conditions de vos documents, vos modèles de mail en deux langues, et les listes de choix que vous nommez vous-même.",
     "hash": "45a8d2686686bfe2",
-    "guid": "99c5f846-1ee5-4d81-b392-49e6088fd74c",
+    "guid": "93e4ea79-6812-4eec-9563-d77c5ee8ec23",
     "hoofdstukken": [
       {
         "titel": "La fiche d’entreprise",
@@ -1133,11 +1191,15 @@
         "eind": 78.92
       }
     ],
-    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/99c5f846-1ee5-4d81-b392-49e6088fd74c/thumbnail.jpg",
-    "gepubliceerdOp": "2026-10-19T09:21:03.875",
-    "embed": "https://iframe.mediadelivery.net/embed/781262/99c5f846-1ee5-4d81-b392-49e6088fd74c",
-    "vorigeGuid": "ce6e185e-f086-4cd5-828a-3f00f7ec187a",
-    "tekst": "fr"
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/93e4ea79-6812-4eec-9563-d77c5ee8ec23/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:32:30.964",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/93e4ea79-6812-4eec-9563-d77c5ee8ec23",
+    "vorigeGuid": "99c5f846-1ee5-4d81-b392-49e6088fd74c",
+    "tekst": "fr",
+    "gepubliceerdeHash": "45a8d2686686bfe2",
+    "opTeRuimen": [
+      "ce6e185e-f086-4cd5-828a-3f00f7ec187a"
+    ]
   },
   "rondleiding-rondleiding-nl": {
     "film": "rondleiding",
@@ -2102,323 +2164,347 @@
     "taal": "nl-BE",
     "tekst": "nl",
     "pagina": "work/service-requests",
-    "lengte": 102,
+    "lengte": 110.48,
     "uitvoering": "handleiding",
     "routes": [],
     "app": {
-      "sha": "94fa5e002eadcaacfeafa24511f36fa306ea9b72",
+      "sha": "b271f7ee078458bae810f8e8de323bcb03038be2",
       "vuil": false
     },
     "titel": "Service en onderhoud — van een storing tot het volgende bezoek in Nimble",
     "omschrijving": "Een klant meldt een storing: u noteert het serviceverzoek, ziet meteen of het toestel onder garantie is, en maakt er een werkorder van. De installatie bewaart haar geschiedenis en krijgt een QR-sticker. En bij een onderhoudscontract zet Nimble elk bezoek op tijd klaar.",
     "hash": "7cb173f2da157142",
-    "guid": null,
+    "guid": "cb37aebb-21d4-46e3-812a-0728df6bec43",
     "hoofdstukken": [
       {
         "titel": "Alle serviceverzoeken",
-        "start": 2.76,
-        "eind": 10.58
+        "start": 2.81,
+        "eind": 11.63
       },
       {
         "titel": "Een serviceverzoek",
-        "start": 14.9,
-        "eind": 24.04
+        "start": 16.06,
+        "eind": 26.86
       },
       {
         "titel": "Naar een werkorder",
-        "start": 26.33,
-        "eind": 35.91
+        "start": 29.11,
+        "eind": 39.17
       },
       {
         "titel": "De installatie",
-        "start": 39.16,
-        "eind": 47.86
+        "start": 42.63,
+        "eind": 52.81
       },
       {
         "titel": "De geschiedenis van een toestel",
-        "start": 52.1,
-        "eind": 59.69
+        "start": 57.02,
+        "eind": 64.93
       },
       {
         "titel": "Een QR-sticker op het toestel",
-        "start": 61.95,
-        "eind": 69.87
+        "start": 67.19,
+        "eind": 75.71
       },
       {
         "titel": "Het onderhoud dat eraan komt",
-        "start": 72.91,
-        "eind": 83.07
+        "start": 78.78,
+        "eind": 89.57
       },
       {
         "titel": "Het contract en de bezoeken",
-        "start": 89.68,
-        "eind": 99.62
+        "start": 96.86,
+        "eind": 108.07
       }
-    ]
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/cb37aebb-21d4-46e3-812a-0728df6bec43/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:42:07.586",
+    "gepubliceerdeHash": "7cb173f2da157142",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/cb37aebb-21d4-46e3-812a-0728df6bec43"
   },
   "service-en-onderhoud-fr": {
     "film": "service-en-onderhoud",
     "taal": "fr-BE",
     "tekst": "fr",
     "pagina": "work/service-requests",
-    "lengte": 108.48,
+    "lengte": 103.04,
     "uitvoering": "handleiding",
     "routes": [],
     "app": {
-      "sha": "94fa5e002eadcaacfeafa24511f36fa306ea9b72",
+      "sha": "b271f7ee078458bae810f8e8de323bcb03038be2",
       "vuil": false
     },
     "titel": "Service et entretien — de la panne à la prochaine visite dans Nimble",
     "omschrijving": "Un client signale une panne : vous notez la demande d’intervention, voyez aussitôt si l’appareil est sous garantie, et en faites un ordre de travail. L’installation garde son historique et reçoit un autocollant QR. Et avec un contrat d’entretien, Nimble prépare chaque visite à temps.",
     "hash": "d817f21a8692b619",
-    "guid": null,
+    "guid": "9bfe47f5-34a2-4dd8-935e-720c1b626e9e",
     "hoofdstukken": [
       {
         "titel": "Toutes les demandes",
-        "start": 2.76,
-        "eind": 10.63
+        "start": 2.74,
+        "eind": 10.67
       },
       {
         "titel": "Une demande d’intervention",
-        "start": 15.04,
-        "eind": 24.98
+        "start": 14.97,
+        "eind": 24.06
       },
       {
         "titel": "Vers un ordre de travail",
-        "start": 27.24,
-        "eind": 38.21
+        "start": 26.31,
+        "eind": 36.58
       },
       {
         "titel": "L’installation",
-        "start": 41.48,
-        "eind": 51.09
+        "start": 40.04,
+        "eind": 49.03
       },
       {
         "titel": "L’historique d’un appareil",
-        "start": 55.33,
-        "eind": 63.08
+        "start": 53.3,
+        "eind": 60.19
       },
       {
         "titel": "Un autocollant QR sur l’appareil",
-        "start": 65.34,
-        "eind": 74.66
+        "start": 62.45,
+        "eind": 71.14
       },
       {
         "titel": "Les entretiens à venir",
-        "start": 77.73,
-        "eind": 88.1
+        "start": 74.31,
+        "eind": 84.21
       },
       {
         "titel": "Le contrat et les visites",
-        "start": 94.72,
-        "eind": 106.1
+        "start": 90.87,
+        "eind": 100.67
       }
-    ]
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/9bfe47f5-34a2-4dd8-935e-720c1b626e9e/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:42:41.818",
+    "gepubliceerdeHash": "d817f21a8692b619",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/9bfe47f5-34a2-4dd8-935e-720c1b626e9e"
   },
   "uren-en-afwezigheden-nl": {
     "film": "uren-en-afwezigheden",
     "taal": "nl-BE",
     "tekst": "nl",
     "pagina": "work/timesheet",
-    "lengte": 91.74,
+    "lengte": 98.66,
     "uitvoering": "handleiding",
     "routes": [],
     "app": {
-      "sha": "94fa5e002eadcaacfeafa24511f36fa306ea9b72",
+      "sha": "b271f7ee078458bae810f8e8de323bcb03038be2",
       "vuil": false
     },
     "titel": "Uren, afwezigheden en onkosten — uw medewerkers opvolgen in Nimble",
     "omschrijving": "De urenstaat telt de uren van alle werkbonnen per medewerker, en een verantwoordelijke keurt ze goed. Afwezigheden staan op één plek en verschijnen op het planbord. En onkosten van medewerkers volgt u op tot ze terugbetaald zijn.",
     "hash": "7cc7b0dc4dddedc6",
-    "guid": null,
+    "guid": "9d69ea29-6574-4bda-828c-4bfc0e4e8028",
     "hoofdstukken": [
       {
         "titel": "De urenstaat",
-        "start": 2.8,
-        "eind": 11.28
+        "start": 2.85,
+        "eind": 11.95
       },
       {
         "titel": "Elke regel apart",
-        "start": 15.02,
-        "eind": 25.63
+        "start": 15.68,
+        "eind": 27.54
       },
       {
         "titel": "Uren goedkeuren",
-        "start": 27.89,
-        "eind": 37.12
+        "start": 29.8,
+        "eind": 40.53
       },
       {
         "titel": "Afwezigheden",
-        "start": 40.22,
-        "eind": 50.46
+        "start": 43.7,
+        "eind": 54.73
       },
       {
         "titel": "Het jaaroverzicht",
-        "start": 54.67,
-        "eind": 62.47
+        "start": 58.97,
+        "eind": 67.17
       },
       {
         "titel": "Op het planbord",
-        "start": 65.57,
-        "eind": 73.04
+        "start": 70.39,
+        "eind": 78.14
       },
       {
         "titel": "Onkosten",
-        "start": 76.09,
-        "eind": 89.23
+        "start": 81.16,
+        "eind": 96.16
       }
-    ]
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/9d69ea29-6574-4bda-828c-4bfc0e4e8028/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:43:21.435",
+    "gepubliceerdeHash": "7cc7b0dc4dddedc6",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/9d69ea29-6574-4bda-828c-4bfc0e4e8028"
   },
   "uren-en-afwezigheden-fr": {
     "film": "uren-en-afwezigheden",
     "taal": "fr-BE",
     "tekst": "fr",
     "pagina": "work/timesheet",
-    "lengte": 97.03,
+    "lengte": 92.06,
     "uitvoering": "handleiding",
     "routes": [],
     "app": {
-      "sha": "94fa5e002eadcaacfeafa24511f36fa306ea9b72",
+      "sha": "b271f7ee078458bae810f8e8de323bcb03038be2",
       "vuil": false
     },
     "titel": "Heures, absences et dépenses — suivre vos collaborateurs dans Nimble",
     "omschrijving": "Le relevé des heures additionne les heures de tous les bons de travail par collaborateur, et un responsable les approuve. Les absences sont réunies au même endroit et apparaissent sur le planning. Et vous suivez les dépenses des collaborateurs jusqu’à leur remboursement.",
     "hash": "9c5fa198e9708207",
-    "guid": null,
+    "guid": "59782eb6-d13f-4552-823e-40ca665129d8",
     "hoofdstukken": [
       {
         "titel": "Le relevé des heures",
-        "start": 2.8,
-        "eind": 12.37
+        "start": 2.77,
+        "eind": 11.39
       },
       {
         "titel": "Chaque ligne en détail",
-        "start": 16.1,
-        "eind": 27.14
+        "start": 15.11,
+        "eind": 25.25
       },
       {
         "titel": "Approuver les heures",
-        "start": 29.39,
-        "eind": 39.39
+        "start": 27.51,
+        "eind": 35.84
       },
       {
         "titel": "Les absences",
-        "start": 42.51,
-        "eind": 53.59
+        "start": 38.97,
+        "eind": 49.63
       },
       {
         "titel": "L’aperçu annuel",
-        "start": 57.81,
-        "eind": 67.3
+        "start": 53.85,
+        "eind": 61.94
       },
       {
         "titel": "Sur le planning",
-        "start": 70.37,
-        "eind": 78.85
+        "start": 65,
+        "eind": 73.26
       },
       {
         "titel": "Les dépenses",
-        "start": 81.86,
-        "eind": 94.52
+        "start": 76.35,
+        "eind": 89.56
       }
-    ]
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/59782eb6-d13f-4552-823e-40ca665129d8/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:44:01.212",
+    "gepubliceerdeHash": "9c5fa198e9708207",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/59782eb6-d13f-4552-823e-40ca665129d8"
   },
   "uw-verkoop-opvolgen-nl": {
     "film": "uw-verkoop-opvolgen",
     "taal": "nl-BE",
     "tekst": "nl",
     "pagina": "sales/statistics",
-    "lengte": 84.16,
+    "lengte": 89.72,
     "uitvoering": "handleiding",
     "routes": [],
     "app": {
-      "sha": "94fa5e002eadcaacfeafa24511f36fa306ea9b72",
+      "sha": "b271f7ee078458bae810f8e8de323bcb03038be2",
       "vuil": false
     },
     "titel": "Uw verkoop opvolgen — orderboek, verkopers en slaagpercentage in Nimble",
     "omschrijving": "Hoeveel werk hebt u nog in portefeuille, wat verkoopt elke verkoper, waar komen uw goede leads vandaan, en welke offertes worden de komende maanden beslist? Een rondgang door het orderboek en de statistieken.",
     "hash": "e225a9cacb6c09c4",
-    "guid": null,
+    "guid": "418e81ec-6a99-4e3d-a456-ac0ec27ae771",
     "hoofdstukken": [
       {
         "titel": "Het orderboek",
         "start": 2.8,
-        "eind": 12.19
+        "eind": 12.75
       },
       {
         "titel": "Per verkoper",
-        "start": 17.26,
-        "eind": 25.47
+        "start": 17.95,
+        "eind": 27.41
       },
       {
         "titel": "Waar uw klanten vandaan komen",
-        "start": 29.69,
-        "eind": 38.04
+        "start": 31.63,
+        "eind": 40.93
       },
       {
         "titel": "Het verkoopoverzicht",
-        "start": 42.58,
-        "eind": 54.76
+        "start": 45.58,
+        "eind": 58.97
       },
       {
         "titel": "Maand per maand",
-        "start": 58.33,
-        "eind": 67.93
+        "start": 62.53,
+        "eind": 72.91
       },
       {
         "titel": "Verwachte beslissingen",
-        "start": 71.49,
-        "eind": 81.77
+        "start": 76.49,
+        "eind": 87.32
       }
-    ]
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/418e81ec-6a99-4e3d-a456-ac0ec27ae771/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:44:39.85",
+    "gepubliceerdeHash": "e225a9cacb6c09c4",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/418e81ec-6a99-4e3d-a456-ac0ec27ae771"
   },
   "uw-verkoop-opvolgen-fr": {
     "film": "uw-verkoop-opvolgen",
     "taal": "fr-BE",
     "tekst": "fr",
     "pagina": "sales/statistics",
-    "lengte": 86.96,
+    "lengte": 84,
     "uitvoering": "handleiding",
     "routes": [],
     "app": {
-      "sha": "94fa5e002eadcaacfeafa24511f36fa306ea9b72",
+      "sha": "b271f7ee078458bae810f8e8de323bcb03038be2",
       "vuil": false
     },
     "titel": "Suivre vos ventes — carnet de commandes, vendeurs et taux de réussite dans Nimble",
     "omschrijving": "Combien de travail vous reste-t-il en portefeuille, que vend chaque vendeur, d’où viennent vos bons leads, et quels devis seront décidés dans les mois à venir ? Un tour du carnet de commandes et des statistiques.",
     "hash": "7e4ae9ced0db4d96",
-    "guid": null,
+    "guid": "fede940a-70eb-4e31-8058-0412510b44c3",
     "hoofdstukken": [
       {
         "titel": "Le carnet de commandes",
-        "start": 2.89,
-        "eind": 12.32
+        "start": 2.76,
+        "eind": 11.84
       },
       {
         "titel": "Par vendeur",
-        "start": 17.4,
-        "eind": 26.45
+        "start": 16.86,
+        "eind": 25.28
       },
       {
         "titel": "D’où viennent vos clients",
-        "start": 30.67,
-        "eind": 40.67
+        "start": 29.49,
+        "eind": 39.49
       },
       {
         "titel": "L’aperçu des ventes",
-        "start": 45.2,
-        "eind": 57.38
+        "start": 44.01,
+        "eind": 55.76
       },
       {
         "titel": "Mois par mois",
-        "start": 60.94,
-        "eind": 70.66
+        "start": 59.31,
+        "eind": 68.43
       },
       {
         "titel": "Les décisions attendues",
-        "start": 74.25,
-        "eind": 84.56
+        "start": 72.01,
+        "eind": 81.65
       }
-    ]
+    ],
+    "thumbnail": "https://vz-db1b2088-768.b-cdn.net/fede940a-70eb-4e31-8058-0412510b44c3/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T04:45:23.385",
+    "gepubliceerdeHash": "7e4ae9ced0db4d96",
+    "embed": "https://iframe.mediadelivery.net/embed/781262/fede940a-70eb-4e31-8058-0412510b44c3"
   }
 }

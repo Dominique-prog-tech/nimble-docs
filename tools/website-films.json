@@ -3,54 +3,54 @@
   "films": {
     "aan-de-slag": {
       "nl": {
-        "guid": "60c96e98-53da-4220-a8a9-77b5135b2457",
-        "lengte": 44.16,
+        "guid": "b31b9b09-c75f-4e24-9b04-958ffee318d8",
+        "lengte": 45.6,
         "titel": "Aan de slag met Nimble: het dashboard, de lijsten en de fiches",
         "omschrijving": "Een korte rondleiding door Nimble: het dashboard met uw kerncijfers en wat vandaag aandacht vraagt, het menu met CRM, verkoop, werk, inkoop en voorraad, een lijst die filtert terwijl u typt, en een klantenfiche met haar journaal van taken, notities, mails en historiek.",
-        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/60c96e98-53da-4220-a8a9-77b5135b2457/thumbnail.jpg",
-        "gepubliceerdOp": "2026-10-19T04:44:36.788Z"
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/b31b9b09-c75f-4e24-9b04-958ffee318d8/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-23T04:30:05.933Z"
       },
       "fr": {
-        "guid": "b319d9f2-4e16-44d3-9724-3346c73609ea",
-        "lengte": 46.6,
+        "guid": "cd5493d3-ff0b-4d26-b933-1a4df2bdf7b5",
+        "lengte": 48.56,
         "titel": "Premiers pas avec Nimble : le tableau de bord, les listes et les fiches",
         "omschrijving": "Une courte visite de Nimble : le tableau de bord avec vos chiffres clés et ce qui demande votre attention aujourd’hui, le menu avec CRM, ventes, travail, achats et stock, une liste qui se filtre au fur et à mesure que vous tapez, et une fiche client avec son journal de tâches, notes, e-mails et historique.",
-        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/b319d9f2-4e16-44d3-9724-3346c73609ea/thumbnail.jpg",
-        "gepubliceerdOp": "2026-10-19T04:44:51.208Z"
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/cd5493d3-ff0b-4d26-b933-1a4df2bdf7b5/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-23T04:30:37.232Z"
       },
       "en": {
-        "guid": "7bb12553-227e-4332-9d88-c5c021f99b1e",
-        "lengte": 43.68,
+        "guid": "ef57094d-f386-43c4-893e-eceb53a53357",
+        "lengte": 45.52,
         "titel": "Getting started with Nimble: the dashboard, lists and records",
         "omschrijving": "A short tour of Nimble: the dashboard with your key figures and what needs attention today, the menu with CRM, sales, work, purchasing and stock, a list that filters as you type, and a customer record with its journal of tasks, notes, emails and history.",
-        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/7bb12553-227e-4332-9d88-c5c021f99b1e/thumbnail.jpg",
-        "gepubliceerdOp": "2026-10-19T04:45:06.496Z"
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/ef57094d-f386-43c4-893e-eceb53a53357/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-23T04:31:08.858Z"
       }
     },
     "van-aanvraag-tot-offerte": {
       "nl": {
-        "guid": "195eacde-4b7b-4cde-a137-d0f8d3fa6258",
-        "lengte": 48,
+        "guid": "be38fab6-d510-40c7-b820-2d1929d80cea",
+        "lengte": 48.16,
         "titel": "Van aanvraag tot offerte — lead, klant en offerte in Nimble",
         "omschrijving": "Van aanvraag tot offerte in Nimble: het leadbord met elke aanvraag van eerste contact tot gewonnen, het offertebord met uw offertes per status, een offerte in blokken en regels waarvan Nimble de totalen rekent, en de vaste prijzen die u met een klant voor een periode afspreekt, met de afgesproken prijs, de kostprijs en de marge naast elkaar.",
-        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/195eacde-4b7b-4cde-a137-d0f8d3fa6258/thumbnail.jpg",
-        "gepubliceerdOp": "2026-10-19T09:19:00.671Z"
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/be38fab6-d510-40c7-b820-2d1929d80cea/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-23T04:40:34.178Z"
       },
       "fr": {
-        "guid": "83cd919a-76f6-4172-b5ff-bbc37eed96d3",
-        "lengte": 49.24,
+        "guid": "40ae5360-05db-4669-8533-3df85e777ddd",
+        "lengte": 49.52,
         "titel": "De la demande au devis — lead, client et devis dans Nimble",
         "omschrijving": "De la demande au devis dans Nimble : le tableau des leads avec chaque demande, du premier contact à l’affaire conclue, le tableau des devis avec vos devis par statut, un devis en blocs et en lignes dont Nimble calcule les totaux, et les prix fixes convenus avec un client pour une période, avec le prix convenu, le prix de revient et la marge côte à côte.",
-        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/83cd919a-76f6-4172-b5ff-bbc37eed96d3/thumbnail.jpg",
-        "gepubliceerdOp": "2026-10-19T09:19:11.98Z"
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/40ae5360-05db-4669-8533-3df85e777ddd/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-23T04:41:02.194Z"
       },
       "en": {
-        "guid": "327a3e89-b7ee-4aa6-a705-4f318bb36c08",
-        "lengte": 47.04,
+        "guid": "0c566988-aa35-4ce9-9e7a-719e459fdfa1",
+        "lengte": 47.2,
         "titel": "From request to quote — leads, customers and quotes in Nimble",
         "omschrijving": "From request to quote in Nimble: the lead board with every request from first contact to won, the quote board with your quotes by status, a quote in sections and lines with the totals calculated for you, and the fixed prices you agree with a customer for a set period, with the agreed price, cost price and margin side by side.",
-        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/327a3e89-b7ee-4aa6-a705-4f318bb36c08/thumbnail.jpg",
-        "gepubliceerdOp": "2026-10-19T09:19:23.237Z"
+        "miniatuur": "https://vz-db1b2088-768.b-cdn.net/0c566988-aa35-4ce9-9e7a-719e459fdfa1/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-23T04:41:39.07Z"
       }
     },
     "rondleiding": {
