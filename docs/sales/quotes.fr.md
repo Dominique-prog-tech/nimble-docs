@@ -167,6 +167,12 @@ postes de l'accord dans le devis, au prix convenu et avec la quantité 0, chacun
 vous choisissez avec **+ article** reçoit lui aussi le prix convenu. Une telle ligne porte la mention **Accord de
 prix**, jusqu'à ce que vous modifiiez le prix manuellement.
 
+Si vous changez ensuite le client ou la date du devis et qu'un autre prix s'applique, un message apparaît au-dessus des
+lignes avec, par ligne, l'ancien et le nouveau prix, par exemple *Câble XVB 3G2,5 : 2,95 € → 2,50 €*. Avec **Adapter les
+prix**, vous mettez ces lignes au prix qui s'applique maintenant. Si vous ne faites rien, vos prix restent : Nimble ne
+modifie jamais un prix de lui-même. Si vous enregistrez avec l'ancien prix, la mention **Accord de prix** disparaît de
+cette ligne.
+
 S'il reste des lignes avec la quantité 0 au moment d'imprimer ou d'envoyer, Nimble vous avertit.
 
 ### Un prix dégressif

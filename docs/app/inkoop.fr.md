@@ -9,8 +9,8 @@ en commande : tout se trouve sous **Achats** dans le menu.
 
 | Quoi | Droit |
 |---|---|
-| Consulter **Factures d'achat**, **Documents reçus** et **Commandes** | *Voir les commandes* |
-| Approuver une facture d'achat ou retirer l'approbation | aussi *Modifier les commandes* |
+| Consulter **Factures d'achat**, **Documents reçus** et **Commandes** | *Voir les achats* |
+| Approuver une facture d'achat ou retirer l'approbation | aussi *Modifier les achats* |
 
 ## Factures d'achat
 
@@ -59,7 +59,7 @@ d'approuver la facture d'achat.
 ## Erreurs fréquentes
 
 !!! warning "Le bouton Approuver manque"
-    Vous n'avez pas *Modifier les commandes*, ou la facture est déjà payée : une facture payée ne peut plus être
+    Vous n'avez pas *Modifier les achats*, ou la facture est déjà payée : une facture payée ne peut plus être
     approuvée ni retirée.
 
 !!! warning "Documents reçus reste vide"

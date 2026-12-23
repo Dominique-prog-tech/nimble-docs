@@ -51,6 +51,8 @@ Elk gebied van Nimble heeft **twee** rechten, en het verschil telt:
 | **Bekijken** | Het scherm opent en alles is leesbaar. Er staan geen knoppen om iets toe te voegen, te bewaren of te verwijderen |
 | **Bewerken** | Daarbovenop: nieuwe records aanmaken, wijzigingen bewaren, records verwijderen |
 
+In de groep **Inkoop** gelden de twee rechten voor bestellingen, aankoopfacturen en uitgaande betalingen samen. Wie **Inkoop bewerken** heeft, keurt dus ook aankoopfacturen goed en punt uitgaande betalingen af.
+
 **Bewerken vervangt bekijken niet — het komt erbovenop.** Wie mag bewerken, heeft ook het kijkrecht nodig; anders opent het scherm niet.
 
 Zo stelt u de rollen samen die u voor ogen hebt: een verkoper die offertes maakt maar de planning enkel bekijkt, een ploegbaas die werkbonnen invult maar niet aan de facturatie komt, een boekhouder die overal meeleest.

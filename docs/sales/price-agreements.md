@@ -128,6 +128,8 @@ boven de regels *Voor deze klant geldt op de offertedatum een prijsafspraak:* me
   verdwijnt het kenmerk.
 - Een afspraak die op de offertedatum niet geldt — verlopen of nog niet begonnen — wordt niet aangeboden. Wijzigt u
   de klant of de offertedatum, dan past de balk zich aan.
+- Geldt er na zo'n wijziging een andere prijs voor regels die er al staan, dan toont een melding de oude en de nieuwe
+  prijs. Met **Prijzen aanpassen** neemt u de nieuwe over; Nimble wijzigt een prijs nooit vanzelf.
 
 Drukt u de offerte af of mailt u ze terwijl er nog regels met hoeveelheid 0 op staan, dan waarschuwt Nimble:
 *Hoeveelheid 0 op … — vul ze in of verwijder ze als ze niet van toepassing zijn.* Afdrukken en mailen blijven

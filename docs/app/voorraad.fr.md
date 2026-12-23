@@ -11,7 +11,7 @@ trouvent les articles et l'état du stock.
 |---|---|
 | **Articles** et **État du stock** | *Voir les articles et le stock* |
 | Le prix d'achat d'un article | aussi *Voir les marges et prix de revient* |
-| Ce qui est commandé pour un article | aussi *Voir les commandes* |
+| Ce qui est commandé pour un article | aussi *Voir les achats* |
 | **Ma camionnette** | Aucun droit requis : le collaborateur attitré d'une camionnette |
 
 ## Articles

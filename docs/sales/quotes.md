@@ -164,6 +164,11 @@ van de afspraak op de offerte, met de afgesproken prijs en hoeveelheid 0, elk on
 u met **+ artikel** kiest, krijgt ook de afgesproken prijs. Zo'n regel draagt het kenmerk **Prijsafspraak**, tot u
 de prijs met de hand wijzigt.
 
+Wijzigt u daarna de klant of de offertedatum en geldt er nu een andere prijs, dan verschijnt boven de regels een melding
+met per regel de oude en de nieuwe prijs, bijvoorbeeld *Kabel XVB 3G2,5: € 2,95 → € 2,50*. Met **Prijzen aanpassen** zet u
+die regels op de prijs die nu geldt. Doet u niets, dan blijven uw prijzen staan: Nimble wijzigt een prijs nooit vanzelf.
+Bewaart u met de oude prijs, dan verdwijnt het kenmerk **Prijsafspraak** van die regel.
+
 Staan er bij het afdrukken of mailen nog regels met hoeveelheid 0 op, dan waarschuwt Nimble.
 
 ### Een staffelprijs

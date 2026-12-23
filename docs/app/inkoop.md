@@ -9,8 +9,8 @@ nog besteld staat: dat staat onder **Inkoop** in het menu.
 
 | Wat | Recht |
 |---|---|
-| **Aankoopfacturen**, **Binnengekomen documenten** en **Bestellingen** bekijken | *Bestellingen bekijken* |
-| Een aankoopfactuur goedkeuren of de goedkeuring intrekken | ook *Bestellingen bewerken* |
+| **Aankoopfacturen**, **Binnengekomen documenten** en **Bestellingen** bekijken | *Inkoop bekijken* |
+| Een aankoopfactuur goedkeuren of de goedkeuring intrekken | ook *Inkoop bewerken* |
 
 ## Aankoopfacturen
 
@@ -58,7 +58,7 @@ aankoopfactuur goedkeurt.
 ## Veelgemaakte fouten
 
 !!! warning "De knop Goedkeuren ontbreekt"
-    U hebt *Bestellingen bewerken* niet, of de factuur is al betaald: een betaalde factuur is niet meer goed te keuren
+    U hebt *Inkoop bewerken* niet, of de factuur is al betaald: een betaalde factuur is niet meer goed te keuren
     of in te trekken.
 
 !!! warning "Binnengekomen documenten blijft leeg"

@@ -129,6 +129,8 @@ bouton **Charger « … »**.
   disparaît.
 - Un accord qui ne s'applique pas à la date du devis — expiré ou pas encore commencé — n'est pas proposé. Si vous
   changez le client ou la date du devis, la barre s'adapte.
+- Si, après un tel changement, un autre prix s'applique à des lignes déjà présentes, un message montre l'ancien et le
+  nouveau prix. Avec **Adapter les prix**, vous reprenez le nouveau ; Nimble ne modifie jamais un prix de lui-même.
 
 Si vous imprimez ou envoyez le devis alors qu'il reste des lignes avec la quantité 0, Nimble vous avertit :
 *Quantité 0 sur … — complétez-les ou supprimez-les si elles ne s'appliquent pas.* L'impression et l'envoi restent

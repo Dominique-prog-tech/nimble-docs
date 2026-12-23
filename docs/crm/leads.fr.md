@@ -89,9 +89,12 @@ Sous le bouton figure ensuite l'origine des données : la source, la date des do
 
 ### Bloc Adresse
 
-L'adresse du lead figure dans une carte à part : **Rue** et **N°** à gauche, **Code postal** et **Commune** à droite.
+L'adresse du lead figure dans une carte à part : **Rue** et **N°** à gauche, **Code postal**, **Commune** et **Pays** à droite.
 Tapez dans **Code postal** un code postal ou un nom de commune et choisissez dans la liste ; la commune se complète
 automatiquement.
+
+Pour un nouveau lead, **Pays** contient le pays de votre propre entreprise. Si vous choisissez un autre pays que la
+Belgique, vous tapez simplement le code postal vous-même.
 
 ### Bloc La demande
 
@@ -251,7 +254,7 @@ Cliquez sur **Convertir en client**. Ce qui se passe dépend du champ **Entrepri
 | **Entreprise remplie** | l'entreprise | la personne du champ **Nom**, avec son e-mail et son téléphone. Le premier mot devient le prénom, le reste le nom |
 | **Entreprise vide** | la personne elle-même | aucun — ce serait une copie du client |
 
-Les coordonnées, l'adresse, le numéro de TVA, la catégorie, la **source du lead** et le **responsable**
+Les coordonnées, l'adresse avec le pays, le numéro de TVA, la catégorie, la **source du lead** et le **responsable**
 accompagnent la fiche client. Les données de la demande (type de demande, ampleur, budget, timing, urgence,
 prochaine action) restent sur le lead, mais sont lisibles sur la fiche client dans le bloc **Issu d'un
 lead** — voir [Relations](../relations.fr.md). Les **documents** attachés au lead y figurent également.

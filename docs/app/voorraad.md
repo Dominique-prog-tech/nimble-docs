@@ -11,7 +11,7 @@ menu staan de artikelen en de voorraadstand.
 |---|---|
 | **Artikelen** en **Voorraadstand** | *Artikelen en voorraad bekijken* |
 | De aankoopprijs van een artikel | ook *Marges en kostprijzen bekijken* |
-| Wat er van een artikel besteld is | ook *Bestellingen bekijken* |
+| Wat er van een artikel besteld is | ook *Inkoop bekijken* |
 | **Mijn bestelwagen** | Geen recht nodig: wie de vaste medewerker van een bestelwagen is |
 
 ## Artikelen

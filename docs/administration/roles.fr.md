@@ -51,6 +51,8 @@ Chaque domaine de Nimble possède **deux** droits, et la différence compte :
 | **Consulter** | L'écran s'ouvre et tout est lisible. Aucun bouton pour ajouter, enregistrer ou supprimer |
 | **Modifier** | En plus : créer de nouveaux enregistrements, enregistrer des modifications, supprimer |
 
+Dans le groupe **Achats**, les deux droits valent ensemble pour les commandes, les factures d'achat et les paiements sortants. Qui a **Modifier les achats** approuve donc aussi les factures d'achat et fait le lettrage des paiements sortants.
+
 **Modifier ne remplace pas consulter — il s'y ajoute.** Qui peut modifier a aussi besoin du droit de consultation, sinon l'écran ne s'ouvre pas.
 
 Vous composez ainsi les rôles que vous avez en tête : un commercial qui rédige des devis mais consulte seulement le planning, un chef d'équipe qui remplit des bons de travail sans toucher à la facturation, un comptable qui lit partout.

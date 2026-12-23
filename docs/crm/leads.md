@@ -86,8 +86,11 @@ Onder de knop staat daarna waar de gegevens vandaan komen: de bron, de datum van
 
 ### Blok Adres
 
-Het adres van de lead staat in een eigen kaart: **Straat** en **Nr** links, **Postcode** en **Gemeente** rechts. Typ in
+Het adres van de lead staat in een eigen kaart: **Straat** en **Nr** links, **Postcode**, **Gemeente** en **Land** rechts. Typ in
 **Postcode** een postcode of een gemeentenaam en kies uit de lijst; de gemeente vult automatisch aan.
+
+Bij een nieuwe lead staat bij **Land** het land van uw eigen bedrijf. Kiest u een ander land dan België, dan typt u de
+postcode gewoon zelf in.
 
 ### Blok De aanvraag
 
@@ -244,7 +247,7 @@ Klik op **Omzetten naar klant**. Wat er gebeurt, hangt af van het veld **Bedrijf
 | **Bedrijf ingevuld** | het bedrijf | de persoon uit het veld **Naam**, met zijn e-mail en telefoon. Het eerste woord wordt de voornaam, de rest de achternaam |
 | **Bedrijf leeg** | de persoon zelf | geen — die zou een kopie van de klant zijn |
 
-Contactgegevens, adres, btw-nummer, categorie, **leadbron** en **verantwoordelijke** gaan mee. De
+Contactgegevens, adres met het land, btw-nummer, categorie, **leadbron** en **verantwoordelijke** gaan mee. De
 aanvraaggegevens (type aanvraag, omvang, budget, timing, urgentie, volgende actie) blijven op de lead staan,
 maar zijn op de klantenfiche leesbaar in het blok **Afkomstig van een lead** — zie
 [Relaties](../relations.md). Daar staan ook de **documenten** die aan de lead hingen.
