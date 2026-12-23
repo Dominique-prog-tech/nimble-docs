@@ -165,7 +165,7 @@ eerste werkbon van het project; de leverbon komt de ochtend nadien, wanneer die 
   niet op: dat ging niet door uw magazijn.
 - De verantwoordelijke van het project krijgt een taak *Leverbon LEV-… nakijken en leveren* op het project.
 
-![De leverbon LEV-2026-0003 op Te leveren die Nimble de ochtend na de eerste werkdag klaarzette: klant Vandersteen Bouwprojecten BV, project P2026-001 Nieuwbouw sanitair en verwarming, als leverdatum 10/11/2026, de dag van de eerste werkbon, en in de kaart Regels de voorraadartikelen die nog niet naar de werf gingen: 6 m Afvoerbuis PVC 40 mm, 8 Radiator paneel 600x1000 en 8 Wastafel keramiek 60 cm. Onderaan de knoppen Bewaren en Leveren.](../images/leverbon-na-werkdag.png)
+![De leverbon LEV-2026-0003 op Te leveren die Nimble de ochtend na de eerste werkdag klaarzette: klant Vandersteen Bouwprojecten BV, project P2026-001 Nieuwbouw sanitair en verwarming, als leverdatum de dag van de eerste werkbon, en in de kaart Regels de voorraadartikelen die nog niet naar de werf gingen: 6 m Afvoerbuis PVC 40 mm, 8 Radiator paneel 600x1000 en 8 Wastafel keramiek 60 cm. Onderaan de knoppen Bewaren en Leveren.](../images/leverbon-na-werkdag.png)
 
 Kijk de leverbon na, pas aan wat niet meeging, en klik op **Leveren**.
 

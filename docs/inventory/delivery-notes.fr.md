@@ -170,7 +170,7 @@ terminé.
   figurent pas : ils ne sont pas passés par votre magasin.
 - Le responsable du projet reçoit une tâche *Bon de livraison LEV-… à vérifier et livrer* sur le projet.
 
-![Le bon de livraison LEV-2026-0003 À livrer que Nimble a préparé le matin après le premier jour de travail : client Lambert Construction SRL, projet P2026-001 Construction neuve sanitaire et chauffage, comme date de livraison le 10/11/2026, le jour du premier bon de travail, et dans la carte Lignes les articles en stock qui ne sont pas encore partis vers le chantier : 8 Lavabo céramique 60 cm, 8 Radiateur à panneaux 600x1000 et 6 m Tuyau d'évacuation PVC 40 mm. En bas, les boutons Enregistrer et Livrer.](../images/leverbon-na-werkdag-fr.png)
+![Le bon de livraison LEV-2026-0003 À livrer que Nimble a préparé le matin après le premier jour de travail : client Lambert Construction SRL, projet P2026-001 Construction neuve sanitaire et chauffage, comme date de livraison le jour du premier bon de travail, et dans la carte Lignes les articles en stock qui ne sont pas encore partis vers le chantier : 8 Lavabo céramique 60 cm, 8 Radiateur à panneaux 600x1000 et 6 m Tuyau d'évacuation PVC 40 mm. En bas, les boutons Enregistrer et Livrer.](../images/leverbon-na-werkdag-fr.png)
 
 Vérifiez le bon de livraison, adaptez ce qui n'est pas parti, et cliquez sur **Livrer**.
 

@@ -55,7 +55,7 @@ Staat de functie uit, dan staan de kolom en de keuze er niet.
 Staat de functie **Uren goedkeuren** aan op de pagina [Functies](../administration/features.md), dan keurt een verantwoordelijke hier de
 uren goed voor ze naar de loonverwerking of naar een [factuur in regie](projects.md#factureren-in-regie) gaan.
 
-![De urenstaat met het vinkje Enkel te keuren aangevinkt: in het blok Totaal per medewerker staat de knop Goedkeuren bij wie nog uren te keuren heeft, zoals Dieter Cools en Elektro Smets bvba, en bij de anderen Alles goedgekeurd; de lijst toont enkel de regels met de Status Te keuren, op werkorder WO-2026-004, elk met een knop Goedkeuren.](../images/urenstaat-goedkeuren.png)
+![De urenstaat met het vinkje Enkel te keuren aangevinkt: in het blok Totaal per medewerker staat de knop Goedkeuren bij wie nog uren te keuren heeft, zoals Dieter Cools en Elektro Smets bvba, en bij de anderen Alles goedgekeurd; de lijst toont enkel de regels met de Status Te keuren, elk met een knop Goedkeuren.](../images/urenstaat-goedkeuren.png)
 
 - In **Totaal per medewerker** staat de kolom **Goedgekeurd**, bijvoorbeeld *22 van 26 u*. Met **Goedkeuren** keurt u alle te keuren
   uren van die medewerker in de gekozen periode in één keer goed. Zijn ze allemaal goedgekeurd, dan staat er *Alles goedgekeurd*.
