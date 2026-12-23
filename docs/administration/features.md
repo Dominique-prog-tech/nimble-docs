@@ -56,6 +56,7 @@ mogen: enkel wie de rollen beheert, kan ze schakelen.*
 | Functie | Groep | Wat ze doet | Meer uitleg |
 |---|---|---|---|
 | **Gegevens inlezen** | Algemeen | Lees uw relaties, contactpersonen, artikelen en projecten in uit Excel of CSV, bijvoorbeeld bij de overstap van een ander pakket. U ziet eerst wat er zal gebeuren, alles wordt in één keer bewaard, en een beurt is terug te draaien | [Gegevens inlezen](data-import.md) |
+| **Alle gegevens exporteren** | Algemeen | Haal alle gegevens van uw bedrijf op in Excel, met of zonder de bijlagen. Enkel wie het recht krijgt, kan een export maken, en elke export staat in het actielogboek | [Alle gegevens exporteren](data-export.md) |
 | **Rechten per handeling** | Algemeen | Versturen en goedkeuren vragen een eigen recht, naast het recht om te bewerken. Zo maakt een medewerker een offerte of factuur op, en verstuurt of keurt een collega ze. Bij het eerste aanzetten krijgt elke rol die het op dat moment kan, het recht erbij | [Versturen en goedkeuren](roles.md#versturen-en-goedkeuren) |
 | **Soort van een bijlage** | Algemeen | Geef bijlagen en foto's een soort, zoals bestaande toestand, detail of risico: u kiest ze bij het opladen, past ze aan en filtert erop. De lijst beheert u zelf | [Soorten bijlagen](attachment-types.md) |
 | **De leidinggevende verwittigen** | Algemeen | Gaat een lead verloren, weigert een klant een offerte of loopt een project over de termijn van zijn fase, dan krijgt de leidinggevende van de verantwoordelijke een taak **Ter info** | [Leidinggevenden](supervisors.md) |

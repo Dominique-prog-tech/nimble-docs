@@ -201,6 +201,7 @@ plugins:
             Bedrijfsfiche: Fiche d'entreprise
             Functies: Fonctions
             Gegevens inlezen: Importer des données
+            Alle gegevens exporteren: Exporter toutes les données
             Documentsjablonen: Modèles de documents
             Mailsjablonen: Modèles de mail
             Mailafzenders: Expéditeurs de mail
@@ -396,6 +397,7 @@ nav:
       - Bedrijfsfiche: settings/company-profile.md
       - Functies: administration/features.md
       - Gegevens inlezen: administration/data-import.md
+      - Alle gegevens exporteren: administration/data-export.md
     - Artikelen:
       - Artikelfamilies: administration/article-families.md
       - Eenheden: administration/units.md

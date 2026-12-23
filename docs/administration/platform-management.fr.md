@@ -15,7 +15,7 @@ Cliquez sur **Administration** en bas de la barre latérale.
 
 | Groupe | Tuiles |
 |---|---|
-| **Entreprise** | [Fiche d'entreprise](../settings/company-profile.md), [Fonctions](features.md), [Importer des données](data-import.md) |
+| **Entreprise** | [Fiche d'entreprise](../settings/company-profile.md), [Fonctions](features.md), [Importer des données](data-import.md), [Exporter toutes les données](data-export.md) |
 | **Articles** | [Familles d'articles](article-families.md), [Unités de mesure](units.md) |
 | **Projets** | [Statuts de production](production-statuses.md), [Phases commerciales](pipeline-statuses.md), [Types de projet](project-types.md), [Types d'installation](installation-types.md), [Types d'absence](absence-types.md), [Types de dépenses](expense-types.md), [Types de travail](work-types.md), [Types de matériel](equipment-types.md), [Types de pièces jointes](attachment-types.md), [Rôles sur un projet](project-party-roles.md), [Causes d'un écart de marge](margin-causes.md), [Préparation du chantier](site-preparation.md), [Dossiers standard](default-folders.md) |
 | **Relations** | [Catégories client](account-categories.md), [Fonctions de contact](contact-functions.md), [Formules d'appel](contact-salutations.md) |
