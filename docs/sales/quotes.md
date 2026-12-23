@@ -386,6 +386,32 @@ krijgt elke regel een veld **Kostprijs** (per eenheid) met daarnaast de marge in
 - Een regel zonder kostprijs toont **geen kostprijs** en telt niet mee in de marge onderaan; dat staat er ook bij.
 - Opties tellen niet mee, net zoals in het totaal.
 
+### Goedkeuring onder de minimummarge
+
+Met de functie **Goedkeuring onder de minimummarge** aan op de pagina [Functies](../administration/features.md) gaat een offerte met een
+te lage marge niet naar de klant voordat iemand met het recht ze goedkeurde. De grens is **Marge oranje vanaf (%)** op de
+[bedrijfsfiche](../settings/company-profile.md#financiele-instellingen). Staat die leeg, dan telt **Marge groen vanaf (%)**. Zijn beide leeg,
+dan vraagt Nimble geen goedkeuring.
+
+Zakt de marge onder de grens, dan staat er bovenaan de offerte een blok. Zolang de offerte niet goedgekeurd is, kunt u ze niet mailen, online
+voorleggen, laten ondertekenen of als verstuurd markeren. De pdf bekijken kan wel.
+
+![Een offerte met bovenaan het blok over de goedkeuring: de marge, de grens en de knoppen Goedkeuren en Weigeren.](../images/offerte-goedkeuring.png)
+
+1. Klik op **Goedkeuring vragen**. Bewaar eerst uw wijzigingen, anders is de knop grijs.
+2. Wie mag goedkeuren, krijgt een taak met de offerte erbij.
+3. Die opent de offerte en klikt op **Goedkeuren**, of op **Weigeren** met een reden.
+4. U krijgt een taak met het antwoord. Bij een weigering staat de reden erin.
+
+Goed om te weten:
+
+- Goedkeuren vraagt het recht **Offertes onder de minimummarge goedkeuren** bij [Rollen](../administration/roles.md). Standaard heeft enkel de
+  beheerder het. Wie het recht heeft, kan ook goedkeuren zonder dat iemand het vroeg.
+- Zakt de marge na de goedkeuring nog verder, dan is er een nieuwe goedkeuring nodig. Haalt de offerte de grens weer, dan verdwijnt het blok.
+- Regels zonder kostprijs tellen niet mee. Het blok zegt hoeveel het er zijn; vul hun kostprijs aan voor een juiste marge.
+- Wie geen marges mag zien, ziet enkel dat er een goedkeuring nodig is, zonder de cijfers.
+- De automatische herinnering aan de klant vertrekt niet zolang de goedkeuring ontbreekt.
+
 ## Uren per werksoort
 
 Staat de functie **Werksoorten** aan op de pagina [Functies](../administration/features.md), dan staat rechts boven de
@@ -990,6 +1016,20 @@ maar telt niet meer mee in het bedrag *Afgesproken* op het project, en ze kan ni
     actielogboek als *Aanvaarding tegengehouden*.
 
 ![De versieknoppen boven een offerte, met de bedragen per versie en de vermelding actueel bij de hoogste.](../images/offerte-versies.png)
+
+### Twee versies vergelijken
+
+Met de functie **Offerteversies vergelijken** aan ziet u wat er tussen twee versies veranderde.
+
+1. Open de offerte en kies **Meer…** → **Versies vergelijken**.
+2. Kies bij **Van** de oudere versie en bij **Naar** de nieuwere. **Omwisselen** draait ze om.
+3. Vink **Enkel de verschillen** aan om de regels die gelijk bleven te verbergen.
+
+![Twee versies van een offerte naast elkaar: bovenaan het verschil in totaal, daaronder per regel of ze nieuw, weg of gewijzigd is, met het aantal, de prijs en het bedrag van beide versies.](../images/offerte-vergelijken.png)
+
+Bovenaan staat het verschil in het totaal, zonder en met btw. Daaronder staat per regel of ze **Nieuw**, **Weg** of **Gewijzigd** is, met het
+aantal, de prijs en het bedrag van beide versies. Met het recht op marges ziet u ook de kostprijs en de marge. U kunt hier niets wijzigen, en
+de klant krijgt dit niet te zien.
 
 ## Veelgemaakte fouten
 

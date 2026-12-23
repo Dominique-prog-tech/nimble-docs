@@ -89,6 +89,11 @@ Lorsque vous activez la fonction **pour la première fois**, chaque rôle qui pe
 change donc pour vos utilisateurs : vous décochez ensuite dans les rôles ce qui n'est pas permis. Si vous désactivez puis réactivez la
 fonction plus tard, vos choix restent. Fonction désactivée, les deux droits ne comptent pas, et le droit de modification du domaine suffit.
 
+!!! info "Les devis dont la marge est trop basse"
+    Avec la fonction **Approbation sous la marge minimale** activée, le droit **Approuver les devis sous la marge minimale** compte, dans le
+    groupe **Ventes**. Par défaut, seul l'administrateur le possède. Voir
+    [Approbation sous la marge minimale](../sales/quotes.md#approbation-sous-la-marge-minimale).
+
 ## Uniquement ses propres ventes
 
 Avec la fonction **Un vendeur ne voit que ses propres ventes** activée sur la page [Fonctions](features.md), un utilisateur sans le droit

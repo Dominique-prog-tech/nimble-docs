@@ -15,7 +15,7 @@ Cliquez dans la barre latérale sur **Travail → Planning**.
 |---|---|
 | **Jours d'équipe planifiés** | Combien de jours d'équipe sont planifiés cette semaine, et sur combien de chantiers |
 | **Jours-homme planifiés** | Ces mêmes jours multipliés par le nombre de membres actifs de chaque équipe, avec l'effectif actuel. Une personne qui fait partie de deux équipes compte une fois par jour |
-| **Pas prêt à démarrer** | Les chantiers qui démarrent dans un jour ou sont en retard, alors que leur préparation n'est pas terminée |
+| **Pas prêt à démarrer** | Les chantiers qui démarrent dans un jour ou sont en retard, alors que leur préparation n'est pas terminée. Vous choisissez le nombre de jours dans [Suivi](../administration/lead-follow-up.md#suivi-des-chantiers) |
 | **Ne tient pas** | Les chantiers qui portent plus de travail que leur journée n'en compte |
 
 Si **Pas prêt à démarrer** ou **Ne tient pas** dépasse zéro, les chantiers concernés figurent en dessous.

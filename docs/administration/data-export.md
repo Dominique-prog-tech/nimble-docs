@@ -62,6 +62,11 @@ persoonsgegevens en prijzen. De regel in de lijst blijft staan. Hebt u het besta
 
 Elke export en elke download staat in het [Actielogboek](audit-log.md), met de naam van wie het deed.
 
+## Als uw account op alleen lezen staat
+
+Ook dan kunt u een export maken en downloaden, zelfs als de functie nog niet aan stond. Zo houdt u altijd toegang tot uw eigen gegevens. Het recht
+**Alle gegevens exporteren** blijft nodig. Zie [Wanneer uw account beperkt is](../getting-started/account-restricted.md).
+
 ## Veelgemaakte fouten
 
 !!! warning

@@ -83,12 +83,15 @@ la facture d'achat ainsi créée. L'approuver ou la modifier n'est possible qu'u
 
 ## Exporter
 
-Dans les deux formes, vous ne pouvez pas exporter. Le bouton **Exporter** au-dessus d'une liste disparaît, tout comme
+Dans les deux formes, vous ne pouvez pas exporter une liste. Le bouton **Exporter** au-dessus d'une liste disparaît, tout comme
 l'export du planning et les modèles Excel pour les accords de prix et les compositions. Si un écran est déjà ouvert,
 cela s'y applique aussi après un court moment.
 
 Vous pouvez toutefois toujours obtenir un seul document : un aperçu avant impression, le pdf ou le xml d'une facture,
 ou une pièce jointe.
+
+Vous pouvez aussi toujours récupérer [toutes les données de votre entreprise](../administration/data-export.md), si vous en avez le droit. En
+lecture seule, c'est même possible si la fonction **Exporter toutes les données** n'était pas encore activée.
 
 ## Lever la limitation
 

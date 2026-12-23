@@ -324,6 +324,21 @@ vraagt Nimble het enkel bij de werkorder. De reden komt als notitie bij het proj
 Met de functie **Checklist per projectfase** zegt dezelfde keuze ook welke punten van de checklist pas ná de start nodig zijn. Zie
 [Punten voor een latere fase](../work/projects.md#punten-voor-een-latere-fase).
 
+## Werfopvolging
+
+Nimble zet voor elke geplande werf op tijd een taak in de takenlijst. Hier kiest u hoeveel dagen vóór de start van de werf dat gebeurt.
+
+| Veld | De taak | Standaard |
+|---|---|---|
+| **Klant contacteren (dagen)** | De klant bellen of mailen over de start | 7 |
+| **Voorbereiding afronden (dagen)** | De voorbereiding van de werf afwerken | 3 |
+| **Startklaar-check (dagen)** | Nakijken of de werf kan starten | 1 |
+
+U kiest een getal van 0 tot 60. Maak een veld leeg om die taak niet meer te krijgen. De drie taken zijn onafhankelijk van elkaar.
+
+De **Startklaar-check** bepaalt ook vanaf welke dag een werf die niet klaar is bij **Niet startklaar** staat, op het
+[planbord](../work/planning.md) en op het dashboard.
+
 ## Afspraken met klanten
 
 **Herinnering de dag vooraf (uur)** is het uur waarop een klant de dag vóór zijn afspraak een herinnering per mail krijgt,

@@ -88,6 +88,11 @@ Zet u de functie **voor het eerst** aan, dan krijgt elke rol die op dat moment k
 gebruikers verandert er dus niets: daarna vinkt u bij de rollen uit wat niet mag. Zet u de functie later uit en weer aan, dan blijven uw
 keuzes staan. Met de functie uit tellen de twee rechten niet, en volstaat het bewerkrecht van het gebied.
 
+!!! info "Offertes met een te lage marge"
+    Met de functie **Goedkeuring onder de minimummarge** aan telt het recht **Offertes onder de minimummarge goedkeuren**, in de groep
+    **Verkoop**. Standaard heeft enkel de beheerder het. Zie
+    [Goedkeuring onder de minimummarge](../sales/quotes.md#goedkeuring-onder-de-minimummarge).
+
 ## Enkel de eigen verkoop
 
 Met de functie **Een verkoper ziet enkel zijn eigen verkoop** aan op de pagina [Functies](features.md) ziet een gebruiker zonder het

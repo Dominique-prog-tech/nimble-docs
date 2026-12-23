@@ -83,6 +83,8 @@ mogen: enkel wie de rollen beheert, kan ze schakelen.*
 | **Opvolgmomenten op offertes** | Verkoop | Een knop Opvolgmoment op het tabblad Notities van de offerte. Naast het kanaal en wat er gezegd is, noteert u het bezwaar van de klant en de volgende stap. Krijgt die stap een datum, dan staat ze meteen als taak in uw lijst. | [Een opvolgmoment noteren](../sales/quotes.md#een-opvolgmoment-noteren) |
 | **Factuur uit een vorderingsstaat per post** | Verkoop | De factuur uit een vorderingsstaat toont elke post die in die staat bijkomt, met de hoeveelheid, de eenheidsprijs en de btw, onder de koppen van de offerte. Uit staat er één regel per btw-tarief. | [Factureren](../sales/progress-reports.md#factureren) |
 | **Varianten van een offerte** | Verkoop | Maak van een offerte een variant die ernaast staat, zoals een uitvoering in EPDM naast een in bitumen. Elke variant krijgt een eigen naam en code, de klant kiest er één, en u hernoemt een variant zolang ze niet verstuurd is. | [Een variant maken](../sales/quotes.md#een-variant-maken) |
+| **Offerteversies vergelijken** | Verkoop | Zet twee versies van een offerte naast elkaar: welke regels erbij kwamen, wegvielen of wijzigden in aantal, prijs of korting, en wat dat doet met het totaal | [Twee versies vergelijken](../sales/quotes.md#twee-versies-vergelijken) |
+| **Goedkeuring onder de minimummarge** | Verkoop | Zakt de marge van een offerte onder de ondergrens op de bedrijfsfiche, dan kan ze pas naar de klant nadat iemand met het recht haar goedkeurde. De verkoper vraagt de goedkeuring op de offerte | [Goedkeuring onder de minimummarge](../sales/quotes.md#goedkeuring-onder-de-minimummarge) |
 | **Bijlagen met de e-factuur** | Verkoop | In het venster van de e-factuur vinkt u aan welke bijlagen van de factuur meegaan, zoals een vorderingsstaat, een meetstaat of foto's. Ze vertrekken mee via Peppol, naar het boekhoudadres en in de mail aan de klant. | [Bijlagen meesturen](../sales/invoices.md#bijlagen-meesturen) |
 | **Btw per regel op het blad** | Verkoop | Factuur, creditnota en vorderingsstaat krijgen een kolom Btw met de btw-code van elke regel, zoals 21%, 6% of MC. Zo ziet de klant en zijn boekhouder per regel welke btw u rekent | [Btw, project en werf op het blad](../sales/invoices.md#btw-project-en-werf-op-het-blad) |
 | **Meerwerk factureren** | Verkoop | Zet goedgekeurd meerwerk vanaf het project op een nieuwe factuur, of haal het op in een factuur die nog in klad staat. Nimble zet het meerwerk op Gefactureerd zodra de factuur definitief is, ook via een vorderingsstaat. | [Meerwerk factureren](../work/extra-work.md#meerwerk-factureren) |
@@ -114,6 +116,7 @@ mogen: enkel wie de rollen beheert, kan ze schakelen.*
 | **Overdracht terugsturen** | Werk | Op het tabblad Overdracht van een project kan de projectleiding een overgedragen dossier terugsturen naar verkoop, met een reden. De overdrachtsdatum valt weg, de reden komt bovenaan de overdrachtsnota en de verkoper krijgt een taak. | [Terugsturen naar verkoop](../work/projects.md#terugsturen-naar-verkoop) |
 | **Startklaar vóór de start** | Werk | Zet u een werkorder op Bezig, of een project in de fase die voor u de start van de werf is, terwijl de voorbereiding niet rond is, dan vraagt Nimble waarom. De reden komt als notitie bij het project. Niets wordt geblokkeerd | [Toch starten](../work/projects.md#toch-starten) |
 | **Checklist per projectfase** | Werk | Geef een punt van de werfvoorbereiding een fase waarvoor het klaar moet zijn, zoals het keuringsattest vóór de oplevering. Gaat een project naar die fase terwijl er nog verplichte punten open staan, dan vraagt Nimble waarom | [Punten voor een latere fase](../work/projects.md#punten-voor-een-latere-fase) |
+| **Onderhoudscontracten indexeren** | Werk | Kies per onderhoudscontract of de prijs elk jaar stijgt, met een vast percentage of een dat u elk jaar ingeeft. Dertig dagen vóór de verjaardag krijgt de verantwoordelijke een taak. U past toe of slaat over: Nimble verhoogt nooit vanzelf | [De prijs elk jaar indexeren](../work/maintenance.md#de-prijs-elk-jaar-indexeren) |
 | **Partijen op een project** | Werk | Noteer op een project wie er naast de klant bij hoort, zoals de architect, het studiebureau of de veiligheidscoördinator, elk met een rol. Op de fiche van die relatie ziet u bij welke projecten ze betrokken is | [De partijen van een project](../work/projects.md#de-partijen-van-een-project) |
 | **Projecten financieel afsluiten** | Werk | Leg de nacalculatie van een project vast, zodat de marge niet meer verschuift met de aankoopprijzen. Een afgewerkt project sluit u af zodra het opgeleverd, nagecalculeerd, volledig gefactureerd en betaald is, of met een reden. De projectlijst krijgt de filter Af te sluiten | [Tabblad Afsluiten](../work/projects.md#tabblad-afsluiten) |
 | **Oorzaak van een margeverschil** | Werk | Kies bij het vastleggen van de nacalculatie waarom een project meer of minder kostte dan geraamd. Bij Statistieken ziet u per oorzaak hoeveel projecten en hoeveel euro. Werkt samen met Projecten financieel afsluiten: zet die functie ook aan | [Oorzaken van een margeverschil](margin-causes.md) |
@@ -233,6 +236,9 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   factuur die al bestaat, houdt haar regels.
 - **Varianten van een offerte**: **Nieuwe variant** en **Variant hernoemen** verdwijnen uit het menu van de offerte. Varianten die
   al bestaan, blijven op de fiche en de pdf staan, met hun naam.
+- **Offerteversies vergelijken**: **Versies vergelijken** verdwijnt uit het menu van de offerte. De versies zelf blijven staan.
+- **Goedkeuring onder de minimummarge**: het blok verdwijnt en elke offerte kan weer meteen naar de klant. Wie wat goedkeurde of weigerde,
+  blijft bewaard.
 - **Bijlagen met de e-factuur**: de vinkjes verdwijnen uit het venster van de e-factuur, en de e-factuur en de mail dragen
   enkel nog de factuur zelf. Wat u aanvinkte, blijft bewaard en gaat weer mee wanneer u de functie weer aanzet.
 - **Werkbonmateriaal corrigeren**: het potlood, de lijst **Correcties** en het toevoegen op een bewaarde werkbon verdwijnen, en de
@@ -248,6 +254,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   oorzaken blijven bewaard.
 - **Checklist per projectfase**: het veld **Nodig vóór fase** verdwijnt, en Nimble vraagt geen reden meer bij een fase. Elk verplicht punt
   telt weer mee om startklaar te zijn. De gekozen fasen blijven bewaard.
+- **Onderhoudscontracten indexeren**: het veld en de vraag op het contract verdwijnen, en er komen geen taken meer. Een nieuwe prijs die u al
+  toepaste, gaat gewoon in.
 - **Meerwerk factureren**: de knoppen op het project en op de factuur verdwijnen, en de lijst Meerwerken verliest de kolom **Staat op**.
   Meerwerk dat al op een factuur staat, blijft eraan hangen en houdt zijn stand.
 - **Kortingen**: de kolom **Korting** en het veld **Korting op het geheel** verdwijnen. Een offerte of factuur waar al een korting op

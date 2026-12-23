@@ -332,6 +332,22 @@ bloqué. Voir [Démarrer quand même](../work/projects.md#demarrer-quand-meme).
 Avec la fonction **Check-list par phase du projet**, ce même choix indique aussi quels points de la check-list ne sont nécessaires qu'après le
 début. Voir [Des points pour une phase ultérieure](../work/projects.md#des-points-pour-une-phase-ulterieure).
 
+## Suivi des chantiers
+
+Nimble place à temps une tâche dans la liste des tâches pour chaque chantier planifié. Vous choisissez ici combien de jours avant le début du
+chantier.
+
+| Champ | La tâche | Par défaut |
+|---|---|---|
+| **Contacter le client (jours)** | Appeler le client ou lui écrire au sujet du début | 7 |
+| **Terminer la préparation (jours)** | Terminer la préparation du chantier | 3 |
+| **Contrôle prêt à démarrer (jours)** | Vérifier si le chantier peut commencer | 1 |
+
+Vous choisissez un nombre de 0 à 60. Videz un champ pour ne plus recevoir cette tâche. Les trois tâches sont indépendantes l'une de l'autre.
+
+Le **Contrôle prêt à démarrer** détermine aussi à partir de quel jour un chantier qui n'est pas prêt figure sous **Pas prêt à démarrer**, sur le
+[tableau de planning](../work/planning.md) et le tableau de bord.
+
 ## Rendez-vous avec les clients
 
 **Rappel la veille (heure)** est l'heure à laquelle un client reçoit un rappel par e-mail la veille de son rendez-vous, pour un

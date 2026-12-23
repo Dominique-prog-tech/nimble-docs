@@ -66,7 +66,7 @@ zoals het thema en de taal, past u nog aan.
 
 Wat niet meer kan:
 
-- iets toevoegen, wijzigen of verwijderen, op elk scherm, met één uitzondering die hieronder staat;
+- iets toevoegen, wijzigen of verwijderen, op elk scherm, met twee uitzonderingen die hieronder staan;
 - e-mails versturen. De waarschuwing luidt dan: *Versturen kan op dit moment niet.*
 
 In de mobiele app geldt hetzelfde: een medewerker ziet de reden wanneer hij iets wil bewaren.
@@ -80,11 +80,14 @@ die zo ontstaat, kunt u bekijken. Goedkeuren of wijzigen kan pas wanneer de bepe
 
 ## Exporteren
 
-Bij beide vormen kunt u niet exporteren. De knop **Exporteren** boven een lijst verdwijnt, net als de export van de
+Bij beide vormen kunt u een lijst niet exporteren. De knop **Exporteren** boven een lijst verdwijnt, net als de export van de
 planning en de Excel-sjablonen voor prijsafspraken en samenstellingen. Staat een scherm al open, dan geldt dat na
 korte tijd ook daar.
 
 Eén document blijft u wel opvragen: een afdrukvoorbeeld, de pdf of de xml van een factuur, of een bijlage.
+
+Ook [alle gegevens van uw bedrijf](../administration/data-export.md) blijft u ophalen, als u er het recht voor hebt. Bij alleen lezen kan dat
+zelfs wanneer de functie **Alle gegevens exporteren** nog niet aan stond.
 
 ## De beperking opheffen
 

@@ -88,6 +88,27 @@ Laat het bedrag leeg voor een contract zonder vaste prijs. Dan factureert u de u
 Heeft het contract een einde, dan krijgt de verantwoordelijke twee weken vóór de laatste opzegdag een taak *Onderhoudscontract loopt
 af*. Zo blijft er tijd om met de klant te beslissen.
 
+#### De prijs elk jaar indexeren
+
+Met de functie **Onderhoudscontracten indexeren** aan op de pagina [Functies](../administration/features.md) staat onder **Prijs** het veld
+**Jaarlijkse indexering**:
+
+| Keuze | Wat er gebeurt |
+|---|---|
+| **geen** | De prijs blijft gelijk |
+| **elk jaar een vast percentage** | U vult bij **Percentage per jaar** het percentage in. Nimble stelt het elk jaar voor |
+| **elk jaar zelf ingeven** | U vult het percentage elk jaar in, bijvoorbeeld volgens een index |
+
+Dertig dagen vóór de verjaardag van het contract krijgt de verantwoordelijke van het project een taak *Onderhoudscontract indexeren*. Op de
+kaart **Contract** staat dan de vraag met hoeveel procent de prijs stijgt.
+
+1. Kijk het percentage na of vul het in. Nimble toont de oude en de nieuwe prijs, en vanaf welke periode de nieuwe geldt.
+2. Klik op **Toepassen**, of op **Dit jaar overslaan** als de prijs gelijk blijft.
+
+Nimble verhoogt de prijs nooit vanzelf. Een periode die al gefactureerd is, verandert niet: de nieuwe prijs geldt vanaf de eerste periode na de
+verjaardag die nog niet gefactureerd is. Zolang die niet begonnen is, haalt **Ongedaan maken** de nieuwe prijs weer weg. Bleef een verjaardag een
+jaar liggen, dan vraagt Nimble enkel de laatste.
+
 #### Een periode zonder bezoek
 
 Factureert u **na het eerste bezoek in de periode** en is een periode voorbij zonder afgewerkt bezoek, dan factureert Nimble niets meer

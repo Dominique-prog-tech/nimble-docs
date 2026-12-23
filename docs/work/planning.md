@@ -15,7 +15,7 @@ Klik in de zijbalk op **Werk → Planning**.
 |---|---|
 | **Geplande ploegdagen** | Hoeveel ploegdagen er deze week ingepland zijn, en over hoeveel werven |
 | **Geplande mandagen** | Dezelfde dagen maal het aantal actieve leden van elke ploeg, met de bezetting van vandaag. Iemand die in twee ploegen zit, telt per dag één keer |
-| **Niet startklaar** | Werven die binnen een dag starten of al over tijd zijn, terwijl hun voorbereiding niet rond is |
+| **Niet startklaar** | Werven die binnen een dag starten of al over tijd zijn, terwijl hun voorbereiding niet rond is. Het aantal dagen kiest u op [Opvolging](../administration/lead-follow-up.md#werfopvolging) |
 | **Past niet** | Werven die op hun dag meer werk dragen dan die dag telt |
 
 Staat **Niet startklaar** of **Past niet** boven nul, dan staat eronder welke werven het zijn.

@@ -62,6 +62,12 @@ des données personnelles et des prix. La ligne reste dans la liste. Si vous en 
 
 Chaque export et chaque téléchargement figure dans le [Journal d'audit](audit-log.md), avec le nom de la personne.
 
+## Si votre compte est en lecture seule
+
+Vous pouvez alors toujours créer et télécharger un export, même si la fonction n'était pas encore activée. Vous gardez ainsi toujours accès à vos
+propres données. Le droit **Exporter toutes les données** reste nécessaire. Voir
+[Lorsque votre compte est limité](../getting-started/account-restricted.md).
+
 ## Erreurs fréquentes
 
 !!! warning

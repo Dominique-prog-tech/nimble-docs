@@ -92,6 +92,27 @@ Laissez le montant vide pour un contrat sans prix fixe. Les heures sont alors fa
 Si le contrat a une fin, le responsable reçoit deux semaines avant le dernier jour de résiliation une tâche *Fin du contrat
 d'entretien*. Il reste ainsi du temps pour décider avec le client.
 
+#### Indexer le prix chaque année
+
+Avec la fonction **Indexer les contrats d'entretien** activée sur la page [Fonctions](../administration/features.md), le champ
+**Indexation annuelle** figure sous **Prix** :
+
+| Choix | Ce qui se passe |
+|---|---|
+| **aucune** | Le prix reste identique |
+| **chaque année un pourcentage fixe** | Vous indiquez le pourcentage sous **Pourcentage par an**. Nimble le propose chaque année |
+| **à indiquer chaque année** | Vous indiquez le pourcentage chaque année, par exemple selon un indice |
+
+Trente jours avant l'anniversaire du contrat, le responsable du projet reçoit une tâche *Indexer le contrat d'entretien*. La carte **Contrat**
+demande alors de quel pourcentage le prix augmente.
+
+1. Vérifiez le pourcentage ou complétez-le. Nimble montre l'ancien et le nouveau prix, et la période à partir de laquelle le nouveau vaut.
+2. Cliquez sur **Appliquer**, ou sur **Passer cette année** si le prix reste identique.
+
+Nimble n'augmente jamais le prix de lui-même. Une période déjà facturée ne change pas : le nouveau prix vaut à partir de la première période après
+l'anniversaire qui n'est pas encore facturée. Tant qu'elle n'a pas commencé, **Annuler** retire le nouveau prix. Si un anniversaire est resté
+sans réponse pendant un an, Nimble ne demande que le dernier.
+
 #### Une période sans visite
 
 Si vous facturez **après la première visite de la période** et qu'une période se termine sans visite terminée, Nimble ne facture plus rien

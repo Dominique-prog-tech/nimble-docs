@@ -392,6 +392,32 @@ l'activez, chaque ligne reçoit un champ **Prix de revient** (par unité) avec, 
 - Une ligne sans prix de revient affiche **pas de prix de revient** et ne compte pas dans la marge en bas ; une mention l'indique aussi.
 - Les options ne comptent pas, comme dans le total.
 
+### Approbation sous la marge minimale
+
+Avec la fonction **Approbation sous la marge minimale** activée sur la page [Fonctions](../administration/features.md), un devis dont la marge
+est trop basse ne part pas chez le client avant qu'une personne autorisée l'ait approuvé. La limite est **Marge orange à partir de (%)** sur la
+[fiche de l'entreprise](../settings/company-profile.md#parametres-financiers). Si elle est vide, **Marge verte à partir de (%)** compte. Si les
+deux sont vides, Nimble ne demande pas d'approbation.
+
+Si la marge passe sous la limite, un bloc apparaît en haut du devis. Tant que le devis n'est pas approuvé, vous ne pouvez pas l'envoyer par
+e-mail, le proposer en ligne, le faire signer ni le marquer comme envoyé. Consulter le PDF reste possible.
+
+![Un devis avec en haut le bloc sur l'approbation : la marge, la limite et les boutons Approuver et Refuser.](../images/offerte-goedkeuring-fr.png)
+
+1. Cliquez sur **Demander l'approbation**. Enregistrez d'abord vos modifications, sinon le bouton est gris.
+2. Les personnes autorisées reçoivent une tâche avec le devis.
+3. L'une d'elles ouvre le devis et clique sur **Approuver**, ou sur **Refuser** avec un motif.
+4. Vous recevez une tâche avec la réponse. En cas de refus, elle contient le motif.
+
+Bon à savoir :
+
+- Approuver demande le droit **Approuver les devis sous la marge minimale** dans [Rôles](../administration/roles.md). Par défaut, seul
+  l'administrateur le possède. Une personne qui a ce droit peut aussi approuver sans que quelqu'un l'ait demandé.
+- Si la marge baisse encore après l'approbation, une nouvelle approbation est nécessaire. Si le devis atteint de nouveau la limite, le bloc disparaît.
+- Les lignes sans prix de revient ne comptent pas. Le bloc indique leur nombre ; complétez leur prix de revient pour obtenir une marge juste.
+- Une personne qui ne peut pas voir les marges voit seulement qu'une approbation est nécessaire, sans les chiffres.
+- Le rappel automatique au client ne part pas tant que l'approbation manque.
+
 ## Heures par type de travail
 
 Si la fonction **Types de travail** est activée sur la page [Fonctions](../administration/features.md), le bloc
@@ -1012,6 +1038,20 @@ conservée, mais ne compte plus dans le montant *Convenu* du projet, et ne peut 
     journal d'audit sous *Acceptation bloquée*.
 
 ![Les boutons de version au-dessus d'un devis, avec le montant par version et la mention actuelle sur la plus récente.](../images/offerte-versies-fr.png)
+
+### Comparer deux versions
+
+Avec la fonction **Comparer les versions d'un devis** activée, vous voyez ce qui a changé entre deux versions.
+
+1. Ouvrez le devis et choisissez **Plus…** → **Comparer les versions**.
+2. Choisissez sous **De** la version la plus ancienne et sous **Vers** la plus récente. **Inverser** les échange.
+3. Cochez **Uniquement les différences** pour masquer les lignes restées identiques.
+
+![Deux versions d'un devis côte à côte : en haut l'écart sur le total, en dessous par ligne si elle est nouvelle, supprimée ou modifiée, avec la quantité, le prix et le montant des deux versions.](../images/offerte-vergelijken-fr.png)
+
+En haut figure l'écart sur le total, hors TVA et TVA comprise. En dessous, chaque ligne indique si elle est **Nouveau**, **Supprimé** ou
+**Modifié**, avec la quantité, le prix et le montant des deux versions. Avec le droit sur les marges, vous voyez aussi le prix de revient et la
+marge. Vous ne pouvez rien modifier ici, et le client ne voit pas cet écran.
 
 ## Erreurs fréquentes
 
