@@ -218,6 +218,19 @@ joint à la facture. Le numéro de facture est attribué lorsque vous finalisez 
 
 Si vous supprimez le brouillon de facture, l'état redevient **Approuvé** et peut être facturé à nouveau.
 
+### Refacturer après une note de crédit
+
+Une facture déjà envoyée au client n'est pas correcte, par exemple à cause d'un mauvais code TVA ? Corrigez-la ainsi :
+
+1. Sur la facture, créez une [note de crédit](invoices.md#notes-de-credit) pour le montant total, et finalisez-la. L'état redevient
+   alors **Approuvé**. Sous **État d'avancement**, la note de crédit indique de quel état il s'agit.
+2. Si quelque chose doit changer sur l'état, cliquez sur **Retirer l'approbation**, adaptez le poste (voir
+   [Modifier ou supprimer un poste](#modifier-ou-supprimer-un-poste)), enregistrez et approuvez à nouveau l'état. L'état suivant
+   reprend ainsi lui aussi la bonne valeur.
+3. Cliquez sur **Facturer**. Vous obtenez un nouveau brouillon de facture.
+
+Si vous ne créditez qu'une partie, l'état reste **Facturé**.
+
 ### Par poste
 
 Si la fonction **Facture d'un état d'avancement par poste** est activée (voir [Fonctions](../administration/features.md)),

@@ -153,6 +153,7 @@ facture au client et les [rappels](reminders.md) pour cette facture.
 | **Vers la comptabilité** | Uniquement avec la fonction **Adresse comptable** activée, dès que la facture est partie vers l'adresse comptable : quand et vers quelle adresse. Voir [Vers la comptabilité](#vers-la-comptabilite) |
 | **Notes de crédit** | Les notes de crédit rattachées à cette facture, avec leur montant. Cliquez un numéro pour l'ouvrir |
 | **Relative à la facture** | Uniquement sur une note de crédit : la facture à laquelle elle renvoie |
+| **État d'avancement** | Uniquement sur une note de crédit qui a libéré un état d'avancement : l'état que vous pouvez facturer à nouveau |
 
 Le solde ouvert n'apparaît que sur une facture numérotée.
 
@@ -670,7 +671,8 @@ Le bouton n'apparaît que lorsque c'est permis :
 - elle n'est pas partie vers la comptabilité (voir [Vers la comptabilité](#vers-la-comptabilite)).
 
 La facture a bien été envoyée au client ? Créez alors une [note de crédit](#notes-de-credit). Une note de crédit
-jamais envoyée s'annule de la même manière, avec **Plus…** → **Annuler la note de crédit**.
+jamais envoyée s'annule de la même manière, avec **Plus…** → **Annuler la note de crédit**. Si elle a libéré un état d'avancement,
+ce n'est plus possible : facturez alors cet état à nouveau.
 
 ## Clôturer une facture sans montant
 
@@ -709,6 +711,9 @@ La note de crédit commence comme brouillon, afin que vous puissiez supprimer de
 créditez qu'une **partie**. Sur l'image ci-dessus, seules les heures de travail sont créditées. Si vous ne
 créditez qu'une partie, vous pouvez créer plus tard une seconde note de crédit pour le reste — jusqu'au
 total de la facture.
+
+Si la facture provient d'un [état d'avancement](progress-reports.md#refacturer-apres-une-note-de-credit) et que vous la créditez
+entièrement, cet état redevient **Approuvé** dès que la note de crédit est finalisée. Vous pouvez alors le facturer à nouveau.
 
 Nimble refuse une note de crédit sur un brouillon (modifiez-le simplement) et sur une facture déjà
 entièrement créditée.

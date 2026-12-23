@@ -149,6 +149,7 @@ staan de mails waarmee u de factuur naar de klant stuurde en de [aanmaningen](re
 | **Naar de boekhouding** | Enkel met de functie **Boekhoudadres** aan, zodra de factuur naar het boekhoudadres vertrok: wanneer en naar welk adres. Zie [Naar de boekhouding](#naar-de-boekhouding) |
 | **Creditnota's** | De creditnota's die bij deze factuur horen, met hun bedrag. Klik een nummer om ze te openen |
 | **Bij factuur** | Alleen op een creditnota: naar welke factuur ze verwijst |
+| **Vorderingsstaat** | Alleen op een creditnota die een vorderingsstaat weer vrijgaf: welke staat u opnieuw kunt factureren |
 
 Het openstaande bedrag komt pas bij een factuur met een nummer.
 
@@ -627,6 +628,9 @@ De creditnota begint als klad, zodat u regels kunt schrappen wanneer u maar een 
 beeld hierboven zijn alleen de werkuren gecrediteerd. Crediteert u maar een deel, dan kunt u later een
 tweede creditnota maken voor de rest — tot het totaal van de factuur.
 
+Komt de factuur uit een [vorderingsstaat](progress-reports.md#opnieuw-factureren-na-een-creditnota) en crediteert u ze volledig, dan
+staat die staat weer op **Goedgekeurd** zodra de creditnota definitief is. U kunt ze dan opnieuw factureren.
+
 Nimble weigert een creditnota op een klad (pas die gewoon aan) en op een factuur die al volledig
 gecrediteerd is.
 
@@ -695,7 +699,8 @@ De knop staat er enkel wanneer het mag:
 - ze ging niet naar de boekhouding (zie [Naar de boekhouding](#naar-de-boekhouding)).
 
 Ging de factuur wél naar de klant, maak dan een [creditnota](#creditnotas). Een creditnota die nooit vertrok,
-annuleert u op dezelfde manier, met **Meer…** → **Creditnota annuleren**.
+annuleert u op dezelfde manier, met **Meer…** → **Creditnota annuleren**. Gaf ze een vorderingsstaat weer vrij, dan kan dat niet
+meer: factureer de staat dan opnieuw.
 
 ## Een factuur zonder bedrag afsluiten
 

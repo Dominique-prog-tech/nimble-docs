@@ -211,6 +211,19 @@ als bijlage aan de factuur. Het factuurnummer komt wanneer u de factuur definiti
 
 Gooit u de kladfactuur weg, dan staat de staat weer op **Goedgekeurd** en kan ze opnieuw gefactureerd worden.
 
+### Opnieuw factureren na een creditnota
+
+Klopt een factuur niet meer die al naar de klant ging, bijvoorbeeld door een verkeerde btw-code, dan zet u ze zo recht:
+
+1. Maak op de factuur een [creditnota](invoices.md#creditnotas) voor het volledige bedrag, en maak ze definitief. De staat staat
+   dan weer op **Goedgekeurd**. De creditnota toont bij **Vorderingsstaat** om welke staat het gaat.
+2. Moet er iets veranderen aan de staat, klik dan op **Goedkeuring intrekken**, pas de post aan (zie
+   [Een post aanpassen of verwijderen](#een-post-aanpassen-of-verwijderen)), bewaar en keur de staat weer goed. Zo neemt ook de
+   volgende staat het juist over.
+3. Klik op **Factureren**. U krijgt een nieuwe kladfactuur.
+
+Crediteert u maar een deel, dan blijft de staat op **Gefactureerd**.
+
 ### Per post
 
 Staat de functie **Factuur uit een vorderingsstaat per post** aan (zie [Functies](../administration/features.md)), dan
