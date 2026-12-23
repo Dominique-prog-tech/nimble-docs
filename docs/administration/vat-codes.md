@@ -64,7 +64,8 @@ Onder de velden herinnert het venster eraan dat tarief en categorie niet hetzelf
 ## Welke code een nieuwe regel krijgt
 
 Een nieuwe regel op een offerte neemt de btw-code over van de laatste regel. Op de eerste regel van een lege
-offerte stelt Nimble de bovenste code van deze lijst voor. Met de **Volgorde** bepaalt u dus zelf uw
+offerte stelt Nimble de [btw-code van de klant](../relations.md#blok-btw-op-offertes-en-facturen) voor als hij er een heeft, en
+anders de bovenste code van deze lijst. Met de **Volgorde** bepaalt u dus zelf uw
 standaardtarief.
 
 ## De startset

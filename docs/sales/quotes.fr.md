@@ -282,7 +282,7 @@ est affiché en gras comme titre, sans quantité, unité, TVA ni prix ; vous le 
 !!! tip "Une nouvelle ligne reprend la TVA de la précédente"
     Une nouvelle ligne reçoit le code TVA de la dernière ligne du devis. Si vous travaillez en cocontractant,
     vous ne devez donc pas le choisir sur chaque ligne. Sur un devis vide, la première ligne reçoit le
-    premier code de votre liste de codes TVA.
+    [code TVA du client](#le-code-tva-du-client), et sinon le premier code de votre liste de codes TVA.
 
 ### TVA pour toutes les lignes
 
@@ -295,6 +295,17 @@ rénovation, ou après l'insertion d'un modèle avec un autre taux :
 
 Les titres, sous-titres et lignes vides restent inchangés ; une ligne en option reçoit bien le code. Tant que vous
 n'avez pas enregistré, **Annuler** remet tout comme avant. Sur un devis accepté ou refusé, l'action n'apparaît pas.
+
+### Le code TVA du client
+
+Avec la fonction **TVA par client** activée, un nouveau devis commence par le code TVA indiqué sur la
+[fiche client](../relations.md#bloc-tva-sur-les-devis-et-factures). Si le client a un code sans TVA, comme l'autoliquidation, les
+lignes d'un modèle reçoivent aussi ce code.
+
+Si vous choisissez un autre client, ou si vous copiez un ancien devis, Nimble ne modifie pas les lignes de lui-même. Sous les
+totaux, un message indique alors combien de lignes ont un autre code TVA que celui du client. Le bouton **Mettre toutes les lignes
+en …** les convertit en une fois ; cliquez ensuite sur **Enregistrer**. Si le client a un numéro de TVA belge mais pas encore de
+code TVA, le message le signale aussi.
 
 ## Les totaux
 

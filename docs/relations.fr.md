@@ -178,6 +178,35 @@ Ce bloc ne figure que pour un fournisseur, et seulement si la fonction **Fichier
 Le bloc **Numéros de compte de ce fournisseur** ci-dessous est autre chose : il contient les comptes que Nimble a appris lors du
 lettrage, pour reconnaître un paiement. C'est vers le compte du bloc **Paiement** que part l'argent.
 
+### Bloc TVA sur les devis et factures
+
+Ce bloc apparaît pour un client, si votre entreprise active la fonction **TVA par client**. Voir la page
+[Fonctions](administration/features.md).
+
+| Champ | Explication |
+|---|---|
+| **Code TVA de ce client** | Le code TVA par lequel commence chaque nouveau devis et chaque nouvelle facture pour ce client. Vide (*Pas de code fixe*) : le premier code de votre liste de codes TVA. |
+
+Sur le devis ou la facture, vous pouvez encore modifier le code par ligne. Un devis ou une facture qui existe déjà ne change
+pas. Chaque modification figure dans l'**Historique** de la relation.
+
+**Pour un nouveau numéro de TVA belge**, Nimble demande à l'enregistrement si vous voulez définir le code d'autoliquidation
+(cocontractant) pour ce client. Avec **Non, pas de code fixe**, vous enregistrez la fiche sans code.
+
+!!! warning "Un numéro de TVA ne suffit pas"
+    L'autoliquidation vaut pour des travaux immobiliers, chez un client qui dépose lui-même des déclarations TVA. Une école, une
+    association ou un syndic a parfois un numéro, mais ne dépose pas de déclaration. En cas de doute, demandez à votre comptable.
+
+#### Compléter le code TVA des clients existants
+
+1. Dans la liste **Relations**, cliquez sur **Compléter la TVA par client**.
+2. Vous voyez chaque client avec un numéro de TVA et sans code TVA. **Sur les factures jusqu'ici** montre la TVA déjà appliquée.
+3. Choisissez le code TVA en haut, et cochez les clients qui doivent le recevoir. Les clients avec un numéro belge qui ont déjà
+   reçu des factures, toujours sans TVA, sont déjà cochés.
+4. Cliquez sur **Appliquer**.
+
+Un client qui a déjà un code TVA ne figure pas dans la liste et ne change pas.
+
 ### Bloc Factures d'achat
 
 Ce bloc n'apparaît que pour un fournisseur, et uniquement si la fonction **Lignes sur les factures d'achat** est activée sur

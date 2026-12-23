@@ -277,7 +277,7 @@ binnen een blok staat vet als kop, zonder aantal, eenheid, btw of prijs; ook die
 !!! tip "Een nieuwe regel krijgt de btw van de vorige"
     Een nieuwe regel krijgt de btw-code van de laatste regel op de offerte. Werkt u met medecontractant, dan
     hoeft u dat dus niet op elke regel opnieuw te kiezen. Op een lege offerte krijgt de eerste regel de
-    eerste code uit uw lijst met btw-codes.
+    [btw-code van de klant](#de-btw-code-van-de-klant), en anders de eerste code uit uw lijst met btw-codes.
 
 ### Btw voor alle regels
 
@@ -290,6 +290,16 @@ of na een ingevoegd sjabloon met een ander tarief:
 
 Titels, tussenkoppen en witregels blijven zoals ze zijn; een optieregel krijgt de code wel. Zolang u niet bewaard
 hebt, zet **Annuleren** alles terug. Op een aanvaarde of geweigerde offerte staat de handeling er niet.
+
+### De btw-code van de klant
+
+Met de functie **Btw per klant** aan begint een nieuwe offerte met de btw-code die op de
+[klantfiche](../relations.md#blok-btw-op-offertes-en-facturen) staat. Heeft de klant een code zonder btw, zoals medecontractant,
+dan krijgen ook de regels uit een sjabloon die code.
+
+Kiest u een andere klant, of kopieert u een oude offerte, dan verandert Nimble de regels niet vanzelf. Onder de totalen staat dan
+hoeveel regels een andere btw-code hebben dan die van de klant. De knop **Alle regels op … zetten** zet ze in één keer om; klik
+daarna op **Bewaren**. Heeft de klant een Belgisch btw-nummer maar nog geen btw-code, dan zegt de melding dat ook.
 
 ## De totalen
 

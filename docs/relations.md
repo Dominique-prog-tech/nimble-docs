@@ -175,6 +175,35 @@ Dit blok staat enkel bij een leverancier, en enkel als de functie **Betaalbestan
 Het blok **Rekeningnummers van deze leverancier** hieronder is iets anders: daar staan de rekeningen die Nimble leerde bij het
 afpunten, om een betaling te herkennen. Naar de rekening in het blok **Betalen** gaat het geld.
 
+### Blok Btw op offertes en facturen
+
+Dit blok staat er bij een klant, als uw bedrijf de functie **Btw per klant** aanzet. Zie
+[Functies](administration/features.md).
+
+| Veld | Uitleg |
+|---|---|
+| **Btw-code van deze klant** | De btw-code waarmee elke nieuwe offerte en factuur voor deze klant begint. Leeg (*Geen vaste code*): de eerste code uit uw lijst met btw-codes. |
+
+Op de offerte of de factuur kunt u de code per regel nog wijzigen. Een offerte of factuur die al bestaat, verandert niet.
+Elke wijziging staat in het **Logboek** van de relatie.
+
+**Bij een nieuw Belgisch btw-nummer** vraagt Nimble tijdens het bewaren of u de code voor verlegde btw (medecontractant) voor
+deze klant wilt instellen. Met **Nee, geen vaste code** bewaart u de fiche zonder code.
+
+!!! warning "Een btw-nummer alleen volstaat niet"
+    Medecontractant geldt voor werk aan een gebouw, bij een klant die zelf btw-aangiften indient. Een school, een vereniging of
+    een syndicus heeft soms wel een nummer, maar dient geen aangifte in. Twijfelt u, vraag het dan aan uw boekhouder.
+
+#### De btw-code van bestaande klanten aanvullen
+
+1. Klik in de lijst **Relaties** op **Btw per klant aanvullen**.
+2. U ziet elke klant met een btw-nummer en zonder btw-code. **Op facturen tot nu toe** toont welke btw hij al kreeg.
+3. Kies bovenaan de btw-code, en vink de klanten aan die ze moeten krijgen. Klanten met een Belgisch nummer die al facturen
+   kregen, en altijd zonder btw, staan al aangevinkt.
+4. Klik **Toepassen**.
+
+Een klant die al een btw-code heeft, staat niet in de lijst en verandert niet.
+
 ### Blok Aankoopfacturen
 
 Dit blok staat enkel bij een leverancier, en enkel als de functie **Regels op aankoopfacturen** aan staat op de pagina

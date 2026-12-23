@@ -64,7 +64,8 @@ Sous les champs, la fenêtre rappelle que le taux et la catégorie ne disent pas
 ## Quel code reçoit une nouvelle ligne
 
 Une nouvelle ligne de devis reprend le code TVA de la dernière ligne. Sur la première ligne d'un devis vide,
-Nimble propose le premier code de cette liste. Avec l'**Ordre**, vous déterminez donc vous-même votre taux
+Nimble propose le [code TVA du client](../relations.md#bloc-tva-sur-les-devis-et-factures) s'il en a un, et sinon le premier code
+de cette liste. Avec l'**Ordre**, vous déterminez donc vous-même votre taux
 par défaut.
 
 ## Le jeu de départ

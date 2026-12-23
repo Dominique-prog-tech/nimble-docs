@@ -190,10 +190,16 @@ Lors de l'ajout :
 - Si vous laissez Description vide, le nom de l'article est repris.
 - Si vous laissez Prix vide, le prix de vente de l'article s'applique. Si vous laissez Unité vide, l'unité est
   reprise de l'article ; une ligne sans article reçoit l'unité que vous saisissez.
-- Si vous ne choisissez pas de code TVA, la ligne reçoit celui de la dernière ligne de la facture.
+- Si vous ne choisissez pas de code TVA, la ligne reçoit celui de la dernière ligne de la facture. La première ligne reçoit le
+  code TVA du client, si la fonction **TVA par client** est activée et qu'un code figure sur la
+  [fiche client](../relations.md#bloc-tva-sur-les-devis-et-factures).
 - Le bouton ne fonctionne que si la quantité est supérieure à zéro.
 
 Si un code TVA applique 0 % sans mention légale, un avertissement s'affiche sous les totaux.
+
+Si des lignes ont un autre code TVA que celui du client, un message l'indique aussi sous les totaux, avec un bouton pour les
+convertir en une fois. Lors de [Finaliser](#finaliser), la question le répète. Ce message n'apparaît pas sur une note de crédit :
+elle suit la TVA de la facture qu'elle corrige.
 
 #### Une remise sur la facture
 

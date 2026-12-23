@@ -185,10 +185,16 @@ Bij het toevoegen geldt:
 - Laat u Omschrijving leeg, dan wordt het de naam van het artikel.
 - Laat u Prijs leeg, dan geldt de verkoopprijs van het artikel. Laat u Eenh. leeg, dan komt de eenheid uit het
   artikel; een regel zonder artikel krijgt de eenheid die u invult.
-- Kiest u geen btw-code, dan krijgt de regel de code van de laatste regel op de factuur.
+- Kiest u geen btw-code, dan krijgt de regel de code van de laatste regel op de factuur. De eerste regel krijgt de btw-code van
+  de klant, als de functie **Btw per klant** aanstaat en er een op de
+  [klantfiche](../relations.md#blok-btw-op-offertes-en-facturen) staat.
 - De knop werkt pas wanneer het aantal groter is dan nul.
 
 Rekent een btw-code 0 % zonder wettelijke vermelding, dan staat er een waarschuwing onder de totalen.
+
+Hebben regels een andere btw-code dan die van de klant, dan staat dat ook onder de totalen, met een knop om ze in één keer om te
+zetten. Bij [Definitief maken](#definitief-maken) zegt de vraag het nog eens. Op een creditnota staat die melding er niet: die
+volgt de btw van de factuur die ze corrigeert.
 
 #### Korting op de factuur
 
