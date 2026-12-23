@@ -264,6 +264,12 @@ Het leadnummer is een link: klik erop om de lead zelf te openen. Kwam de klant l
 !!! note "Waarom niet gewoon velden op de klant?"
     Budget, timing en urgentie beschrijven één aanvraag, geen klant — na de eerste offerte kloppen ze niet meer. Ze blijven daarom bij de lead staan, maar u vindt ze hier terug zonder naar het leadscherm te moeten.
 
+### Blok Betrokken bij projecten
+
+Met de functie **Partijen op een project** aan toont dit blok op welke projecten deze relatie een rol heeft, bijvoorbeeld de projecten van een
+architect. Klik op het projectnummer om het project te openen. Het blok staat er enkel als er zo'n project is en u projecten mag bekijken.
+Een partij voegt u toe [op het project zelf](work/projects.md#de-partijen-van-een-project).
+
 ### Tabblad Contactpersonen
 
 Hier beheert u wie er bij deze klant aan de lijn komt. Het aantal staat in de titel van het tabblad, zodat u niet hoeft te openen om te weten of er iemand aan hangt.

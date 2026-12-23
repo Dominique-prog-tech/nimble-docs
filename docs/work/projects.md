@@ -73,7 +73,8 @@ Met **Bord** naast de titel ziet u dezelfde projecten als kaarten, met een kolom
   taak *Fase over tijd*, één keer per keer dat het project in die status komt.
 - **Sleep** een kaart naar een andere kolom om de status van het project te wijzigen. De termijn begint dan opnieuw te lopen.
   Met de functie **Startklaar vóór de start** vraagt Nimble een reden wanneer u een project dat niet startklaar is naar de
-  status van de start sleept. Zie [Toch starten](#toch-starten).
+  status van de start sleept. Zie [Toch starten](#toch-starten). Met de functie **Checklist per projectfase** doet ze dat ook bij een
+  fase waarvoor nog verplichte punten open staan. Zie [Punten voor een latere fase](#punten-voor-een-latere-fase).
 - Met de dubbele pijl rechts in de kolomkop klapt u een kolom **in**: ze wordt een smalle strook met haar naam en het
   aantal kaarten. Klik de pijl opnieuw om ze uit te klappen. Welke kolommen ingeklapt zijn, onthoudt Nimble per gebruiker.
 - Met **Zoek project…** vindt u een project op nummer, naam, werfnaam, klant of gemeente. Een kolom toont
@@ -146,7 +147,7 @@ De velden staan in twee kaarten: **Algemeen** en **Werf**.
 | **Naam** | Verplicht. Waar het project over gaat, in één zin |
 | **Klant** | De relatie waarvoor u werkt. Kies uit de lijst; met het kruisje maakt u het veld weer leeg. Met **Naar de klantfiche** eronder opent u de fiche van die klant |
 | **Verantwoordelijke** | Wie het project opvolgt. Kies uit de gebruikers van uw bedrijf. Dit is ook wie het dossier bij de overdracht overneemt |
-| **Verkoper** | Op wiens naam de omzet en de marge van dit project in de [statistieken](../sales/statistics.md#verkopers) staan. Een project uit een aanvaarde offerte neemt de verkoper van die offerte over |
+| **Verkoper** | Op wiens naam de omzet en de marge van dit project in de [statistieken](../sales/statistics.md#marges) staan. Een project uit een aanvaarde offerte neemt de verkoper van die offerte over |
 | **Omschrijving** | Ruimte voor wat er precies afgesproken is |
 | **Status** | Waar het project staat: **Actief**, **In wacht** of **Afgewerkt**. Met de functie **Projecten annuleren** aan ook **Geannuleerd** (zie [Een project annuleren](#een-project-annuleren)) |
 | **Productiestatus** | Waar het werk staat op de werf, bijvoorbeeld **In uitvoering**. Dit staat los van de status. Heeft de productiestatus een termijn, dan staat eronder hoe lang het project al in die status staat, in dezelfde kleuren als op [het bord](#het-bord). Kiest u een andere status, dan ziet u de nieuwe termijn pas na het bewaren |
@@ -178,6 +179,24 @@ naam heeft. Het project is pas bewaard wanneer u op **Bewaren** klikt. Het werfa
 wijzigt het adres later bij de klant, dan blijft de werf zoals ze is.
 
 Klikt u **Bewaren** terwijl **Nummer** of **Naam** leeg is, dan zegt de fiche bovenaan wat er ontbreekt.
+
+#### De partijen van een project
+
+Met de functie **Partijen op een project** aan staat onder de kaart **Werf** de kaart **Partijen**: wie er naast de klant bij dit project
+hoort. U ziet per partij de rol, de naam, hoe u die persoon bereikt en uw opmerking. Klik op de naam om de fiche van die relatie te openen.
+
+![De kaart Partijen op een project met een architect en een veiligheidscoördinator, elk met de naam en hoe u die persoon bereikt, en de knop Partij toevoegen.](../images/project-partijen.png)
+
+Klik op **Partij toevoegen** en vul in:
+
+- **Rol**: bijvoorbeeld architect of veiligheidscoördinator. De lijst beheert u op [Rollen op een project](../administration/project-party-roles.md).
+- **Relatie** of **Contactpersoon**: minstens een van de twee. Zo noteert u een bureau, een persoon, of een persoon bij een bureau.
+- **Opmerking**: vrij in te vullen.
+
+Een partij is meteen bewaard. Met **Bewerken** past u ze aan of verwijdert u ze. De klant van het project blijft wie u factureert: een
+partij verandert daar niets aan.
+
+#### De blokken die Nimble invult
 
 Onder de gegevens staan tot vier blokken die Nimble zelf invult. U kunt ze niet wijzigen. Ze verschijnen
 op een bewaard project, en de laatste drie enkel wanneer er iets te tonen is.
@@ -488,6 +507,22 @@ Bovenaan staat hoever het project is, bijvoorbeeld *3 van 7 verplichte punten af
 dan is er nog niets voorbereid.
 
 De open punten van alle projecten samen ziet u op [Openstaande punten](open-points.md).
+
+#### Punten voor een latere fase
+
+Niet alles moet klaar zijn vóór de start. Een keuringsattest hebt u pas nodig vóór de oplevering. Met de functie **Checklist per
+projectfase** aan kiest u per punt bij **Nodig vóór fase** de productiestatus waarvoor het klaar moet zijn. Laat u het leeg, dan staat er
+**Start van de werf**: het punt moet klaar zijn vóór de werf start.
+
+- Een punt voor een fase ná de start houdt het project niet tegen om **startklaar** te zijn. Daarvoor moet Nimble weten welke status de start
+  is. Dat kiest u op [Opvolging](../administration/lead-follow-up.md#startklaar-voor-de-start). Zonder die keuze telt elk punt mee.
+- Gaat het project naar die fase, of naar een latere, terwijl een verplicht punt nog open staat, dan opent het venster **Checklist niet
+  rond**. Het noemt de punten. Met **Annuleren** blijft het project waar het was. Met **Toch doorgaan** vult u een **Reden** in, die als
+  notitie bij het project komt.
+- Zet u een project terug naar een vroegere fase, dan vraagt Nimble niets.
+
+Verzet [De projectfase volgt](../administration/lead-follow-up.md#de-projectfase-volgt) het project vanzelf, dan krijgt niemand een vraag. De
+notitie van die wissel noemt dan wel de punten die nog open stonden.
 
 #### Toch starten
 

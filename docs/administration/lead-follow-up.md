@@ -312,14 +312,17 @@ niet startklaar is, dan zegt de notitie van die wissel dat ook, met de punten di
 
 ## Startklaar vóór de start
 
-Dit blok staat er enkel wanneer de functie **Startklaar vóór de start** aan staat (zie [Functies](features.md)). Bij
+Dit blok staat er enkel wanneer de functie **Startklaar vóór de start** of **Checklist per projectfase** aan staat (zie [Functies](features.md)). Bij
 **Productiestatus die de start betekent** kiest u de productiestatus waarmee voor uw bedrijf de werf begint, bijvoorbeeld
 **In uitvoering**.
 
-Brengt iemand een project naar die status terwijl het niet startklaar is, op de fiche of op het bord, dan vraagt Nimble
+Brengt iemand met de functie **Startklaar vóór de start** aan een project naar die status terwijl het niet startklaar is, op de fiche of op het bord, dan vraagt Nimble
 een reden. Dat gebeurt ook altijd wanneer iemand een werkorder op **Bezig** zet. Kiest u **Geen: enkel de werkorder**, dan
 vraagt Nimble het enkel bij de werkorder. De reden komt als notitie bij het project. Niets wordt geblokkeerd. Zie
 [Toch starten](../work/projects.md#toch-starten).
+
+Met de functie **Checklist per projectfase** zegt dezelfde keuze ook welke punten van de checklist pas ná de start nodig zijn. Zie
+[Punten voor een latere fase](../work/projects.md#punten-voor-een-latere-fase).
 
 ## Afspraken met klanten
 

@@ -24,6 +24,7 @@ Cliquez sur **Nouveau point**, ou double-cliquez sur un point de la liste. Dans 
 | **Obligatoire** | Un chantier n'est **prêt à démarrer** que lorsque tous les points obligatoires sont cochés |
 | **Contact client** | Voir ci-dessous |
 | **Type de projet** | Uniquement si votre entreprise utilise des [types de projet](project-types.md). Voir ci-dessous |
+| **Requis avant la phase** | Uniquement avec la fonction **Check-list par phase du projet** activée. Voir ci-dessous |
 
 Cliquez sur **Enregistrer**.
 
@@ -47,6 +48,15 @@ Un projet sans type ne reçoit que les points sans type. Dans la liste, le type 
 
 Si le type d'un projet existant change, **Ajouter la liste standard** ajoute les points du nouveau type. Les points que le
 projet avait déjà restent.
+
+## Un point pour une phase ultérieure
+
+Avec la fonction **Check-list par phase du projet** activée (voir [Fonctions](features.md)), vous choisissez sous **Requis avant la phase** le
+statut de production avant lequel le point doit être prêt, par exemple *attestations et manuels prêts pour le client* avant **Réceptionné**. Si
+vous le laissez vide, le point doit être prêt avant le **Début du chantier**. Dans la liste, la phase figure dans une colonne à part.
+
+Ce que Nimble fait d'un tel point est expliqué sous [Des points pour une phase ultérieure](../work/projects.md#des-points-pour-une-phase-ulterieure).
+Sur un projet existant, vous choisissez la phase par point dans l'onglet Préparation.
 
 ## Supprimer un point
 

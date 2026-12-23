@@ -74,7 +74,9 @@ Votre choix entre **Liste**, **Tableau** et **Chronologie** est conservé.
   lendemain matin une tâche *Phase dépassée*, une seule fois chaque fois que le projet arrive dans ce statut.
 - **Glissez** une carte vers une autre colonne pour changer le statut du projet. Le délai recommence alors à courir.
   Avec la fonction **Prêt avant de démarrer**, Nimble demande un motif lorsque vous glissez un projet qui n'est pas prêt vers
-  le statut du démarrage. Voir [Démarrer quand même](#demarrer-quand-meme).
+  le statut du démarrage. Voir [Démarrer quand même](#demarrer-quand-meme). Avec la fonction **Check-list par phase du projet**, il le fait
+  aussi pour une phase dont des points obligatoires sont encore ouverts. Voir [Des points pour une phase
+  ultérieure](#des-points-pour-une-phase-ulterieure).
 - Avec la double flèche à droite de l'en-tête, vous **repliez** une colonne : elle devient une bande étroite avec son nom
   et le nombre de cartes. Cliquez à nouveau sur la flèche pour la déplier. Nimble retient par utilisateur les colonnes
   repliées.
@@ -149,7 +151,7 @@ Les champs figurent dans deux cartes : **Général** et **Chantier**.
 | **Nom** | Obligatoire. L'objet du projet, en une phrase |
 | **Client** | La relation pour laquelle vous travaillez. Choisissez dans la liste ; la croix vide le champ. Le bouton **Vers la fiche client** en dessous ouvre la fiche de ce client |
 | **Responsable** | Qui suit le projet. Choisissez parmi les utilisateurs de votre entreprise. C'est aussi la personne qui reprend le dossier lors de la transmission |
-| **Vendeur** | Au nom de qui le chiffre d'affaires et la marge de ce projet figurent dans les [statistiques](../sales/statistics.md#vendeurs). Un projet issu d'un devis accepté reprend le vendeur de ce devis |
+| **Vendeur** | Au nom de qui le chiffre d'affaires et la marge de ce projet figurent dans les [statistiques](../sales/statistics.md#marges). Un projet issu d'un devis accepté reprend le vendeur de ce devis |
 | **Description** | De la place pour ce qui a été convenu précisément |
 | **Statut** | Où en est le projet : **Actif**, **En attente** ou **Terminé**. Avec la fonction **Annuler des projets** activée, aussi **Annulé** (voir [Annuler un projet](#annuler-un-projet)) |
 | **Statut de production** | Où en est le travail sur le chantier, par exemple **En cours**. C'est indépendant du statut. Si le statut de production a un délai, vous voyez en dessous depuis combien de temps le projet est dans ce statut, dans les mêmes couleurs que sur [le tableau](#le-tableau). Si vous choisissez un autre statut, vous ne voyez le nouveau délai qu'après l'enregistrement |
@@ -184,6 +186,25 @@ chantier reste tel quel.
 
 Si vous cliquez sur **Enregistrer** alors que **Numéro** ou **Nom** est vide, la fiche indique en haut ce
 qui manque.
+
+#### Les parties d'un projet
+
+Avec la fonction **Parties d'un projet** activée, la carte **Parties** figure sous la carte **Chantier** : qui participe à ce projet en plus
+du client. Pour chaque partie, vous voyez le rôle, le nom, comment joindre cette personne et votre remarque. Cliquez sur le nom pour ouvrir
+la fiche de cette relation.
+
+![La carte Parties d'un projet avec un architecte et un coordinateur de sécurité, chacun avec le nom et la façon de joindre cette personne, et le bouton Ajouter une partie.](../images/project-partijen-fr.png)
+
+Cliquez sur **Ajouter une partie** et complétez :
+
+- **Rôle** : par exemple architecte ou coordinateur de sécurité. Vous gérez la liste sous [Rôles sur un projet](../administration/project-party-roles.md).
+- **Relation** ou **Personne de contact** : au moins l'un des deux. Vous notez ainsi un bureau, une personne, ou une personne d'un bureau.
+- **Remarque** : facultative.
+
+Une partie est enregistrée immédiatement. Avec **Modifier**, vous l'adaptez ou la supprimez. Le client du projet reste celui que vous
+facturez : une partie n'y change rien.
+
+#### Les blocs que Nimble remplit
 
 Sous les données figurent jusqu'à quatre blocs que Nimble remplit lui-même. Vous ne pouvez pas les modifier.
 Ils apparaissent sur un projet enregistré, et les trois derniers uniquement s'il y a quelque chose à montrer.
@@ -504,6 +525,22 @@ démarrer** lorsque tous les points obligatoires sont cochés. Un projet sans au
 n'a encore été préparé.
 
 Les points ouverts de tous les projets figurent ensemble dans [Points ouverts](open-points.md).
+
+#### Des points pour une phase ultérieure
+
+Tout ne doit pas être prêt avant le début. Une attestation de contrôle n'est nécessaire qu'avant la réception. Avec la fonction **Check-list
+par phase du projet** activée, vous choisissez pour chaque point, sous **Requis avant la phase**, le statut de production avant lequel il doit
+être prêt. Si vous le laissez vide, **Début du chantier** s'affiche : le point doit être prêt avant le début du chantier.
+
+- Un point pour une phase postérieure au début n'empêche pas le projet d'être **prêt à démarrer**. Pour cela, Nimble doit savoir quel statut
+  marque le début. Vous le choisissez dans [Suivi](../administration/lead-follow-up.md#pret-avant-de-demarrer). Sans ce choix, chaque point compte.
+- Si le projet passe à cette phase, ou à une phase ultérieure, alors qu'un point obligatoire est encore ouvert, la fenêtre **Check-list
+  incomplète** s'ouvre. Elle cite les points. Avec **Annuler**, le projet reste où il était. Avec **Continuer quand même**, vous indiquez un
+  **Motif**, ajouté en note au projet.
+- Si vous ramenez un projet à une phase antérieure, Nimble ne demande rien.
+
+Si [La phase du projet suit](../administration/lead-follow-up.md#la-phase-du-projet-suit) déplace le projet automatiquement, personne ne reçoit
+de question. La note de ce changement cite alors les points qui étaient encore ouverts.
 
 #### Démarrer quand même
 

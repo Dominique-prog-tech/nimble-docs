@@ -1,7 +1,8 @@
 # Statistiques
 
 Les **statistiques** montrent votre chiffre d'affaires par client et par article, vos achats par fournisseur, votre marge brute par
-mois, le chiffre d'affaires et la marge par vendeur et ce que rapportent vos sources de leads, sur une période que vous choisissez.
+mois, le chiffre d'affaires et la marge par vendeur, responsable ou catégorie de client, les heures budgétées et prestées par type de
+travail et ce que rapportent vos sources de leads, sur une période que vous choisissez.
 Avec la fonction **Aperçu des ventes par vendeur** activée, vous y suivez aussi par vendeur les ventes, le taux de réussite et les devis
 en cours.
 
@@ -10,8 +11,8 @@ en cours.
 Dans la barre latérale, cliquez sur **Ventes → Statistiques**. Vous avez besoin du droit de consulter les factures.
 Si vous ne pouvez pas consulter les factures mais bien les devis, et que la fonction **Aperçu des ventes par vendeur** est activée,
 vous ouvrez aussi la page : vous ne voyez alors que l'onglet **Aperçu des ventes**. L'onglet
-**Achats** n'apparaît qu'avec le droit de consulter les achats, les onglets **Bénéfice** et **Vendeurs** qu'avec le droit de voir les
-marges et les prix de revient, et l'onglet **Conversion** qu'avec le droit de consulter les leads. L'onglet **Aperçu des ventes**
+**Achats** n'apparaît qu'avec le droit de consulter les achats, les onglets **Bénéfice** et **Marges** qu'avec le droit de voir les
+marges et les prix de revient, l'onglet **Types de travail** qu'avec la fonction [Types de travail](../administration/work-types.md) activée, et l'onglet **Conversion** qu'avec le droit de consulter les leads. L'onglet **Aperçu des ventes**
 n'apparaît qu'avec la fonction [Aperçu des ventes par vendeur](../administration/features.md) activée, et avec le droit de consulter les
 devis.
 
@@ -63,7 +64,12 @@ S'il manque quelque chose, un message apparaît au-dessus de la liste : des heur
 d'achat, ou des factures sans projet. Ces dernières ne comptent pas dans la marge, car aucun coût ne leur fait face. Tant qu'un message
 sur des heures ou du matériel est affiché, la marge est trop élevée.
 
-## Vendeurs
+## Marges
+
+L'onglet **Marges** met en regard les devis et le travail. Au-dessus de la liste, vous choisissez votre angle : **Par vendeur**, **Par
+responsable** ou **Par catégorie de client**.
+
+### Par vendeur
 
 **Chiffre d'affaires et marge par vendeur** met en regard, par vendeur, les devis et le travail. Le vendeur figure sur le devis et sur
 le projet (voir [Devis](quotes.md) et [Projets](../work/projects.md)).
@@ -74,11 +80,38 @@ le projet (voir [Devis](quotes.md) et [Projets](../work/projects.md)).
 - **CA hors TVA**, **Marge brute** et **Marge réelle** : le travail sur les projets du vendeur pendant la période, avec les mêmes
   règles que l'onglet **Bénéfice**. Ensemble, tous les vendeurs donnent le total de cet onglet.
 
-![L'onglet Vendeurs avec l'explication, les messages sur les lignes sans prix de revient et sur les heures et le matériel sans prix, et la liste Chiffre d'affaires et marge par vendeur avec par vendeur les devis, acceptés, montant accepté, marge estimée, CA hors TVA, marge brute et marge réelle, et une ligne sans vendeur.](../images/statistieken-verkopers-fr.png)
+![L'onglet Marges avec le choix Par vendeur, Par responsable et Par catégorie de client, l'explication, les messages sur les lignes sans prix de revient et sur les heures et le matériel sans prix, et la liste Chiffre d'affaires et marge par vendeur avec par vendeur les devis, acceptés, montant accepté, marge estimée, CA hors TVA, marge brute et marge réelle, et une ligne sans vendeur.](../images/statistieken-verkopers-fr.png)
 
 Un devis ou un projet sans vendeur figure sur la ligne **sans vendeur** : le responsable n'est jamais compté ici comme vendeur. S'il
 manque un prix de revient, un message apparaît au-dessus de la liste. Une ligne de devis acceptée sans prix de revient ne compte pas
 dans la marge estimée, et pour les heures et le matériel sans prix, les mêmes messages que dans l'onglet **Bénéfice** s'appliquent.
+
+### Par responsable
+
+Les mêmes chiffres par responsable du projet. Un devis n'a pas de responsable. C'est pourquoi seuls les devis **acceptés** liés à un projet
+comptent ici. Un projet sans responsable figure sur la ligne **sans responsable**.
+
+### Par catégorie de client
+
+Les mêmes chiffres par catégorie du client, comme particulier, PME ou architecte. La catégorie figure sur la fiche du client. Vous les gérez
+sous [Catégories client](../administration/account-categories.md).
+
+## Types de travail
+
+Comptez-vous assez d'heures par métier ? L'onglet **Types de travail** compare les heures budgétées aux heures prestées, sur les projets
+**terminés** de la période. Un chantier en cours ne compte pas : on y a toujours presté moins que prévu.
+
+- **Projets** : sur combien de projets ce type de travail était budgété.
+- **Heures budgétées** et **Heures prestées** : le budget en regard des heures des bons de travail de ces mêmes projets.
+- **Écart (heures)** et **Écart en %** : avec un plus, il a fallu plus d'heures que prévu ; avec un moins, moins d'heures.
+- **Heures sans budget** : les heures d'un type de travail non budgété sur ce projet, par exemple du travail en régie. Elles figurent à part,
+  pour ne pas fausser la comparaison.
+
+![L'onglet Types de travail avec l'explication, le nombre de projets terminés dans la période, les messages, et par type de travail les projets, les heures budgétées, les heures prestées, l'écart, l'écart en % et les heures sans budget.](../images/statistieken-werksoorten-fr.png)
+
+Un projet compte à sa date de réception. À défaut, c'est le jour du dernier bon de travail qui compte. Un message au-dessus de la liste indique
+combien de projets n'ont pas d'heures budgétées, et combien n'ont aucune de ces deux dates : ceux-là ne figurent dans aucune période. L'origine
+des heures budgétées est expliquée sous [Heures par type de travail](../work/projects.md#heures-par-type-de-travail).
 
 ## Conversion
 

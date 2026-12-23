@@ -13,6 +13,7 @@ Onder **Platformbeheer** beheert u ook de sorteerbare keuzelijsten die overal in
 | [Werksoorten](work-types.md) | Projecten | De vakgebieden, voor de diensten en de specialisaties van uw medewerkers |
 | [Soorten materieel](equipment-types.md) | Projecten | Indeling van het register van uw materieel |
 | [Soorten bijlagen](attachment-types.md) | Projecten | De soort van een bijlage of foto, om erop te filteren |
+| [Rollen op een project](project-party-roles.md) | Projecten | De rol van een partij op een project (architect, studiebureau …) |
 | [Klantcategorieën](account-categories.md) | Relaties | Indeling van klanten (particulier, architect …) |
 | [Contactfuncties](contact-functions.md) | Relaties | Functietitels op contactpersonen |
 | [Aansprekingen](contact-salutations.md) | Relaties | Aansprekingen op contactpersonen |
@@ -22,9 +23,9 @@ Onder **Platformbeheer** beheert u ook de sorteerbare keuzelijsten die overal in
 
 Al deze lijsten werken op dezelfde manier. Enkele hebben een extra kolom; die staan hieronder bij [De lijst](#de-lijst).
 
-Vier lijsten horen bij een functie en verschijnen enkel als die functie aan staat op de pagina [Functies](features.md):
+Vijf lijsten horen bij een functie en verschijnen enkel als die functie aan staat op de pagina [Functies](features.md):
 **Werksoorten** (functie Werksoorten), **Soorten materieel** (functie Materieel), **Soorten bijlagen** (functie Soort van een
-bijlage) en **Soorten afspraken** (functie Soort van een afspraak).
+bijlage), **Rollen op een project** (functie Partijen op een project) en **Soorten afspraken** (functie Soort van een afspraak).
 
 ## Het scherm openen
 

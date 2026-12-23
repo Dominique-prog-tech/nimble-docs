@@ -13,6 +13,7 @@ Sous **Administration**, vous gérez aussi les listes de choix triables qui appa
 | [Types de travail](work-types.md) | Projets | Les métiers, pour les services et les spécialités de vos collaborateurs |
 | [Types de matériel](equipment-types.md) | Projets | Classification du registre de votre matériel |
 | [Types de pièces jointes](attachment-types.md) | Projets | Le type d'une pièce jointe ou d'une photo, pour filtrer dessus |
+| [Rôles sur un projet](project-party-roles.md) | Projets | Le rôle d'une partie sur un projet (architecte, bureau d'études …) |
 | [Catégories client](account-categories.md) | Relations | Classification des clients (particulier, architecte …) |
 | [Fonctions de contact](contact-functions.md) | Relations | Titres de fonction sur les personnes de contact |
 | [Formules d'appel](contact-salutations.md) | Relations | Formules d'appel sur les personnes de contact |
@@ -22,9 +23,9 @@ Sous **Administration**, vous gérez aussi les listes de choix triables qui appa
 
 Toutes ces listes fonctionnent de la même manière. Certaines ont une colonne en plus ; elles sont indiquées plus bas, sous [La liste](#la-liste).
 
-Quatre listes appartiennent à une fonction et n'apparaissent que si cette fonction est activée sur la page [Fonctions](features.md) :
+Cinq listes appartiennent à une fonction et n'apparaissent que si cette fonction est activée sur la page [Fonctions](features.md) :
 **Types de travail** (fonction Types de travail), **Types de matériel** (fonction Matériel), **Types de pièces jointes** (fonction
-Type de pièce jointe) et **Types de rendez-vous** (fonction Type de rendez-vous).
+Type de pièce jointe), **Rôles sur un projet** (fonction Parties d'un projet) et **Types de rendez-vous** (fonction Type de rendez-vous).
 
 ## Ouvrir l'écran
 

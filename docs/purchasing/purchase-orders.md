@@ -18,10 +18,12 @@ Klik in de zijbalk op **Inkoop** en daarna op **Bestellingen**.
 | **Leverancier** | Bij wie u bestelde |
 | **Besteldatum** | Wanneer u bestelde |
 | **Totaal excl. btw** | Aantal × prijs, opgeteld over de regels. Staat er *onvolledig*, dan heeft minstens één regel geen prijs — vul die in op de bestelling |
-| **Status** | Hoever de bestelling staat — zie [De status](#de-status) |
+| **Status** | Hoever de bestelling staat, zie [De status](#de-status). Wacht u na een retour nog op een creditnota, dan staat **Creditnota verwacht** eronder |
 | **Bevestigd** | Wanneer de leverancier de bestelling bevestigde. Leeg zolang er geen bevestiging is |
 | **Verwacht** | Enkel met de functie **Inkoopopvolging** aan: de verwachte leverdatum, in het rood met het aantal dagen te laat zodra ze voorbij is. Zie [Leveringen te laat](#leveringen-te-laat) |
 | **Reclamatie** | Enkel met de functie **Reclamaties** aan: **Open** in het rood zolang er een probleem met een levering niet afgesloten is, **Afgesloten** daarna. Leeg zonder probleem. Zie [Reclamaties](#reclamaties) |
+
+Met de functie **Retour naar de leverancier** aan is er ook een kolom **Retour**. Ze staat standaard uit; u zet ze aan met de kolomkiezer.
 
 Dubbelklik een rij om de bestelling te openen. U kunt zoeken, sorteren, filteren en exporteren zoals in de
 andere lijsten.
@@ -246,6 +248,8 @@ Tikte u een levering verkeerd in (een verkeerd aantal, de verkeerde bestelling),
 - De status volgt: **Deels geleverd** als er nog een andere levering staat, anders weer **Besteld**.
 - Daarna ontvangt u opnieuw, met **Receptioneren** of **Deellevering boeken**.
 
+Stuurde u van die levering al materiaal terug naar de leverancier, dan verwijdert u eerst die [retour](#retour-naar-de-leverancier).
+
 Het actielogboek noteert wie welke levering ongedaan maakte. Heeft u onbewaarde wijzigingen op de fiche,
 bewaar die dan eerst.
 
@@ -274,6 +278,36 @@ De vervanging ontvangt u zoals elke levering: wat bruikbaar is, gaat in de voorr
 
 Zet u de functie uit, dan verdwijnen de kolommen, de kaart, het rood en de knoppen. Er wordt niets gewist: zet u ze weer
 aan, dan staat alles er terug.
+
+## Retour naar de leverancier
+
+Dit deel geldt enkel als de functie **Retour naar de leverancier** aan staat op de pagina [Functies](../administration/features.md).
+
+Kwam er iets beschadigd binnen, of bestelde u te veel, dan boekt u de retour op de bestelling waarmee het kwam. De kaart **Retour naar de
+leverancier** staat onder de leveringen, zodra er iets ontvangen is.
+
+1. Bewaar uw wijzigingen op de bestelling en klik op **Retour boeken**.
+2. Kies de **Datum** en de **Afhandeling**: wat u van de leverancier verwacht.
+3. Vul bij **Reden** in waarom u het terugstuurt. Dat hoeft niet.
+4. Vul per artikel bij **Nu terug** het aantal in. Meer dan er ontvangen is, kan niet; wat al eerder terugging, staat bij **Al terug**.
+5. Klik op **Retour boeken**.
+
+| Afhandeling | Wat er daarna gebeurt |
+|---|---|
+| **Vervanging** | Het aantal staat opnieuw open op de bestelling, en de status gaat terug naar **Deels geleverd** of **Besteld**. Komt de vervanging toe, dan ontvangt u ze als een gewone levering |
+| **Creditnota** | De bestelling toont **Creditnota verwacht**, ook in de lijst, tot u op de kaart aanvinkt dat de creditnota binnen is. De creditnota zelf boekt u bij de [aankoopfacturen](purchase-invoices.md) |
+
+![De kaart Retour naar de leverancier op een bestelling, met de datum, het artikel, het aantal, de afhandeling Creditnota verwacht met een vinkje en de reden, en de knop Retour boeken.](../images/bestelling-retour.png)
+
+Lag het materiaal in de voorraad, dan zakt de voorraad met dat aantal. Werd het rechtstreeks op de werf geleverd, dan verandert de voorraad
+niet.
+
+Boekte u een retour verkeerd, klik dan op het rode kruisje achter de regel en bevestig. Wat uit de voorraad ging, komt er weer bij, en een
+vervanging staat niet langer open op de bestelling.
+
+!!! tip "Retour of reclamatie?"
+    Een [reclamatie](#reclamaties) noteert u bij het ontvangen: wat niet bruikbaar is, komt dan nooit in de voorraad. Een retour gaat over
+    materiaal dat u al ontvangen had.
 
 ## Leveringen te laat
 

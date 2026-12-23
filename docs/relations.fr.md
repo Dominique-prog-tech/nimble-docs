@@ -268,6 +268,12 @@ Le numéro de lead est un lien : cliquez dessus pour ouvrir le lead lui-même. S
 !!! note "Pourquoi pas simplement des champs sur le client ?"
     Le budget, le timing et l'urgence décrivent une demande, pas un client — après le premier devis, ils ne sont plus exacts. Ils restent donc rattachés au lead, mais vous les retrouvez ici sans devoir passer par l'écran des leads.
 
+### Bloc Participe aux projets
+
+Avec la fonction **Parties d'un projet** activée, ce bloc montre sur quels projets cette relation a un rôle, par exemple les projets d'un
+architecte. Cliquez sur le numéro du projet pour l'ouvrir. Le bloc n'apparaît que s'il existe un tel projet et que vous pouvez consulter les
+projets. Vous ajoutez une partie [sur le projet même](work/projects.md#les-parties-dun-projet).
+
 ### Onglet Personnes de contact
 
 Vous gérez ici qui répond chez ce client. Le nombre figure dans le titre de l'onglet, ce qui vous évite de l'ouvrir pour savoir si quelqu'un y est lié.

@@ -320,14 +320,17 @@ n'est pas prêt, la note de ce changement le dit aussi, avec les points qui éta
 
 ## Prêt avant de démarrer
 
-Ce bloc n'apparaît que lorsque la fonction **Prêt avant de démarrer** est activée (voir [Fonctions](features.md)). Sous
+Ce bloc n'apparaît que lorsque la fonction **Prêt avant de démarrer** ou **Check-list par phase du projet** est activée (voir [Fonctions](features.md)). Sous
 **Statut de production qui marque le démarrage**, vous choisissez le statut de production avec lequel le chantier commence
 pour votre entreprise, par exemple **En cours**.
 
-Si quelqu'un amène un projet à ce statut alors qu'il n'est pas prêt, sur la fiche ou sur le tableau, Nimble demande un motif.
+Avec la fonction **Prêt avant de démarrer** activée, si quelqu'un amène un projet à ce statut alors qu'il n'est pas prêt, sur la fiche ou sur le tableau, Nimble demande un motif.
 C'est aussi toujours le cas quand quelqu'un passe un ordre de travail sur **En cours**. Si vous choisissez **Aucun : uniquement
 l'ordre de travail**, Nimble ne le demande que pour l'ordre de travail. Le motif est ajouté en note au projet. Rien n'est
 bloqué. Voir [Démarrer quand même](../work/projects.md#demarrer-quand-meme).
+
+Avec la fonction **Check-list par phase du projet**, ce même choix indique aussi quels points de la check-list ne sont nécessaires qu'après le
+début. Voir [Des points pour une phase ultérieure](../work/projects.md#des-points-pour-une-phase-ulterieure).
 
 ## Rendez-vous avec les clients
 

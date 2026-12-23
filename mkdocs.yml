@@ -233,6 +233,7 @@ plugins:
             Werksoorten: Types de travail
             Soorten materieel: Types de matériel
             Soorten bijlagen: Types de pièces jointes
+            Rollen op een project: Rôles sur un projet
             Materieel: Matériel
             Afwezigheden: Absences
             Onkosten: Dépenses
@@ -405,6 +406,7 @@ nav:
       - Werksoorten: administration/work-types.md
       - Soorten materieel: administration/equipment-types.md
       - Soorten bijlagen: administration/attachment-types.md
+      - Rollen op een project: administration/project-party-roles.md
       - Werfvoorbereiding: administration/site-preparation.md
       - Standaardmappen: administration/default-folders.md
     - Relaties:

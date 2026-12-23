@@ -18,10 +18,13 @@ Cliquez dans la barre latérale sur **Achats** puis sur **Commandes**.
 | **Fournisseur** | Chez qui vous avez commandé |
 | **Date de commande** | Quand vous avez commandé |
 | **Total HTVA** | Quantité × prix, additionnés sur les lignes. Si *incomplet* s'affiche, au moins une ligne n'a pas de prix — complétez-le sur la commande |
-| **Statut** | Où en est la commande — voir [Le statut](#le-statut) |
+| **Statut** | Où en est la commande, voir [Le statut](#le-statut). Si vous attendez encore une note de crédit après un retour, **Note de crédit attendue** figure en dessous |
 | **Confirmée** | Quand le fournisseur a confirmé la commande. Vide tant qu'il n'y a pas de confirmation |
 | **Prévue** | Uniquement avec la fonction **Suivi des achats** activée : la date de livraison prévue, en rouge avec le nombre de jours de retard dès qu'elle est dépassée. Voir [Livraisons en retard](#livraisons-en-retard) |
 | **Réclamation** | Uniquement avec la fonction **Réclamations** activée : **Ouverte** en rouge tant qu'un problème de livraison n'est pas clôturé, **Clôturée** ensuite. Vide sans problème. Voir [Réclamations](#reclamations) |
+
+Avec la fonction **Retour au fournisseur** activée, il existe aussi une colonne **Retour**. Elle est masquée par défaut ; vous l'affichez avec
+le sélecteur de colonnes.
 
 Double-cliquez une ligne pour ouvrir la commande. Vous pouvez rechercher, trier, filtrer et exporter comme
 dans les autres listes.
@@ -250,6 +253,8 @@ livraison sur **Annuler la réception** et confirmez. Vous annulez toujours une 
 - Le statut suit : **Partiellement livré** s'il reste une autre livraison, sinon de nouveau **Commandé**.
 - Ensuite, vous réceptionnez à nouveau avec **Réceptionner** ou **Livraison partielle**.
 
+Si vous avez déjà retourné du matériel de cette livraison au fournisseur, supprimez d'abord ce [retour](#retour-au-fournisseur).
+
 Le journal des actions note qui a annulé quelle livraison. Si la fiche contient des modifications non
 enregistrées, enregistrez-les d'abord.
 
@@ -279,6 +284,36 @@ lignes. Vous réceptionnez le remplacement comme toute livraison : ce qui est ut
 
 Si vous désactivez la fonction, les colonnes, la carte, le rouge et les boutons disparaissent. Rien n'est effacé : si vous la
 réactivez, tout réapparaît.
+
+## Retour au fournisseur
+
+Cette partie ne s'applique que si la fonction **Retour au fournisseur** est activée sur la page [Fonctions](../administration/features.md).
+
+Si du matériel est arrivé endommagé, ou si vous avez trop commandé, enregistrez le retour sur la commande avec laquelle il est arrivé. La carte
+**Retour au fournisseur** figure sous les livraisons, dès que quelque chose a été reçu.
+
+1. Enregistrez vos modifications sur la commande et cliquez sur **Enregistrer un retour**.
+2. Choisissez la **Date** et la **Suite donnée** : ce que vous attendez du fournisseur.
+3. Indiquez sous **Motif** pourquoi vous le retournez. C'est facultatif.
+4. Indiquez par article la quantité sous **À retourner**. Pas plus que ce qui a été reçu ; ce qui a déjà été retourné figure sous
+   **Déjà retourné**.
+5. Cliquez sur **Enregistrer le retour**.
+
+| Suite donnée | Ce qui se passe ensuite |
+|---|---|
+| **Remplacement** | La quantité est de nouveau ouverte sur la commande, et le statut repasse à **Partiellement livré** ou **Commandé**. Quand le remplacement arrive, réceptionnez-le comme une livraison normale |
+| **Note de crédit** | La commande affiche **Note de crédit attendue**, aussi dans la liste, jusqu'à ce que vous cochiez sur la carte que la note de crédit est arrivée. La note de crédit elle-même s'encode dans les [factures d'achat](purchase-invoices.md) |
+
+![La carte Retour au fournisseur sur une commande, avec la date, l'article, la quantité, la suite donnée Note de crédit attendue avec une case à cocher et le motif, et le bouton Enregistrer un retour.](../images/bestelling-retour-fr.png)
+
+Si le matériel était en stock, le stock diminue de cette quantité. S'il a été livré directement sur le chantier, le stock ne change pas.
+
+Si vous avez mal enregistré un retour, cliquez sur la croix rouge derrière la ligne et confirmez. Ce qui est sorti du stock y revient, et un
+remplacement n'est plus ouvert sur la commande.
+
+!!! tip "Retour ou réclamation ?"
+    Une [réclamation](#reclamations) se note à la réception : ce qui n'est pas utilisable n'entre alors jamais en stock. Un retour concerne du
+    matériel que vous aviez déjà réceptionné.
 
 ## Livraisons en retard
 

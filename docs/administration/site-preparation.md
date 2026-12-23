@@ -23,6 +23,7 @@ Klik **Nieuw punt**, of dubbelklik op een punt in de lijst. In het venster vult 
 | **Verplicht** | Een werf is pas **startklaar** wanneer alle verplichte punten afgevinkt zijn |
 | **Klantcontact** | Zie hieronder |
 | **Projecttype** | Enkel als uw bedrijf [projecttypes](project-types.md) gebruikt. Zie hieronder |
+| **Nodig vóór fase** | Enkel met de functie **Checklist per projectfase** aan. Zie hieronder |
 
 Klik **Bewaren**.
 
@@ -46,6 +47,15 @@ enkel de punten zonder type. In de lijst staat het type in de kolom **Projecttyp
 
 Verandert het type van een bestaand project, dan voegt **Standaardlijst toevoegen** de punten van het nieuwe type toe. De
 punten die het project al had, blijven staan.
+
+## Een punt voor een latere fase
+
+Met de functie **Checklist per projectfase** aan (zie [Functies](features.md)) kiest u bij **Nodig vóór fase** de productiestatus waarvoor het
+punt klaar moet zijn, bijvoorbeeld *attesten en handleidingen klaar voor de klant* vóór **Opgeleverd**. Laat u het leeg, dan moet het punt klaar
+zijn vóór de **Start van de werf**. In de lijst staat de fase in een eigen kolom.
+
+Wat Nimble met zo'n punt doet, leest u bij [Punten voor een latere fase](../work/projects.md#punten-voor-een-latere-fase). Op een bestaand
+project kiest u de fase per punt op het tabblad Voorbereiding.
 
 ## Een punt verwijderen
 

@@ -1,7 +1,8 @@
 # Statistieken
 
 De **statistieken** tonen uw omzet per klant en per artikel, uw aankopen per leverancier, uw brutowinst per maand, de omzet en marge
-per verkoper en wat uw leadbronnen opleveren, over een periode die u kiest. Met de functie **Verkoopoverzicht per verkoper** aan
+per verkoper, verantwoordelijke of klantcategorie, de begrote en gepresteerde uren per werksoort en wat uw leadbronnen opleveren, over een
+periode die u kiest. Met de functie **Verkoopoverzicht per verkoper** aan
 volgt u er ook per verkoper de verkoop, het slaagpercentage en de lopende offertes.
 
 ## Het scherm openen
@@ -9,8 +10,8 @@ volgt u er ook per verkoper de verkoop, het slaagpercentage en de lopende offert
 Klik in de zijbalk op **Verkoop → Statistieken**. U hebt het recht nodig om facturen te bekijken. Mag u geen
 facturen bekijken maar wel offertes, en staat de functie **Verkoopoverzicht per verkoper** aan, dan opent u de pagina ook: u ziet dan
 enkel het tabblad **Verkoopoverzicht**. Het tabblad **Aankoop** ziet u
-enkel met het recht om de inkoop te bekijken, de tabbladen **Winst** en **Verkopers** enkel met het recht om marges en kostprijzen te
-bekijken, en het tabblad **Conversie** enkel met het recht om leads te bekijken. Het tabblad **Verkoopoverzicht** staat er enkel met de
+enkel met het recht om de inkoop te bekijken, de tabbladen **Winst** en **Marges** enkel met het recht om marges en kostprijzen te
+bekijken, het tabblad **Werksoorten** enkel met de functie [Werksoorten](../administration/work-types.md) aan, en het tabblad **Conversie** enkel met het recht om leads te bekijken. Het tabblad **Verkoopoverzicht** staat er enkel met de
 functie [Verkoopoverzicht per verkoper](../administration/features.md) aan, en met het recht om offertes te bekijken.
 
 ![De statistieken op het tabblad Verkoop met de periode Van en Tot en met, de zin met de omzet excl. btw van de periode, en naast elkaar Omzet per klant (klant, facturen, omzet) en Omzet per artikel (artikel, aantal, omzet), elk met Exporteren.](../images/statistieken.png)
@@ -59,7 +60,12 @@ Ontbreekt er iets, dan staat er een melding boven de lijst: uren van een medewer
 facturen zonder project. Die laatste tellen niet mee in de winst, want er staat geen kost tegenover. Zolang er een melding over uren
 of materiaal staat, is de winst te hoog.
 
-## Verkopers
+## Marges
+
+Het tabblad **Marges** zet het aanbod naast het werk. Boven de lijst kiest u hoe u kijkt: **Per verkoper**, **Per verantwoordelijke** of
+**Per klantcategorie**.
+
+### Per verkoper
 
 **Omzet en marge per verkoper** zet per verkoper het aanbod naast het werk. De verkoper staat op de offerte en op het project (zie
 [Offertes](quotes.md) en [Projecten](../work/projects.md)).
@@ -70,11 +76,38 @@ of materiaal staat, is de winst te hoog.
 - **Omzet excl. btw**, **Brutowinst** en **Werkelijke marge**: het werk op de projecten van de verkoper in de periode, met dezelfde
   regels als het tabblad **Winst**. Samen geven alle verkopers het totaal van dat tabblad.
 
-![Het tabblad Verkopers met de uitleg, de meldingen over regels zonder kostprijs en over uren en materiaal zonder prijs, en de lijst Omzet en marge per verkoper met per verkoper de offertes, aanvaard, aanvaard bedrag, geraamde marge, omzet, brutowinst en werkelijke marge, en een rij zonder verkoper.](../images/statistieken-verkopers.png)
+![Het tabblad Marges met de keuze Per verkoper, Per verantwoordelijke en Per klantcategorie, de uitleg, de meldingen over regels zonder kostprijs en over uren en materiaal zonder prijs, en de lijst Omzet en marge per verkoper met per verkoper de offertes, aanvaard, aanvaard bedrag, geraamde marge, omzet, brutowinst en werkelijke marge, en een rij zonder verkoper.](../images/statistieken-verkopers.png)
 
 Een offerte of project zonder verkoper staat op de rij **zonder verkoper**: de verantwoordelijke wordt hier nooit als verkoper
 geteld. Ontbreekt een kostprijs, dan staat er een melding boven de lijst. Een aanvaarde offerteregel zonder kostprijs telt niet mee in
 de geraamde marge, en voor uren en materiaal zonder prijs gelden dezelfde meldingen als op het tabblad **Winst**.
+
+### Per verantwoordelijke
+
+Dezelfde cijfers per verantwoordelijke van het project. Een offerte heeft zelf geen verantwoordelijke. Daarom tellen hier enkel de
+**aanvaarde** offertes die aan een project gekoppeld zijn. Een project zonder verantwoordelijke staat op de rij **zonder verantwoordelijke**.
+
+### Per klantcategorie
+
+Dezelfde cijfers per categorie van de klant, zoals particulier, kmo of architect. De categorie staat op de fiche van de klant. U beheert ze op
+[Klantcategorieën](../administration/account-categories.md).
+
+## Werksoorten
+
+Rekent u per vakgebied genoeg uren aan? Het tabblad **Werksoorten** vergelijkt de begrote uren met de gepresteerde uren, over de **afgewerkte**
+projecten van de periode. Een lopende werf telt niet mee: daar is altijd minder gepresteerd dan begroot.
+
+- **Projecten**: op hoeveel projecten deze werksoort begroot was.
+- **Begrote uren** en **Gepresteerde uren**: de begroting tegenover de uren op de werkbonnen van diezelfde projecten.
+- **Verschil (uren)** en **Afwijking**: met een plus waren er meer uren nodig dan begroot, met een min minder.
+- **Uren zonder begroting**: uren op een werksoort die op dat project niet begroot was, bijvoorbeeld regiewerk. Ze staan apart, zodat ze de
+  vergelijking niet scheeftrekken.
+
+![Het tabblad Werksoorten met de uitleg, het aantal afgewerkte projecten in de periode, de meldingen, en per werksoort de projecten, begrote uren, gepresteerde uren, verschil, afwijking en uren zonder begroting.](../images/statistieken-werksoorten.png)
+
+Een project telt op zijn opleverdatum. Is die er niet, dan telt de dag van de laatste werkbon. Een melding boven de lijst zegt hoeveel
+projecten geen begrote uren hebben, en hoeveel er geen van beide datums hebben: die staan in geen enkele periode. Waar de begrote uren vandaan
+komen, leest u bij [Uren per werksoort](../work/projects.md#uren-per-werksoort).
 
 ## Conversie
 
