@@ -4,7 +4,7 @@ Welke betaling hoort bij welke openstaande factuur. Nimble stelt voor; **u** bev
 
 ## Het scherm openen
 
-Klik in de zijbalk op **Verkoop → Afpunten**. Het scherm vraagt het recht om verkoopfacturen of aankoopfacturen te bewerken.
+Klik in de zijbalk op **Financieel → Afpunten**. Het scherm vraagt het recht om verkoopfacturen of aankoopfacturen te bewerken.
 
 Het scherm heeft twee tabbladen: **Ontvangsten**, het geld dat binnenkwam, tegen uw verkoopfacturen, en **Betalingen**,
 het geld dat vertrok, tegen uw aankoopfacturen. U ziet enkel de kant waarvoor u het recht hebt: Ontvangsten als u

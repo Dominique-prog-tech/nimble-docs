@@ -5,7 +5,7 @@ koppelt u één keer in het klantenportaal.
 
 ## Het scherm openen
 
-Klik in de zijbalk op **Verkoop → Bankverrichtingen**. Het scherm vraagt het recht om verkoopfacturen of aankoopfacturen te
+Klik in de zijbalk op **Financieel → Bankverrichtingen**. Het scherm vraagt het recht om verkoopfacturen of aankoopfacturen te
 bewerken.
 
 ![De lijst Bankverrichtingen met de kolommen Valutadatum, Tegenpartij, Mededeling en Bedrag; er staan twee inkomende betalingen, drie uitgaande, waarvan één al afgepunt op een aankoopfactuur, en één domiciliëring in afwachting.](../images/bank-lijst.png)

@@ -5,13 +5,13 @@ incasso.
 
 ## Het scherm openen
 
-Klik in de zijbalk op **Verkoop → Aanmaningen**. Het scherm vraagt het recht om facturen te bewerken.
+Klik in de zijbalk op **Financieel → Aanmaningen**. Het scherm vraagt het recht om facturen te bewerken.
 
 ![Het scherm Aanmaningen met bovenaan de zin dat de eerste en de tweede aanmaning vanzelf vertrekken op werkdagen vanaf 9u voor facturen die vervallen vanaf 01/10/2026, daaronder de melding dat er niets klaarstaat dat u zelf moet versturen en de zin over de termijnen, en twee facturen: F-2026-0001 van De Wilde Interieur BV met het label Tweede aanmaning, de eerste al verstuurd op 01/12/2026, de regel dat de tweede aanmaning niet automatisch vertrekt omdat er een betaling op afpunten wacht, en de knoppen Versturen…, Alleen optekenen en Uitsluiten van aanmaningen; en F-2026-0003 met de regel dat de eerste aanmaning niet automatisch vertrekt omdat er een creditnota op staat die nog niet verrekend is, en Volgende vanaf.](../images/rappels-overzicht.png)
 
 !!! warning "Er vertrekt niets vanzelf, tenzij u het aanzet"
     Zonder de functie **Aanmaningen automatisch versturen** verstuurt Nimble **geen enkele** aanmaning zelf. Bovenaan
-    het scherm staat hoeveel er klaarstaan, en datzelfde getal staat in het menu naast **Verkoop**. Zo ziet u het ook
+    het scherm staat hoeveel er klaarstaan, en datzelfde getal staat in het menu naast **Financieel**. Zo ziet u het ook
     zonder dit scherm te openen, want wat niemand ziet, gebeurt niet. Met de functie aan vertrekken de niveaus die u
     kiest vanzelf: zie [Automatisch versturen](#automatisch-versturen).
 

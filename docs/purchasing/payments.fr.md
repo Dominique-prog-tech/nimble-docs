@@ -10,7 +10,7 @@ votre banque et vous y approuvez les virements. Nimble n'envoie rien lui-même �
 
 ## Ouvrir l'écran
 
-Cliquez dans la barre latérale sur **Achats → Payer**, ou sur le bouton **Payer** à côté du titre des
+Cliquez dans la barre latérale sur **Finances → Payer**, ou sur le bouton **Payer** à côté du titre des
 [Factures d'achat](purchase-invoices.md). Il vous faut le droit de modifier les achats, comme pour **Approuver** et **Marquer comme
 payée**.
 

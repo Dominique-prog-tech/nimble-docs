@@ -4,7 +4,7 @@ Quel paiement correspond à quelle facture ouverte. Nimble propose ; **vous** co
 
 ## Ouvrir l'écran
 
-Cliquez dans la barre latérale sur **Ventes → Lettrage**. L'écran demande le droit de modifier les factures de vente ou les
+Cliquez dans la barre latérale sur **Finances → Lettrage**. L'écran demande le droit de modifier les factures de vente ou les
 factures d'achat.
 
 L'écran compte deux onglets : **Encaissements**, l'argent reçu, face à vos factures de vente, et **Paiements**, l'argent

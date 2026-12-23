@@ -175,6 +175,10 @@ En haut de la fiche figure alors : *Signalé via l'autocollant QR par une person
 planifier une visite.* Ce message disparaît dès que vous prenez la demande en charge ou que vous en créez un ordre de travail. Si le
 signalement est faux, supprimez la demande avec **Supprimer**.
 
+Tant que personne n'a pris la demande en charge, le client ne la voit pas dans son portail. Il ne lit donc jamais le texte d'un faux
+signalement. Après **Prendre en charge**, ou avec un ordre de travail, elle figure sous
+[Mes signalements](../crm/portaal-voor-klanten.md#mes-signalements).
+
 La personne reçoit un accusé de réception si elle a indiqué une adresse e-mail et que **Avertir le client de sa demande
 d'intervention** est activé.
 

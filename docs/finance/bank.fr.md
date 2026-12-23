@@ -5,7 +5,7 @@ connectez votre banque une seule fois dans le portail client.
 
 ## Ouvrir l'écran
 
-Cliquez dans la barre latérale sur **Ventes → Opérations bancaires**. L'écran demande le droit de modifier
+Cliquez dans la barre latérale sur **Finances → Opérations bancaires**. L'écran demande le droit de modifier
 les factures de vente ou les factures d'achat.
 
 ![La liste Opérations bancaires avec les colonnes Date de valeur, Contrepartie, Communication et Montant ; on y voit deux paiements entrants, trois sortants, dont un déjà lettré sur une facture d'achat, et une domiciliation en attente.](../images/bank-lijst-fr.png)

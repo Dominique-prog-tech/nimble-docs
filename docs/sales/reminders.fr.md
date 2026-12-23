@@ -4,13 +4,13 @@ Quelles factures ouvertes méritent un rappel. Trois rappels, puis l'annonce d'u
 
 ## Ouvrir l'écran
 
-Cliquez dans la barre latérale sur **Ventes → Rappels**. L'écran demande le droit de modifier les factures.
+Cliquez dans la barre latérale sur **Finances → Rappels**. L'écran demande le droit de modifier les factures.
 
 ![L'écran Rappels avec, en haut, la phrase indiquant que le premier et le deuxième rappel partent d'eux-mêmes les jours ouvrables à partir de 9h pour les factures échues à partir du 01/10/2026, puis le message que rien n'est prêt que vous devez envoyer vous-même et la phrase sur les délais, et deux factures : F-2026-0001 avec l'étiquette Deuxième rappel, le premier déjà envoyé, la ligne indiquant que le deuxième rappel ne part pas automatiquement parce qu'un paiement attend d'être pointé, et les boutons Envoyer…, Enregistrer seulement et Exclure des rappels ; et F-2026-0003 avec la ligne indiquant que le premier rappel ne part pas automatiquement parce qu'une note de crédit n'est pas encore imputée, et Suivant à partir du.](../images/rappels-overzicht-fr.png)
 
 !!! warning "Rien ne part automatiquement, sauf si vous l'activez"
     Sans la fonction **Envoi automatique des rappels**, Nimble n'envoie **aucun** rappel de lui-même. En haut de l'écran
-    figure le nombre de rappels prêts, et ce même chiffre apparaît dans le menu à côté de **Ventes**. Vous le voyez donc sans
+    figure le nombre de rappels prêts, et ce même chiffre apparaît dans le menu à côté de **Finances**. Vous le voyez donc sans
     ouvrir cet écran, car ce que personne ne voit ne se fait pas. Avec la fonction activée, les niveaux que vous choisissez
     partent d'eux-mêmes : voir [Envoi automatique](#envoi-automatique).
 

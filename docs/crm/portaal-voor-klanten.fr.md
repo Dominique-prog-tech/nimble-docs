@@ -147,7 +147,9 @@ signalement, l'installation, le problème et le statut dans ses mots :
 - **Terminé** : le travail est fait.
 - **Clôturé**, avec le motif : vous l'avez clôturée sans visite, par exemple *Clôturé : résolue par téléphone*.
 
-Il ne voit pas qui la traite, ni l'ordre de travail, ni l'équipe.
+Il ne voit pas qui la traite, ni l'ordre de travail, ni l'équipe. Un signalement via
+l'[autocollant QR](../work/service-requests.md#un-signalement-via-lautocollant-qr) n'apparaît ici que lorsqu'une personne de votre
+entreprise l'a pris en charge ou en a créé un ordre de travail : qui scanne l'autocollant n'est pas connecté.
 
 ![Mes signalements dans le portail : le signalement SV-2026-0005 pour la Renson Endura Delta 450, La ventilation fait un fort bourdonnement, avec le statut Planifié le, et en haut à droite le bouton Signaler une panne.](../images/portaal-meldingen-fr.png)
 

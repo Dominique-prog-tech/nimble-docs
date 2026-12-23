@@ -92,6 +92,22 @@ Laissez le montant vide pour un contrat sans prix fixe. Les heures sont alors fa
 Si le contrat a une fin, le responsable reçoit deux semaines avant le dernier jour de résiliation une tâche *Fin du contrat
 d'entretien*. Il reste ainsi du temps pour décider avec le client.
 
+#### Une période sans visite
+
+Si vous facturez **après la première visite de la période** et qu'une période se termine sans visite terminée, Nimble ne facture plus rien
+pour ce contrat tant que vous ne choisissez pas. Le responsable reçoit une tâche *Période d'entretien sans visite*, et la carte **Contrat**
+affiche un message avec deux boutons :
+
+- **Facturer quand même** crée une facture en brouillon pour cette seule période ;
+- **Ignorer la période** passe à la période suivante, sans facture. Vous ne pouvez pas revenir en arrière.
+
+Si vous terminez encore la visite à une date de cette période, Nimble crée simplement la facture en brouillon le lendemain matin. Pour les
+boutons, il vous faut le droit de modifier les projets et les factures.
+
+!!! tip "Moins de visites que de factures ?"
+    Vous passez une fois par an mais vous facturez chaque mois ? Choisissez **à l'avance, au début de chaque période** : ces factures
+    n'attendent pas de visite.
+
 ### Les installations
 
 Les installations qui appartiennent à ce projet. **Nouvelle installation** ouvre une fiche vide avec le client et le projet déjà remplis.

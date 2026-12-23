@@ -88,6 +88,22 @@ Laat het bedrag leeg voor een contract zonder vaste prijs. Dan factureert u de u
 Heeft het contract een einde, dan krijgt de verantwoordelijke twee weken vóór de laatste opzegdag een taak *Onderhoudscontract loopt
 af*. Zo blijft er tijd om met de klant te beslissen.
 
+#### Een periode zonder bezoek
+
+Factureert u **na het eerste bezoek in de periode** en is een periode voorbij zonder afgewerkt bezoek, dan factureert Nimble niets meer
+voor dat contract tot u kiest. De verantwoordelijke krijgt een taak *Onderhoudsperiode zonder bezoek*, en op de kaart **Contract** staat
+een melding met twee knoppen:
+
+- **Toch factureren** maakt een conceptfactuur voor die ene periode;
+- **Periode overslaan** gaat naar de volgende periode, zonder factuur. Dat kunt u niet ongedaan maken.
+
+Werkt u het bezoek alsnog af op een dag in die periode, dan maakt Nimble de volgende ochtend gewoon de conceptfactuur. Voor de knoppen hebt
+u het recht nodig om projecten en facturen te bewerken.
+
+!!! tip "Minder bezoeken dan facturen?"
+    Komt u één keer per jaar langs maar factureert u per maand? Kies dan **vooraf, bij het begin van elke periode**: die facturen
+    wachten niet op een bezoek.
+
 ### De installaties
 
 De installaties die bij dit project horen. **Nieuwe installatie** opent een lege fiche met de klant en het project al ingevuld. Meer

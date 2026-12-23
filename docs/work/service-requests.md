@@ -170,6 +170,9 @@ Bovenaan de fiche staat dan: *Gemeld via de QR-sticker door iemand die niet aang
 Die melding verdwijnt zodra u het verzoek opneemt of er een werkorder van maakt. Is de melding vals, dan haalt u het verzoek weg met
 **Verwijderen**.
 
+Zolang niemand het verzoek opnam, ziet de klant het niet in zijn portaal. Zo leest hij nooit de tekst van een valse melding. Na
+**Opnemen**, of met een werkorder, staat het bij [Mijn meldingen](../crm/portaal-voor-klanten.md#mijn-meldingen).
+
 De melder krijgt een ontvangstbevestiging als hij een e-mailadres invulde en **De klant verwittigen over zijn serviceverzoek** aan
 staat.
 

@@ -10,7 +10,7 @@ overschrijvingen daar goed. Nimble stuurt zelf niets naar de bank.
 
 ## Het scherm openen
 
-Klik in de zijbalk op **Inkoop → Betalen**, of op de knop **Betalen** naast de titel van [Aankoopfacturen](purchase-invoices.md). U
+Klik in de zijbalk op **Financieel → Betalen**, of op de knop **Betalen** naast de titel van [Aankoopfacturen](purchase-invoices.md). U
 hebt het recht nodig om de inkoop te bewerken, zoals voor **Goedkeuren** en **Markeren als betaald**.
 
 ![De pagina Betalen met bovenaan Van rekening BE68 5390 0754 7034, Uitvoeringsdatum en Aanvinken wat vervalt tot. In de lijst vier goedgekeurde facturen: VF26-0207 van Verhuur Machines Kempen BV zonder vinkje, met Geen IBAN op de relatiefiche en Naar de relatie; 2026-4512 van Ventura Air Systems BV aangevinkt, met de mededeling Factuur 2026-4512; 2026-4417 van Elektro Partner Distributie NV met een gestructureerde mededeling; SD-2026-1180 van Sanitair Depot België BV met de waarschuwing dat de factuur een andere rekening vraagt. Daaronder dat 2 openstaande aankoopfacturen nog op goedkeuring wachten, de knop Betaalbestand maken en Aangevinkt: 1 overschrijving, samen € 2.356,40. Onderaan Betaalbestanden met BET-2026-0001 op Afgehandeld en de knop Downloaden.](../images/betalen.png)

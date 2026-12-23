@@ -144,7 +144,9 @@ de status in zijn woorden:
 - **Afgewerkt**: het werk is gedaan.
 - **Afgesloten**, met de reden: u sloot het af zonder bezoek, bijvoorbeeld *Afgesloten: telefonisch opgelost*.
 
-Wie het behandelt, de werkorder en de ploeg ziet hij niet.
+Wie het behandelt, de werkorder en de ploeg ziet hij niet. Een melding via de
+[QR-sticker](../work/service-requests.md#een-melding-via-de-qr-sticker) verschijnt hier pas wanneer iemand bij u ze opnam of er een
+werkorder van maakte: wie de sticker scant, is niet aangemeld.
 
 ![Mijn meldingen in het portaal: melding SV-2026-0005 voor de Renson Endura Delta 450, Ventilatie maakt een luid zoemend geluid, met de status Ingepland op een dag, en rechtsboven de knop Storing melden.](../images/portaal-meldingen.png)
 
