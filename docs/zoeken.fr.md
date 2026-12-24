@@ -29,20 +29,25 @@ sélectionné à sa bordure bleue à gauche.
 | **Leads** | nom, entreprise, code, adresse e-mail, téléphone, numéro de TVA |
 | **Projets** | code, nom, client, adresse du chantier |
 | **Devis** | numéro, variante, référence du client |
+| **États d'avancement** | numéro, référence, description, client |
 | **Factures et notes de crédit** | numéro, référence du client, communication structurée |
+| **Bons de livraison** | numéro, référence du client, client |
 | **Ordres de travail** | numéro, description |
+| **Bons de travail** | numéro de l'ordre de travail, travail exécuté, travaux supplémentaires |
 | **Installations** | numéro de série, marque, modèle, nom du lieu |
+| **Demandes de prix** | numéro, description, fournisseur consulté |
 | **Commandes** | numéro |
 | **Factures d'achat** | numéro de facture du fournisseur, numéro propre, communication de paiement |
 | **Articles** | code, nom, EAN, code chez le fournisseur |
 
 À droite d'un résultat figure ce qui aide à le reconnaître : la commune pour une relation, la relation pour une personne de contact,
-le client pour un projet, un devis ou une facture, le fournisseur pour une commande.
+le client pour un projet, un devis, un état d'avancement, un bon de livraison ou une facture, le projet pour un ordre ou un bon de
+travail, le fournisseur pour une commande.
 
 ## Un client et tous ses documents
 
-Si vous tapez le nom d'un client, vous voyez aussi ses projets, ses devis et ses factures. Pour un fournisseur, vous voyez ses
-commandes et ses factures d'achat. Cela vaut aussi quand vous tapez son numéro de téléphone ou son numéro de TVA.
+Si vous tapez le nom d'un client, vous voyez aussi ses projets, ses devis, ses états d'avancement, ses bons de livraison et ses
+factures. Pour un fournisseur, vous voyez ses demandes de prix, ses commandes et ses factures d'achat. Cela vaut aussi quand vous tapez son numéro de téléphone ou son numéro de TVA.
 
 ## Un numéro de téléphone
 
@@ -60,6 +65,8 @@ Vous voyez un paiement sur votre extrait de compte ? Collez la communication str
 ## Ce que vous voyez et ce que vous ne voyez pas
 
 - Uniquement les types que vous pouvez consulter. Qui ne peut pas voir les factures ne les voit pas non plus dans la recherche.
+- Les demandes de prix apparaissent si votre entreprise utilise la fonction **Demandes de prix**. Voir
+  [Fonctions](administration/features.md).
 - Ce qui se trouve dans la Corbeille n'apparaît pas.
 - Une facture qui n'a pas encore de numéro apparaît comme **Brouillon (pas encore de numéro)**, avec le nom du client.
 

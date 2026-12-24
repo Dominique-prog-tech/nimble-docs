@@ -187,6 +187,11 @@ Sous les postes figurent :
 **Revenir en préparation** ramène un état soumis en préparation. Si le maître d'ouvrage signe sur le chantier,
 vous pouvez passer directement de **En préparation** à **Approuvé**.
 
+Si un code TVA applique 0 % sans mention légale, comme un taux zéro, un avertissement jaune figure près du total. Avec la fonction
+**Confirmer à 0 % de TVA sans mention**, Nimble le demande aussi lors de **Approuver**. S'il s'agit d'une autoliquidation (cocontractant),
+cliquez sur **Annuler** et choisissez d'abord le code d'autoliquidation pour chaque poste : la facture reprend le code de l'état. Si le
+taux zéro est correct, cliquez sur **Approuver quand même**.
+
 Si vous cliquez sur une étape alors qu'une saisie n'est pas encore enregistrée, Nimble l'enregistre d'abord.
 
 ## Imprimer
@@ -198,6 +203,10 @@ comme à l'écran. Le document suit la langue du client. Un état en préparatio
 
 Avec la fonction **TVA par ligne sur le document**, une colonne **TVA** figure à côté de l'unité, avec le code TVA de chaque
 poste, comme *21%* ou *MC*.
+
+Si vous avez créé votre propre en-tête dans [Le modèle de facture](../settings/document-templates.md#le-modele-de-facture), il figure
+aussi sur l'état, avec votre nom, votre adresse, votre numéro de TVA et votre numéro de compte au bas de chaque page. L'introduction et
+les conditions de facturation n'y figurent pas. Si vous réimprimez un ancien état, il porte l'en-tête du jour.
 
 ## Envoyer au client
 

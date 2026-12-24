@@ -123,7 +123,8 @@ betaalkader met de QR-code.
 - Zet u een factuur [terug naar klad](../sales/invoices.md#een-factuur-terug-naar-klad-zetten), dan volgt ze weer het sjabloon van
   vandaag.
 - Facturen die al uitgereikt waren vóór u een sjabloon maakte, houden hun gewone blad.
-- Op een **creditnota** komt enkel uw briefhoofd. Uw inleiding en uw factuurvoorwaarden horen daar niet.
+- Op een **creditnota** en op een [vorderingsstaat](../sales/progress-reports.md#afdrukken) komt enkel uw briefhoofd. Uw inleiding en uw
+  factuurvoorwaarden horen daar niet.
 
 Zet u de functie later uit, dan krijgen nieuwe facturen weer het gewone blad. Uitgereikte facturen houden hun eigen tekst, en uw
 sjabloon blijft bewaard.

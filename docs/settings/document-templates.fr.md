@@ -125,7 +125,8 @@ cadre de paiement avec le code QR.
 - Si vous [repassez une facture en brouillon](../sales/invoices.md#repasser-une-facture-en-brouillon), elle suit de nouveau le
   modèle du jour.
 - Les factures déjà émises avant la création de votre modèle gardent leur page habituelle.
-- Une **note de crédit** ne reprend que votre en-tête. Votre introduction et vos conditions de facturation n'y ont pas leur place.
+- Une **note de crédit** et un [état d'avancement](../sales/progress-reports.md#imprimer) ne reprennent que votre en-tête. Votre
+  introduction et vos conditions de facturation n'y ont pas leur place.
 
 Si vous désactivez la fonction plus tard, les nouvelles factures reprennent la page habituelle. Les factures émises gardent leur
 propre texte, et votre modèle reste enregistré.

@@ -26,20 +26,24 @@ de soorten heen, en met **Enter** opent u de gekozen treffer. De gekozen treffer
 | **Leads** | naam, bedrijf, code, e-mailadres, telefoon, btw-nummer |
 | **Projecten** | code, naam, klant, werfadres |
 | **Offertes** | nummer, variant, referentie van de klant |
+| **Vorderingsstaten** | nummer, referentie, omschrijving, klant |
 | **Facturen en creditnota's** | nummer, referentie van de klant, gestructureerde mededeling |
+| **Leveringsbonnen** | nummer, referentie van de klant, klant |
 | **Werkorders** | nummer, omschrijving |
+| **Werkbonnen** | nummer van de werkorder, uitgevoerd werk, meerwerk |
 | **Installaties** | serienummer, merk, model, naam van de plaats |
+| **Prijsaanvragen** | nummer, omschrijving, aangeschreven leverancier |
 | **Bestellingen** | nummer |
 | **Aankoopfacturen** | factuurnummer van de leverancier, eigen nummer, betaalmededeling |
 | **Artikelen** | code, naam, EAN, code bij de leverancier |
 
 Rechts bij een treffer staat wat helpt om hem te herkennen: de gemeente bij een relatie, de relatie bij een contactpersoon, de klant
-bij een project, offerte of factuur, de leverancier bij een bestelling.
+bij een project, offerte, vorderingsstaat, leveringsbon of factuur, het project bij een werkorder of werkbon, de leverancier bij een bestelling.
 
 ## Een klant en al zijn documenten
 
-Typt u de naam van een klant, dan ziet u ook zijn projecten, offertes en facturen. Bij een leverancier ziet u zijn bestellingen en
-aankoopfacturen. Dat geldt ook wanneer u zijn telefoonnummer of btw-nummer typt.
+Typt u de naam van een klant, dan ziet u ook zijn projecten, offertes, vorderingsstaten, leveringsbonnen en facturen. Bij een
+leverancier ziet u zijn prijsaanvragen, bestellingen en aankoopfacturen. Dat geldt ook wanneer u zijn telefoonnummer of btw-nummer typt.
 
 ## Een telefoonnummer
 
@@ -57,6 +61,7 @@ Ziet u een betaling op uw rekeninguittreksel, plak dan de gestructureerde medede
 ## Wat u ziet en wat niet
 
 - Enkel de soorten die u mag bekijken. Wie geen facturen mag zien, ziet ze ook in het zoekvak niet.
+- Prijsaanvragen verschijnen als uw bedrijf de functie **Prijsaanvragen** gebruikt. Zie [Functies](administration/features.md).
 - Wat in de Prullenbak staat, verschijnt niet.
 - Een factuur die nog geen nummer heeft, verschijnt als **Klad (nog geen nummer)**, met de naam van de klant.
 

@@ -181,6 +181,11 @@ Onder de posten staat:
 **Terug naar opmaak** brengt een ingediende staat terug in opmaak. Tekent de bouwheer op de werf, dan mag u
 van **In opmaak** meteen naar **Goedgekeurd**.
 
+Rekent een btw-code 0 % zonder wettelijke vermelding, zoals een nultarief, dan staat er een gele melding bij het totaal. Met de functie
+**Bevestigen bij 0 % btw zonder vermelding** vraagt Nimble het ook bij **Goedkeuren**. Gaat het om verlegde btw (medecontractant), klik dan
+op **Annuleren** en kies eerst bij elke post de code voor verlegging: de factuur neemt de code van de staat over. Klopt het nultarief,
+klik dan op **Toch goedkeuren**.
+
 Klikt u op een stap terwijl er nog iets ingetikt staat dat niet bewaard is, dan bewaart Nimble het eerst.
 
 ## Afdrukken
@@ -192,6 +197,10 @@ om te ondertekenen. De meerwerken en de bijkomende posten staan elk onder hun ei
 
 Met de functie **Btw per regel op het blad** staat er naast de eenheid een kolom **Btw**, met de btw-code van elke post, zoals
 *21%* of *MC*.
+
+Maakte u een eigen briefhoofd bij [Het factuursjabloon](../settings/document-templates.md#het-factuursjabloon), dan staat dat ook op de
+staat, met uw naam, adres, btw-nummer en rekeningnummer onderaan elke bladzijde. De inleiding en de factuurvoorwaarden komen er niet op.
+Drukt u een oudere staat opnieuw af, dan draagt ze het briefhoofd van vandaag.
 
 ## Mailen naar de klant
 
