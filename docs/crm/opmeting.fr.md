@@ -14,6 +14,8 @@ remplir avec une [fiche de relevé](../administration/survey-sheets.fr.md).
 Vous voyez les relevés de ce lead ou de ce client : la date, la fiche utilisée, la description et les mesures elles-mêmes. Double-cliquez sur une
 ligne pour ouvrir un relevé. Quand un lead devient client, ses relevés figurent aussi chez ce client.
 
+![La fiche d'un lead sur l'onglet Relevé de mesures : la liste Relevés de mesures avec une ligne et les colonnes Mesuré le, Fiche de relevé, Description et Mesures et données, et en haut le bouton Nouveau relevé.](../images/lead-tab-opmeting-fr.png)
+
 ## Remplir un relevé
 
 1. Dans l'onglet **Relevé de mesures**, cliquez sur **Nouveau relevé**.
@@ -43,6 +45,8 @@ Si une superficie se compose de plusieurs parties, Nimble les additionne :
 
 Le total figure sous les parties. Une partie de 12 × 8 et une de 5 × 4 donnent ensemble 116 m².
 
+![Un relevé rempli pour une salle de bain. Sous Mesures et données, Carrelage sol et Carrelage mural se composent chacun de deux mesures partielles avec leur total en dessous : Total 9,58 m² et Total 7,44 m². Conduite d'eau et Points d'évacuation ont un seul nombre, État des murs est un choix et Accès est un texte. En bas figurent les boutons Enregistrer, Créer un devis, Annuler et Supprimer.](../images/opmeting-fiche-fr.png)
+
 ### Photos, croquis et tâches
 
 Sur un relevé enregistré, l'onglet **Journal** figure à droite, avec **Tâches**, **Notes**, **Pièces jointes** et **Historique**. Placez les
@@ -55,6 +59,8 @@ photos et les croquis dans **Pièces jointes**. L'**Historique** montre qui a mo
 3. Cliquez sur **Créer un devis**. Si le lead n'est pas encore client, Nimble le convertit d'abord, comme pour
    [un devis pour un lead](leads.fr.md#creer-un-devis-pour-un-lead).
 4. Vérifiez le devis et cliquez sur **Enregistrer**.
+
+![La fenêtre Créer un devis à partir d'un relevé avec le modèle Salle de bain selon relevé. Chaque ligne indique d'où vient sa quantité : Fourniture et pose du carrelage sol vient de Carrelage sol 9,58 + 10 % et donne 10,54 m², Test d'étanchéité et réception a une quantité fixe. En bas figurent Créer un devis, Annuler et Devis vide.](../images/opmeting-offerte-maken-fr.png)
 
 | Ligne du modèle | Quantité sur le devis |
 |---|---|

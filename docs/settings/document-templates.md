@@ -98,6 +98,8 @@ daarna bij **Document** voor **Factuur**.
 | **Inleiding** | Tussen de kenmerken en de regels |
 | **Factuurvoorwaarden** | Onder het betaalkader. Een lange tekst loopt door op de volgende bladzijde |
 
+![Het scherm Documentsjablonen met Factuur gekozen bij Document. Links staan de vakken Briefhoofd, Inleiding en Factuurvoorwaarden, hier nog leeg; rechts de lijst Variabelen, en onderaan de knoppen Bewaren, Afdrukvoorbeeld en Annuleren.](../images/factuursjabloon-scherm.png)
+
 De lijst **Variabelen** past zich aan. U vindt er onder meer:
 
 | Variabele | Wat er op de factuur komt |

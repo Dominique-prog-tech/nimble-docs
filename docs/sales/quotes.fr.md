@@ -279,6 +279,8 @@ Si **Relevé de mesures** est activé dans [Fonctions](../administration/feature
 3. Sous **Supplément %**, saisissez un pourcentage pour les chutes, si vous le souhaitez. 116 m² avec 5 % deviennent 121,8.
 4. Cliquez sur **Enregistrer**.
 
+![La fenêtre Mesures du modèle Salle de bain selon relevé : par ligne la quantité fixe, la mesure choisie et le supplément. Fourniture et pose du carrelage sol reprend la mesure Carrelage sol avec un supplément de 10 pour cent, Test d'étanchéité et réception n'a pas de mesure et garde sa quantité fixe.](../images/sjabloon-maten-koppelen-fr.png)
+
 Les mesures remplissent le devis quand vous le créez à partir d'un relevé, avec **Créer un devis**. Avec **Insérer un modèle**, les lignes reçoivent
 leur quantité fixe. Si vous créez un nouveau modèle avec **Enregistrer comme modèle**, liez-y aussi les mesures.
 

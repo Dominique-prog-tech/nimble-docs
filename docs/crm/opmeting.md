@@ -14,6 +14,8 @@ U ziet dit scherm wanneer **Opmeting** aan staat bij [Functies](../administratio
 U ziet de opmetingen van die lead of klant: wanneer er gemeten is, met welk blad, de omschrijving en de maten zelf. Dubbelklik op een rij om een
 opmeting te openen. Wordt een lead klant, dan staan zijn opmetingen ook bij die klant.
 
+![De fiche van een lead op het tabblad Opmeting: de lijst Opmetingen met één rij, met de kolommen Opgemeten op, Opmetingsblad, Omschrijving en Maten en gegevens, en bovenaan de knop Nieuwe opmeting.](../images/lead-tab-opmeting.png)
+
 ## Een opmeting invullen
 
 1. Klik op het tabblad **Opmeting** op **Nieuwe opmeting**.
@@ -43,6 +45,8 @@ Bestaat een oppervlakte uit meerdere stukken, dan telt Nimble ze op:
 
 Onder de stukken staat het totaal. Een stuk van 12 × 8 en een van 5 × 4 geven samen 116 m².
 
+![Een ingevulde opmeting van een badkamer. Bij Maten en gegevens bestaan Vloertegels en Wandtegels elk uit twee deelmaten met hun totaal eronder: Samen 9,58 m² en Samen 7,44 m². Waterleiding en Afvoerpunten hebben één getal, Staat van de muren is een keuze en Toegang is een tekst. Onderaan staan de knoppen Bewaren, Offerte maken, Annuleren en Verwijderen.](../images/opmeting-fiche.png)
+
 ### Foto's, schetsen en taken
 
 Op een bewaarde opmeting staat rechts het tabblad **Journaal**, met **Taken**, **Notities**, **Bijlagen** en **Logboek**. Foto's en
@@ -55,6 +59,8 @@ schetsen zet u bij **Bijlagen**. Het **Logboek** toont wie welke maat wijzigde.
 3. Klik op **Offerte maken**. Is de lead nog geen klant, dan zet Nimble hem eerst om, zoals bij
    [een offerte voor een lead](leads.md#een-offerte-maken-voor-een-lead).
 4. Kijk de offerte na en klik op **Bewaren**.
+
+![Het venster Offerte maken uit een opmeting met het sjabloon Badkamer volgens opmeting. Per regel staat waar de hoeveelheid vandaan komt: Vloertegels leveren en plaatsen komt van Vloertegels 9,58 + 10 % en wordt 10,54 m², Dichtheidsproef en oplevering heeft een vast aantal. Onderaan staan Offerte maken, Annuleren en Lege offerte.](../images/opmeting-offerte-maken.png)
 
 | Regel van het sjabloon | Hoeveelheid op de offerte |
 |---|---|

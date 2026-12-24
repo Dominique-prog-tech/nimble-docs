@@ -272,6 +272,8 @@ Staat **Opmeting** aan bij [Functies](../administration/features.md), dan kan ee
 3. Vul bij **Toeslag %** een percentage in voor snijverlies, als u dat wilt. 116 m² met 5 % wordt 121,8.
 4. Klik op **Bewaren**.
 
+![Het venster Maten in sjabloon Badkamer volgens opmeting: per regel het vaste aantal, de gekozen maat en de toeslag. Vloertegels leveren en plaatsen haalt haar hoeveelheid uit de maat Vloertegels met een toeslag van 10 procent, Dichtheidsproef en oplevering heeft geen maat en houdt haar vaste aantal.](../images/sjabloon-maten-koppelen.png)
+
 De maten vullen de offerte wanneer u ze maakt vanaf een opmeting, met **Offerte maken**. Gebruikt u **Sjabloon invoegen**, dan krijgen de regels
 hun vaste aantal. Maakt u met **Opslaan als sjabloon** een nieuw sjabloon, koppel dan ook daar de maten.
 

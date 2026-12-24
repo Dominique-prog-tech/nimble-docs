@@ -12,6 +12,8 @@ Vous voyez cet écran lorsque **Relevé de mesures** est activé dans [Fonctions
 
 Double-cliquez sur une ligne pour ouvrir une fiche, ou cliquez sur **Nouvelle fiche**.
 
+![La liste Fiches de relevé avec une fiche, Salle de bain, pour le type de demande Rénovation salle de bain, avec ses champs à droite.](../images/opmetingsbladen-lijst-fr.png)
+
 ## Créer une fiche
 
 | Champ | Ce que vous saisissez |
@@ -30,6 +32,8 @@ où vous les remplissez sur place.
 | **Nombre** | Une mesure ou un nombre. Seul un nombre peut remplir une ligne de devis | L'unité, par exemple *m²*. Si elle est différente en français, remplissez aussi l'unité française |
 | **Choix** | Une réponse dans une liste fixe, comme *bon* ou *mauvais* | Les choix, un par ligne |
 | **Texte** | Une note libre, comme l'accès au chantier | Rien |
+
+![La fiche de relevé Salle de bain : en haut le nom en néerlandais et en français, le type de demande et l'ordre, en dessous six champs. Carrelage sol, Carrelage mural, Conduite d'eau et Points d'évacuation sont des nombres avec une unité, État des murs est un choix avec trois réponses et Accès est un texte. Sous les champs figure le bouton Ajouter un champ.](../images/opmetingsblad-fiche-fr.png)
 
 !!! note "Le type est fixé après l'enregistrement"
     Vous ne pouvez pas modifier le type d'un champ enregistré. Pour un autre type, ajoutez un nouveau champ et supprimez l'ancien.

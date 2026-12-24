@@ -10,7 +10,7 @@ tegel, tabblad, veld, kolom of knop van die functie. Zo blijft Nimble overzichte
 
 U ziet de pagina als u de bedrijfsfiche mag bekijken.
 
-![De pagina Functies op het tabblad Algemeen. Bovenaan staan de tabbladen Algemeen 8/8, CRM 7/7, Verkoop 26/26, Inkoop 6/6, Werk 20/20 en Voorraad 5/5: het getal zegt hoeveel functies van dat thema aan staan. Op het tabblad Algemeen staan Soort van een bijlage, De leidinggevende verwittigen, Gegevens inlezen, Alle gegevens exporteren, Rechten per handeling, Dashboard zelf indelen, AI-assistenten en Mails uit Outlook, elk met een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
+![De pagina Functies op het tabblad Algemeen. Bovenaan staan de tabbladen Algemeen 8/8, CRM 7/7, Verkoop 28/28, Inkoop 6/6, Werk 20/20 en Voorraad 5/5: het getal zegt hoeveel functies van dat thema aan staan. Op het tabblad Algemeen staan Soort van een bijlage, De leidinggevende verwittigen, Gegevens inlezen, Alle gegevens exporteren, Rechten per handeling, Dashboard zelf indelen, AI-assistenten en Mails uit Outlook, elk met een schakelaar, hier allemaal aan, met haar naam in het vet en één zin uitleg eronder.](../images/functies.png)
 
 ## Een functie aan- of uitzetten
 

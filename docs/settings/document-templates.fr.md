@@ -99,6 +99,8 @@ Cette partie apparaît si votre entreprise active la fonction **Modèle de factu
 | **Introduction** | Entre les caractéristiques et les lignes |
 | **Conditions de facturation** | Sous le cadre de paiement. Un texte long continue sur la page suivante |
 
+![L'écran Modèles de documents avec Facture choisie sous Document. À gauche figurent les champs En-tête, Introduction et Conditions de facturation, ici encore vides ; à droite la liste Variables, et en bas les boutons Enregistrer, Aperçu avant impression et Annuler.](../images/factuursjabloon-scherm-fr.png)
+
 La liste **Variables** s'adapte. Vous y trouvez notamment :
 
 | Variable | Ce qui apparaît sur la facture |
