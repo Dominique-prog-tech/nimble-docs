@@ -16,6 +16,9 @@ Quand un état est facturé, le numéro de la facture figure dans la colonne **F
 la facture. Si la facture est encore un brouillon, il y figure *brouillon*. L'onglet **États d'avancement** de la fiche
 projet a la même colonne.
 
+La colonne **Référence** affiche la référence de chaque état. Pour retrouver un état grâce au numéro de bon de commande de
+votre client, tapez ce numéro dans la zone de recherche au-dessus de la liste.
+
 ## Un nouvel état
 
 Sur la fiche projet, onglet **États d'avancement**, cliquez sur **Nouvel état d'avancement**. L'état reprend :

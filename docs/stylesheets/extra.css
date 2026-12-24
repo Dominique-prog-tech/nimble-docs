@@ -169,3 +169,8 @@ html {
 .md-header__button.md-logo {
   opacity: 1;
 }
+
+/* De trefwoorden uit hooks/zoekwoorden.py helpen enkel bij het zoeken; de lezer hoeft ze niet onder het resultaat te zien. */
+.md-search-result .md-tags {
+  display: none;
+}

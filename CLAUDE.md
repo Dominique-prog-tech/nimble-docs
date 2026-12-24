@@ -119,6 +119,8 @@ Dezelfde afspraak, hoofdstuk *Vindbaar, deelbaar en strikt gebouwd*. Wat er in d
 - **`hooks/beschrijving.py`** — elke pagina krijgt haar eigen omschrijving uit haar **eerste gewone alinea**. Schrijf die
   alinea dus als de zin die zegt wanneer en waarom iemand het scherm gebruikt; ze staat in het zoekresultaat en bij het
   delen. Deugt ze daar niet voor, zet dan `description:` in de kop van de pagina — die wint.
+- **`hooks/zoekwoorden.py`** — zoeken op het enkelvoud ("factuur") vindt de pagina met de naam in het meervoud ("Facturen"). Staat een
+  enkelvoud niet bij de eerste drie treffers, zet het dan in die lijst; het bestand zegt waarom het gewicht 300 is.
 - **`overrides/main.html`** — de deelkoppen (Open Graph), uit de titel en de omschrijving van de pagina.
 - **`validation:` in `mkdocs.yml`** + `mkdocs build --strict` in de uitrol — een dode link, een dood anker of een pagina
   buiten de nav laat de bouw falen. Bouw lokaal met `.venv/bin/mkdocs build --strict` vóór je commit.

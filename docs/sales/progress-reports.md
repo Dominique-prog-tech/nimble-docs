@@ -15,6 +15,9 @@ Is een staat gefactureerd, dan staat het nummer van de factuur in de kolom **Fac
 te openen. Is de factuur nog een klad, dan staat er *klad*. Het tabblad **Vorderingsstaten** op de projectfiche heeft
 dezelfde kolom.
 
+De kolom **Referentie** toont de referentie van elke staat. Zoekt u een staat op het bestelbonnummer van uw klant, typ
+het nummer dan in het zoekvak boven de lijst.
+
 ## Een nieuwe staat
 
 Op de projectfiche, tabblad **Vorderingsstaten**, klikt u op **Nieuwe vorderingsstaat**. De staat krijgt:
