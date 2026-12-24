@@ -159,7 +159,8 @@ Cette partie ne s'applique que si la fonction **Lignes sur les factures d'achat*
 
 Une facture qui ne vient pas de Peppol reçoit alors l'onglet **Lignes**. Vous y saisissez les lignes telles qu'elles figurent
 sur la facture. Cliquez sur **Ajouter une ligne**, remplissez la rangée et cliquez sur la disquette au bout de la rangée pour
-l'enregistrer.
+l'enregistrer. Si vous cliquez directement sur **Enregistrer** en bas de la fiche, Nimble reprend aussi la rangée encore ouverte. Une nouvelle rangée
+où vous n'avez rien modifié disparaît.
 
 | Colonne | Remarque |
 |---|---|

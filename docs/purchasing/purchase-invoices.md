@@ -158,6 +158,7 @@ Dit deel geldt enkel als de functie **Regels op aankoopfacturen** aan staat op d
 
 Een factuur die niet uit Peppol komt, krijgt dan het tabblad **Regels**. Daar geeft u de regels in zoals ze op de factuur
 staan. Klik **Regel toevoegen**, vul de rij in en klik het schijfje achteraan de rij om ze op te slaan.
+Klikt u meteen op **Bewaren** onderaan de fiche, dan neemt Nimble de rij die nog open staat mee. Een nieuwe rij waar u niets in wijzigde, valt weg.
 
 | Kolom | Opmerking |
 |---|---|
