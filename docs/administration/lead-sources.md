@@ -16,7 +16,7 @@
 | **Naam (NL)** | Nederlandstalige naam |
 | **Naam (FR)** | Franstalige naam |
 
-![De lijst met leadbronnen, met bovenaan twee bronnen die Nimble zelf aanmaakte uit een websiteformulier.](../images/leadbronnen-lijst.png)
+![De lijst met leadbronnen, met bovenaan een bron die Nimble zelf aanmaakte uit een websiteformulier.](../images/leadbronnen-lijst.png)
 
 Dubbelklik op een rij om ze te bewerken, of klik op **Nieuwe waarde**. Met **Exporteren** haalt u de lijst binnen in een bestand.
 

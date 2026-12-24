@@ -107,7 +107,7 @@ préparation du projet.
 Si un nouvel ordre de travail n'a pas encore de projet, vous lisez *Choisissez d'abord un projet : la préparation
 fait partie du projet.*
 
-![L'onglet Préparation du chantier de l'ordre de travail WO-2026-003, statut À démarrer : les sept points obligatoires du projet, trois cochés et quatre ouverts, un cadre rouge qui nomme les quatre points manquants, et en bas le lien Vers la préparation du projet. Les points gardent la langue du tenant — ici le néerlandais.](../images/werkorder-werfvoorbereiding-fr.png)
+![L'onglet Préparation du chantier de l'ordre de travail WO-2026-003, statut À démarrer : les huit points obligatoires du projet, trois cochés et cinq ouverts, un cadre orange avec les quatre points qui manquent encore pour démarrer, et en bas le lien Vers la préparation du projet. Les points gardent la langue du tenant — ici le néerlandais.](../images/werkorder-werfvoorbereiding-fr.png)
 
 Lorsque tous les points obligatoires du projet sont cochés, l'ordre de travail porte en haut la mention
 **Prêt à démarrer** et l'écran indique que le chantier peut démarrer. Si le projet n'a pas encore de

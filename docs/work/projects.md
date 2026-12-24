@@ -668,7 +668,7 @@ een nummer om de opdracht te openen. Geannuleerde opdrachten tellen niet mee.
 Met de functie **Retour van de werf** aan staat er ook een regel **Retour van de werf:** met hoeveel retouren er op dit project
 geboekt zijn. Zie [Retour van de werf](#retour-van-de-werf).
 
-![Het tabblad Materiaal van P2026-001: bovenaan de Materiaallijst met titels, regels en hun status, onderaan de Projectartikelen met hun leverancier, en bij SAN-1011 3 van 5 besteld.](../images/project-materiaal.png)
+![Het tabblad Materiaal van P2026-001: bovenaan de Materiaallijst met titels, regels en hun status, onderaan de Projectartikelen met hun leverancier.](../images/project-materiaal.png)
 
 #### Materiaallijst
 
@@ -752,7 +752,7 @@ De medewerkers in een ploeg op het project boeken een retour ook zelf in de app,
 Met **Overnemen uit offerte** bovenaan de materiaallijst haalt Nimble het materiaal uit de aanvaarde offertes van
 dit project. Er opent eerst een **voorbeeld**: er wordt niets gewijzigd tot u op **Overnemen** klikt.
 
-![Het voorbeeld van Overnemen uit offerte op P2026-001, uit OFF-2026-0001: onder Naar de projectartikelen zeven sanitairartikelen met Nodig, Besteld, Nu open en Wordt, bij SAN-1010 en SAN-1011 de zin dat er daarnaast met de hand iets op de lijst staat; onder Niet overgenomen drie diensten met hun aantal; onderaan de knoppen Overnemen en Annuleren.](../images/project-overnemen-uit-offerte.png)
+![Het voorbeeld van Overnemen uit offerte op P2026-001, uit OFF-2026-0001: onder Naar de projectartikelen zeven sanitairartikelen met Nodig, Besteld, Nu open en Wordt, bij SAN-1001, SAN-1010 en SAN-1011 de zin dat er daarnaast met de hand iets op de lijst staat; onder Niet overgenomen drie diensten met hun aantal; onderaan de knoppen Overnemen en Annuleren.](../images/project-overnemen-uit-offerte.png)
 
 Wat een regel van de offerte oplevert:
 

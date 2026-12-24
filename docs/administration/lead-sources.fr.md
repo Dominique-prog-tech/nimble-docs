@@ -16,7 +16,7 @@ Les **sources de leads** indiquent d'où provient un lead : Google, le site web,
 | **Nom (NL)** | Nom néerlandais |
 | **Nom (FR)** | Nom français |
 
-![La liste des sources de leads, avec en haut deux sources que Nimble a créées lui-même à partir d'un formulaire du site web.](../images/leadbronnen-lijst-fr.png)
+![La liste des sources de leads, avec en haut une source que Nimble a créée lui-même à partir d'un formulaire du site web.](../images/leadbronnen-lijst-fr.png)
 
 Double-cliquez sur une ligne pour la modifier, ou cliquez sur **Nouvelle valeur**. **Exporter** récupère la liste dans un fichier.
 

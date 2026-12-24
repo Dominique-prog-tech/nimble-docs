@@ -103,7 +103,7 @@ voorbereiding van het project.
 Heeft een nieuwe werkorder nog geen project, dan staat er *Kies eerst een project: de voorbereiding hoort bij het
 project.*
 
-![Het tabblad Werfvoorbereiding van werkorder WO-2026-003, status Nog te starten: de zeven verplichte punten van het project, drie afgevinkt en vier open, een rood kader dat de vier ontbrekende punten noemt, en onderaan de link Naar de voorbereiding van het project.](../images/werkorder-werfvoorbereiding.png)
+![Het tabblad Werfvoorbereiding van werkorder WO-2026-003, status Nog te starten: de acht verplichte punten van het project, drie afgevinkt en vijf open, een oranje kader met de vier punten die nog ontbreken om te starten, en onderaan de link Naar de voorbereiding van het project.](../images/werkorder-werfvoorbereiding.png)
 
 Zijn alle verplichte punten van het project afgevinkt, dan krijgt de werkorder bovenaan de vermelding
 **Startklaar** en zegt het scherm dat de werf kan starten. Heeft het project nog geen voorbereiding, dan is de

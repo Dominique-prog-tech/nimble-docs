@@ -690,7 +690,7 @@ Cliquez sur un numéro pour ouvrir l'ordre. Les ordres annulés ne comptent pas.
 Avec la fonction **Retour de chantier** activée, une ligne **Retour de chantier :** indique aussi combien de retours sont
 enregistrés sur ce projet. Voir [Retour de chantier](#retour-de-chantier).
 
-![L'onglet Matériel de P2026-001 : en haut la Liste de matériel avec titres, lignes et leur statut, en bas les Articles du projet avec leur fournisseur, et pour SAN-1011 3 sur 5 commandés.](../images/project-materiaal-fr.png)
+![L'onglet Matériel de P2026-001 : en haut la Liste de matériel avec titres, lignes et leur statut, en bas les Articles du projet avec leur fournisseur.](../images/project-materiaal-fr.png)
 
 #### Liste de matériel
 
@@ -776,7 +776,7 @@ un dépôt : voir [Retour de matériel](../app/project.md#retour-de-materiel). U
 Avec **Reprendre du devis** en haut de la liste de matériel, Nimble reprend le matériel des devis acceptés de ce
 projet. Un **aperçu** s'ouvre d'abord : rien n'est modifié tant que vous ne cliquez pas sur **Reprendre**.
 
-![L'aperçu de Reprendre du devis sur P2026-001, d'après OFF-2026-0001 : sous Vers les articles du projet, sept articles sanitaires avec Nécessaire, Commandé, Ouvert actuellement et Devient, et pour SAN-1010 et SAN-1011 la phrase indiquant que quelque chose a par ailleurs été ajouté à la main ; sous Non repris, trois services avec leur quantité ; en bas, les boutons Reprendre et Annuler.](../images/project-overnemen-uit-offerte-fr.png)
+![L'aperçu de Reprendre du devis sur P2026-001, d'après OFF-2026-0001 : sous Vers les articles du projet, sept articles sanitaires avec Nécessaire, Commandé, Ouvert actuellement et Devient, et pour SAN-1001, SAN-1010 et SAN-1011 la phrase indiquant que quelque chose a par ailleurs été ajouté à la main ; sous Non repris, trois services avec leur quantité ; en bas, les boutons Reprendre et Annuler.](../images/project-overnemen-uit-offerte-fr.png)
 
 Ce que donne une ligne du devis :
 
