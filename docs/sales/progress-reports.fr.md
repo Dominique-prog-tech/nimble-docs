@@ -28,6 +28,10 @@ Si le projet a plus d'un devis accepté, chaque devis figure sous son numéro. L
 vides du devis n'y figurent pas. Un état suivant reprend les postes du précédent, plus les travaux
 supplémentaires approuvés entre-temps.
 
+Dans **Référence** figure d'emblée **Votre référence** du devis, par exemple le numéro de bon de commande du client. Si ce
+champ est vide sur le devis, c'est le nom du projet. Si les postes viennent de devis dont la référence diffère, elles
+figurent l'une à côté de l'autre. Vous pouvez modifier le texte jusqu'à l'approbation de l'état.
+
 Un nouvel état n'est possible que lorsque le précédent est **approuvé** : il poursuit le calcul à partir de ce
 que cet état a figé. Sinon, l'onglet indique quel état est encore ouvert.
 

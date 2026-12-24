@@ -26,6 +26,10 @@ Heeft het project meer dan één aanvaarde offerte, dan staat elke offerte onder
 regels van de offerte komen er niet op. Een volgende staat neemt de posten van de vorige over, plus meerwerk dat
 intussen goedgekeurd is.
 
+Bij **Referentie** staat meteen **Uw referentie** van de offerte, bijvoorbeeld het bestelbonnummer van de klant. Is dat veld
+op de offerte leeg, dan staat er de naam van het project. Komen de posten uit offertes met een verschillende referentie,
+dan staan die naast elkaar. U kunt de tekst aanpassen tot de staat goedgekeurd is.
+
 Een nieuwe staat kan pas als de vorige **goedgekeurd** is: ze rekent verder op wat die vorige staat vastlegde.
 Anders zegt het tabblad welke staat nog openstaat.
 
