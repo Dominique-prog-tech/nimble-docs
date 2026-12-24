@@ -8,7 +8,7 @@ een bestelling van.
 Klik in de zijbalk op **Inkoop → Te bestellen**. U hebt het recht nodig om de inkoop te bekijken; om een bestelling te maken, het
 recht om ze te bewerken.
 
-![Te bestellen met het blok van de leverancier Elektro Partner Distributie NV en de knop Bestelling maken; daarin het aangevinkte artikel SAN-1011 — Inbouwreservoir 1120 mm, aantal 2 st met eronder 3 van 5 al besteld, voor project P2026-001 Nieuwbouw sanitair en verwarming.](../images/te-bestellen.png)
+![Te bestellen met het blok van de leverancier Elektro Partner Distributie NV en de knop Bestelling maken; daarin het aangevinkte artikel SAN-1011 — Inbouwreservoir 1120 mm, aantal 2 st met eronder 3 van 5 al besteld, voor project P2026-001 Nieuwbouw sanitair en verwarming. Daaronder staat Voor de voorraad, met de artikelen die bijbesteld moeten worden van de leverancier Sanitair Depot België BV.](../images/te-bestellen.png)
 
 ## Wat erop staat
 

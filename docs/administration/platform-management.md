@@ -6,7 +6,7 @@ Op het scherm **Platformbeheer** vindt u de gedeelde instellingen en stamgegeven
 
 Klik onderaan in de zijbalk op **Platformbeheer**.
 
-![De hub Platformbeheer met de tegelgroepen Bedrijf, Artikelen, Projecten, Relaties, Verkoop en Leads; in die laatste groep staan Leadbronnen, Verliesredenen, Types aanvraag, Leadfases en Opvolging. De groep Gegevens en toegang volgt lager op de pagina.](../images/platformbeheer-hub.png)
+![De hub Platformbeheer met de tegelgroepen Bedrijf, Artikelen, Projecten, Relaties, Verkoop en Leads. De groep Gegevens en toegang volgt lager op de pagina.](../images/platformbeheer-hub.png)
 
 !!! info "Rechten"
     U ziet enkel de tegels waarvoor u rechten hebt. Ziet u een tegel niet, vraag dan uw beheerder om het bijbehorende recht toe te kennen via **Platformbeheer → Rollen**.

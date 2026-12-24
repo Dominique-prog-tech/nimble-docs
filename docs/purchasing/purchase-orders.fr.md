@@ -10,7 +10,7 @@ Cliquez dans la barre latérale sur **Achats** puis sur **Commandes**.
 
 ## La liste
 
-![La liste des commandes, avec les colonnes Numéro, Fournisseur, Date de commande, Total HTVA, Statut, Confirmée, Prévue et Réclamation. Pour une commande en retard, la date prévue figure en rouge avec le nombre de jours de retard ; pour B2026-0003, la colonne Réclamation indique Ouverte en rouge.](../images/bestellingen-lijst-fr.png)
+![La liste des commandes, avec les colonnes Numéro, Fournisseur, Date de commande, Total HTVA, Statut, Confirmée, Prévue et Réclamation. Pour une commande en retard, la date prévue figure en rouge avec le nombre de jours de retard ; pour B2026-0003, la colonne Réclamation indique Ouverte en rouge. Sous le statut de B2026-0001 figure Note de crédit attendue.](../images/bestellingen-lijst-fr.png)
 
 | Colonne | Ce qu'elle indique |
 |---|---|

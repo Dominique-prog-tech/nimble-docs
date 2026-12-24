@@ -9,7 +9,7 @@ lijst, bijvoorbeeld *Ploeg: toegewezen en gebriefd* en *Materiaal: besteld, gele
 1. Klik onderaan in de zijbalk op **Platformbeheer**.
 2. Klik in de groep **Projecten** op de tegel **Werfvoorbereiding**.
 
-![Het scherm Werfvoorbereiding met de zeven standaardpunten, elk met een Naam (NL) en een Naam (FR); alle zeven zijn Verplicht en het punt Klant draagt Klantcontact.](../images/werfvoorbereiding-sjabloon.png)
+![Het scherm Werfvoorbereiding met acht punten, elk met een Naam (NL), een Naam (FR) en de fase waarvoor het klaar moet zijn; alle acht zijn Verplicht en het punt Klant draagt Klantcontact.](../images/werfvoorbereiding-sjabloon.png)
 
 ## Een punt toevoegen of wijzigen
 

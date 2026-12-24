@@ -10,7 +10,7 @@ Klik in de zijbalk op **Inkoop** en daarna op **Bestellingen**.
 
 ## De lijst
 
-![De lijst met bestellingen, met de kolommen Nummer, Leverancier, Besteldatum, Totaal excl. btw, Status, Bevestigd, Verwacht en Reclamatie. Bij een bestelling die te laat is, staat de verwachte datum in het rood met het aantal dagen te laat; bij B2026-0003 staat in de kolom Reclamatie Open in het rood.](../images/bestellingen-lijst.png)
+![De lijst met bestellingen, met de kolommen Nummer, Leverancier, Besteldatum, Totaal excl. btw, Status, Bevestigd, Verwacht en Reclamatie. Bij een bestelling die te laat is, staat de verwachte datum in het rood met het aantal dagen te laat; bij B2026-0003 staat in de kolom Reclamatie Open in het rood. Onder de status van B2026-0001 staat Creditnota verwacht.](../images/bestellingen-lijst.png)
 
 | Kolom | Wat het zegt |
 |---|---|

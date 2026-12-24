@@ -77,7 +77,7 @@ Het tabblad **Marges** zet het aanbod naast het werk. Boven de lijst kiest u hoe
 - **Omzet excl. btw**, **Brutowinst** en **Werkelijke marge**: het werk op de projecten van de verkoper in de periode, met dezelfde
   regels als het tabblad **Winst**. Samen geven alle verkopers het totaal van dat tabblad.
 
-![Het tabblad Marges met de keuze Per verkoper, Per verantwoordelijke en Per klantcategorie, de uitleg, de meldingen over regels zonder kostprijs en over uren en materiaal zonder prijs, en de lijst Omzet en marge per verkoper met per verkoper de offertes, aanvaard, aanvaard bedrag, geraamde marge, omzet, brutowinst en werkelijke marge, en een rij zonder verkoper.](../images/statistieken-verkopers.png)
+![Het tabblad Marges met de keuze Per verkoper, Per verantwoordelijke en Per klantcategorie, de uitleg, de melding over uren zonder tarief en materiaal zonder aankoopprijs, en de lijst Omzet en marge per verkoper met per verkoper de offertes, aanvaard, aanvaard bedrag, geraamde marge, omzet, brutowinst en werkelijke marge, en een rij zonder verkoper.](../images/statistieken-verkopers.png)
 
 Een offerte of project zonder verkoper staat op de rij **zonder verkoper**: de verantwoordelijke wordt hier nooit als verkoper
 geteld. Ontbreekt een kostprijs, dan staat er een melding boven de lijst. Een aanvaarde offerteregel zonder kostprijs telt niet mee in
@@ -138,7 +138,7 @@ Het tabblad **Conversie** toont wat uw leadbronnen en klantcategorieën oplevere
 - **Verliesredenen**: per reden het aantal verloren leads en geweigerde offertes. De redenen komen uit de keuzelijst
   [Verliesredenen](../administration/loss-reasons.md).
 
-![Het tabblad Conversie met links Per leadbron (bron, leads, met offerte, aanvaard, conversie en aanvaard bedrag) en rechts Verliesredenen (reden, leads verloren, offertes geweigerd).](../images/statistieken-conversie.png)
+![Het tabblad Conversie met de keuze Per leadbron en Per klantcategorie, links de lijst Per leadbron (bron, leads, met offerte, aanvaard, conversie en aanvaard bedrag) en rechts Verliesredenen (reden, leads verloren, offertes geweigerd).](../images/statistieken-conversie.png)
 
 De periode telt op de dag dat een lead binnenkwam: een offerte die een maand later aanvaard wordt, telt bij de maand van de lead. Een
 lead telt één keer, ook met meerdere offertes. Enkel een offerte die uit de lead gemaakt is (de knop **Offerte maken** op de lead),

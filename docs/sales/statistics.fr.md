@@ -81,7 +81,7 @@ le projet (voir [Devis](quotes.md) et [Projets](../work/projects.md)).
 - **CA hors TVA**, **Marge brute** et **Marge réelle** : le travail sur les projets du vendeur pendant la période, avec les mêmes
   règles que l'onglet **Bénéfice**. Ensemble, tous les vendeurs donnent le total de cet onglet.
 
-![L'onglet Marges avec le choix Par vendeur, Par responsable et Par catégorie de client, l'explication, les messages sur les lignes sans prix de revient et sur les heures et le matériel sans prix, et la liste Chiffre d'affaires et marge par vendeur avec par vendeur les devis, acceptés, montant accepté, marge estimée, CA hors TVA, marge brute et marge réelle, et une ligne sans vendeur.](../images/statistieken-verkopers-fr.png)
+![L'onglet Marges avec le choix Par vendeur, Par responsable et Par catégorie de client, l'explication, le message sur les heures sans tarif et le matériel sans prix d'achat, et la liste Chiffre d'affaires et marge par vendeur avec par vendeur les devis, acceptés, montant accepté, marge estimée, CA hors TVA, marge brute et marge réelle, et une ligne sans vendeur.](../images/statistieken-verkopers-fr.png)
 
 Un devis ou un projet sans vendeur figure sur la ligne **sans vendeur** : le responsable n'est jamais compté ici comme vendeur. S'il
 manque un prix de revient, un message apparaît au-dessus de la liste. Une ligne de devis acceptée sans prix de revient ne compte pas
@@ -142,7 +142,7 @@ L'onglet **Conversion** montre ce que rapportent vos sources de leads et vos cat
 - **Motifs de perte** : par motif, le nombre de leads perdus et de devis refusés. Les motifs proviennent de la liste
   [Motifs de perte](../administration/loss-reasons.md).
 
-![L'onglet Conversion avec à gauche Par source de lead (source, leads, avec devis, accepté, conversion et montant accepté) et à droite Motifs de perte (motif, leads perdus, devis refusés).](../images/statistieken-conversie-fr.png)
+![L'onglet Conversion avec le choix Par source de lead et Par catégorie de client, à gauche la liste Par source de lead (source, leads, avec devis, accepté, conversion et montant accepté) et à droite Motifs de perte (motif, leads perdus, devis refusés).](../images/statistieken-conversie-fr.png)
 
 La période se base sur le jour d'arrivée d'un lead : un devis accepté un mois plus tard compte dans le mois du lead. Un lead compte
 une fois, même avec plusieurs devis. Seul un devis créé à partir du lead (le bouton **Créer un devis** sur le lead) compte comme devis

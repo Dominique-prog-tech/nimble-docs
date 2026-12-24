@@ -10,7 +10,7 @@ travaille ainsi avec la même liste, par exemple *Équipe : assignée et briefé
 1. Cliquez en bas de la barre latérale sur **Administration**.
 2. Dans le groupe **Projets**, cliquez sur la tuile **Préparation du chantier**.
 
-![L'écran Préparation du chantier avec les sept points standard, chacun avec un Nom (NL) et un Nom (FR) ; les sept sont Obligatoire et le point Client porte Contact client.](../images/werfvoorbereiding-sjabloon-fr.png)
+![L'écran Préparation du chantier avec huit points, chacun avec un Nom (NL), un Nom (FR) et la phase avant laquelle il doit être prêt ; les huit sont Obligatoire et le point Client porte Contact client.](../images/werfvoorbereiding-sjabloon-fr.png)
 
 ## Ajouter ou modifier un point
 
