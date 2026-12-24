@@ -34,6 +34,21 @@ of van uw browser — dan vraagt Nimble eerst: *"Uw wijzigingen zijn niet bewaar
 fiche en staan uw wijzigingen er nog; met **Weggaan** gaat u verder zonder te bewaren. Sluit of herlaadt u het tabblad,
 dan vraagt uw browser het.
 
+### Als uw verbinding even wegvalt
+
+Valt het internet even weg, dan toont Nimble een venster. Uw scherm gaat vanzelf verder zodra de verbinding er weer is, en
+wat u intussen in een tekstveld typte, komt alsnog aan. Duurt de onderbreking lang, dan laadt de pagina opnieuw en is wat
+u niet bewaarde weg.
+
+Kijk na een onderbreking drie dingen na:
+
+- **Een datum, een eenheidsprijs of een korting** toont nog de oude waarde. Typ ze opnieuw.
+- **Een keuzelijst** staat weer op de vorige keuze.
+- **Een knop of een vinkje** waarop u tijdens de onderbreking klikte, deed niets. Klik opnieuw, ook op **Bewaren**.
+
+Soms staat onderaan de melding *"De verbinding was even weg. Kijk na wat u de laatste halve minuut typte: het kwam
+misschien niet aan."* Ze ligt over de knoppen van de fiche. Kijk uw velden na en klik op **Begrepen**.
+
 ### Tabbladen
 
 Bovenaan de fiche staan twee groepen tabbladen.

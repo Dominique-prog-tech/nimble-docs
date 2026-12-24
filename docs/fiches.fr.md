@@ -35,6 +35,23 @@ bouton retour de la fiche ou de votre navigateur — Nimble demande d'abord : *�
 Quitter quand même ? »* Avec **Rester**, vous restez sur la fiche et vos modifications sont conservées ; avec
 **Quitter**, vous continuez sans enregistrer. Si vous fermez ou rechargez l'onglet, c'est votre navigateur qui le demande.
 
+### Si votre connexion est coupée un instant
+
+Si la connexion internet est coupée un instant, Nimble affiche une fenêtre. Votre écran reprend automatiquement dès que la
+connexion est rétablie, et ce que vous avez saisi entre-temps dans un champ de texte arrive quand même. Si l'interruption
+dure longtemps, la page se recharge et ce que vous n'aviez pas enregistré est perdu.
+
+Après une interruption, vérifiez trois choses :
+
+- **Une date, un prix unitaire ou une remise** affiche encore l'ancienne valeur. Saisissez-la à nouveau.
+- **Une liste de choix** est revenue au choix précédent.
+- **Un bouton ou une case** sur lequel vous avez cliqué pendant l'interruption n'a rien fait. Cliquez à nouveau, aussi sur
+  **Enregistrer**.
+
+Parfois, un message figure en bas : *« La connexion a été interrompue. Vérifiez ce que vous avez saisi ces trente dernières
+secondes : ce n'est peut-être pas arrivé. »* Il recouvre les boutons de la fiche. Vérifiez vos champs et cliquez sur
+**Compris**.
+
 ### Onglets
 
 En haut de la fiche se trouvent deux groupes d'onglets.
