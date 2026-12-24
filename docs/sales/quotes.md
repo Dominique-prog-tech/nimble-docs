@@ -84,6 +84,7 @@ facturatieschema).
 | **Niet opvolgen** | Geen opvolgtaak voor deze offerte, ook als uw bedrijf verstuurde offertes opvolgt. Zie [Een opvolgtaak en een herinnering](#een-opvolgtaak-en-een-herinnering) |
 | **Facturatieschema** | **Standaard van het bedrijf**, **Eigen schema** of **Geen schema**. Enkel met de functie **Facturatieschema** aan. Zie [Een facturatieschema](#een-facturatieschema) |
 | **Lead** | Enkel zichtbaar bij een offerte die u met **Offerte maken** op een lead maakte: de lead waaruit ze komt, met een link naar zijn fiche. Wordt deze offerte — of een nieuwe versie ervan — aanvaard, dan gaat die lead vanzelf naar **Gewonnen**. Zie [Leads](../crm/leads.md#een-offerte-maken-voor-een-lead) |
+| **Opmeting** | Enkel met de functie **Opmeting** aan. Een link naar de [opmeting](../crm/opmeting.md) waaruit de offerte ingevuld is, en naar die van haar lead |
 
 Onder de offertegegevens staat meteen een eerste blok. U kunt dus al regels toevoegen, een
 [sjabloon invoegen](#een-sjabloon-gebruiken) of de [btw voor alle regels](#btw-voor-alle-regels) kiezen voor u de offerte

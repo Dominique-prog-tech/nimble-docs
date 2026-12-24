@@ -451,6 +451,9 @@ directement sur le chantier et deux du magasin peuvent être justes tous les deu
 Ici figurent les devis et les factures de ce projet, avec numéro, date, statut et montant. Une note de
 crédit porte sa propre étiquette. Cliquez sur un numéro pour ouvrir le document.
 
+Si un devis provient d'un [relevé de mesures](../crm/opmeting.fr.md), celui-ci y figure aussi, avec les mesures prises. Le bloc s'appelle alors
+**Relevés, devis et factures**.
+
 ### Onglet Transmission
 
 Cet onglet consigne le moment où les ventes ont transmis le dossier à la direction de projet. C'est le

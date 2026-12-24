@@ -67,8 +67,26 @@ Si un modèle ne reprend encore aucune mesure, cliquez sur **Lier des mesures à
 
 Si vous cliquez sur **Créer un devis** sur un lead qui a des relevés, la même fenêtre s'ouvre. Avec **Devis vide**, vous commencez sans mesures.
 
-!!! warning "Un devis ne change jamais tout seul"
-    Si vous modifiez un relevé après en avoir tiré un devis, adaptez aussi le devis.
+## Le relevé change après la création du devis
+
+Un devis ne change jamais tout seul. Si vous modifiez un relevé après en avoir tiré un devis, ce devis le signale tant qu'il est en brouillon :
+
+1. Ouvrez le devis. Au-dessus des lignes, vous voyez combien de lignes ont maintenant une autre mesure.
+2. Cliquez sur **Voir les modifications**. Vous voyez par ligne l'ancienne et la nouvelle mesure, la quantité du devis et ce qu'elle deviendrait.
+3. Cochez les quantités à reprendre. Une quantité que vous avez adaptée vous-même sur le devis n'est pas cochée.
+4. Cliquez sur **Appliquer**, puis sur **Enregistrer**.
+
+Ce que vous ne cochez pas reste tel quel, et cette modification ne sera plus signalée. Si une mesure a disparu du relevé, vous le voyez aussi,
+mais il n'y a rien à reprendre.
+
+Un devis envoyé ne signale rien : il montre ce que le client a reçu. Si vous en créez une nouvelle version, celle-ci signale les mesures modifiées.
+
+## Retrouver le relevé sur le devis et le projet
+
+- Sur le **devis**, un lien sous **Relevé de mesures** mène au relevé qui l'a rempli, et à ceux du lead dont il provient.
+- Sur le **projet**, ces relevés figurent avec les devis et les factures, mesures comprises.
+
+Ainsi, ceux qui exécutent le travail retrouvent aussi les mesures et les photos.
 
 ## Supprimer
 

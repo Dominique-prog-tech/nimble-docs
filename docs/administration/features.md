@@ -270,7 +270,8 @@ Wat er gebeurt als u een functie uitzet nadat ze gebruikt werd:
   verdwijnen. De datums blijven op de offertes bewaard en staan er terug wanneer u de functie weer aanzet.
 - **De lead volgt de offerte**: een nieuwe of geweigerde offerte verzet de lead niet meer, en de twee keuzes verdwijnen van Opvolging.
   Ze blijven bewaard. De keuze na een verstuurde offerte bestond al voor deze functie en blijft werken.
-- **Opmeting**: het tabblad op de lead en de klant, de tegel **Opmetingsbladen** en de knop **Maten** verdwijnen, en een sjabloon geeft zijn vaste
+- **Opmeting**: het tabblad op de lead en de klant, de opmeting op de offerte en het project, de melding bij een gewijzigde maat, de tegel
+  **Opmetingsbladen** en de knop **Maten** verdwijnen, en een sjabloon geeft zijn vaste
   aantallen. Opmetingen, bladen en gekoppelde maten blijven bewaard.
 
 ## Zie ook

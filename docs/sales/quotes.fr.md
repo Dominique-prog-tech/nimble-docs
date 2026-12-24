@@ -85,6 +85,7 @@ document, échéancier de facturation).
 | **Ne pas suivre** | Pas de tâche de suivi pour ce devis, même si votre entreprise assure le suivi des devis envoyés. Voir [Une tâche de suivi et un rappel](#une-tache-de-suivi-et-un-rappel) |
 | **Échéancier de facturation** | **Standard de l'entreprise**, **Échéancier propre** ou **Pas d'échéancier**. Uniquement avec la fonction **Échéancier de facturation** activée. Voir [Un échéancier de facturation](#un-echeancier-de-facturation) |
 | **Lead** | Visible uniquement sur un devis créé avec **Créer un devis** sur un lead : le lead dont il provient, avec un lien vers sa fiche. Lorsque ce devis — ou une nouvelle version — est accepté, ce lead passe automatiquement à **Gagné**. Voir [Leads](../crm/leads.md#creer-un-devis-pour-un-lead) |
+| **Relevé de mesures** | Uniquement avec la fonction **Relevé de mesures** active. Un lien vers le [relevé](../crm/opmeting.fr.md) qui a rempli le devis, et vers ceux de son lead |
 
 Sous les données du devis figure d'emblée un premier bloc. Vous pouvez donc déjà ajouter des lignes,
 [insérer un modèle](#utiliser-un-modele) ou choisir la [TVA pour toutes les lignes](#tva-pour-toutes-les-lignes) avant

@@ -437,6 +437,9 @@ geleverd en twee uit het magazijn kunnen allebei kloppen.
 Hier staan de offertes en facturen van dit project, met nummer, datum, status en bedrag. Een creditnota
 draagt een eigen label. Klik op een nummer om het document te openen.
 
+Kwam een offerte uit een [opmeting](../crm/opmeting.md), dan staat die er ook bij, met de opgemeten maten. Het blok heet dan
+**Opmetingen, offertes en facturen**.
+
 ### Tabblad Overdracht
 
 Op dit tabblad legt u vast wanneer verkoop het dossier aan de projectleiding overdroeg. Dat is het begin

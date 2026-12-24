@@ -67,8 +67,26 @@ Haalt een sjabloon nog geen maten uit een opmeting, klik dan op **Maten koppelen
 
 Klikt u op een lead met opmetingen op **Offerte maken**, dan krijgt u hetzelfde venster. Met **Lege offerte** begint u zonder maten.
 
-!!! warning "Een offerte verandert nooit vanzelf"
-    Past u een opmeting aan nadat u er een offerte mee maakte, pas dan ook de offerte aan.
+## De opmeting wijzigt na het maken van de offerte
+
+Een offerte verandert nooit vanzelf. Past u een opmeting aan nadat u er een offerte mee maakte, dan meldt die offerte het zolang ze in klad staat:
+
+1. Open de offerte. Boven de regels staat voor hoeveel regels nu een andere maat geldt.
+2. Klik op **Wijzigingen bekijken**. U ziet per regel de oude en de nieuwe maat, wat er op de offerte staat en wat het zou worden.
+3. Vink aan welke hoeveelheden u overneemt. Een hoeveelheid die u zelf aanpaste op de offerte, staat uitgevinkt.
+4. Klik op **Toepassen** en daarna op **Bewaren**.
+
+Wat u niet aanvinkt, blijft zoals het is, en die wijziging wordt niet opnieuw gemeld. Is een maat van de opmeting verdwenen, dan ziet u dat ook,
+maar valt er niets over te nemen.
+
+Een verstuurde offerte meldt niets: ze toont wat de klant kreeg. Maakt u er een nieuwe versie van, dan meldt die de gewijzigde maten wel.
+
+## De opmeting terugvinden op de offerte en het project
+
+- Op de **offerte** staat onder **Opmeting** een link naar de opmeting waaruit ze ingevuld is, en naar die van de lead waaruit ze komt.
+- Op het **project** staan die opmetingen bij de offertes en facturen, met de maten erbij.
+
+Zo vindt ook wie het werk uitvoert de maten en de foto's terug.
 
 ## Verwijderen
 

@@ -281,7 +281,8 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   disparaissent. Les dates restent enregistrées sur les devis et reviennent quand vous réactivez la fonction.
 - **Le lead suit le devis** : un devis nouveau ou refusé ne déplace plus le lead, et les deux choix disparaissent de Suivi. Ils restent
   enregistrés. Le choix après un devis envoyé existait avant cette fonction et continue de fonctionner.
-- **Relevé de mesures** : l'onglet du lead et du client, la tuile **Fiches de relevé** et le bouton **Mesures** disparaissent, et un modèle donne ses
+- **Relevé de mesures** : l'onglet du lead et du client, le relevé sur le devis et le projet, le message quand une mesure change, la tuile
+  **Fiches de relevé** et le bouton **Mesures** disparaissent, et un modèle donne ses
   quantités fixes. Les relevés, les fiches et les mesures liées restent enregistrés.
 
 ## Voir aussi
