@@ -97,6 +97,9 @@ op schijf staan tot het vervangen is, maar komt **niet** in de nav.
 - Bestanden: **kleine letters, koppeltekens, geen accenten**
 - i18n: `pagina.md` = NL, `pagina.fr.md` = FR
 - Eén `# H1` per pagina; Material-admonitions (`tip` / `warning` / `info`)
+- **De openingspagina vult zichzelf** (24/12/2026): *Alle onderwerpen* komt bij elke bouw uit de `nav:`. Een nieuwe pagina hoeft er dus
+  niet bij; een nieuw **tabblad** vraagt een `icoon` en een `zin` in de kop van `index.md` en `index.fr.md`, onder `onderwerpen:`, anders
+  weigert de bouw. Uitleg: `adm-appkit/docs/docs-site-vormgeving.md`, *Het onthaal*.
 - Screenshots: PNG, max 1920px; placeholder oké tot Dominique levert
 
 ### Vormgeving — vloot-afspraak
