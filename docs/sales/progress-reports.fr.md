@@ -213,8 +213,8 @@ Le mail envoyé et le PDF se retrouvent dans le journal du projet, sous **E-mail
 
 Sur un état approuvé, **Facturer** crée un **brouillon de facture** : une ligne par taux de TVA avec le montant
 de cet état, par exemple *État d'avancement 3 — travaux exécutés jusqu'au 30/09/2026*. Le PDF de l'état est
-joint à la facture. Le numéro de facture est attribué lorsque vous finalisez la facture — voir
-[Factures](invoices.md).
+joint à la facture. La **Référence** de l'état arrive sur la facture dans **Votre référence**, avec 100 caractères
+au maximum. Le numéro de facture est attribué lorsque vous finalisez la facture — voir [Factures](invoices.md).
 
 Si vous supprimez le brouillon de facture, l'état redevient **Approuvé** et peut être facturé à nouveau.
 

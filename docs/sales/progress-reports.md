@@ -206,8 +206,8 @@ De verstuurde mail en de PDF vindt u terug in het journaal van het project, bij 
 
 Op een goedgekeurde staat maakt **Factureren** een **kladfactuur**: één regel per btw-tarief met het bedrag van
 deze staat, bijvoorbeeld *Vorderingsstaat 3 — uitgevoerde werken t.e.m. 30/09/2026*. De PDF van de staat hangt
-als bijlage aan de factuur. Het factuurnummer komt wanneer u de factuur definitief maakt — zie
-[Facturen](invoices.md).
+als bijlage aan de factuur. De **Referentie** van de staat komt op de factuur bij **Uw referentie**, met hoogstens
+100 tekens. Het factuurnummer komt wanneer u de factuur definitief maakt — zie [Facturen](invoices.md).
 
 Gooit u de kladfactuur weg, dan staat de staat weer op **Goedgekeurd** en kan ze opnieuw gefactureerd worden.
 
