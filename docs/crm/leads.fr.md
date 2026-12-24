@@ -139,6 +139,11 @@ Une **Conversation** remet le compteur à zéro. La phase du lead ne change pas.
 
 Vous voyez les boutons sur un lead enregistré, si vous pouvez modifier le lead. Tout le monde voit la ligne du dernier contact.
 
+### Onglet Relevé de mesures
+
+Si **Relevé de mesures** est activé dans [Fonctions](../administration/features.fr.md), un lead enregistré a un onglet **Relevé de mesures** avec les
+mesures que vous avez notées sur place. Voir [Relevé de mesures](opmeting.fr.md).
+
 ### Les onglets du journal
 
 En haut à droite de la fiche, quatre onglets rassemblent tout ce qui se passe autour de ce lead :
@@ -237,6 +242,8 @@ Un devis appartient à un client. Cliquez sur **Créer un devis** :
 - **Si le lead n'est pas encore client**, Nimble le convertit d'abord — avec la même question que lors de la
   [conversion](#convertir-un-lead-en-client) si ce client existe peut-être déjà. Ensuite, un nouveau devis s'ouvre.
 - **Si le lead est déjà client**, un nouveau devis s'ouvre directement.
+
+Si le lead a un [relevé de mesures](opmeting.fr.md), vous choisissez d'abord un modèle de devis qui reprend les mesures, ou **Devis vide**.
 
 Le client est déjà rempli, et sous **Lead** vous voyez de quel lead provient le devis. Enregistrez le devis
 pour y ajouter des blocs et des lignes ; si vous annulez, aucun devis n'est créé.

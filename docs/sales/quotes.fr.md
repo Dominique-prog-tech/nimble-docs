@@ -266,6 +266,21 @@ Si vous faites souvent un devis semblable, enregistrez les blocs et les lignes c
 
 **Insérer un modèle** est aussi possible sur un nouveau devis, avant de l'enregistrer une première fois.
 
+### Lier des mesures à un modèle
+
+Si **Relevé de mesures** est activé dans [Fonctions](../administration/features.fr.md), un modèle peut reprendre ses quantités d'un
+[relevé de mesures](../crm/opmeting.fr.md).
+
+1. Cliquez sur **Plus…** → **Insérer un modèle**, puis sur **Mesures** à côté du modèle. Dans la fenêtre **Créer un devis à partir d'un relevé**,
+   le même bouton s'appelle **Lier des mesures à ce modèle**.
+2. Choisissez par ligne la **Mesure** : un nombre d'une de vos [fiches de relevé](../administration/survey-sheets.fr.md). Laissez vide pour une
+   quantité fixe.
+3. Sous **Supplément %**, saisissez un pourcentage pour les chutes, si vous le souhaitez. 116 m² avec 5 % deviennent 121,8.
+4. Cliquez sur **Enregistrer**.
+
+Les mesures remplissent le devis quand vous le créez à partir d'un relevé, avec **Créer un devis**. Avec **Insérer un modèle**, les lignes reçoivent
+leur quantité fixe. Si vous créez un nouveau modèle avec **Enregistrer comme modèle**, liez-y aussi les mesures.
+
 ### Les champs d'une ligne
 
 | Champ | Signification |

@@ -101,6 +101,7 @@ l'activer ou la désactiver.*
 | **Un vendeur ne voit que ses propres ventes** | Vente | Sans le droit Voir toutes les ventes, un utilisateur ne voit que les leads, devis et projets dont il est le vendeur, ainsi que les leads sans vendeur. L'aperçu des ventes ne montre alors que lui-même, et les chiffres de toute l'entreprise disparaissent | [Uniquement ses propres ventes](roles.md#uniquement-ses-propres-ventes) |
 | **Décision attendue sur les devis** | Vente | Sur un devis, le vendeur note quand le client devrait décider. L'aperçu des ventes montre par mois combien de devis attendent une décision et pour quel montant, avec à part ce qui est déjà dépassé | [Décisions attendues](../sales/statistics.md#decisions-attendues) |
 | **Le lead suit le devis** | Vente | Un lead passe de lui-même à une phase suivante quand un devis est créé à partir de lui, et passe à Perdu quand tous ses devis sont refusés. Vous choisissez la phase dans Suivi | [La phase du lead suit](lead-follow-up.md#la-phase-du-lead-suit) |
+| **Relevé de mesures** | Vente | Notez chez un lead ou un client ce que vous mesurez sur place, sur une fiche avec vos propres champs comme la superficie ou la rive de toiture. Un modèle de devis y reprend ses quantités, avec un supplément pour les chutes si vous le souhaitez. | [Relevé de mesures](../crm/opmeting.md) |
 | **Demandes de prix** | Achats | Demande les mêmes postes d'un devis ou d'un projet à plusieurs fournisseurs ou sous-traitants, chacun dans son propre e-mail. Vous enregistrez la réponse de chacun, comparez les prix et reprenez le prix choisi dans le devis ou dans une commande | [Demandes de prix](../purchasing/price-requests.md) |
 | **Suivi des achats** | Achats | Montre quelles livraisons ont dépassé leur date prévue, avec une carte sur le tableau de bord. La tournée du matin crée une tâche pour une livraison en retard, et une tâche pour commander le matériel quand un chantier qui démarre bientôt n'a pas encore tout commandé | [Livraisons en retard](../purchasing/purchase-orders.md#livraisons-en-retard) |
 | **Fichier de paiement (SEPA)** | Achats | Choisissez les factures d'achat approuvées que vous payez et créez-en un seul fichier SEPA, à charger dans votre banque. Nimble retient quelles factures se trouvent dans le fichier jusqu'à leur paiement ; le fournisseur reçoit son compte sur la fiche relation | [Payer](../purchasing/payments.md) |
@@ -280,6 +281,8 @@ Ce qui se passe si vous désactivez une fonction après l'avoir utilisée :
   disparaissent. Les dates restent enregistrées sur les devis et reviennent quand vous réactivez la fonction.
 - **Le lead suit le devis** : un devis nouveau ou refusé ne déplace plus le lead, et les deux choix disparaissent de Suivi. Ils restent
   enregistrés. Le choix après un devis envoyé existait avant cette fonction et continue de fonctionner.
+- **Relevé de mesures** : l'onglet du lead et du client, la tuile **Fiches de relevé** et le bouton **Mesures** disparaissent, et un modèle donne ses
+  quantités fixes. Les relevés, les fiches et les mesures liées restent enregistrés.
 
 ## Voir aussi
 

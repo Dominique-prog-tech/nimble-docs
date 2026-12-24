@@ -375,6 +375,11 @@ wanneer u projecten mag bekijken. Meer in [Installaties](work/installations.md).
 
 ![Het tabblad Installaties van Residentie Parkzicht VME: de twee oude ketels van project P2026-002 op Vervangen en de ventilatie-unit in de technische ruimte, met hun serienummer, project, locatie, garantie en toestand.](images/relatie-installaties.png)
 
+### Tabblad Opmeting
+
+Bij een **klant** staan hier de [opmetingen](crm/opmeting.md): de maten die u ter plaatse noteerde, ook die van toen de klant nog een lead was. U
+ziet het tabblad wanneer **Opmeting** aan staat bij [Functies](administration/features.md).
+
 ## Onderaan de fiche
 
 - **Bewaren** — bewaart de wijzigingen; u blijft op de fiche. Ontbreekt er nog iets — de naam, de documenttaal — of is een e-mailadres of telefoonnummer ongeldig, dan zegt een melding bovenaan de fiche wat er moet gebeuren. Staat het ongeldige adres bij een contactpersoon, dan verwijst de melding naar het tabblad **Contactpersonen**.

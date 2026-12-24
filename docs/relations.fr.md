@@ -380,6 +380,11 @@ cet onglet si vous pouvez consulter les projets. Pour en savoir plus : [Installa
 
 ![L'onglet Installations de Résidence Bellevue ACP : les deux anciennes chaudières du projet P2026-002 à l'état Remplacée et le groupe de ventilation dans le local technique, avec leur numéro de série, leur projet, leur emplacement, leur garantie et leur état.](images/relatie-installaties-fr.png)
 
+### Onglet Relevé de mesures
+
+Pour un **client**, vous trouvez ici les [relevés de mesures](crm/opmeting.fr.md) : les mesures notées sur place, y compris celles prises quand le
+client était encore un lead. Vous voyez cet onglet lorsque **Relevé de mesures** est activé dans [Fonctions](administration/features.fr.md).
+
 ## En bas de la fiche
 
 - **Enregistrer** — conserve les modifications ; vous restez sur la fiche. S'il manque encore quelque chose — le nom, la langue des documents — ou si une adresse e-mail ou un numéro de téléphone n'est pas valide, un message en haut de la fiche indique ce qu'il faut faire. Si l'adresse non valide est celle d'une personne de contact, le message renvoie à l'onglet **Personnes de contact**.

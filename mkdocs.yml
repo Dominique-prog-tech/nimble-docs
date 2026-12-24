@@ -222,6 +222,8 @@ plugins:
             Verliesredenen: Motifs de perte
             Soorten afspraken: Types de rendez-vous
             Types aanvraag: Types de demande
+            Opmeting: Relevé de mesures
+            Opmetingsbladen: Fiches de relevé
             Leadstatus: Statut de lead
             Leadfases: Phases de lead
             Opvolging: Suivi
@@ -329,6 +331,7 @@ nav:
   - CRM:
     - Leads: crm/leads.md
     - Leads vanaf uw website: crm/leads-webformulier.md
+    - Opmeting: crm/opmeting.md
     - Relaties: relations.md
     - Contactpersonen: crm/contactpersonen.md
     # Het portaal dat de klant zelf gebruikt (spoor P, 12/11/2026); niet het Klantenportaal van ADM One onder Aan de slag.
@@ -441,6 +444,7 @@ nav:
       - Verliesredenen: administration/loss-reasons.md
       - Soorten afspraken: administration/appointment-types.md
       - Types aanvraag: administration/lead-request-types.md
+      - Opmetingsbladen: administration/survey-sheets.md
       - Leadfases: administration/lead-status.md
       - Opvolging: administration/lead-follow-up.md
     - Gegevens en toegang:

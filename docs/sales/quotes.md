@@ -260,6 +260,20 @@ Maakt u vaak een gelijkaardige offerte, bewaar dan de blokken en regels als **sj
 
 **Sjabloon invoegen** kan ook op een nieuwe offerte, vóór u ze de eerste keer bewaart.
 
+### Maten koppelen aan een sjabloon
+
+Staat **Opmeting** aan bij [Functies](../administration/features.md), dan kan een sjabloon zijn hoeveelheden uit een
+[opmeting](../crm/opmeting.md) halen.
+
+1. Klik op **Meer…** → **Sjabloon invoegen** en klik bij het sjabloon op **Maten**. In het venster **Offerte maken uit een opmeting** heet
+   dezelfde knop **Maten koppelen aan dit sjabloon**.
+2. Kies per regel de **Maat**: een getal van een van uw [opmetingsbladen](../administration/survey-sheets.md). Laat ze leeg voor een vast aantal.
+3. Vul bij **Toeslag %** een percentage in voor snijverlies, als u dat wilt. 116 m² met 5 % wordt 121,8.
+4. Klik op **Bewaren**.
+
+De maten vullen de offerte wanneer u ze maakt vanaf een opmeting, met **Offerte maken**. Gebruikt u **Sjabloon invoegen**, dan krijgen de regels
+hun vaste aantal. Maakt u met **Opslaan als sjabloon** een nieuw sjabloon, koppel dan ook daar de maten.
+
 ### De regelvelden
 
 | Veld | Betekenis |

@@ -135,6 +135,11 @@ Nimble zet de poging als oproep bij de **Notities** van de lead, met wie belde e
 
 U ziet de knoppen op een bewaarde lead, als u de lead mag bewerken. De regel met het laatste contact ziet iedereen.
 
+### Tabblad Opmeting
+
+Staat **Opmeting** aan bij [Functies](../administration/features.md), dan heeft een bewaarde lead een tabblad **Opmeting** met de maten die u ter
+plaatse noteerde. Zie [Opmeting](opmeting.md).
+
 ### De journaal-tabbladen
 
 Rechts bovenaan de fiche staan vier tabbladen met alles wat er rond deze lead gebeurt:
@@ -230,6 +235,8 @@ Een offerte hoort bij een klant. Klik op **Offerte maken**:
 - **Is de lead nog geen klant**, dan zet Nimble hem eerst om — met dezelfde vraag als bij
   [omzetten](#een-lead-omzetten-naar-klant) als die klant misschien al bestaat. Daarna opent een nieuwe offerte.
 - **Is de lead al klant**, dan opent meteen een nieuwe offerte.
+
+Heeft de lead een [opmeting](opmeting.md), dan kiest u eerst een offertesjabloon dat de maten overneemt, of **Lege offerte**.
 
 De klant staat al ingevuld, en onder **Lead** ziet u uit welke lead de offerte komt. Bewaar de offerte om
 er blokken en regels aan toe te voegen; annuleert u, dan wordt er geen offerte gemaakt.
