@@ -1,7 +1,8 @@
 # Modèles de documents
 
 Votre devis porte votre propre en-tête, votre propre formule d'introduction et vos propres conditions. C'est
-ici que vous les définissez.
+ici que vous les définissez. Avec la fonction **Modèle de facture personnalisé**, vous faites de même pour vos
+factures : voir [Le modèle de facture](#le-modele-de-facture).
 
 ## Ouvrir l'écran
 
@@ -14,13 +15,13 @@ Le droit *Gérer les modèles de documents* est nécessaire.
 
 ## Document et langue
 
-En haut, vous choisissez le **Document** (aujourd'hui le devis) et, avec les onglets sous **Langue**, la langue :
+En haut, vous choisissez le **Document** (le devis, ou aussi la facture avec la fonction **Modèle de facture personnalisé**) et, avec les onglets sous **Langue**, la langue :
 **Les deux langues**, **Nederlands** ou **Français**. Sur **Les deux langues**, votre texte vaut pour les clients
 néerlandophones comme francophones. Pour les différencier, créez une version par langue ; c'est la langue du
 client qui détermine celle qui figure sur la page.
 
-Choisir un autre onglet charge immédiatement la version de cette langue. Enregistrez donc d'abord ce que vous
-venez de modifier.
+Choisir un autre onglet ou un autre document ouvre ce modèle. Si vous n'avez pas encore enregistré, Nimble vous
+demande d'abord si vous voulez abandonner vos modifications.
 
 ## Les boutons
 
@@ -87,9 +88,51 @@ votre client, et une erreur de mise en page ne doit pas pouvoir les faire dispar
 La **note du devis lui-même** — ce que le vendeur a saisi pour ce document précis — figure elle aussi
 toujours, sous les totaux et au-dessus de vos conditions.
 
+## Le modèle de facture
+
+Cette partie apparaît si votre entreprise active la fonction **Modèle de facture personnalisé**. Voir
+[Fonctions](../administration/features.md). Choisissez ensuite **Facture** sous **Document**.
+
+| Champ | Emplacement |
+|---|---|
+| **En-tête** | En haut à gauche de la page, à côté des coordonnées du client |
+| **Introduction** | Entre les caractéristiques et les lignes |
+| **Conditions de facturation** | Sous le cadre de paiement. Un texte long continue sur la page suivante |
+
+La liste **Variables** s'adapte. Vous y trouvez notamment :
+
+| Variable | Ce qui apparaît sur la facture |
+|---|---|
+| `{{vervaldag}}` | L'échéance |
+| `{{mededeling}}` | La communication structurée |
+| `{{iban}}` | Votre numéro de compte |
+| `{{klantreferentie}}` | *Votre référence*, comme sur la facture |
+| `{{project}}` et `{{werf}}` | Le projet et l'adresse du chantier |
+
+Tout le reste est fixe : les coordonnées du client, le numéro, les dates, les lignes, la TVA, les mentions légales et le
+cadre de paiement avec le code QR.
+
+!!! info "Vos données légales restent sur la facture"
+    Une facture doit porter votre nom, votre adresse et votre numéro de TVA. Si vous créez votre propre en-tête, Nimble place
+    aussi ces données et votre numéro de compte au bas de chaque page. Si vous en oubliez une dans votre en-tête, elle figure
+    donc quand même sur la facture.
+
+### Quel texte sur quelle facture ?
+
+- Un **brouillon** suit toujours le modèle du jour.
+- Lors de **Finaliser**, la facture retient son texte. Si vous modifiez vos conditions plus tard, une facture émise ne change
+  plus, même lors d'une nouvelle impression ou comme annexe d'un rappel.
+- Si vous [repassez une facture en brouillon](../sales/invoices.md#repasser-une-facture-en-brouillon), elle suit de nouveau le
+  modèle du jour.
+- Les factures déjà émises avant la création de votre modèle gardent leur page habituelle.
+- Une **note de crédit** ne reprend que votre en-tête. Votre introduction et vos conditions de facturation n'y ont pas leur place.
+
+Si vous désactivez la fonction plus tard, les nouvelles factures reprennent la page habituelle. Les factures émises gardent leur
+propre texte, et votre modèle reste enregistré.
+
 ## Vérifier votre travail
 
-**Aperçu avant impression** affiche votre modèle sur un devis d'exemple, avec des données fictives.
+**Aperçu avant impression** affiche votre modèle sur un devis ou une facture d'exemple, avec des données fictives.
 L'aperçu utilise ce qui se trouve *maintenant* dans les champs, même si vous n'avez pas encore enregistré.
 Vous voyez ainsi quel texte provient d'une variable et lequel est fixe dans votre modèle, sans ouvrir un
 devis réel.
@@ -114,12 +157,11 @@ L'historique se relit chaque fois que vous ouvrez l'onglet, donc aussi juste apr
       Glissez-la depuis la liste et elle sera correcte.
     - **Attendre des montants dans l'en-tête.** Le total va en bas ; dans l'en-tête, `{{totaal_incl}}` n'est
       pas encore calculé à l'endroit où vous le placez.
-    - **Oublier d'enregistrer avant de changer de langue.** L'écran charge alors l'autre version et votre
-      modification est perdue.
     - **Croire que l'aperçu enregistre.** L'aperçu montre votre texte, mais seul **Enregistrer** le place sur
       vos devis.
 
 ## Voir aussi
 
 - [Devis](../sales/quotes.md) — où votre modèle aboutit
+- [Factures](../sales/invoices.md) — où votre modèle de facture aboutit
 - [Fiche d'entreprise](company-profile.md) — votre nom, adresse et logo, qui alimentent l'en-tête

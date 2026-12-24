@@ -288,7 +288,8 @@ u een fout met een creditnota.
 
 Definitief maken legt ook vast **aan wie** de factuur uitgereikt is: de naam en het btw-nummer van de klant, samen
 met het adres. Wijzigt u daarna de relatiefiche, dan houden de afdruk, de e-factuur en het Peppol-adres de koper van
-het ogenblik van uitreiken. Zet u de factuur terug naar klad, dan volgt ze weer de relatiefiche.
+het ogenblik van uitreiken. Zet u de factuur terug naar klad, dan volgt ze weer de relatiefiche. Gebruikt u een
+[eigen factuursjabloon](../settings/document-templates.md#het-factuursjabloon), dan houdt de factuur ook die tekst.
 
 **Bewaar eerst.** Definitief maken neemt wat bewaard is. Heeft u nog wijzigingen die niet bewaard zijn, bijvoorbeeld
 een regel die u net toevoegde, dan vraagt Nimble om eerst te bewaren. Let op: het **Afdrukvoorbeeld** toont wat er op

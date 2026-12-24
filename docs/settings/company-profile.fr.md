@@ -350,5 +350,5 @@ l'enregistrement.
 ## Voir aussi
 
 - [Administration](../administration/platform-management.md)
-- [Modèles de documents](document-templates.md) — votre en-tête sur le devis
+- [Modèles de documents](document-templates.md) — votre en-tête sur le devis et la facture
 - [Rappels](../sales/reminders.md)

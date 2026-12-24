@@ -296,7 +296,8 @@ pour être modifiée ; ensuite, une erreur se corrige par une note de crédit.
 Finaliser fixe aussi **à qui** la facture est émise : le nom et le numéro de TVA du client, avec l'adresse. Si
 vous modifiez ensuite la fiche de la relation, l'impression, la facture électronique et l'adresse Peppol gardent
 l'acheteur du moment de l'émission. Si vous repassez la facture en brouillon, elle suit de nouveau la fiche de la
-relation.
+relation. Si vous utilisez votre propre [modèle de facture](../settings/document-templates.md#le-modele-de-facture), la
+facture garde aussi ce texte.
 
 **Enregistrez d'abord.** La finalisation reprend ce qui est enregistré. Si vous avez encore des modifications non
 enregistrées, par exemple une ligne que vous venez d'ajouter, Nimble vous demande d'enregistrer d'abord. Attention :

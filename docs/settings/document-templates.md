@@ -1,6 +1,7 @@
 # Documentsjablonen
 
-Uw offerte draagt uw eigen briefhoofd, uw eigen aanhef en uw eigen voorwaarden. Die stelt u hier in.
+Uw offerte draagt uw eigen briefhoofd, uw eigen aanhef en uw eigen voorwaarden. Die stelt u hier in. Met de functie
+**Eigen factuursjabloon** doet u dat ook voor uw facturen: zie [Het factuursjabloon](#het-factuursjabloon).
 
 ## Het scherm openen
 
@@ -13,12 +14,13 @@ U hebt er het recht *Documentsjablonen beheren* voor nodig.
 
 ## Document en taal
 
-Bovenaan kiest u het **Document** (vandaag is dat de offerte) en, met de tabbladen bij **Taal**, de taal:
+Bovenaan kiest u het **Document** (de offerte, of met de functie **Eigen factuursjabloon** ook de factuur) en, met de tabbladen bij **Taal**, de taal:
 **Beide talen**, **Nederlands** of **Français**. Op **Beide talen** geldt uw tekst voor Nederlandstalige én
 Franstalige klanten. Wilt u ze laten verschillen, dan maakt u per taal een eigen versie; de taal van de klant
 bepaalt welke er op het blad komt.
 
-Een ander tabblad kiezen laadt meteen de versie van die taal. Bewaar dus eerst wat u net wijzigde.
+Een ander tabblad of een ander document kiezen opent dat sjabloon. Hebt u nog niet bewaard, dan vraagt Nimble eerst of u uw
+wijzigingen wilt laten vallen.
 
 ## De knoppen
 
@@ -85,9 +87,50 @@ klant gaan, en een opmaakfout mag ze niet kunnen wegnemen.
 De **notitie van de offerte zelf** — wat de verkoper bij dát document typte — staat er ook altijd, onder de
 totalen en boven uw voorwaarden.
 
+## Het factuursjabloon
+
+Dit deel staat er als uw bedrijf de functie **Eigen factuursjabloon** aanzet. Zie [Functies](../administration/features.md). Kies
+daarna bij **Document** voor **Factuur**.
+
+| Vak | Waar het staat |
+|---|---|
+| **Briefhoofd** | Linksboven op het blad, naast de gegevens van de klant |
+| **Inleiding** | Tussen de kenmerken en de regels |
+| **Factuurvoorwaarden** | Onder het betaalkader. Een lange tekst loopt door op de volgende bladzijde |
+
+De lijst **Variabelen** past zich aan. U vindt er onder meer:
+
+| Variabele | Wat er op de factuur komt |
+|---|---|
+| `{{vervaldag}}` | De vervaldag |
+| `{{mededeling}}` | De gestructureerde mededeling |
+| `{{iban}}` | Uw rekeningnummer |
+| `{{klantreferentie}}` | *Uw referentie*, zoals op de factuur |
+| `{{project}}` en `{{werf}}` | Het project en het werfadres |
+
+Al de rest ligt vast: de gegevens van de klant, het nummer, de datums, de regels, de btw, de wettelijke vermeldingen en het
+betaalkader met de QR-code.
+
+!!! info "Uw wettelijke gegevens blijven op de factuur"
+    Een factuur moet uw naam, adres en btw-nummer dragen. Maakt u een eigen briefhoofd, dan zet Nimble die gegevens en uw
+    rekeningnummer ook onderaan elke bladzijde. Vergeet u er een in uw briefhoofd, dan staat het dus toch op de factuur.
+
+### Welke tekst staat op welke factuur?
+
+- Een **klad** volgt altijd het sjabloon van vandaag.
+- Bij **Definitief maken** onthoudt de factuur haar tekst. Wijzigt u later uw voorwaarden, dan verandert een uitgereikte factuur
+  niet meer, ook niet bij een nieuwe afdruk of als bijlage bij een aanmaning.
+- Zet u een factuur [terug naar klad](../sales/invoices.md#een-factuur-terug-naar-klad-zetten), dan volgt ze weer het sjabloon van
+  vandaag.
+- Facturen die al uitgereikt waren vóór u een sjabloon maakte, houden hun gewone blad.
+- Op een **creditnota** komt enkel uw briefhoofd. Uw inleiding en uw factuurvoorwaarden horen daar niet.
+
+Zet u de functie later uit, dan krijgen nieuwe facturen weer het gewone blad. Uitgereikte facturen houden hun eigen tekst, en uw
+sjabloon blijft bewaard.
+
 ## Uw werk nakijken
 
-**Afdrukvoorbeeld** toont uw sjabloon op een voorbeeldofferte met verzonnen gegevens. Het voorbeeld gebruikt
+**Afdrukvoorbeeld** toont uw sjabloon op een voorbeeldofferte of een voorbeeldfactuur met verzonnen gegevens. Het voorbeeld gebruikt
 wat er nú in de vakken staat, ook als u nog niet bewaard hebt. Zo ziet u welke tekst uit een variabele komt
 en welke vast in uw sjabloon staat, zonder een echte offerte te openen.
 
@@ -111,12 +154,11 @@ Het logboek leest opnieuw telkens u het tabblad opent, dus ook meteen na het bew
       uit de lijst, dan staat ze juist.
     - **Bedragen in het briefhoofd verwachten.** Het totaal hoort onderaan; in de kop is `{{totaal_incl}}`
       nog niet berekend op de plaats waar u het zet.
-    - **Vergeten te bewaren vóór u van taal wisselt.** Het scherm laadt dan de andere versie en uw
-      wijziging is weg.
     - **Denken dat het afdrukvoorbeeld bewaart.** Het voorbeeld toont uw tekst, maar pas **Bewaren** zet hem
       op uw offertes.
 
 ## Zie ook
 
 - [Offertes](../sales/quotes.md) — waar uw sjabloon terechtkomt
+- [Facturen](../sales/invoices.md) — waar uw factuursjabloon terechtkomt
 - [Bedrijfsfiche](company-profile.md) — uw naam, adres en logo, die het briefhoofd vult

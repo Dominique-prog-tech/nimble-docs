@@ -341,5 +341,5 @@ artikel. Het logboek leest opnieuw telkens u het tabblad opent, dus ook meteen n
 ## Zie ook
 
 - [Platformbeheer](../administration/platform-management.md)
-- [Documentsjablonen](document-templates.md) — uw briefhoofd op de offerte
+- [Documentsjablonen](document-templates.md) — uw briefhoofd op de offerte en de factuur
 - [Aanmaningen](../sales/reminders.md)
