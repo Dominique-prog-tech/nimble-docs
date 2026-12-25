@@ -28,7 +28,7 @@ De fiche heeft twee tabbladen: **Bedrijfsgegevens** met de kaarten hieronder, en
 | **Nummering van documenten** | Per reeks (Offertes, Bestellingen, Facturen, Creditnota's): Voorvoegsel, Jaartal, Scheidingsteken, Volgnummer. Zie [Nummering van documenten](#nummering-van-documenten) |
 | **Planning** | Zaterdag is een werkdag, Zondag is een werkdag |
 | **Adres** | Straat, Nr., Bus, Postcode, Gemeente, Land |
-| **Bank** | IBAN, BIC, Rekening, en een tweede rekening: IBAN (2), BIC (2), Rekening (2). Met de functie Boekhoudadres aan ook **Boekhoudadres** en **Vanaf factuurdatum** |
+| **Bank** | IBAN, BIC, Rekening, en een tweede rekening: IBAN (2), BIC (2), Rekening (2). Een gewijzigde IBAN moet geldig zijn voor u kunt bewaren. Met de functie Boekhoudadres aan ook **Boekhoudadres** en **Vanaf factuurdatum** |
 | **Documenten & huisstijl** | Logo |
 
 Het **E-mail**-adres van de kaart **Contact** is het antwoordadres van de mails die Nimble verstuurt: antwoordt een klant

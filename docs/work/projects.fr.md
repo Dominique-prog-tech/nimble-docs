@@ -908,7 +908,8 @@ date. Un point ouvert a encore deux boutons :
 - **Suivre comme tâche** crée une tâche pour le responsable du projet, avec la date sous **Pour le** comme
   échéance. Vous la retrouvez dans les **Tâches** du journal du projet.
 - **Créer une demande d'intervention** crée une [demande d'intervention](service-requests.md) pour le client du
-  projet, à l'adresse du chantier. Le projet doit pour cela avoir un client.
+  projet, à l'adresse du chantier. Le projet doit pour cela avoir un client. Ensuite, le numéro de la demande remplace le
+  bouton : cliquez dessus pour l'ouvrir. Il y a ainsi une seule demande par point.
 
 Le crayon permet de modifier un point : ce qu'il faut faire, le responsable, **Constaté le** et
 **Pour le**. La croix supprime un point. Les points cochés figurent en bas, en gris.

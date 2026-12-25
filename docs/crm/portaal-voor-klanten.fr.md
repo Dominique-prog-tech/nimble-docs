@@ -42,6 +42,9 @@ Sous l'explication figure chaque personne ayant accès, avec son adresse e-mail 
 - **Retirer l'accès** supprime l'accès à ce client, après confirmation. Si la personne est connectée à ce moment, sa session
   s'arrête dans quelques minutes.
 
+Si une personne de contact part et que vous la retirez du client ou archivez sa fiche, Nimble demande si son accès doit aussi être
+retiré. Avec **Laisser l'accès**, il est conservé.
+
 Si une personne a déjà accès pour un autre client, elle ne reçoit pas de nouveau compte : elle voit simplement aussi les
 projets de ce client.
 

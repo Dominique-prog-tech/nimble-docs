@@ -105,6 +105,7 @@ mailde of op Verstuurd zette. Nimble stuurt de klant zelf niets; de herinnering 
 - Een offerte die al meer dan 30 dagen over die termijn is, krijgt geen taak meer: dat is geen opvolging meer maar een vergeten
   offerte. Kijk die na in de [offertelijst](../sales/quotes.md).
 - Per verzending komt er één taak, ook als u ze afwerkt zonder dat de klant antwoordt.
+- Aanvaardde de klant al een andere variant van dezelfde offerte, dan komt er geen taak meer.
 
 Klik op **Bewaren** na een wijziging.
 
@@ -130,6 +131,7 @@ tekst staat bij [Mailsjablonen](../settings/mail-templates.md), onder *Herinneri
 
 - **Na (dagen)**: standaard **7**, geteld vanaf het versturen.
 - De mail vertrekt enkel op een werkdag tussen 9 en 18 uur, en niet voor een vervallen offerte.
+- Aanvaardde de klant al een andere variant van dezelfde offerte, dan krijgt hij geen herinnering.
 - Stuurde u zelf al een herinnering, dan telt die mee: de klant krijgt er geen tweede.
 - Een offerte die al lang over de termijn is wanneer u de functie aanzet, krijgt geen herinnering meer.
 

@@ -881,7 +881,8 @@ nog twee knoppen:
 - **Als taak opvolgen** maakt een taak voor de verantwoordelijke van het project, met de datum bij **Tegen** als
   einddatum. U vindt ze bij de **Taken** in het journaal van het project.
 - **Serviceverzoek maken** maakt een [serviceverzoek](service-requests.md) voor de klant van het project, op
-  het werfadres. Het project moet daarvoor een klant hebben.
+  het werfadres. Het project moet daarvoor een klant hebben. Daarna staat het nummer van het verzoek in de plaats van de
+  knop: klik erop om het te openen. Zo komt er per punt één serviceverzoek.
 
 Met het potlood
 past u een punt aan: wat er moet gebeuren, de eigenaar, **Vastgesteld op** en **Tegen**. Met het kruisje

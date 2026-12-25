@@ -308,6 +308,11 @@ facture garde aussi ce texte.
 enregistrées, par exemple une ligne que vous venez d'ajouter, Nimble vous demande d'enregistrer d'abord. Attention :
 l'**Aperçu avant impression** montre ce qui figure à l'écran, y compris ce qui n'est pas encore enregistré.
 
+**Vos propres données.** Si votre numéro de TVA, votre adresse ou votre numéro de compte (IBAN) manque sur la
+[fiche d'entreprise](../settings/company-profile.md), ou si l'IBAN n'est pas valide, cela figure en haut de la facture, avec un
+bouton **Vers la fiche d'entreprise**. La question lors de la finalisation l'indique aussi. Vous pouvez quand même finaliser. Sur une
+note de crédit, le numéro de compte ne compte pas.
+
 Comme le numéro est définitif, Nimble demande d'abord une confirmation. La question indique le client et le
 montant, et précise ce qui est figé. La facture ne reçoit son numéro que lorsque vous cliquez à nouveau sur
 **Finaliser**. **Annuler** la laisse

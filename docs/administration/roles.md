@@ -100,7 +100,11 @@ recht **Alle verkoop zien (leads, offertes, projecten van iedereen)**, in de gro
 
 - de leads waarop hij de verkoper is, en de leads zonder verkoper;
 - de offertes waarop hij de verkoper is. Een offerte met versies of varianten blijft één geheel;
-- de projecten waarop hij de verkoper is, ook in de planning, de werkorders en de werkbonnen.
+- de projecten waarop hij de verkoper is, ook in de planning, de werkorders en de werkbonnen;
+- wat bij die offertes en projecten hoort: documenten, foto's, mails, prijsaanvragen, meerwerk en onderhoud. Van de taken
+  ziet hij zijn eigen taken, de taken die hij zelf maakte, en de taken op een dossier dat hij mag zien.
+
+Maakt hij een offerte of een project zonder verkoper, dan komt het op zijn naam.
 
 Het zoekveld vindt enkel die. Ook in de mobiele app en in [Outlook](../getting-started/outlook.md) ziet hij enkel die. Opent hij via een link toch een fiche van een collega, dan staat er *Geen toegang: dit staat op naam van
 een andere verkoper.* Op **Statistieken** blijft enkel het tabblad **Verkoopoverzicht**, met zijn eigen cijfers, en op het dashboard

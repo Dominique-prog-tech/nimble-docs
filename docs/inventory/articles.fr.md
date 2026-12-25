@@ -153,7 +153,7 @@ Voici comment Nimble utilise les prix de vente dégressifs :
 - Sur une ligne de devis, le prix suit les paliers quand vous modifiez la quantité, jusqu'à ce que vous tapiez vous-même le
   prix. Une telle ligne porte la mention **Prix dégressif** : voir [Devis](../sales/quotes.md#un-prix-degressif).
 - **Créer une facture** sur un [bon de livraison](delivery-notes.md#creer-une-facture) utilise aussi les paliers.
-- Un modèle de devis ne les utilise pas : un modèle a son propre prix par ligne.
+- Une ligne issue d'un [modèle de devis](../sales/quotes.md#utiliser-un-modele) reçoit aussi le prix du palier de sa quantité.
 - Si vous modifiez les paliers, les lignes qui figurent déjà sur un devis ou une facture restent telles quelles.
 
 !!! info "Ce dont un palier a besoin"

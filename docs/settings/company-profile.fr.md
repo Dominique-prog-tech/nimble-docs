@@ -28,7 +28,7 @@ La fiche a deux onglets : **Données de l'entreprise** avec les cartes ci-dessou
 | **Numérotation des documents** | Par série (Devis, Commandes, Factures, Notes de crédit) : Préfixe, Année, Séparateur, Numéro d'ordre. Voir [Numérotation des documents](#numerotation-des-documents) |
 | **Planning** | Le samedi est un jour ouvrable, Le dimanche est un jour ouvrable |
 | **Adresse** | Rue, N°, Boîte, Code postal, Commune, Pays |
-| **Banque** | IBAN, BIC, Compte, et un second compte : IBAN (2), BIC (2), Compte (2). Avec la fonction Adresse comptable activée, aussi **Adresse comptable** et **À partir de la date de facture** |
+| **Banque** | IBAN, BIC, Compte, et un second compte : IBAN (2), BIC (2), Compte (2). Un IBAN modifié doit être valide avant de pouvoir enregistrer. Avec la fonction Adresse comptable activée, aussi **Adresse comptable** et **À partir de la date de facture** |
 | **Documents et charte graphique** | Logo |
 
 L'adresse **E-mail** de la carte **Contact** est l'adresse de réponse des mails envoyés par Nimble : si un client répond à un

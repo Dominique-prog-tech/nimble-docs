@@ -150,7 +150,7 @@ Zo gebruikt Nimble de verkoopstaffel:
 - Op een offerteregel volgt de prijs de staffel wanneer u het aantal wijzigt, tot u de prijs zelf typt. Zo'n regel draagt het
   kenmerk **Staffel**: zie [Offertes](../sales/quotes.md#een-staffelprijs).
 - **Factuur maken** op een [leverbon](delivery-notes.md#een-factuur-maken) gebruikt de staffel ook.
-- Een offertesjabloon gebruikt ze niet: een sjabloon heeft zijn eigen prijs per regel.
+- Ook een regel uit een [offertesjabloon](../sales/quotes.md#een-sjabloon-gebruiken) krijgt de staffelprijs van zijn aantal.
 - Wijzigt u de staffel, dan blijven de regels die al op een offerte of factuur staan, zoals ze zijn.
 
 !!! info "Wat een staffelregel nodig heeft"

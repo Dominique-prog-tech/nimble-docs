@@ -136,7 +136,7 @@ acht radiatoren en acht radiatorkranen — en onderaan het Subtotaal blok van �
   wat er gebeurt.
 - **subtotaal** aanvinken toont het totaal van dat blok onder de regels, als *Subtotaal blok*.
 - Het rode ✕ naast de kop verwijdert het blok met zijn regels. Die knop staat er zodra er meer dan één blok
-  is.
+  is. Staan er regels in het blok, dan vraagt Nimble eerst een bevestiging, met het aantal regels.
 - Met de pijltjes **↑** en **↓** links van de kop verschuift u het blok met zijn regels, een plaats naar boven of naar beneden. Heeft het
   blok onderblokken (ingesprongen eronder), dan verhuizen die mee. Een onderblok schuift enkel tussen de andere onderblokken van
   hetzelfde blok.
@@ -756,7 +756,8 @@ antwoord: via het belletje en per mail. Nimble kijkt de stand na wanneer u de of
     prijs gekregen, en die hoort niet stilzwijgend te veranderen.
 
     Moet er toch iets wijzigen, klik dan onder **Meer…** op **Nieuwe versie**. U krijgt een kopie met de regels van nu, in
-    Klad, één versienummer hoger en dertig dagen geldig. De oude versie blijft bestaan, zodat u kunt nakijken
+    Klad en één versienummer hoger. Ze is zo lang geldig als een nieuwe offerte: het aantal dagen op uw
+    [bedrijfsfiche](../settings/company-profile.md). De oude versie blijft bestaan, zodat u kunt nakijken
     wat de klant gekregen heeft.
 
     Het nummer volgt op de hoogste versie, ook als die gearchiveerd is: haar nummer wordt niet opnieuw
@@ -783,7 +784,7 @@ Vinkt u bij de offertegegevens **Niet opvolgen** aan, dan maakt Nimble voor deze
 
 Staat de offerteopvolging aan, dan maakt Nimble 's nachts een taak **Offerte opvolgen** voor wie de offerte mailde of op Verstuurd zette, zodra een
 offerte een week op **Verstuurd** staat zonder antwoord. Standaard staat ze uit. De taak staat onder **Journaal** › **Taken** van de offerte en in uw [takenlijst](../crm/tasks.md). Mailt u de
-offerte opnieuw, dan begint de telling opnieuw. Aanzetten, en na hoeveel dagen, doet u bij
+offerte opnieuw, dan begint de telling opnieuw. Aanvaardde de klant al een andere variant, dan komt er geen taak. Aanzetten, en na hoeveel dagen, doet u bij
 [Opvolging](../administration/lead-follow-up.md).
 
 Nimble stuurt de klant zelf niets. Wilt u hem herinneren, klik dan **Meer…** → **Herinnering sturen**. Het verzendvenster opent
@@ -878,11 +879,12 @@ aanvaardt — dan maakt Nimble er zelf een aan:
 |---|---|
 | **Nummer** | Het volgende nummer uit uw projectreeks. Hebt u geen projectreeks ingesteld, dan het offertenummer |
 | **Naam** | Het **Onderwerp** van de offerte, als u die functie gebruikt. Anders de eerste regel van de notitie op de offerte. Is die ook leeg, dan de klantnaam en het offertenummer |
-| **Klant** en **werfadres** | De klant van de offerte en zijn adres |
+| **Klant** en **werfadres** | De klant van de offerte, en het adres dat u op de offerte koos. Koos u er geen, of een factuuradres, dan het hoofdadres van de klant |
+| **Voorbereiding** | De standaardlijst van uw [werfvoorbereiding](../administration/site-preparation.md) |
 
 Hangt een andere versie of variant van dezelfde offerte al aan een project, dan komt de offerte bij dát project.
-Nimble meldt aan welk project de offerte nu hangt. Vul daarna op de projectfiche aan wat nog ontbreekt: het echte
-werfadres, de verantwoordelijke, de fase.
+Nimble meldt aan welk project de offerte nu hangt. Vul daarna op de projectfiche aan wat nog ontbreekt, zoals
+de verantwoordelijke en de fase, en kijk het werfadres na.
 
 ### Bestellen bij het atelier
 
@@ -960,6 +962,9 @@ Een facturatieschema laat Nimble de facturen van een aanvaarde offerte op het ju
 - **Bij de start**: een voorschot op de eerste dag dat het project op het [planbord](../work/planning.md) staat.
 - **Saldo bij oplevering**: de eindfactuur, die de voorschotten verrekent, op de opleverdatum van het project.
 
+Aanvaardt de klant een tweede offerte op een project dat al loopt, dan wacht haar schema op haar eigen werk: enkel een geplande dag
+of een oplevering vanaf de dag van de aanvaarding telt.
+
 Op elk moment zet Nimble de factuur **als klad** klaar, met een taak **Factuur uitreiken** voor de verantwoordelijke van het project
 (anders voor wie de offerte verstuurde). Uitreiken doet u zelf. Zodra u de factuur definitief maakt, sluit Nimble die taak vanzelf.
 
@@ -984,7 +989,8 @@ Onder het veld staat welke stappen al klaargezet zijn, met een link naar de fact
       30 % en vraagt de stap 30 %, dan maakt Nimble niets en noteert het *Al gedekt*.
     - De eindfactuur wacht tot geen enkel voorschot nog in klad staat, want ze verrekent enkel definitieve voorschotten.
     - Kan een stap niet (bijvoorbeeld een project dat per vorderingsstaat gefactureerd wordt), dan staat de reden onder het veld en
-      probeert Nimble het niet elke nacht opnieuw.
+      krijgt de verantwoordelijke van het project een taak **Factuur niet klaargezet**. Nimble probeert die stap niet opnieuw.
+    - Lukt een stap niet door een korte storing, dan probeert Nimble ze de volgende nacht vanzelf opnieuw.
 
 Reikt u een factuur uit waarmee het project boven het afgesproken bedrag komt, dan zegt Nimble dat eerst, met het bedrag te veel, en
 vraagt het of u ze **toch uitreikt**. Meerwerk zonder offerte bestaat, dus Nimble waarschuwt maar weigert niet.

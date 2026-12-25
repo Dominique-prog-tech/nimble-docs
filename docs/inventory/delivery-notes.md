@@ -175,6 +175,8 @@ Nimble doet dit één keer per project. Er komt geen leverbon vanzelf:
 - als er niets meer te leveren is;
 - voor een project dat al een werkbon had toen de functie aanging.
 
+Kan Nimble de leverbon niet maken, dan krijgt de verantwoordelijke een taak *Leverbon niet klaargezet* met de reden.
+
 Een aanvulling maakt u daarna met **Leverbon maken** op het project.
 
 ## Veelgemaakte fouten

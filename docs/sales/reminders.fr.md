@@ -90,7 +90,7 @@ Si le client n'a pas d'adresse e-mail, **Envoyer…** est grisé et vous lisez :
 e-mail. Envoyez le rappel en dehors de Nimble et enregistrez-le ici.*
 
 **Enregistrer seulement** s'utilise lorsque vous avez contacté le client en dehors de Nimble — par téléphone
-ou par courrier. La chaîne avance alors normalement.
+ou par courrier. La chaîne avance alors normalement. Nimble demande d'abord une confirmation, car rien ne part vers le client.
 
 !!! info "Envoyé mais pas enregistré"
     Si l'e-mail part mais que l'enregistrement échoue, Nimble vous le dit. Le rappel réapparaîtra alors dans

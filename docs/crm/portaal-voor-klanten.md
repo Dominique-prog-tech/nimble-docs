@@ -41,6 +41,9 @@ Onder de uitleg staat elke persoon met toegang, met zijn e-mailadres en zijn sta
 - **Toegang intrekken** neemt de toegang tot deze klant weg, na een bevestiging. Is de persoon op dat moment aangemeld,
   dan stopt zijn sessie binnen enkele minuten.
 
+Vertrekt een contactpersoon en haalt u hem bij de klant weg of archiveert u zijn fiche, dan vraagt Nimble of zijn toegang ook
+ingetrokken moet worden. Met **Toegang laten** blijft ze bestaan.
+
 Heeft een persoon al toegang voor een andere klant, dan krijgt hij geen nieuw account: hij ziet de projecten van deze klant
 er gewoon bij.
 

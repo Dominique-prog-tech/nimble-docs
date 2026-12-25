@@ -101,7 +101,11 @@ Avec la fonction **Un vendeur ne voit que ses propres ventes** activée sur la p
 
 - les leads dont il est le vendeur, et les leads sans vendeur ;
 - les devis dont il est le vendeur. Un devis avec des versions ou des variantes reste un tout ;
-- les projets dont il est le vendeur, aussi dans le planning, les ordres de travail et les bons de travail.
+- les projets dont il est le vendeur, aussi dans le planning, les ordres de travail et les bons de travail ;
+- ce qui appartient à ces devis et projets : documents, photos, mails, demandes de prix, travaux supplémentaires et entretien. Pour
+  les tâches, il voit les siennes, celles qu'il a créées et celles d'un dossier qu'il peut voir.
+
+S'il crée un devis ou un projet sans vendeur, il en devient le vendeur.
 
 La recherche ne trouve que ceux-là. Dans l'application mobile et dans [Outlook](../getting-started/outlook.md) aussi, il ne voit que ceux-là. S'il ouvre malgré tout la fiche d'un collègue par un lien, il lit *Pas d'accès : ceci est au nom
 d'un autre vendeur.* Dans **Statistiques** ne reste que l'onglet **Aperçu des ventes**, avec ses propres chiffres, et sur le tableau de

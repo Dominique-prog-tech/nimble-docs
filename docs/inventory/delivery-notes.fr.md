@@ -180,6 +180,8 @@ Nimble le fait une seule fois par projet. Aucun bon de livraison n'arrive de lui
 - s'il ne reste rien à livrer ;
 - pour un projet qui avait déjà un bon de travail lorsque la fonction a été activée.
 
+Si Nimble ne peut pas créer le bon de livraison, le responsable reçoit une tâche *Bon de livraison non préparé* avec la raison.
+
 Un complément se fait ensuite avec **Créer un bon de livraison** sur le projet.
 
 ## Erreurs fréquentes

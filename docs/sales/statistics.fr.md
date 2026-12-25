@@ -29,7 +29,8 @@ En haut figure le chiffre d'affaires hors TVA de la période et le nombre de fac
 
 - **CA par client** : le chiffre d'affaires hors TVA et le nombre de factures par client, le plus élevé d'abord.
 - **CA par article** : la quantité et le chiffre d'affaires hors TVA par article, le plus élevé d'abord. Seules les
-  lignes avec un article comptent ; une ligne de texte libre non.
+  lignes avec un article comptent ; une ligne de texte libre non. Une ligne avec une quantité négative,
+  par exemple du matériel repris, est déduite.
 
 Une facture en brouillon et une facture annulée ne comptent pas. Une note de crédit compte en négatif. C'est la même règle que sur le
 [tableau de bord](../getting-started/dashboard.md).

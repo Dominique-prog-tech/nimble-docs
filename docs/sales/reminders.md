@@ -92,7 +92,7 @@ Heeft de klant geen e-mailadres, dan staat **Versturen…** grijs en leest u: *D
 e-mailadres. Verstuur de aanmaning buiten Nimble en teken ze hier op.*
 
 **Alleen optekenen** gebruikt u wanneer u de klant buiten Nimble aansprak — per telefoon of per post. De
-keten schuift dan gewoon door.
+keten schuift dan gewoon door. Nimble vraagt eerst een bevestiging, want er vertrekt niets naar de klant.
 
 !!! info "Verstuurd maar niet opgetekend"
     Vertrekt de mail maar lukt het optekenen niet, dan zegt Nimble dat. De aanmaning staat dan straks

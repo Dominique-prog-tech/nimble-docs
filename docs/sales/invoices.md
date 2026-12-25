@@ -300,6 +300,10 @@ het ogenblik van uitreiken. Zet u de factuur terug naar klad, dan volgt ze weer 
 een regel die u net toevoegde, dan vraagt Nimble om eerst te bewaren. Let op: het **Afdrukvoorbeeld** toont wat er op
 het scherm staat, ook wat nog niet bewaard is.
 
+**Uw eigen gegevens.** Ontbreekt op de [bedrijfsfiche](../settings/company-profile.md) uw btw-nummer, uw adres of uw
+rekeningnummer (IBAN), of is dat geen geldige IBAN, dan staat dat bovenaan de factuur, met een knop **Naar de bedrijfsfiche**.
+De vraag bij het definitief maken zegt het ook. Definitief maken kan wel. Op een creditnota telt het rekeningnummer niet mee.
+
 Omdat het nummer vastligt, vraagt Nimble eerst om bevestiging. De vraag noemt de klant en het bedrag, en zegt wat
 er vastligt. Pas wanneer u daar opnieuw op **Definitief maken** klikt, krijgt de factuur haar nummer.
 

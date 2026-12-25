@@ -106,6 +106,7 @@ Nimble n'envoie rien au client ; vous envoyez le rappel depuis le devis avec **P
 - Un devis qui dépasse ce délai de plus de 30 jours ne reçoit plus de tâche : ce n'est plus un suivi mais un devis oublié. Vérifiez-le
   dans la [liste des devis](../sales/quotes.md).
 - Chaque envoi donne une seule tâche, même si vous la terminez sans que le client réponde.
+- Si le client a déjà accepté une autre variante du même devis, il n'y a plus de tâche.
 
 Cliquez sur **Enregistrer** après une modification.
 
@@ -132,6 +133,7 @@ le texte se trouve dans [Modèles de mail](../settings/mail-templates.md), sous 
 
 - **Après (jours)** : **7** par défaut, comptés à partir de l'envoi.
 - L'e-mail ne part qu'un jour ouvrable entre 9 et 18 heures, et pas pour un devis expiré.
+- Si le client a déjà accepté une autre variante du même devis, il ne reçoit pas de rappel.
 - Si vous avez déjà envoyé un rappel vous-même, il compte : le client n'en reçoit pas un second.
 - Un devis qui a largement dépassé le délai au moment où vous activez la fonction ne reçoit plus de rappel.
 

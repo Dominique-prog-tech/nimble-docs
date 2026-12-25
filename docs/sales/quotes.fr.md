@@ -140,7 +140,7 @@ radiateurs et huit robinets de radiateur — et en bas le sous-total du bloc de 
   vous lisez ce qui se passe.
 - Cocher **sous-total** affiche le total de ce bloc sous les lignes, comme *Sous-total du bloc*.
 - Le ✕ rouge à côté du titre supprime le bloc avec ses lignes. Ce bouton apparaît dès qu'il y a plus d'un
-  bloc.
+  bloc. Si le bloc contient des lignes, Nimble demande d'abord une confirmation, avec le nombre de lignes.
 - Les flèches **↑** et **↓** à gauche du titre déplacent le bloc avec ses lignes, d'une place vers le haut ou vers le bas. Si le bloc a
   des sous-blocs (en retrait en dessous), ils suivent. Un sous-bloc se déplace uniquement entre les autres sous-blocs du même bloc.
 
@@ -770,7 +770,8 @@ en ligne : par la cloche et par e-mail. Nimble vérifie l'état quand vous ouvre
     silence.
 
     Si une modification s'impose malgré tout, cliquez sous **Plus…** sur **Nouvelle version**. Vous obtenez une copie avec
-    les lignes actuelles, en Brouillon, avec un numéro de version de plus et une validité de trente jours.
+    les lignes actuelles, en Brouillon, avec un numéro de version de plus. Sa validité est celle d'un nouveau devis : le nombre de jours
+    indiqué sur votre [fiche d'entreprise](../settings/company-profile.md).
     L'ancienne version subsiste, ce qui vous permet de vérifier ce que le client a reçu.
 
     Le numéro suit la version la plus élevée, même archivée : son numéro n'est pas réutilisé. Après
@@ -896,11 +897,12 @@ l'accepte en ligne — Nimble en crée un lui-même :
 |---|---|
 | **Numéro** | Le numéro suivant de votre série de projets. Si vous n'avez pas défini de série, le numéro du devis |
 | **Nom** | L'**Objet** du devis, si vous utilisez cette fonction. Sinon, la première ligne de la note sur le devis. Si elle est vide aussi, le nom du client et le numéro du devis |
-| **Client** et **adresse du chantier** | Le client du devis et son adresse |
+| **Client** et **adresse du chantier** | Le client du devis, et l'adresse choisie sur le devis. Si vous n'en avez pas choisi, ou une adresse de facturation, l'adresse principale du client |
+| **Préparation** | La liste standard de votre [préparation du chantier](../administration/site-preparation.md) |
 
 Si une autre version ou variante du même devis est déjà liée à un projet, le devis rejoint ce projet. Nimble indique
-à quel projet le devis est lié. Complétez ensuite sur la fiche du projet ce qui manque encore : la vraie
-adresse du chantier, le responsable, la phase.
+à quel projet le devis est lié. Complétez ensuite sur la fiche du projet ce qui manque encore, comme
+le responsable et la phase, et vérifiez l'adresse du chantier.
 
 ### Commander à l'atelier
 
@@ -977,6 +979,9 @@ Un échéancier de facturation permet à Nimble de préparer les factures d'un d
 - **Au début** : un acompte le premier jour où le projet figure sur le [planning](../work/planning.md).
 - **Solde à la réception** : la facture finale, qui déduit les acomptes, à la date de réception du projet.
 
+Si le client accepte un deuxième devis sur un projet déjà en cours, son échéancier attend son propre travail : seuls un jour planifié
+ou une réception à partir du jour de l'acceptation comptent.
+
 À chaque moment, Nimble prépare la facture **en brouillon**, avec une tâche **Facture à émettre** pour le responsable du projet
 (sinon pour la personne qui a envoyé le devis). Vous l'émettez vous-même. Dès que vous finalisez la facture, Nimble clôture cette
 tâche automatiquement.
@@ -1003,7 +1008,8 @@ lieu.
       S'il y a déjà 30 % et que l'étape demande 30 %, Nimble ne crée rien et note *Déjà couvert*.
     - La facture finale attend qu'aucun acompte ne soit plus en brouillon, car elle ne déduit que les acomptes finalisés.
     - Si une étape n'est pas possible (par exemple pour un projet facturé par état d'avancement), la raison figure sous le champ et
-      Nimble ne réessaie pas chaque nuit.
+      le responsable du projet reçoit une tâche **Facture non préparée**. Nimble ne réessaie pas cette étape.
+    - Si une étape échoue à cause d'une brève panne, Nimble la réessaie automatiquement la nuit suivante.
 
 Si vous émettez une facture qui fait dépasser au projet le montant convenu, Nimble vous le signale d'abord, avec le montant en trop,
 et vous demande si vous voulez l'**émettre quand même**. Les travaux supplémentaires sans devis existent : Nimble avertit donc, mais ne

@@ -27,7 +27,7 @@ Bovenaan staat de omzet excl. btw van de periode en het aantal facturen. Daarond
 
 - **Omzet per klant**: de omzet excl. btw en het aantal facturen per klant, hoogste eerst.
 - **Omzet per artikel**: het aantal en de omzet excl. btw per artikel, hoogste eerst. Enkel regels met een artikel tellen; een vrije
-  tekstregel niet.
+  tekstregel niet. Een regel met een negatief aantal, bijvoorbeeld teruggenomen materiaal, gaat ervan af.
 
 Een factuur in klad en een geannuleerde factuur tellen niet. Een creditnota telt negatief. Dat is dezelfde regel als op het
 [dashboard](../getting-started/dashboard.md).
