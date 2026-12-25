@@ -18,7 +18,7 @@ Cliquez sur **CRM → Relations** dans la barre latérale.
 | **Langue** | La langue des documents de cette relation |
 | **Type** | Badges Client / Fournisseur |
 | **Téléphone** | Le numéro fixe de la relation |
-| **E-mail** | L'adresse e-mail générale |
+| **E-mail** | L'adresse e-mail générale. Affichez cette colonne avec **Choisir les colonnes** au-dessus de la liste |
 | **Créé le** | Date de création de la fiche |
 
 ![La liste des relations avec les colonnes Nom, Numéro de TVA, Commune, Langue, Type et Créé le.](images/relaties-lijst-fr.png)

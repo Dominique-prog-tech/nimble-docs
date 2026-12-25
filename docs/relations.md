@@ -18,7 +18,7 @@ Klik in de zijbalk op **CRM → Relaties**.
 | **Taal** | De documenttaal van deze relatie |
 | **Type** | Badges Klant / Leverancier |
 | **Telefoon** | Het vaste nummer van de relatie |
-| **E-mail** | Het algemene e-mailadres |
+| **E-mail** | Het algemene e-mailadres. Zet deze kolom aan met **Kolommen kiezen** boven de lijst |
 | **Aangemaakt** | Wanneer de fiche is aangemaakt |
 
 ![De relatielijst met de kolommen Naam, Btw-nummer, Gemeente, Taal, Type en Aangemaakt.](images/relaties-lijst.png)
