@@ -74,7 +74,8 @@ Ouvrez **Vérification en deux étapes**, cliquez sur **Désactiver** et confirm
 ## Questions fréquentes
 
 **J'ai perdu mon téléphone.**
-Connectez-vous avec un code de récupération. Si vous ne les avez plus, demandez de l'aide à votre administrateur.
+Connectez-vous avec un code de récupération. Si vous ne les avez plus, demandez à votre administrateur de désactiver la vérification
+en deux étapes pour vous. Connectez-vous ensuite avec votre mot de passe et réactivez-la avec votre nouveau téléphone.
 
 **Le bouton Se connecter avec une clé d'accès ne fait rien sur mon appareil.**
 Tous les navigateurs ne prennent pas en charge les clés d'accès ; Nimble l'indique alors. Connectez-vous avec votre

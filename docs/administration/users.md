@@ -69,6 +69,8 @@ Klik op **⋯** in de rij van de gebruiker:
   haalt en doorgeeft.
 - **Reset-link** — u krijgt een herstel-link die de gebruiker zelf een wachtwoord laat kiezen. De link werkt
   één keer.
+- **Tweestapsverificatie uitzetten…** — enkel bij een gebruiker die ze aan heeft (kolom **2FA**), voor wie zijn telefoon én zijn
+  herstelcodes kwijt is. Zie [Een collega raakt niet meer binnen](#een-collega-raakt-niet-meer-binnen).
 - **Koppelen** — enkel bij een gebruiker die nog niet aan ADM One gekoppeld is.
 - **Ontgrendelen** — enkel bij een vergrendelde gebruiker; heft de vergrendeling op.
 - **Deactiveren** / **Activeren** — sluit iemand uit of laat hem weer binnen. Deactiveren vraagt eerst een
@@ -81,7 +83,19 @@ Er is geen actie om een gebruiker te verwijderen. Wie vertrekt, deactiveert u.
 Wie het wachtwoord kwijt is, hoeft niet bij u aan te kloppen. Op het aanmeldscherm staat **Wachtwoord vergeten?**:
 na het invullen van het e-mailadres volgt een mail met een link om zelf een nieuw wachtwoord te kiezen. De link is
 één uur geldig en werkt één keer. Nimble geeft altijd hetzelfde antwoord, ook voor een adres dat geen account heeft, en
-stuurt niets naar een gedeactiveerde gebruiker.
+stuurt niets naar een gedeactiveerde gebruiker. Wie na te veel foute pogingen geblokkeerd is, krijgt de mail ook, en een nieuw
+wachtwoord heft die blokkering op.
+
+## Een collega raakt niet meer binnen
+
+Is iemand zijn telefoon én zijn herstelcodes kwijt, dan zet u de tweestapsverificatie voor die persoon uit:
+
+1. Ga eerst na dat de vraag echt van die persoon komt, bijvoorbeeld door zelf te bellen.
+2. Klik op **⋯ → Tweestapsverificatie uitzetten…** en bevestig.
+3. De persoon meldt zich aan met het wachtwoord en zet de tweestapsverificatie opnieuw aan met de nieuwe telefoon.
+
+De koppeling met de telefoon, de herstelcodes en de passkeys verdwijnen, en open sessies eindigen binnen vijf minuten. De persoon krijgt
+er een mail over. Lukt dat niet, dan zegt Nimble dat u de persoon zelf moet verwittigen.
 
 ## Koppelingen controleren
 

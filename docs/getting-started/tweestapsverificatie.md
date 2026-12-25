@@ -68,7 +68,8 @@ Open **Tweestapsverificatie**, klik op **Uitschakelen** en bevestig met uw wacht
 ## Veelgestelde vragen
 
 **Ik ben mijn telefoon kwijt.**
-Meld u aan met een herstelcode. Hebt u die niet meer, vraag dan uw beheerder om hulp.
+Meld u aan met een herstelcode. Hebt u die niet meer, vraag dan uw beheerder om de tweestapsverificatie voor u uit te zetten.
+Daarna meldt u zich aan met uw wachtwoord en zet u ze opnieuw aan met uw nieuwe telefoon.
 
 **De knop Aanmelden met een passkey doet niets op mijn toestel.**
 Niet elke browser ondersteunt passkeys; Nimble zegt dat dan. Meld u aan met uw wachtwoord en uw code.

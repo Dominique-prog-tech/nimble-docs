@@ -70,6 +70,9 @@ Cliquez sur **⋯** dans la ligne de l'utilisateur :
   transmettez.
 - **Lien de réinit.** — vous obtenez un lien de récupération qui laisse l'utilisateur choisir lui-même son mot
   de passe. Le lien fonctionne une seule fois.
+- **Désactiver la vérification en deux étapes…** — uniquement pour un utilisateur chez qui elle est activée (colonne **2FA**), quand il a
+  perdu à la fois son téléphone et ses codes de récupération. Voir
+  [Un collègue n'arrive plus à se connecter](#un-collegue-narrive-plus-a-se-connecter).
 - **Lier** — uniquement pour un utilisateur pas encore lié à ADM One.
 - **Déverrouiller** — uniquement pour un utilisateur verrouillé ; lève le verrouillage.
 - **Désactiver** / **Activer** — exclut quelqu'un ou lui rend l'accès. Désactiver demande d'abord une
@@ -82,7 +85,19 @@ Il n'y a pas d'action pour supprimer un utilisateur. Quelqu'un qui s'en va, vous
 Quiconque a perdu son mot de passe ne doit pas passer par vous. L'écran de connexion propose **Mot de passe oublié ?** :
 après avoir saisi l'adresse e-mail, un e-mail arrive avec un lien pour choisir soi-même un nouveau mot de passe. Le lien
 est valable une heure et ne fonctionne qu'une seule fois. Nimble donne toujours la même réponse, même pour une adresse
-sans compte, et n'envoie rien à un utilisateur désactivé.
+sans compte, et n'envoie rien à un utilisateur désactivé. Une personne bloquée après trop de tentatives erronées reçoit aussi l'e-mail, et
+un nouveau mot de passe lève ce blocage.
+
+## Un collègue n'arrive plus à se connecter
+
+Si quelqu'un a perdu son téléphone et ses codes de récupération, désactivez la vérification en deux étapes pour cette personne :
+
+1. Vérifiez d'abord que la demande vient bien d'elle, par exemple en l'appelant vous-même.
+2. Cliquez sur **⋯ → Désactiver la vérification en deux étapes…** et confirmez.
+3. La personne se connecte avec son mot de passe et réactive la vérification en deux étapes avec son nouveau téléphone.
+
+Le lien avec le téléphone, les codes de récupération et les clés d'accès disparaissent, et les sessions ouvertes prennent fin dans les cinq
+minutes. La personne en est informée par e-mail. Si cela ne réussit pas, Nimble vous demande de la prévenir vous-même.
 
 ## Vérifier les liaisons
 
