@@ -112,5 +112,8 @@ Dit scherm is een **overzicht**: het toont wat er wacht en hoelang al. Dubbelkli
 te openen. Daar zet u de stand op **Goedgekeurd** of **Geweigerd**, en vult u in wanneer en door wie er
 beslist is. Zie [Werkbonnen](work-sheets.md#het-meerwerk-beschrijven-en-beslissen).
 
+Staat het meerwerk al op een vorderingsstaat, dan zegt de werkbon dat zodra u **Geweigerd** kiest. Weigeren haalt het daar niet weg: zie
+[Een post aanpassen of verwijderen](../sales/progress-reports.md#een-post-aanpassen-of-verwijderen).
+
 Zo blijft er één plek waar een meerwerk beschreven en beslist wordt, en één plek waar u ziet wat er
 openstaat.

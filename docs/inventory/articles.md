@@ -426,8 +426,8 @@ daarna verschijnt het tabblad.
 Zo werkt u ermee:
 
 1. Kies onderaan een leverancier in **— zoek een leverancier —** en klik **Toevoegen**. De eerste leverancier
-   wordt meteen de voorkeur.
-2. Vul de **code** en de **aankoopprijs** in.
+   wordt meteen de voorkeur en krijgt de aankoopprijs van het artikel mee.
+2. Vul de **code** in en kijk de **aankoopprijs** na.
 3. Wilt u bij een andere leverancier kopen, vink dan bij die leverancier **Voorkeur** aan. De aankoopprijs op
    het tabblad Algemeen volgt mee.
 4. Klik **Bewaren**. De leveranciers worden samen met de rest van de fiche bewaard; met **Annuleren** blijft
@@ -435,6 +435,9 @@ Zo werkt u ermee:
 
 Met **Regel verwijderen** haalt u een leverancier weg. Haalt u alle leveranciers weg, dan blijft de
 laatste aankoopprijs staan en vult u ze weer zelf in op het tabblad Algemeen.
+
+Heeft de voorkeursleverancier nog geen prijs, dan wordt de aankoopprijs van het artikel leeg wanneer u bewaart. Een zin onder de lijst
+zegt dat vooraf, ook als u de prijzen niet mag zien.
 
 !!! info "Precies één voorkeursleverancier"
     Heeft een artikel leveranciers, dan moet er precies één de voorkeur hebben: zijn prijs is de kostprijs.

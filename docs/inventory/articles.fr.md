@@ -438,8 +438,8 @@ enregistrez d'abord la fiche ; l'onglet apparaît ensuite.
 Voici comment procéder :
 
 1. Choisissez un fournisseur en bas dans **— cherchez un fournisseur —** et cliquez sur **Ajouter**. Le
-   premier fournisseur devient aussitôt le préféré.
-2. Saisissez le **code** et le **prix d'achat**.
+   premier fournisseur devient aussitôt le préféré et reprend le prix d'achat de l'article.
+2. Saisissez le **code** et vérifiez le **prix d'achat**.
 3. Pour acheter chez un autre fournisseur, cochez **Préféré** chez ce fournisseur. Le prix d'achat de
    l'onglet Général suit.
 4. Cliquez sur **Enregistrer**. Les fournisseurs sont enregistrés avec le reste de la fiche ; avec
@@ -447,6 +447,9 @@ Voici comment procéder :
 
 **Supprimer la ligne** retire un fournisseur. Si vous retirez tous les fournisseurs, le dernier prix
 d'achat reste en place et vous le saisissez à nouveau vous-même dans l'onglet Général.
+
+Si le fournisseur préféré n'a pas encore de prix, le prix d'achat de l'article devient vide à l'enregistrement. Une phrase sous la liste
+l'indique au préalable, même si vous ne pouvez pas voir les prix.
 
 !!! info "Exactement un fournisseur préféré"
     Si un article a des fournisseurs, exactement un doit être le préféré : son prix est le prix de revient.

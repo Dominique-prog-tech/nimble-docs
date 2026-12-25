@@ -191,6 +191,18 @@ De knoppen staan onderaan rechts, in deze volgorde:
 Ontbreekt er nog iets verplichts wanneer u op **Bewaren** klikt, dan verschijnt bovenaan de fiche een melding
 die zegt welk veld. Verplichte velden herkent u aan het rode sterretje.
 
+### Een ingevulde regel onderaan
+
+Vulde u op een factuur, bestelling, leveringsbon of werkbon onderaan nog een regel in zonder ze toe te voegen, dan vraagt **Bewaren**
+wat ermee moet gebeuren: **Toevoegen en bewaren** of **Niet toevoegen**. Is de regel niet volledig, dan zegt Nimble wat er ontbreekt en
+kiest u **Bewaren zonder die regel** of **Terug**.
+
+### Met twee in hetzelfde stuk
+
+Bewaarde een collega dezelfde fiche terwijl u ze open had, dan krijgt u een melding en bewaart Nimble uw versie niet: anders zou zijn
+werk verdwijnen. Dat geldt ook als hij enkel een regel of enkel de uren wijzigde. Laad de pagina opnieuw en breng uw wijziging
+opnieuw aan.
+
 !!! warning "Verwijderen gaat naar de prullenbak"
     Klikt u op **Verwijderen**, dan verschijnt de vraag *"Verwijderen?"* met de naam van het record erbij. Het
     verdwijnt uit de lijst en **blijft bewaard**; u haalt het terug uit de **Prullenbak**.

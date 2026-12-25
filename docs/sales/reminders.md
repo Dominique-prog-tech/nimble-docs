@@ -176,6 +176,8 @@ Elk kwartier kijkt Nimble welke aanmaningen kunnen vertrekken. Alles moet kloppe
 - het niveau staat aangevinkt, de factuur verviel op of na **Automatisch vanaf**, ze staat niet buiten de aanmaningen, de klant
   staat niet op **Geen automatische aanmaningen**, er staat geen creditnota op die nog niet verrekend is, en de klant heeft een
   geldig e-mailadres;
+- de factuur **kwam aan**: mislukte haar laatste verzending via Peppol, dan vertrekt er niets. Verstuur ze dan eerst opnieuw. Maakt u
+  zelf een aanmaning voor zo'n factuur, dan waarschuwt Nimble;
 - de **bank is vandaag opgehaald** en er wacht **geen betaling op afpunten** voor deze factuur.
 
 Die laatste voorwaarde is er om een klant die al betaalde, geen aanmaning te sturen. Zonder bankkoppeling weet Nimble dat niet,

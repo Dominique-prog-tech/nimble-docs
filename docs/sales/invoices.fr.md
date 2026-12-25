@@ -50,6 +50,8 @@ Au-dessus de la liste figurent :
   **Notes de crédit uniquement**, **Factures avec garantie** ou **Garantie possible (5 % ouvert)**. **Factures ouvertes**
   affiche uniquement les factures sur lesquelles il reste quelque chose à payer, garantie retenue comprise. Les notes de
   crédit n'y figurent pas.
+  Si votre entreprise envoie ses factures via Peppol, **Non livrées via Peppol** y figure aussi : les factures et notes de crédit
+  dont le dernier envoi a échoué.
 - **Exporter**, les boutons de filtre et le champ de recherche.
 
 Pour une facture émise avec un solde ouvert, un bouton avec une coche figure à droite, **Marquer comme payée** (ce nom
@@ -137,6 +139,9 @@ facture au client et les [rappels](reminders.md) pour cette facture.
     de délai propre, celui de la [fiche d'entreprise](../settings/company-profile.md) s'applique. S'il n'y a
     de délai nulle part, le champ reste vide et un texte indique que vous devez compléter l'échéance
     vous-même. Sans échéance, la facture ne peut pas être finalisée.
+
+    Si vous modifiez ensuite la date de facture, l'échéance suit tant qu'elle est encore la proposition. Si vous l'avez choisie
+    vous-même ou vidée, elle reste telle quelle. Si elle précède la date de facture, une phrase rouge sous le champ l'indique.
 
 !!! warning "La date de la prestation n'est pas un champ ordinaire"
     Si la date à laquelle vous avez livré diffère de la date de facture, cette date **doit** figurer sur
@@ -326,6 +331,7 @@ Nimble refuse, en indiquant pourquoi, lorsque :
 - la facture n'a aucune ligne, ou seulement des lignes de titre et des lignes vides ;
 - une ligne n'a pas de prix unitaire — indiquez un prix, ou 0 si la ligne est réellement gratuite ;
 - aucune date d'échéance n'est complétée ;
+- la date d'échéance précède la date de facture ;
 - le total d'une facture est négatif, par exemple parce que l'acompte déduit dépasse ce qui reste à facturer. Ce que le
   client récupère se met sur une note de crédit ;
 - la facture n'a pas encore de numéro et sa date tombe dans une autre année qu'aujourd'hui — le numéro provient de la
@@ -365,6 +371,10 @@ la pièce jointe factuur-F-2026-0001.pdf, et les boutons Envoyer et Annuler.](..
 | **À** | L'adresse e-mail du client, que vous pouvez modifier. Séparez plusieurs adresses par un point-virgule : à partir de la deuxième, elles sont mises en copie. Si le client a une [adresse e-mail pour les factures](../relations.md#ladresse-e-mail-pour-les-factures), c'est elle qui y figure |
 | **Objet** et **Texte** | Du modèle de mail **Facture au client** ou **Note de crédit au client** (voir [Modèles de mail](../settings/mail-templates.md)), dans la **langue des documents** du client. Le numéro, le montant, l'échéance et la communication sont déjà remplis ; pour une note de crédit, la facture qu'elle corrige. Avec **Modifier le texte**, vous adaptez le texte pour cet e-mail seulement |
 | **Pièce jointe** | La facture en pdf, la même que dans l'aperçu avant impression |
+
+Si une partie est déjà payée, le texte indique ce qui a été payé et ne demande que le solde, comme le document et le code QR. Si tout est
+payé, le texte dit que le client n'a plus rien à faire. Si votre propre modèle de mail demande encore le montant total, la fenêtre vous
+avertit : vérifiez alors le texte avant l'envoi. Voir la variable `{{betaalzin}}` dans [Modèles de mail](../settings/mail-templates.md#variables).
 
 Cliquez sur **Envoyer**. Ensuite :
 
@@ -453,6 +463,8 @@ dans la fiche société, Nimble vérifie à l'ouverture de la fenêtre si le cli
 Après l'envoi, la fiche indique sous **Envoyée** *Peppol* avec le statut de livraison : **Acceptée par le réseau**, puis en
 général dans la minute **Livrée**. Le statut est mis à jour chaque fois que vous ouvrez la facture, et chaque nuit. Le fichier
 envoyé figure sous **Journal** › **Pièces jointes**. Si la livraison échoue ou si le destinataire refuse, le motif est indiqué et vous pouvez renvoyer.
+La personne qui a envoyé la facture reçoit alors aussi une [tâche](../crm/tasks.md) avec ce motif ; un nouvel envoi la coche. Tant
+que le dernier envoi a échoué, aucun rappel automatique ne part pour cette facture.
 Une même facture ne part jamais deux fois : si vous la proposez à nouveau pendant que le premier envoi est en cours, vous
 récupérez ce premier envoi, et Nimble indique qu'elle était déjà partie.
 

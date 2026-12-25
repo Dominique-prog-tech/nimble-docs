@@ -79,6 +79,8 @@ document, échéancier de facturation).
 | **Valable jusqu'au** | Facultatif. Jusqu'à quand votre prix s'applique. Un nouveau devis reçoit une proposition : la date plus le nombre de jours sous **Nouveau devis valable (jours)** sur la [fiche entreprise](../settings/company-profile.md#parametres-financiers). Si vous déplacez la date, la proposition suit. Une date que vous choisissez vous-même ou que vous videz reste telle quelle |
 | **Décision attendue** | Uniquement avec la fonction **Décision attendue sur les devis** activée. Quand le client devrait décider, par exemple après un appel. Le client ne voit pas cette date : si vous ne modifiez que ce champ sur un devis envoyé, Enregistrer ne demande pas de nouvelle version. L'[aperçu des ventes](statistics.md#decisions-attendues) compte les devis par mois ; la liste des devis reçoit une colonne pour ce champ |
 | **Votre référence** | Facultatif. La référence du client : son numéro de bon de commande, son dossier ou son chantier. Elle figure sur le devis près des dates et suit vers la facture et vers un nouvel état d'avancement. Vous pouvez encore la compléter après l'acceptation — le client envoie souvent son bon de commande avec son accord. Sur un devis accepté, elle est enregistrée aussitôt |
+| **Objet** | Uniquement avec la fonction **Objet sur les devis**. Une courte description, par exemple *Remplacement de la chaudière*. Vous la voyez dans la liste et sur le tableau, et la recherche retrouve le devis grâce à elle. Le client ne voit pas l'objet |
+| **Note sur le devis** | Facultatif. Ce texte figure au bas du devis du client, par exemple une condition ou une explication |
 | **Vendeur** | La personne au nom de laquelle le devis figure dans les [statistiques](statistics.md#marges). Un nouveau devis reçoit une proposition : le vendeur du lead, sinon le responsable de ce lead, sinon le vendeur du projet choisi, sinon vous-même. Une nouvelle version reprend le vendeur, tout comme le projet lors de l'acceptation. Sur un devis accepté, vous pouvez encore le modifier ; il est enregistré aussitôt |
 | **Prix sur le document** | La manière dont les prix figurent sur le document : **Par ligne**, **Uniquement par bloc** ou **Uniquement le total**. Un nouveau devis reprend le choix de la [fiche d'entreprise](../settings/company-profile.md). Voir [Prix sur le document](#prix-sur-le-document) |
 | **Photos des articles sur le devis** | Place sur le document, pour chaque ligne avec un article, la photo de cet article |
@@ -133,6 +135,9 @@ radiateurs et huit robinets de radiateur — et en bas le sous-total du bloc de 
 
 - **+ Ajouter un bloc** (sous le dernier bloc) crée un nouveau bloc.
 - Le **titre** du bloc se saisit en haut. Si vous le laissez vide, le devis n'affiche pas de titre.
+- Un bloc avec un titre mais sans lignes est un **titre** : *Rez-de-chaussée* au-dessus des blocs *Électricité* et *Sanitaire* figure
+  ainsi sur le devis du client, sans montant. Si rien ne suit un tel bloc, le titre ne figure pas sur le document. Sous chaque bloc vide,
+  vous lisez ce qui se passe.
 - Cocher **sous-total** affiche le total de ce bloc sous les lignes, comme *Sous-total du bloc*.
 - Le ✕ rouge à côté du titre supprime le bloc avec ses lignes. Ce bouton apparaît dès qu'il y a plus d'un
   bloc.
@@ -886,7 +891,7 @@ l'accepte en ligne — Nimble en crée un lui-même :
 | | Ce que reçoit le nouveau projet |
 |---|---|
 | **Numéro** | Le numéro suivant de votre série de projets. Si vous n'avez pas défini de série, le numéro du devis |
-| **Nom** | La première ligne de la note du devis. Si elle est vide, le nom du client et le numéro du devis |
+| **Nom** | L'**Objet** du devis, si vous utilisez cette fonction. Sinon, la première ligne de la note sur le devis. Si elle est vide aussi, le nom du client et le numéro du devis |
 | **Client** et **adresse du chantier** | Le client du devis et son adresse |
 
 Si une autre version ou variante du même devis est déjà liée à un projet, le devis rejoint ce projet. Nimble indique

@@ -110,6 +110,9 @@ enkel de variabelen die in het gekozen sjabloon werken.
 | `{{leverancier}}` | Naam van de leverancier | Bestelbon, prijsaanvraag, reclamatie |
 | `{{leverdatum}}` | De gewenste leverdatum van de bestelling, of *in overleg* | Bestelbon |
 | `{{mededeling}}` | De gestructureerde mededeling voor de betaling, of het factuurnummer als er geen is | Factuur |
+| `{{betaald}}` | Wat er al op de factuur betaald is | Factuur |
+| `{{openstaand}}` | Wat er op de factuur nog te betalen is | Factuur |
+| `{{betaalzin}}` | De zin die om betaling vraagt: het hele bedrag, enkel het restbedrag, of dat de factuur betaald is | Factuur |
 | `{{bij_factuur}}` | De factuur die de creditnota rechtzet: haar nummer, of het nummer en de datum van een factuur buiten Nimble | Creditnota |
 | `{{antwoord_voor}}` | Tegen wanneer u het antwoord op de prijsaanvraag wilt | Prijsaanvraag |
 | `{{bezoek}}` | De omschrijving van het onderhoudsbezoek | Onderhoud |

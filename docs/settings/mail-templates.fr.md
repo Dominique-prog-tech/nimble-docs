@@ -108,6 +108,9 @@ montre que les variables qui fonctionnent dans le modèle choisi.
 | `{{leverancier}}` | Nom du fournisseur | Bon de commande, demande de prix, réclamation |
 | `{{leverdatum}}` | La date de livraison souhaitée de la commande, ou *à convenir* | Bon de commande |
 | `{{mededeling}}` | La communication structurée pour le paiement, ou le numéro de facture s'il n'y en a pas | Facture |
+| `{{betaald}}` | Ce qui a déjà été payé sur la facture | Facture |
+| `{{openstaand}}` | Ce qui reste à payer sur la facture | Facture |
+| `{{betaalzin}}` | La phrase qui demande le paiement : le montant total, uniquement le solde, ou que la facture est payée | Facture |
 | `{{bij_factuur}}` | La facture que la note de crédit corrige : son numéro, ou le numéro et la date d'une facture hors Nimble | Note de crédit |
 | `{{antwoord_voor}}` | La date à laquelle vous souhaitez la réponse à la demande de prix | Demande de prix |
 | `{{bezoek}}` | La description de la visite d'entretien | Entretien |

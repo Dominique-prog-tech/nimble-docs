@@ -114,5 +114,8 @@ ligne pour ouvrir le bon de travail. C'est là que vous mettez l'état sur **App
 vous indiquez quand et par qui la décision a été prise. Voir
 [Bons de travail](work-sheets.md).
 
+Si les travaux figurent déjà sur un état d'avancement, le bon de travail l'indique dès que vous choisissez **Refusé**. Refuser ne les
+retire pas de l'état : voir [Modifier ou supprimer un poste](../sales/progress-reports.md#modifier-ou-supprimer-un-poste).
+
 Il reste ainsi un seul endroit où un travail supplémentaire est décrit et décidé, et un seul endroit où
 vous voyez ce qui reste ouvert.

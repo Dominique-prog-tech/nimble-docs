@@ -122,8 +122,15 @@ Cliquez sur le crayon à côté de la description d'un poste. La fenêtre **Modi
 Cliquez sur **Appliquer**, puis sur **Enregistrer**.
 
 Un poste sur lequel rien n'a encore été facturé et dont le cumulé est à 0 a, à côté du crayon, une croix rouge : elle
-le supprime. Des travaux supplémentaires ne se suppriment pas sur l'état : passez-les à **Refusé** (voir
-[Travaux supplémentaires](../work/extra-work.md)), sinon l'état suivant les reprend.
+le supprime. Des travaux supplémentaires approuvés ne se suppriment pas sur l'état, car l'état suivant les
+reprendrait.
+
+Si le client refuse des travaux supplémentaires qui figurent déjà sur l'état, passez-les à **Refusé** sur le bon de travail (voir
+[Travaux supplémentaires](../work/extra-work.md)). Le poste porte alors une étiquette jaune sur l'état :
+
+- Si rien n'a encore été facturé, supprimez le poste avec la croix rouge.
+- Si une partie a déjà été facturée, mettez le cumulé à 0. Cet état déduit alors le montant, et un état suivant ne reprend plus le
+  poste.
 
 !!! note "Un devis avec une remise"
     La remise d'une ligne suit vers le poste : chaque montant de l'état est après remise. Une remise globale figure sur
@@ -142,8 +149,9 @@ Une **moins-value** est un poste supplémentaire avec un prix unitaire négatif,
 meuble de salle de bain que le client fournit lui-même.
 
 !!! note "Un état à zéro ou moins"
-    Si, à cause d'une moins-value, un état ne facture rien ou moins que le précédent, **Facturer** ne crée pas de
-    facture. Il en indique la raison : un état qui facture moins que le précédent est une note de crédit.
+    Si, à cause d'une moins-value, un état facture moins que le précédent, **Créer une note de crédit** figure à la place de
+    **Facturer**. Voir [Un état inférieur au précédent](#un-etat-inferieur-au-precedent). S'il arrive exactement à zéro, il n'y
+    a rien à facturer et Nimble l'indique.
 
 ### Reprendre de nouveaux postes
 
@@ -233,6 +241,20 @@ joint à la facture. La **Référence** de l'état arrive sur la facture dans **
 au maximum. Le numéro de facture est attribué lorsque vous finalisez la facture — voir [Factures](invoices.md).
 
 Si vous supprimez le brouillon de facture, l'état redevient **Approuvé** et peut être facturé à nouveau.
+
+### Un état inférieur au précédent
+
+Si un état approuvé est inférieur au précédent, le client récupère de l'argent. Une phrase jaune indique combien, et **Créer une note
+de crédit** figure en bas. Le bouton crée un **brouillon de note de crédit** avec la différence, sur la dernière facture issue d'un
+état antérieur où le montant tient. Vérifiez-le et finalisez-le. **Vers la note de crédit** l'ouvre à nouveau par la suite.
+
+Si la facture de l'état précédent est encore un brouillon, finalisez-la d'abord : une note de crédit renvoie à une facture émise.
+
+### Un état antérieur encore ouvert
+
+Si vous créez un nouvel état, ou en facturez un, alors qu'un état antérieur est approuvé mais pas encore facturé ou crédité, Nimble
+affiche la fenêtre **État précédent pas encore réglé** avec le montant. Ce montant n'arrive pas de lui-même sur une facture suivante.
+Cliquez sur **Annuler** et traitez d'abord cet état, ou choisissez **Continuer quand même**.
 
 ### Refacturer après une note de crédit
 

@@ -176,6 +176,8 @@ Tous les quarts d'heure, Nimble regarde quels rappels peuvent partir. Tout doit 
 - le niveau est coché, la facture est échue à partir du **Automatique à partir du**, elle n'est pas exclue des rappels, le client
   n'est pas sur **Pas de rappels automatiques**, aucune note de crédit non imputée ne figure dessus, et le client a une adresse
   e-mail valide ;
+- la facture **est arrivée** : si son dernier envoi via Peppol a échoué, rien ne part. Renvoyez-la d'abord. Si vous préparez vous-même
+  un rappel pour une telle facture, Nimble vous avertit ;
 - la **banque a été récupérée aujourd'hui** et **aucun paiement n'attend d'être pointé** pour cette facture.
 
 Cette dernière condition évite d'envoyer un rappel à un client qui a déjà payé. Sans liaison bancaire, Nimble ne le sait pas, et

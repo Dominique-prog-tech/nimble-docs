@@ -78,6 +78,8 @@ facturatieschema).
 | **Geldig tot** | Optioneel. Tot wanneer uw prijs geldt. Een nieuwe offerte krijgt een voorstel: de datum plus het aantal dagen bij **Nieuwe offerte geldig (dagen)** op de [bedrijfsfiche](../settings/company-profile.md#financiele-instellingen). Verzet u de datum, dan schuift het voorstel mee. Een datum die u zelf kiest of leegmaakt, blijft staan |
 | **Verwachte beslissing** | Enkel met de functie **Verwachte beslissing op offertes** aan. Wanneer de klant zou beslissen, bijvoorbeeld na een telefoon. De klant ziet deze datum niet: wijzigt u enkel dit veld op een verstuurde offerte, dan vraagt Bewaren geen nieuwe versie. Het [verkoopoverzicht](statistics.md#verwachte-beslissingen) telt de offertes per maand; de offertelijst krijgt er een kolom voor |
 | **Uw referentie** | Optioneel. Het kenmerk van de klant: zijn bestelbonnummer, dossier of werf. Het staat op de offerte bij de datums en gaat mee naar de factuur en naar een nieuwe vorderingsstaat. U kunt het ook na het aanvaarden nog invullen — de klant stuurt zijn bestelbon vaak samen met zijn akkoord. Op een aanvaarde offerte wordt het meteen bewaard |
+| **Onderwerp** | Enkel met de functie **Onderwerp op offertes** aan. Een korte omschrijving, bijvoorbeeld *Vervanging ketel*. U ziet ze in de lijst en op het bord en vindt de offerte ermee terug in het zoekvenster. De klant ziet het onderwerp niet |
+| **Notitie op de offerte** | Optioneel. Deze tekst staat onderaan op de offerte van de klant, bijvoorbeeld een voorwaarde of een woord uitleg |
 | **Verkoper** | Op wiens naam de offerte in de [statistieken](statistics.md#marges) staat. Een nieuwe offerte krijgt een voorstel: de verkoper van de lead, anders de verantwoordelijke van die lead, anders de verkoper van het gekozen project, anders uzelf. Een nieuwe versie en het project bij de aanvaarding nemen de verkoper over. Op een aanvaarde offerte kunt u hem nog wijzigen; dat wordt meteen bewaard |
 | **Prijzen op het blad** | Hoe de prijzen op het document staan: **Per regel**, **Enkel per blok** of **Enkel het totaal**. Een nieuwe offerte neemt de keuze van de [bedrijfsfiche](../settings/company-profile.md). Zie [Prijzen op het blad](#prijzen-op-het-blad) |
 | **Foto's van de artikelen op de offerte** | Zet bij elke regel met een artikel de foto van dat artikel op het document |
@@ -129,6 +131,9 @@ acht radiatoren en acht radiatorkranen — en onderaan het Subtotaal blok van �
 
 - **+ Blok toevoegen** (onder het laatste blok) maakt een nieuw blok.
 - De **kop** van het blok typt u bovenin. Laat u die leeg, dan toont de offerte geen kop.
+- Een blok met een kop maar zonder regels is een **titel**: *Gelijkvloers* boven de blokken *Elektriciteit* en *Sanitair* staat zo op de
+  offerte van de klant, zonder bedrag. Staat er na zo'n blok niets meer, dan komt de titel niet op het blad. Onder elk leeg blok leest u
+  wat er gebeurt.
 - **subtotaal** aanvinken toont het totaal van dat blok onder de regels, als *Subtotaal blok*.
 - Het rode ✕ naast de kop verwijdert het blok met zijn regels. Die knop staat er zodra er meer dan één blok
   is.
@@ -868,7 +873,7 @@ aanvaardt — dan maakt Nimble er zelf een aan:
 | | Wat het nieuwe project krijgt |
 |---|---|
 | **Nummer** | Het volgende nummer uit uw projectreeks. Hebt u geen projectreeks ingesteld, dan het offertenummer |
-| **Naam** | De eerste regel van de notitie van de offerte. Is die leeg, dan de klantnaam en het offertenummer |
+| **Naam** | Het **Onderwerp** van de offerte, als u die functie gebruikt. Anders de eerste regel van de notitie op de offerte. Is die ook leeg, dan de klantnaam en het offertenummer |
 | **Klant** en **werfadres** | De klant van de offerte en zijn adres |
 
 Hangt een andere versie of variant van dezelfde offerte al aan een project, dan komt de offerte bij dát project.

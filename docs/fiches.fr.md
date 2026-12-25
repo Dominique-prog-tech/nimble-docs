@@ -200,6 +200,18 @@ Les boutons se trouvent en bas à droite, dans cet ordre :
 S'il manque encore une donnée obligatoire lorsque vous cliquez sur **Enregistrer**, un message en haut de la
 fiche indique quel champ. Les champs obligatoires portent un astérisque rouge.
 
+### Une ligne remplie en bas
+
+Si vous avez encore rempli une ligne en bas d'une facture, d'une commande, d'un bon de livraison ou d'un bon de travail sans l'ajouter,
+**Enregistrer** demande ce qu'il faut en faire : **Ajouter et enregistrer** ou **Ne pas ajouter**. Si la ligne est incomplète, Nimble
+indique ce qui manque et vous choisissez **Enregistrer sans cette ligne** ou **Retour**.
+
+### À deux dans le même document
+
+Si un collègue a enregistré la même fiche pendant que vous l'aviez ouverte, vous recevez un message et Nimble n'enregistre pas votre
+version : sinon, son travail disparaîtrait. Cela vaut aussi s'il n'a modifié qu'une ligne ou que les heures. Rechargez la page et
+refaites votre modification.
+
 !!! warning "Supprimer envoie à la corbeille"
     Si vous cliquez sur **Supprimer**, la question « Supprimer ? » apparaît, avec le nom de
     l'enregistrement. Celui-ci disparaît de la liste et **reste conservé** ; vous le restaurez depuis la

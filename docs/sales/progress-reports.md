@@ -116,8 +116,14 @@ Klik op het potlood naast de omschrijving van een post. Het venster **Post aanpa
 Klik op **Toepassen** en daarna op **Bewaren**.
 
 Een post waarop nog niets gevorderd is en waarvan het cumulatief op 0 staat, heeft naast het potlood ook een rood
-kruisje: daarmee verwijdert u hem. Een meerwerk verwijdert u niet op de staat: zet het op **Geweigerd** (zie [Meerwerken](../work/extra-work.md)),
-anders neemt de volgende staat het opnieuw op.
+kruisje: daarmee verwijdert u hem. Goedgekeurd meerwerk verwijdert u niet op de staat, want de volgende staat zou het opnieuw opnemen.
+
+Weigert de klant meerwerk dat al op de staat staat, zet het dan op de werkbon op **Geweigerd** (zie [Meerwerken](../work/extra-work.md)).
+De post krijgt op de staat een geel label:
+
+- Is er nog niets van gevorderd, dan verwijdert u de post met het rode kruisje.
+- Is er al van gevorderd, zet dan het cumulatief op 0. Deze staat trekt het bedrag weer af, en een volgende staat neemt de post
+  niet meer over.
 
 !!! note "Een offerte met korting"
     De korting op een regel gaat mee naar de post: elk bedrag op de staat is na korting. Een korting op het geheel staat
@@ -136,8 +142,9 @@ offerte komt. Een volgende staat neemt hem over, zoals de andere posten.
 badkamermeubel dat de klant zelf levert.
 
 !!! note "Een staat van nul of lager"
-    Vordert een staat door minderwerk niets of minder dan de vorige, dan maakt **Factureren** geen factuur. Het zegt
-    dan waarom: een staat die minder vordert dan de vorige, is een creditnota.
+    Vordert een staat door minderwerk minder dan de vorige, dan staat er **Creditnota maken** in plaats van **Factureren**.
+    Zie [Een staat die lager uitkomt](#een-staat-die-lager-uitkomt). Komt ze precies op nul uit, dan valt er niets te
+    factureren en zegt Nimble dat.
 
 ### Nieuwe posten ophalen
 
@@ -226,6 +233,20 @@ als bijlage aan de factuur. De **Referentie** van de staat komt op de factuur bi
 100 tekens. Het factuurnummer komt wanneer u de factuur definitief maakt — zie [Facturen](invoices.md).
 
 Gooit u de kladfactuur weg, dan staat de staat weer op **Goedgekeurd** en kan ze opnieuw gefactureerd worden.
+
+### Een staat die lager uitkomt
+
+Komt een goedgekeurde staat lager uit dan de vorige, dan krijgt de klant geld terug. Een gele zin zegt hoeveel, en onderaan staat
+**Creditnota maken**. Dat maakt een **kladcreditnota** met het verschil, op de laatste factuur uit een eerdere staat waar het bedrag
+op past. Kijk ze na en maak ze definitief. Met **Naar de creditnota** opent u ze later opnieuw.
+
+Is de factuur uit de vorige staat nog een klad, maak die dan eerst definitief: een creditnota verwijst naar een uitgereikte factuur.
+
+### Een eerdere staat die nog openstaat
+
+Maakt u een nieuwe staat, of factureert u er een, terwijl een eerdere staat goedgekeurd is maar nog niet gefactureerd of gecrediteerd,
+dan toont Nimble het venster **Eerdere staat nog niet verrekend** met het bedrag. Dat bedrag komt niet vanzelf op een volgende factuur.
+Klik op **Annuleren** en handel eerst die staat af, of kies **Toch doorgaan**.
 
 ### Opnieuw factureren na een creditnota
 

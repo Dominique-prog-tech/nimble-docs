@@ -49,6 +49,8 @@ Boven de lijst staan:
 - Een keuzelijst naast de titel: **Alle soorten**, **Openstaande facturen**, **Enkel facturen**,
   **Enkel creditnota's**, **Facturen met borg** of **Mogelijk een borg (5 % open)**. **Openstaande facturen**
   toont enkel de facturen waarop nog iets te betalen is, een ingehouden borg inbegrepen. Creditnota's staan er niet in.
+  Verstuurt uw bedrijf facturen via Peppol, dan staat er ook **Niet afgeleverd via Peppol**: de facturen en creditnota's waarvan
+  de laatste verzending mislukte.
 - **Exporteren**, de filterknoppen en het zoekveld.
 
 Bij een uitgereikte factuur met een openstaand bedrag staat rechts een knop met een vinkje, **Markeren als betaald** (die naam ziet u
@@ -133,6 +135,9 @@ staan de mails waarmee u de factuur naar de klant stuurde en de [aanmaningen](re
     termijn, dan geldt die van de [bedrijfsfiche](../settings/company-profile.md). Is er nergens een termijn,
     dan blijft het veld leeg en staat eronder dat u de vervaldag zelf moet invullen. Zonder vervaldag kan de
     factuur niet definitief gemaakt worden.
+
+    Wijzigt u daarna de factuurdatum, dan schuift de vervaldatum mee zolang ze nog het voorstel is. Koos u ze zelf, of
+    maakte u ze leeg, dan blijft staan wat er staat. Ligt ze vóór de factuurdatum, dan zegt een rode zin onder het veld dat.
 
 !!! warning "De datum van levering is niet zomaar een veld"
     Verschilt de datum waarop u geleverd hebt van de factuurdatum, dan **moet** die datum op de factuur
@@ -317,6 +322,7 @@ Nimble weigert en zegt waarom, wanneer:
 - de factuur geen enkele regel heeft, of alleen kop- en witregels;
 - er een regel zonder eenheidsprijs op staat — vul een prijs in, of 0 als de regel echt gratis is;
 - er geen vervaldag ingevuld is;
+- de vervaldag vóór de factuurdatum ligt;
 - het totaal van een factuur negatief is, bijvoorbeeld omdat er meer voorschot afgaat dan er te factureren valt. Wat de klant
   terugkrijgt, zet u op een creditnota;
 - de factuur nog geen nummer heeft en haar datum in een ander jaar valt dan vandaag — het nummer komt uit de reeks van het
@@ -355,6 +361,11 @@ tekst met het factuurnummer, het bedrag, de vervaldag en de mededeling, de bijla
 | **Aan** | Het e-mailadres van de klant, dat u kunt wijzigen. Meerdere adressen scheidt u met een puntkomma: vanaf het tweede adres gaan ze in kopie. Heeft de klant een [e-mailadres voor facturen](../relations.md#het-e-mailadres-voor-facturen), dan staat dat er |
 | **Onderwerp** en **Tekst** | Uit het mailsjabloon **Factuur naar de klant** of **Creditnota naar de klant** (zie [Mailsjablonen](../settings/mail-templates.md)), in de **documenttaal** van de klant. Nummer, bedrag, vervaldag en mededeling staan al ingevuld; bij een creditnota de factuur die ze rechtzet. Met **Tekst aanpassen** wijzigt u de tekst voor deze ene mail |
 | **Bijlage** | De factuur als pdf, dezelfde als in het afdrukvoorbeeld |
+
+Is er al een deel betaald, dan noemt de tekst wat er betaald is en vraagt hij enkel het openstaande bedrag, zoals het blad en de QR-code.
+Is alles betaald, dan zegt de tekst dat de klant niets meer hoeft te doen. Vraagt uw eigen mailsjabloon nog het volledige bedrag, dan
+waarschuwt het venster: kijk de tekst dan na voor u verstuurt. Zie de variabele `{{betaalzin}}` bij
+[Mailsjablonen](../settings/mail-templates.md#variabelen).
 
 Klik op **Versturen**. Daarna:
 
@@ -440,6 +451,8 @@ bedrijfsfiche, dan kijkt Nimble bij het openen van het venster of de klant op Pe
 Na het versturen staat onder **Verstuurd** op de fiche *Peppol* met de afleverstatus: **Aanvaard door het netwerk**, daarna
 doorgaans binnen een minuut **Afgeleverd**. De status wordt bijgewerkt telkens u de factuur opent, en elke nacht. Het verstuurde
 bestand staat onder **Journaal** › **Bijlagen**. Mislukt de aflevering of weigert de ontvanger, dan staat de reden erbij en kunt u opnieuw versturen.
+Wie de factuur verstuurde, krijgt dan ook een [taak](../crm/tasks.md) met die reden; opnieuw versturen vinkt ze af. Zolang de
+laatste verzending mislukt is, vertrekt er geen automatische aanmaning voor die factuur.
 Eenzelfde factuur vertrekt nooit twee keer: biedt u ze opnieuw aan terwijl de eerste verzending nog loopt, dan krijgt u die
 eerste verzending terug, en Nimble meldt dat ze al eerder vertrokken was.
 
