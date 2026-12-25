@@ -225,7 +225,7 @@ Met de functie **Verwachte beslissing op offertes** aan noteert de verkoper op e
 [Offertes](quotes.md)). Het blok **Verwachte beslissingen**, boven de lopende offertes, telt dan de offertes zonder beslissing, lopend
 of verlopen, per maand waarin de klant zou beslissen: het aantal en het bedrag excl. btw, bij varianten de duurste.
 
-![Het blok Verwachte beslissingen: bovenaan in het rood Voorbij, daaronder drie maanden en onderaan Zonder datum, elk met het aantal offertes en het bedrag.](../images/statistieken-verwachte-beslissingen.png)
+![Het blok Verwachte beslissingen: bovenaan in het rood Voorbij, daaronder de komende maanden en onderaan Zonder datum, elk met het aantal offertes en het bedrag.](../images/statistieken-verwachte-beslissingen.png)
 
 - **Voorbij** (rood) staat bovenaan: offertes waarvan de verwachte beslissing al voorbij is. Tijd om de klant te bellen.
 - Daarna de maanden, de vroegste eerst. Een datum van vandaag telt in deze maand.
@@ -240,7 +240,7 @@ of op een regel bij een leadbron, en de
 [offertelijst](quotes.md#lijst) opent met precies die offertes. Een balk bovenaan zegt wat u ziet, bijvoorbeeld *de lopende
 offertes van Sofie Maes*. **Filter wissen** toont weer de hele lijst.
 
-![De offertelijst na een doorklik: bovenaan de balk Uit het verkoopoverzicht met Filter wissen, en de lijst met de lopende offertes en de kolom Verkoper.](../images/offertes-doorklik.png)
+![De offertelijst na een doorklik: bovenaan de balk Uit het verkoopoverzicht met Filter wissen, en de lijst met de lopende offertes.](../images/offertes-doorklik.png)
 
 ## Exporteren
 

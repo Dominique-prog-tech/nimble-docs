@@ -231,7 +231,7 @@ Avec la fonction **Décision attendue sur les devis** activée, le vendeur note 
 [Devis](quotes.md)). Le bloc **Décisions attendues**, au-dessus des devis en cours, compte alors les devis sans décision, en cours ou
 échus, par mois où le client devrait décider : le nombre et le montant hors TVA, pour les variantes la plus chère.
 
-![Le bloc Décisions attendues : en haut Dépassée en rouge, en dessous trois mois et en bas Sans date, chacun avec le nombre de devis et le montant.](../images/statistieken-verwachte-beslissingen-fr.png)
+![Le bloc Décisions attendues : en haut Dépassée en rouge, en dessous les mois à venir et en bas Sans date, chacun avec le nombre de devis et le montant.](../images/statistieken-verwachte-beslissingen-fr.png)
 
 - **Dépassée** (en rouge) figure en haut : les devis dont la décision attendue est déjà passée. Le moment d'appeler le client.
 - Ensuite les mois, le plus proche d'abord. Une date d'aujourd'hui compte dans ce mois.
@@ -247,7 +247,7 @@ sur une ligne d'une source de lead, et la
 [liste des devis](quotes.md#liste) s'ouvre avec exactement ces devis. Une barre en haut indique ce que vous voyez, par exemple *les devis
 en cours de Sofie Maes*. **Effacer le filtre** affiche à nouveau toute la liste.
 
-![La liste des devis après un clic : en haut la barre Depuis l'aperçu des ventes avec Effacer le filtre, et la liste avec les devis en cours et la colonne Vendeur.](../images/offertes-doorklik-fr.png)
+![La liste des devis après un clic : en haut la barre Depuis l'aperçu des ventes avec Effacer le filtre, et la liste avec les devis en cours.](../images/offertes-doorklik-fr.png)
 
 ## Exporter
 

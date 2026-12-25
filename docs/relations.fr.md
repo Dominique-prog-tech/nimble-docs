@@ -21,7 +21,7 @@ Cliquez sur **CRM → Relations** dans la barre latérale.
 | **E-mail** | L'adresse e-mail générale. Affichez cette colonne avec **Choisir les colonnes** au-dessus de la liste |
 | **Créé le** | Date de création de la fiche |
 
-![La liste des relations avec les colonnes Nom, Numéro de TVA, Commune, Langue, Type et Créé le.](images/relaties-lijst-fr.png)
+![La liste des relations avec les colonnes Nom, Numéro de TVA, Commune, Téléphone, Langue, Type et Créé le.](images/relaties-lijst-fr.png)
 
 - **Rechercher** — tapez dans la barre de recherche. Nimble cherche dans le nom, le numéro client, le numéro de TVA, la commune, la langue, le
   type, le téléphone, le GSM et l'e-mail ; si vous tapez plusieurs mots, chaque mot doit figurer quelque part dans la ligne (*gand srl* trouve les SRL à Gand). Un

@@ -21,7 +21,7 @@ Klik in de zijbalk op **CRM → Relaties**.
 | **E-mail** | Het algemene e-mailadres. Zet deze kolom aan met **Kolommen kiezen** boven de lijst |
 | **Aangemaakt** | Wanneer de fiche is aangemaakt |
 
-![De relatielijst met de kolommen Naam, Btw-nummer, Gemeente, Taal, Type en Aangemaakt.](images/relaties-lijst.png)
+![De relatielijst met de kolommen Naam, Btw-nummer, Gemeente, Telefoon, Taal, Type en Aangemaakt.](images/relaties-lijst.png)
 
 - **Zoeken** — typ in de zoekbalk. Nimble zoekt op naam, klantnummer, btw-nummer, gemeente, taal, type, telefoon, gsm en e-mail; typt u meer woorden, dan
   moet elk woord ergens in de rij staan (*gent bv* vindt de bv's in Gent). Een btw-nummer vindt u ook in een andere schrijfwijze:
