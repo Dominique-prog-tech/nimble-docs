@@ -187,7 +187,7 @@ Si votre matériel figure déjà dans une liste Excel, importez-le. Dans la list
 | **Marque**, **Modèle**, **Numéro de série** | Ce qui figure sur la plaque signalétique |
 | **Propriété** | **Propre** ou **Loué**. Vide : matériel propre, ou loué s'il y a un loueur ou une date de fin |
 | **Loueur**, **Loué jusqu'au** | Pour du matériel loué : le numéro de relation ou le nom du loueur, et la date de fin |
-| **Date d'achat**, **Prix d'achat** | Nimble ne lit le prix d'achat que si vous pouvez voir les données financières |
+| **Date d'achat**, **Prix d'achat** | Nimble ne lit le prix d'achat que si vous pouvez voir les données financières ; l'aperçu l'affiche. Nimble ne lit pas un prix comme *1.250* : tapez 1250 ou 1250,00 |
 | **Contrôle**, **Fréquence (mois)**, **Prochain contrôle** | Avec une date dans **Prochain contrôle**, un contrôle est ajouté. Sans nom, il s'appelle *Contrôle* ; sans fréquence, il a lieu tous les 12 mois |
 | **Note** | Texte libre |
 

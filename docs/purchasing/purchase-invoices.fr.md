@@ -77,6 +77,10 @@ Factures et notes de crédit figurent ensemble dans la liste. Avec la liste dér
 l'action qui vient ensuite. Une approbation se retire sur la fiche, sous **Plus…** avec **Retirer l'approbation**,
 tant que la facture n'est pas payée. Une facture payée n'a pas de bouton dans la liste.
 
+Si quelqu'un modifie le montant, le fournisseur, le type ou la communication d'une facture approuvée, l'approbation est annulée et
+la facture doit être approuvée à nouveau. Un message le signale à l'enregistrement. Si vous pouvez approuver vous-même,
+l'approbation reste en place.
+
 ### Indiquer un paiement
 
 Si vous avez payé une facture approuvée, cliquez dans la liste ou sur la fiche sur **Marquer comme payée**.

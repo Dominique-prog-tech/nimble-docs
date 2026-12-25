@@ -31,12 +31,14 @@ moet elk woord ergens in de rij staan (*zaakvoerder peeters*). Een telefoon- of 
 *0477 73 09 28* vindt *+32 477/73.09.28*. Het zoeken en sorteren gebeurt in de databank, dus het blijft even snel met duizenden
 personen. Sorteren op **Relaties** gebeurt op de eerste relatie in de rij. Een persoon die aan geen enkele relatie hangt, toont de melding *aan geen relatie gekoppeld*; ook die vindt u hier terug.
 
+- **Filteren** — per kolom, zoals in de andere lijsten. Zie [Lijsten filteren](../lijsten-filteren.md). Nimble filtert over alle personen, niet
+  enkel over de rijen die u ziet.
 - **Nieuw** — klik op **Nieuwe contactpersoon**. Die knop ziet u enkel als u relaties mag wijzigen.
 - **Inlezen** leest een lijst contactpersonen in uit Excel of CSV. U ziet de knop als de functie
   [Gegevens inlezen](../administration/data-import.md) aan staat en u relaties mag wijzigen.
 - **Bewerken** — **dubbelklik** een rij.
 - **Naar de klant springen** — klik een naam in de kolom **Relaties** aan; de klantenfiche opent meteen.
-- **Exporteren** — de lijst naar Excel of CSV, met de zoekterm en de sortering die u koos; hoogstens 5.000 personen per
+- **Exporteren** — de lijst naar Excel of CSV, met de zoekterm, de filters en de sortering die u koos; hoogstens 5.000 personen per
   export. Zijn het er meer, dan zegt Nimble dat het bestand niet alles bevat.
 - **Journaal** — klik rechts op de rail **Journaal** voor de zijkant van de geselecteerde persoon:
     - **Taken** — wat er voor deze persoon nog moet gebeuren.

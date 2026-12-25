@@ -195,6 +195,9 @@ Sous les postes figurent :
 **Revenir en préparation** ramène un état soumis en préparation. Si le maître d'ouvrage signe sur le chantier,
 vous pouvez passer directement de **En préparation** à **Approuvé**.
 
+S'il existe déjà un état ultérieur, l'approbation ne peut plus être retirée : cet état en tient compte. Adaptez alors les quantités
+sur le dernier état.
+
 Si un code TVA applique 0 % sans mention légale, comme un taux zéro, un avertissement jaune figure près du total. Avec la fonction
 **Confirmer à 0 % de TVA sans mention**, Nimble le demande aussi lors de **Approuver**. S'il s'agit d'une autoliquidation (cocontractant),
 cliquez sur **Annuler** et choisissez d'abord le code d'autoliquidation pour chaque poste : la facture reprend le code de l'état. Si le

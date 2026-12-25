@@ -174,8 +174,8 @@ Op een klad kunt u de regels nog aanpassen:
 
 - Wijzig de **omschrijving** rechtstreeks in de regel. Klik op **+ toelichting** onder de omschrijving voor een
   langere tekst, over meerdere lijnen. Die toelichting komt op de factuur onder de omschrijving te staan.
-- Vul de **eenheid** in of wijzig ze rechtstreeks in de regel (m², st, h, …). Aantal en prijs liggen vast: wilt u die
-  anders, verwijder de regel en voeg ze opnieuw toe.
+- Vul de **eenheid** in of wijzig ze rechtstreeks in de regel (m², st, h, …).
+- Wijzig het **aantal** en de **prijs** rechtstreeks in de regel. Enkel bij een verrekend voorschot liggen die vast.
 - Kies per regel een andere **Btw**-code, of verwijder de regel met het rode ✕.
 - Moeten alle regels een andere btw krijgen, kies dan **Meer…** → **Btw voor alle regels…**. Kies de code, klik
   **Toepassen** en daarna **Bewaren**. Kopregels blijven zoals ze zijn.
@@ -193,7 +193,7 @@ Bij het toevoegen geldt:
 - Kiest u geen btw-code, dan krijgt de regel de code van de laatste regel op de factuur. De eerste regel krijgt de btw-code van
   de klant, als de functie **Btw per klant** aanstaat en er een op de
   [klantfiche](../relations.md#blok-btw-op-offertes-en-facturen) staat.
-- De knop werkt pas wanneer het aantal groter is dan nul.
+- De knop werkt niet zolang het aantal 0 is.
 
 Rekent een btw-code 0 % zonder wettelijke vermelding, dan staat er een waarschuwing onder de totalen.
 
@@ -647,6 +647,9 @@ Een creditnota is hetzelfde scherm als een factuur, met deze verschillen:
 De creditnota begint als klad, zodat u regels kunt schrappen wanneer u maar een **deel** crediteert. In het
 beeld hierboven zijn alleen de werkuren gecrediteerd. Crediteert u maar een deel, dan kunt u later een
 tweede creditnota maken voor de rest — tot het totaal van de factuur.
+
+Droeg de factuur een korting als vast bedrag, dan neemt de creditnota enkel het deel daarvan dat bij de overgebleven regels hoort.
+Vult u zelf een korting in, dan houdt Nimble die.
 
 Komt de factuur uit een [vorderingsstaat](progress-reports.md#opnieuw-factureren-na-een-creditnota) en crediteert u ze volledig, dan
 staat die staat weer op **Goedgekeurd** zodra de creditnota definitief is. U kunt ze dan opnieuw factureren.

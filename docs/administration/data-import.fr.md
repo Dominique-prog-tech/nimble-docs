@@ -91,7 +91,7 @@ Les champs par type (obligatoires en gras) :
 |---|---|
 | **Relations** | Numéro client, **Nom**, Type de relation (client, fournisseur ou les deux), Numéro TVA, Forme juridique, Rue, Numéro, Code postal, Localité, Pays, E-mail, Téléphone, GSM, Site web, Langue, Délai de paiement, IBAN, BIC, Source, Responsable |
 | **Personnes de contact** | **Société**, Prénom, **Nom**, Civilité, Fonction, E-mail, Téléphone, GSM, Langue |
-| **Articles** | **Code article**, **Désignation**, Description longue, **Famille**, **Unité**, Type article, Prix de vente, Prix d'achat, Stock, Stock minimum, Stock maximum, Fabricant, Code EAN, Fournisseur |
+| **Articles** | **Code article**, **Désignation**, Description longue, **Famille**, **Unité**, Type article, Prix de vente, Prix d'achat, Stock, Stock minimum, Stock maximum, Fabricant, Code EAN, Fournisseur, Numéro d'article du fournisseur |
 | **Projets** | Numéro de projet, **Nom du projet**, **Client**, Statut, Type de projet, Responsable, Nom du chantier, Adresse du chantier, Code postal du chantier, Localité du chantier, Pays du chantier, Date de début, Date de fin, Description, Budget |
 
 Nimble recherche la **Société** d'une personne de contact, le **Client** d'un projet et le **Fournisseur** d'un article par le
@@ -167,6 +167,9 @@ n'ajoute rien en double, et un fichier corrigé n'importe que ce qui n'était pa
 ## Articles : fournisseur et stock
 
 - **Fournisseur** : l'article reçoit ce fournisseur comme fournisseur préféré, avec le prix d'achat.
+- **Numéro d'article du fournisseur** : le numéro que le fournisseur utilise lui-même. Nimble y reconnaît l'article lorsque vous
+  [importez plus tard sa liste de prix](../inventory/articles.md#importer-une-liste-de-prix). Sans fournisseur sur la ligne, Nimble
+  n'importe pas ce numéro et affiche un avertissement.
 - **Stock** : pour chaque nouvel article, Nimble enregistre le stock du jour en un seul mouvement avec la note *Stock initial
   (importé)*. Pour un article sans stock, comme un service, Nimble n'importe pas le stock et affiche un avertissement.
 

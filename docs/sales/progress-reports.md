@@ -188,6 +188,9 @@ Onder de posten staat:
 **Terug naar opmaak** brengt een ingediende staat terug in opmaak. Tekent de bouwheer op de werf, dan mag u
 van **In opmaak** meteen naar **Goedgekeurd**.
 
+Bestaat er al een latere staat, dan kan de goedkeuring niet meer weg: die latere staat rekent erop verder. Pas de hoeveelheden dan
+aan op de laatste staat.
+
 Rekent een btw-code 0 % zonder wettelijke vermelding, zoals een nultarief, dan staat er een gele melding bij het totaal. Met de functie
 **Bevestigen bij 0 % btw zonder vermelding** vraagt Nimble het ook bij **Goedkeuren**. Gaat het om verlegde btw (medecontractant), klik dan
 op **Annuleren** en kies eerst bij elke post de code voor verlegging: de factuur neemt de code van de staat over. Klopt het nultarief,

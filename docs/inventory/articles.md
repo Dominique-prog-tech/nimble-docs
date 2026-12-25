@@ -504,6 +504,8 @@ Het scherm heeft vier stappen. Er wordt pas iets bewaard wanneer u onderaan op *
 |---|---|
 | **Nieuw** | Het artikel bestaat nog niet bij deze leverancier en wordt aangemaakt |
 | **Prijs wijzigt** | Het bestaat al; de prijs of de staffel van deze leverancier wordt bijgewerkt |
+| **Nummer erbij** | Het bestaat al bij deze leverancier en de prijs is gelijk; enkel zijn artikelnummer wordt ingevuld |
+| **Koppelen** | Het bestaat al zonder deze leverancier, en u vinkte aan dat het hetzelfde artikel is |
 | **Ongewijzigd** | Het bestaat al en alles is gelijk |
 | **Overgeslagen** | Het kan niet ingelezen worden — de **Toelichting** zegt waarom |
 
@@ -512,7 +514,8 @@ Klopt het voorbeeld, klik dan **Inlezen** en bevestig.
 Zo worden de artikelen ingelezen:
 
 - Het artikelnummer in Nimble is dat van de leverancier. Opnieuw inlezen herkent het artikel aan de leverancier en zijn
-  artikelnummer, en werkt de prijs bij: er komen geen dubbels.
+  artikelnummer, en werkt de prijs bij: er komen geen dubbels. Staat het artikel al bij deze leverancier maar zonder zijn
+  artikelnummer, dan herkent Nimble het aan uw eigen artikelnummer en vult het zijne in.
 - Een nieuw artikel krijgt deze leverancier als **voorkeursleverancier**; zijn prijs wordt de kostprijs. Een
   verkoopprijs vult Nimble niet in.
 - Een regel zonder prijs of aan € 0 wordt niet overgenomen.
@@ -521,6 +524,19 @@ Zo worden de artikelen ingelezen:
   verpakking); anders is een aantal 0 of leeg de basisprijs.
 - Een artikel met een eenheid die niet gekoppeld is, zonder familie, of met een nummer dat al bij een ander artikel
   hoort, wordt overgeslagen — nooit met een gok ingelezen.
+
+#### Een nummer dat al bestaat zonder deze leverancier
+
+Heeft u al een artikel met hetzelfde nummer, maar zonder deze leverancier, dan slaat Nimble de regel over: het kan een ander
+artikel zijn. De **Toelichting** toont de naam van het bestaande artikel.
+
+1. Vergelijk die naam met de omschrijving uit de lijst.
+2. Is het hetzelfde artikel, vink dan **Koppelen aan deze leverancier** aan. Met **Alles koppelen** boven de tabel doet u dat
+   voor alle nummers tegelijk.
+3. Klik **Inlezen**. Het artikel krijgt deze leverancier erbij, met zijn artikelnummer en zijn prijs.
+
+Had het artikel nog geen leverancier, dan wordt hij de voorkeursleverancier en wordt zijn prijs de kostprijs. Had het er al een,
+dan veranderen de voorkeur en de kostprijs niet.
 
 #### De volgende lijst van dezelfde leverancier
 

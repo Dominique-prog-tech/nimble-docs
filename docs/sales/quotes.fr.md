@@ -642,7 +642,11 @@ message. Pour un lien antérieur à la version 0.5.121, Nimble ne peut pas le vo
 voit le nouveau contenu. Si le client avait encore l'ancienne page ouverte et y répond, Nimble ne l'applique pas et vous en êtes averti,
 comme décrit ci-dessous.
 
-**Plus…** → **Retirer la version en ligne** supprime la page. Le lien ne fonctionne plus, pas même celui déjà envoyé.
+Si le client accepte un montant qui ne figure plus sur le devis, Nimble ne passe pas le devis sur Accepté. Vous recevez un message avec
+le montant qu'il a vu et le montant actuel.
+
+**Plus…** → **Retirer la version en ligne** supprime la page. Le lien ne fonctionne plus, pas même celui déjà envoyé. Si vous
+supprimez le devis, ou si le client a reçu une version plus récente, Nimble retire lui-même l'ancien lien, dans le quart d'heure.
 
 ### Savoir quand le client a ouvert le devis
 

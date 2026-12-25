@@ -180,7 +180,7 @@ Hebt u uw materieel al in een Excel-lijst, lees het dan in. Klik in de lijst op 
 | **Merk**, **Model**, **Serienummer** | Wat er op het typeplaatje staat |
 | **Eigendom** | **Eigen** of **Gehuurd**. Leeg: eigen materieel, of gehuurd als er een verhuurder of een einddatum staat |
 | **Verhuurder**, **Gehuurd tot** | Bij gehuurd materieel: het relatienummer of de naam van de verhuurder, en de einddatum |
-| **Aankoopdatum**, **Aankoopprijs** | De aankoopprijs leest Nimble enkel als u de financiële gegevens mag zien |
+| **Aankoopdatum**, **Aankoopprijs** | De aankoopprijs leest Nimble enkel als u de financiële gegevens mag zien; het voorbeeld toont hem. Een prijs als *1.250* leest Nimble niet: typ 1250 of 1250,00 |
 | **Keuring**, **Ritme (maanden)**, **Volgende keuring** | Met een datum in **Volgende keuring** komt er een keuring bij. Zonder naam heet ze *Keuring*, zonder ritme is ze om de 12 maanden |
 | **Notitie** | Vrije tekst |
 

@@ -519,6 +519,8 @@ L'écran comporte quatre étapes. Rien n'est enregistré avant que vous cliquiez
 |---|---|
 | **Nouveau** | L'article n'existe pas encore chez ce fournisseur et est créé |
 | **Prix modifié** | Il existe déjà ; le prix ou les paliers de ce fournisseur sont mis à jour |
+| **Numéro ajouté** | Il existe déjà chez ce fournisseur et le prix est identique ; seul son numéro d'article est complété |
+| **Associer** | Il existe déjà sans ce fournisseur, et vous avez coché qu'il s'agit du même article |
 | **Inchangé** | Il existe déjà et tout est identique |
 | **Ignoré** | Il ne peut pas être importé — l'**Explication** dit pourquoi |
 
@@ -527,7 +529,8 @@ Si l'aperçu est correct, cliquez sur **Importer** et confirmez.
 Les articles sont importés ainsi :
 
 - Le numéro d'article dans Nimble est celui du fournisseur. Une nouvelle importation reconnaît l'article à son
-  fournisseur et à son numéro d'article, et met le prix à jour : il n'y a pas de doublons.
+  fournisseur et à son numéro d'article, et met le prix à jour : il n'y a pas de doublons. Si l'article figure déjà chez ce
+  fournisseur mais sans son numéro d'article, Nimble le reconnaît à votre propre numéro d'article et complète le sien.
 - Un nouvel article reçoit ce fournisseur comme **fournisseur préféré** ; son prix devient le prix de revient. Nimble ne
   remplit pas de prix de vente.
 - Une ligne sans prix ou à 0 € n'est pas reprise.
@@ -537,6 +540,19 @@ Les articles sont importés ainsi :
   base.
 - Un article dont l'unité n'est pas associée, sans famille, ou dont le numéro appartient déjà à un autre article est
   ignoré — jamais importé au hasard.
+
+#### Un numéro qui existe déjà sans ce fournisseur
+
+Si vous avez déjà un article portant le même numéro, mais sans ce fournisseur, Nimble ignore la ligne : il peut s'agir d'un autre
+article. L'**Explication** affiche le nom de l'article existant.
+
+1. Comparez ce nom avec la description de la liste.
+2. S'il s'agit du même article, cochez **Associer à ce fournisseur**. Avec **Tout associer** au-dessus du tableau, vous le faites
+   pour tous les numéros à la fois.
+3. Cliquez sur **Importer**. Ce fournisseur est ajouté à l'article, avec son numéro d'article et son prix.
+
+Si l'article n'avait pas encore de fournisseur, celui-ci devient le fournisseur préféré et son prix devient le prix de revient.
+S'il en avait déjà un, la préférence et le prix de revient ne changent pas.
 
 #### La liste suivante du même fournisseur
 

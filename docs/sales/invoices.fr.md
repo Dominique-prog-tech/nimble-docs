@@ -178,8 +178,8 @@ Sur un brouillon, vous pouvez encore adapter les lignes :
 
 - Modifiez la **description** directement dans la ligne. Cliquez sur **+ précision** sous la description pour un texte
   plus long, sur plusieurs lignes. Cette précision figure sur la facture sous la description.
-- Saisissez ou modifiez l'**unité** directement dans la ligne (m², pc, h, …). La quantité et le prix sont fixes : pour
-  les changer, supprimez la ligne et ajoutez-la à nouveau.
+- Saisissez ou modifiez l'**unité** directement dans la ligne (m², pc, h, …).
+- Modifiez la **quantité** et le **prix** directement dans la ligne. Ils ne sont fixes que pour un acompte déduit.
 - Choisissez un autre code **TVA** par ligne, ou supprimez la ligne avec le ✕ rouge.
 - Si toutes les lignes doivent changer de TVA, choisissez **Plus…** → **TVA pour toutes les lignes…**. Choisissez le
   code, cliquez sur **Appliquer** puis sur **Enregistrer**. Les lignes de titre restent inchangées.
@@ -198,7 +198,7 @@ Lors de l'ajout :
 - Si vous ne choisissez pas de code TVA, la ligne reçoit celui de la dernière ligne de la facture. La première ligne reçoit le
   code TVA du client, si la fonction **TVA par client** est activée et qu'un code figure sur la
   [fiche client](../relations.md#bloc-tva-sur-les-devis-et-factures).
-- Le bouton ne fonctionne que si la quantité est supérieure à zéro.
+- Le bouton ne fonctionne pas tant que la quantité est 0.
 
 Si un code TVA applique 0 % sans mention légale, un avertissement s'affiche sous les totaux.
 
@@ -730,6 +730,9 @@ La note de crédit commence comme brouillon, afin que vous puissiez supprimer de
 créditez qu'une **partie**. Sur l'image ci-dessus, seules les heures de travail sont créditées. Si vous ne
 créditez qu'une partie, vous pouvez créer plus tard une seconde note de crédit pour le reste — jusqu'au
 total de la facture.
+
+Si la facture portait une remise en montant fixe, la note de crédit n'en reprend que la part qui correspond aux lignes restantes.
+Si vous indiquez vous-même une remise, Nimble la conserve.
 
 Si la facture provient d'un [état d'avancement](progress-reports.md#refacturer-apres-une-note-de-credit) et que vous la créditez
 entièrement, cet état redevient **Approuvé** dès que la note de crédit est finalisée. Vous pouvez alors le facturer à nouveau.

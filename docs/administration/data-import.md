@@ -88,7 +88,7 @@ De velden per soort (verplicht in het vet):
 |---|---|
 | **Relaties** | Klantnummer, **Naam**, Soort (klant, leverancier of beide), Btw-nummer, Rechtsvorm, Straat, Huisnummer, Postcode, Gemeente, Land, E-mail, Telefoon, Gsm, Website, Taal, Betaaltermijn, IBAN, BIC, Bron, Verantwoordelijke |
 | **Contactpersonen** | **Relatie**, Voornaam, **Naam**, Aanspreking, Functie, E-mail, Telefoon, Gsm, Taal |
-| **Artikelen** | **Artikelnummer**, **Omschrijving**, Lange omschrijving, **Familie**, **Eenheid**, Soort, Verkoopprijs, Aankoopprijs, Voorraad, Minimumvoorraad, Maximumvoorraad, Fabrikant, EAN, Leverancier |
+| **Artikelen** | **Artikelnummer**, **Omschrijving**, Lange omschrijving, **Familie**, **Eenheid**, Soort, Verkoopprijs, Aankoopprijs, Voorraad, Minimumvoorraad, Maximumvoorraad, Fabrikant, EAN, Leverancier, Artikelnummer bij de leverancier |
 | **Projecten** | Projectnummer, **Naam**, **Klant**, Status, Type, Verantwoordelijke, Werfnaam, Werfadres, Werfpostcode, Werfgemeente, Werfland, Startdatum, Einddatum, Omschrijving, Budget |
 
 De **Relatie** van een contactpersoon, de **Klant** van een project en de **Leverancier** van een artikel zoekt Nimble op het
@@ -161,6 +161,9 @@ keer inlezen niets dubbel toe, en leest een verbeterd bestand enkel in wat de vo
 ## Artikelen: leverancier en voorraad
 
 - **Leverancier**: het artikel krijgt die leverancier als voorkeursleverancier, met de aankoopprijs.
+- **Artikelnummer bij de leverancier**: het nummer dat de leverancier zelf gebruikt. Daaraan herkent Nimble het artikel wanneer u
+  later zijn [prijslijst inleest](../inventory/articles.md#een-prijslijst-inlezen). Zonder leverancier op de regel leest Nimble het
+  nummer niet in en toont het een waarschuwing.
 - **Voorraad**: per nieuw artikel boekt Nimble de voorraad van vandaag als één boeking met de notitie *Beginvoorraad (ingelezen)*. Bij
   een artikel zonder voorraad, zoals een dienst, leest Nimble de voorraad niet in en toont het een waarschuwing.
 

@@ -92,7 +92,7 @@ ne va pas :
 | *Pas de code article.* | Complétez le code, ou videz la ligne |
 | *Aucun article actif avec le code …* | Vérifiez le code. Un article inactif ou dans la corbeille ne compte pas |
 | *Cet article figure déjà à la ligne …* | Chaque article une seule fois |
-| *Le prix « … » n'est pas un nombre.* | Tapez un nombre : 38,00 ou 38.00. Laissez la cellule vide pour un poste sans prix |
+| *Le prix « … » n'est pas un montant clair.* | Tapez un nombre : 1250 ou 1250,00. Pour *1.250*, impossible de dire s'il s'agit de mille euros ou d'un euro. Laissez la cellule vide pour un poste sans prix |
 | *Un prix négatif.* | Un prix vaut zéro ou plus |
 | *Le chapitre dépasse 200 caractères.* | Raccourcissez le chapitre |
 

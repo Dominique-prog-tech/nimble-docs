@@ -77,6 +77,9 @@ Met **Goedkeuren** zet u een factuur vrij, in de lijst of op de fiche. In de lij
 handeling die aan de beurt is. Een goedkeuring trekt u in op de fiche, onder **Meer…** met **Goedkeuring intrekken**,
 zolang de factuur niet betaald is. Een betaalde factuur heeft in de lijst geen knop.
 
+Wijzigt iemand op een goedgekeurde factuur het bedrag, de leverancier, de soort of de mededeling, dan vervalt de goedkeuring en
+moet ze opnieuw goedgekeurd worden. Een melding zegt dat bij het bewaren. Mag u zelf goedkeuren, dan blijft de goedkeuring staan.
+
 ### Een betaling aanduiden
 
 Hebt u een goedgekeurde factuur betaald, klik dan in de lijst of op de fiche op **Markeren als betaald**.

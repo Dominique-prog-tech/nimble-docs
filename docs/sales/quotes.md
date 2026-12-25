@@ -629,7 +629,11 @@ wijziging die de klant niet ziet, zoals een interne notitie, geeft geen melding.
 kan Nimble dit niet zien. De link blijft dezelfde: wie de mail al kreeg, ziet de nieuwe inhoud. Had de klant de oude
 pagina nog open en antwoordt hij daarop, dan past Nimble dat niet toe en verneemt u het, zoals hieronder beschreven.
 
-**Meer…** → **Online intrekken** haalt de pagina weg. De link werkt dan niet meer, ook niet de verstuurde.
+Aanvaardt de klant een bedrag dat niet meer op de offerte staat, dan zet Nimble de offerte niet op Aanvaard. U krijgt een melding met
+het bedrag dat hij zag en het bedrag van nu.
+
+**Meer…** → **Online intrekken** haalt de pagina weg. De link werkt dan niet meer, ook niet de verstuurde. Verwijdert u de offerte, of
+kreeg de klant een nieuwere versie, dan trekt Nimble de oude link vanzelf in, binnen het kwartier.
 
 ### Weten wanneer de klant de offerte opende
 

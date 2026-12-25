@@ -92,7 +92,7 @@ er mis is:
 | *Geen artikelcode.* | Vul de code in, of maak de regel leeg |
 | *Geen actief artikel met code …* | Kijk de code na. Een artikel dat niet actief is of in de prullenbak staat, telt niet |
 | *Dit artikel staat al op regel …* | Elk artikel maar één keer |
-| *De prijs '…' is geen getal.* | Typ een getal: 38,00 of 38.00. Laat de cel leeg voor een post zonder prijs |
+| *De prijs '…' is geen duidelijk bedrag.* | Typ een getal: 1250 of 1250,00. Bij *1.250* is niet te zeggen of het duizend of één euro is. Laat de cel leeg voor een post zonder prijs |
 | *Een negatieve prijs.* | Een prijs is nul of meer |
 | *Het hoofdstuk is langer dan 200 tekens.* | Kort het hoofdstuk in |
 

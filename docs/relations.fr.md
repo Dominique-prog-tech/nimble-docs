@@ -17,16 +17,20 @@ Cliquez sur **CRM → Relations** dans la barre latérale.
 | **Commune** | Code postal et commune réunis |
 | **Langue** | La langue des documents de cette relation |
 | **Type** | Badges Client / Fournisseur |
+| **Téléphone** | Le numéro fixe de la relation |
+| **E-mail** | L'adresse e-mail générale |
 | **Créé le** | Date de création de la fiche |
 
 ![La liste des relations avec les colonnes Nom, Numéro de TVA, Commune, Langue, Type et Créé le.](images/relaties-lijst-fr.png)
 
-- **Rechercher** — tapez dans la barre de recherche. Nimble cherche dans le nom, le numéro de TVA, la commune, la langue et le
-  type ; si vous tapez plusieurs mots, chaque mot doit figurer quelque part dans la ligne (*gand srl* trouve les SRL à Gand). Un
+- **Rechercher** — tapez dans la barre de recherche. Nimble cherche dans le nom, le numéro client, le numéro de TVA, la commune, la langue, le
+  type, le téléphone, le GSM et l'e-mail ; si vous tapez plusieurs mots, chaque mot doit figurer quelque part dans la ligne (*gand srl* trouve les SRL à Gand). Un
   numéro de TVA se trouve aussi dans une autre écriture : *8745.519.010* trouve *BE8745519010*. La recherche se fait dans la base
   de données, elle reste donc aussi rapide avec des milliers de relations.
 - **Trier** — cliquez sur le titre d'une colonne.
-- **Exporter** — exportez la liste vers Excel ou CSV, avec la recherche et le tri choisis. Une exportation contient au plus
+- **Filtrer** — par colonne, comme dans les autres listes. Voir [Filtrer les listes](lijsten-filteren.md). Nimble filtre parmi toutes les
+  relations, pas seulement parmi les lignes affichées.
+- **Exporter** — exportez la liste vers Excel ou CSV, avec la recherche, les filtres et le tri choisis. Une exportation contient au plus
   5.000 relations ; s'il y en a plus, Nimble indique que le fichier n'est pas complet. Affinez alors votre recherche.
 - **Nouveau** — cliquez sur **Nouvelle relation**.
 - **Importer** importe une liste de relations depuis Excel ou CSV. Vous voyez le bouton si la fonction
